@@ -2,7 +2,15 @@ import type { Lang } from '.';
 
 export const verdicts = ['supported', 'linked', 'uncertain', 'risk', 'no-benefit', 'unknown'] as const;
 export type Verdict = (typeof verdicts)[number];
-export const symbols: Record<Verdict, string> = { supported: '✓', linked: '≈', uncertain: '~', risk: '!', 'no-benefit': '–', unknown: '?' };
+/** Linien in einem Feld von 24 mal 24, Mitte bei 12/12. Gezeichnet statt Schrift, damit sie wirklich mittig sitzen. */
+export const symbols: Record<Verdict, string> = {
+  supported: 'M7.2 12.3 10.4 15.5 16.8 8.5',
+  linked: 'M6.5 10.2C8.1 7.6 10.1 7.6 12 9S15.9 10.4 17.5 7.8M6.5 16.2C8.1 13.6 10.1 13.6 12 15S15.9 16.4 17.5 13.8',
+  uncertain: 'M6.5 13.2C8.1 10.6 10.1 10.6 12 12S15.9 13.4 17.5 10.8',
+  risk: 'M12 6.8V12.9M12 17.2V17.2',
+  'no-benefit': 'M16.5 12A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 1 1 16.5 12M6.8 17.2 17.2 6.8',
+  unknown: 'M9.2 9.3A2.8 2.8 0 1 1 13.5 11.7C12.5 12.3 12 12.8 12 13.7M12 17.4V17.4',
+};
 
 type Texts = {
   verdict: Record<Verdict, string>;

@@ -4,4 +4,4 @@ import type { Lang } from '../i18n';
 interface Props { value: Verdict; lang: Lang }
 const { value, lang } = Astro.props;
 ---
-<span class:list={['verdict', value]}><span class="sym" aria-hidden="true">{symbols[value]}</span>{evidence[lang].verdict[value]}</span>
+<span class:list={['verdict', value]}><span class="sym" aria-hidden="true"><svg viewBox="0 0 24 24"><path d={symbols[value]} /></svg></span>{evidence[lang].verdict[value]}</span>

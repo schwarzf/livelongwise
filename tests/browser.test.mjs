@@ -64,3 +64,16 @@ test('Artikel sind ohne JavaScript lesbar', async () => {
   assert.equal(await page.isVisible('.theme'), false);
   await context.close();
 });
+
+test('Symbole der Urteile sitzen in der Mitte und sind unterscheidbar', async () => {
+  const { context, page } = await visitor(browser);
+  await page.goto(`${origin}/de/evidenz/`);
+  const symbols = await page.locator('.legend .sym').evaluateAll((all) => all.map((el) => {
+    const box = el.querySelector('path').getBBox();
+    return { name: el.parentElement.className, off: [box.x + box.width / 2 - 12, box.y + box.height / 2 - 12], color: getComputedStyle(el).backgroundColor };
+  }));
+  assert.equal(symbols.length, 6);
+  for (const s of symbols) assert.ok(s.off.every((o) => Math.abs(o) < 0.4), JSON.stringify(s));
+  assert.equal(new Set(symbols.map((s) => s.color)).size, 6);
+  await context.close();
+});
