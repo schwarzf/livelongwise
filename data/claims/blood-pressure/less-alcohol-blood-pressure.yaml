@@ -3,9 +3,11 @@ topic: blood-pressure
 short:
   de: "Weniger Alkohol"
   en: "Less alcohol"
+  es: "Menos alcohol"
 statement:
   de: "Wer mehr als zwei Getränke am Tag trinkt und das verringert, senkt seinen Blutdruck. Bei sechs und mehr Getränken brachte eine Halbierung rund 5,5 mmHg."
   en: "People who drink more than two drinks a day and cut down lower their blood pressure. At six or more drinks, halving the amount brought about 5.5 mmHg."
+  es: "Quienes beben más de dos copas al día y reducen el consumo bajan su tensión arterial. Con seis o más copas, beber la mitad supuso unos 5,5 mmHg menos."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [roerecke-2017]
 caveat:
   de: "Bei höchstens zwei Getränken am Tag zeigte sich keine klare Senkung."
   en: "At two drinks a day or fewer, there was no clear reduction."
+  es: "Con dos copas al día o menos no se vio un descenso claro."
 rationale: "36 RCTs, 2.865 Personen, überwiegend Männer. -5,50/-3,97 mmHg bei mindestens sechs Getränken."
 status: reviewed
 updated: "2026-12-26"

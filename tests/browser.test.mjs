@@ -41,7 +41,7 @@ for (const system of ['light', 'dark']) test(`Umschalter folgt dem System (${sys
 });
 
 test('Startadresse leitet je nach Browsersprache weiter', async () => {
-  for (const [locale, target] of [['de-AT', '/de/'], ['en-US', '/en/'], ['fr-FR', '/en/']]) {
+  for (const [locale, target] of [['de-AT', '/de/'], ['en-US', '/en/'], ['es-MX', '/es/'], ['fr-FR', '/en/']]) {
     const { context, page } = await visitor(browser, { locale });
     await page.goto(`${origin}/`);
     await page.waitForURL(origin + target);
@@ -49,11 +49,37 @@ test('Startadresse leitet je nach Browsersprache weiter', async () => {
   }
 });
 
-test('Sprachumschalter bleibt auf derselben Seite', async () => {
-  const { context, page } = await visitor(browser);
+test('Sprachmenü: alle Sprachen, bleibt auf derselben Seite, per Tastatur und außerhalb schließbar', async () => {
+  const { context, page } = await visitor(browser, { viewport: { width: 320, height: 640 } });
+  const open = () => page.evaluate(() => document.querySelector('.lang-menu').open);
   await page.goto(`${origin}/de/schlaf/`);
-  await page.click('nav a[lang=en]');
-  assert.equal(page.url(), `${origin}/en/sleep/`);
+  assert.equal(await page.isVisible('.lang-menu a'), false);
+  await page.focus('.lang-menu summary');
+  await page.keyboard.press('Enter');
+  assert.deepEqual(await page.locator('.lang-menu a').allInnerTexts(), ['Deutsch', 'English', 'Español']);
+  assert.equal(await page.getAttribute('.lang-menu a[lang=de]', 'aria-current'), 'true');
+  const box = await page.locator('.lang-menu nav').boundingBox();
+  assert.ok(box.x >= 0 && box.x + box.width <= 320, 'Menü ragt aus dem Bild');
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 320);
+  await page.keyboard.press('Escape');
+  assert.equal(await open(), false);
+  await page.click('.lang-menu summary');
+  await page.mouse.click(20, 600);
+  assert.equal(await open(), false);
+  for (const [lang, path] of [['en', '/en/sleep/'], ['es', '/es/sueno/'], ['de', '/de/schlaf/']]) {
+    await page.click('.lang-menu summary');
+    await page.click(`.lang-menu a[lang=${lang}]`);
+    assert.equal(page.url(), origin + path);
+  }
+  await context.close();
+});
+
+test('Sprachmenü funktioniert ohne JavaScript', async () => {
+  const { context, page } = await visitor(browser, { javaScriptEnabled: false });
+  await page.goto(`${origin}/en/sleep/`);
+  await page.click('.lang-menu summary');
+  await page.click('.lang-menu a[lang=es]');
+  assert.equal(page.url(), `${origin}/es/sueno/`);
   await context.close();
 });
 

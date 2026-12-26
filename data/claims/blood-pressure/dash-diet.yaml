@@ -3,9 +3,11 @@ topic: blood-pressure
 short:
   de: "Viel Gemüse, Obst und fettarme Milch"
   en: "The DASH diet"
+  es: "La dieta DASH"
 statement:
   de: "Die DASH-Kost mit viel Gemüse, Obst, Vollkorn und fettarmen Milchprodukten senkt den oberen Wert um rund 3 mmHg, auch bei Menschen ohne Bluthochdruck."
   en: "The DASH diet, rich in vegetables, fruit, whole grains and low-fat dairy, lowers the upper value by about 3 mmHg, including in people without high blood pressure."
+  es: "La dieta DASH, rica en verduras, fruta, cereales integrales y lácteos bajos en grasa, baja el valor superior unos 3 mmHg, también en personas sin hipertensión."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [filippou-2020]
 caveat:
   de: "Die Studien unterscheiden sich in Aufbau und Dauer. Wie gut die Wirkung über Jahre hält, ist weniger klar."
   en: "The studies differ in design and length. How well the effect lasts over years is less clear."
+  es: "Los estudios difieren en diseño y duración. Está menos claro cuánto se mantiene el efecto con los años."
 rationale: "30 RCTs, 5.545 Personen, -3,2/-2,5 mmHg, GRADE moderat laut Autoren."
 status: reviewed
 updated: "2026-12-26"

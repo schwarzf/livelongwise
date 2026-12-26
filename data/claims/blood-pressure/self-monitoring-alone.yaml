@@ -3,9 +3,11 @@ topic: blood-pressure
 short:
   de: "Nur selbst messen"
   en: "Measuring alone"
+  es: "Solo medir"
 statement:
   de: "Selbst messen allein senkt den Blutdruck nicht. Zusammen mit Beratung und angepasster Behandlung waren es rund 6 mmHg."
   en: "Measuring at home does not lower blood pressure by itself. Combined with advice and adjusted treatment, the drop was about 6 mmHg."
+  es: "Medirse la tensión en casa no la baja por sí solo. Junto con consejo y un tratamiento ajustado, el descenso fue de unos 6 mmHg."
 certainty: moderate
 direction: none
 basis: causal
@@ -13,6 +15,7 @@ sources: [tucker-2017]
 caveat:
   de: "Untersucht wurden Menschen mit bekanntem Bluthochdruck. Um ihn zu entdecken, ist Messen trotzdem wichtig."
   en: "The studies looked at people with known high blood pressure. Measuring is still important for detecting it."
+  es: "Los estudios incluyeron a personas con hipertensión conocida. Medir sigue siendo importante para detectarla."
 rationale: "Einzeldaten aus 25 RCTs. Selbstmessung allein -1,0 (-3,3 bis 1,2), mit intensiver Begleitung -6,1 mmHg nach 12 Monaten."
 status: reviewed
 updated: "2026-12-26"

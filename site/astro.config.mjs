@@ -11,14 +11,14 @@ const updated = Object.fromEntries(readdirSync(root, { recursive: true }).filter
 }));
 
 const newest = Object.values(updated).filter(Boolean).sort().at(-1);
-const lastChange = (path) => updated[path] ?? (/^\/(de|en)\/(was-wirkt\/|what-works\/|neu\/|new\/)?$/.test(path) ? newest : undefined);
+const lastChange = (path) => updated[path] ?? (/^\/[a-z]{2}\/((was-wirkt|what-works|que-funciona|neu|new|novedades)\/)?$/.test(path) ? newest : undefined);
 
 export default defineConfig({
   site: 'https://livelongwise.com',
   trailingSlash: 'always',
   // Seiten mit noindex gehören nicht in die Sitemap.
   integrations: [mdx(), sitemap({
-    filter: (url) => !/\/(impressum|legal-notice|datenschutz|privacy)\/$/.test(url),
+    filter: (url) => !/\/(impressum|legal-notice|datenschutz|privacy|aviso-legal|privacidad)\/$/.test(url),
     serialize: (item) => ({ ...item, lastmod: lastChange(new URL(item.url).pathname) }),
   })],
 });

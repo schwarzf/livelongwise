@@ -3,9 +3,11 @@ topic: alcohol
 short:
   de: "Herzinfarkt"
   en: "Heart attack"
+  es: "Infarto"
 statement:
   de: "Ob wenig Alkohol das Herzinfarktrisiko verändert, ist umstritten. Beobachtungen sprechen für ein niedrigeres Risiko, genetische Studien für keines oder ein höheres."
   en: "Whether small amounts of alcohol change the risk of heart attack is disputed. Observations point to a lower risk, genetic studies to no change or a higher one."
+  es: "No hay acuerdo sobre si pequeñas cantidades de alcohol cambian el riesgo de infarto. Las observaciones apuntan a un riesgo menor; los estudios genéticos, a ningún cambio o a un riesgo mayor."
 certainty: low
 direction: mixed
 basis: association
@@ -13,6 +15,7 @@ sources: [wood-2018, millwood-2019, biddinger-2022]
 caveat:
   de: "Ein Grund, mit dem Trinken anzufangen, ist das nicht, weil andere Risiken steigen."
   en: "This is no reason to start drinking, because other risks increase."
+  es: "No es motivo para empezar a beber, porque otros riesgos aumentan."
 rationale: "wood-2018: HR 0,94 je 100 g/Woche. millwood-2019: genetisch RR 0,96, nicht signifikant. biddinger-2022: KHK 1,4-fach je Standardabweichung."
 status: reviewed
 updated: "2026-12-26"

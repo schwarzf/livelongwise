@@ -3,9 +3,11 @@ topic: strength-muscle
 short:
   de: "Kreatin"
   en: "Creatine"
+  es: "Creatina"
 statement:
   de: "Zusammen mit Krafttraining bringt Kreatin Frauen nach den Wechseljahren etwas mehr Muskelmasse, im Schnitt rund 0,4 Kilogramm."
   en: "Combined with strength training, creatine gives women after menopause slightly more lean mass, about 0.4 kilograms on average."
+  es: "Junto con el entrenamiento de fuerza, la creatina aporta a las mujeres tras la menopausia algo más de masa magra, unos 0,4 kilos de media."
 certainty: low
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [naddafha-2026]
 caveat:
   de: "Es gibt nur wenige Studien, und die Übersicht war nicht vorab angemeldet. Auf die Knochendichte wirkte Kreatin nicht."
   en: "There are only a few trials, and the review was not registered in advance. Creatine had no effect on bone density."
+  es: "Hay pocos ensayos y la revisión no se registró previamente. La creatina no tuvo efecto en la densidad ósea."
 rationale: "7 RCTs, 608 Frauen, fettfreie Masse +0,37 kg, Vorhersageintervall schließt null ein."
 status: reviewed
 updated: "2026-12-26"

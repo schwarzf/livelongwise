@@ -3,9 +3,11 @@ topic: dietary-patterns
 short:
   de: "Hochverarbeitetes und Krankheiten"
   en: "Ultra-processed food and disease"
+  es: "Ultraprocesados y enfermedades"
 statement:
   de: "Menschen, die viel Hochverarbeitetes essen, haben häufiger Herzkrankheiten, Typ-2-Diabetes und psychische Beschwerden und sterben früher."
   en: "People who eat a lot of ultra-processed food more often have heart disease, type 2 diabetes and mental health problems, and die earlier."
+  es: "Quienes comen muchos ultraprocesados tienen con más frecuencia enfermedades del corazón, diabetes tipo 2 y problemas de salud mental, y mueren antes."
 certainty: low
 direction: harm
 basis: association
@@ -13,6 +15,7 @@ sources: [lane-2024]
 caveat:
   de: "Die meisten Ergebnisse gelten als wenig sicher. Nicht alle Produkte schneiden schlecht ab: Bei Vollkornbrot und Joghurt zeigte sich für Diabetes sogar das Gegenteil."
   en: "Most of the results are rated low certainty. Not all products do badly: wholegrain bread and yoghurt even showed the opposite for diabetes."
+  es: "La mayoría de los resultados tiene una certeza baja. No todos los productos salen mal parados: con el pan integral y el yogur, la relación con la diabetes fue incluso la contraria."
 rationale: "Umbrella-Review, 45 Analysen, 22 davon niedrige, 19 sehr niedrige Qualität (GRADE). Untergruppen aus dem Volltext."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: festive-eating
 short:
   de: "Schnaps nach dem Essen"
   en: "Schnapps after a meal"
+  es: "Licor después de comer"
 statement:
   de: "Ein Verdauungsschnaps leert den Magen nicht schneller. Mit Wein und Schnaps zum Käsefondue dauerte es sogar deutlich länger als mit Tee und Wasser."
   en: "A digestif does not empty the stomach faster. With wine and schnapps alongside a cheese fondue, it even took much longer than with tea and water."
+  es: "Un licor digestivo no vacía antes el estómago. Con vino y aguardiente junto a una fondue de queso tardó incluso mucho más que con té y agua."
 certainty: moderate
 direction: none
 basis: causal
@@ -13,6 +15,7 @@ sources: [franke-2008, heinrich-2010]
 caveat:
   de: "Zwei kleine Studien mit 10 und 20 gesunden Erwachsenen. Beschwerden wie Druck und Blähungen unterschieden sich nicht erkennbar."
   en: "Two small studies with 10 and 20 healthy adults. Symptoms such as pressure and bloating did not clearly differ."
+  es: "Dos estudios pequeños con 10 y 20 adultos sanos. Molestias como la pesadez o la hinchazón no se diferenciaron claramente."
 rationale: "Zwei randomisierte Crossover-Studien. franke-2008: vier Spirituosen und Espresso ohne Unterschied zu Wasser. heinrich-2010: Halbwertszeit 361 gegen 560 Minuten, p < 0,001. Klein, aber gleiche Richtung und klarer Effekt, deshalb moderat für fehlenden Nutzen."
 status: reviewed
 updated: "2026-12-26"

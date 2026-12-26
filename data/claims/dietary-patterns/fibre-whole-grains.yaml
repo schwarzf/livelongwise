@@ -3,9 +3,11 @@ topic: dietary-patterns
 short:
   de: "Ballaststoffe und Vollkorn"
   en: "Fibre and whole grains"
+  es: "Fibra y cereales integrales"
 statement:
   de: "Menschen, die viele Ballaststoffe essen, erkranken und sterben seltener, je nach Krankheit um 15 bis 30 %. Am größten war der Unterschied bei 25 bis 29 Gramm am Tag."
   en: "People who eat plenty of fibre fall ill and die less often, by 15 to 30% depending on the disease. The difference was largest at 25 to 29 grams a day."
+  es: "Quienes toman mucha fibra enferman y mueren con menos frecuencia, entre un 15 y un 30 % menos según la enfermedad. La diferencia fue mayor con 25 a 29 gramos al día."
 certainty: moderate
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [reynolds-2019]
 caveat:
   de: "Die Krankheitszahlen stammen aus Beobachtungsstudien. Kontrollierte Studien bestätigen aber, dass Gewicht, Blutdruck und Cholesterin sinken."
   en: "The disease figures come from observational studies. Controlled trials do confirm that weight, blood pressure and cholesterol fall."
+  es: "Las cifras sobre enfermedades proceden de estudios de observación. Los ensayos controlados sí confirman que bajan el peso, la tensión y el colesterol."
 rationale: "185 Kohorten, 58 RCTs. GRADE moderat für Ballaststoffe, niedrig bis moderat für Vollkorn. Harte Endpunkte nur beobachtend, deshalb association."
 status: reviewed
 updated: "2026-12-26"

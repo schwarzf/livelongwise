@@ -3,9 +3,11 @@ topic: sleep
 short:
   de: "Melatonin"
   en: "Melatonin"
+  es: "Melatonina"
 statement:
   de: "Bei Erwachsenen mit Schlafstörungen bringt Melatonin wenig: In einer Auswertung schliefen sie mit einem Retardpräparat etwa 5 bis 6 Minuten schneller ein, eine andere fand keinen Effekt."
   en: "Melatonin does little for adults with insomnia: in one analysis they fell asleep about 5 to 6 minutes faster with a prolonged-release product, another found no effect."
+  es: "La melatonina aporta poco a los adultos con insomnio: en un análisis se durmieron unos 5 a 6 minutos antes con un preparado de liberación prolongada; otro no encontró ningún efecto."
 certainty: low
 direction: mixed
 basis: causal
@@ -13,6 +15,7 @@ sources: [maruani-2023, choi-2022, riemann-2023]
 caveat:
   de: "Bei Menschen ab 55 ist der Effekt etwas größer. Besprich eine Einnahme ärztlich oder in der Apotheke."
   en: "The effect is somewhat larger in people aged 55 and over. Talk to a doctor or pharmacist before taking it."
+  es: "El efecto es algo mayor a partir de los 55 años. Habla con tu médico o farmacéutico antes de tomarla."
 rationale: "Maruani: sSOL -6,3 min, oSOL -5,1 min. Choi: bei Erwachsenen nicht signifikant. Leitlinie: retardiert ab 55 möglich (B), schnell freisetzend nicht empfohlen (A). Jetlag nicht geprüft."
 status: reviewed
 updated: "2026-12-26"

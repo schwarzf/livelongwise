@@ -2,42 +2,52 @@ id: potassium-salt-beats-pills
 title:
   de: "Das beste Anti-Aging-Mittel könnte ein Salzstreuer sein"
   en: "The best anti-ageing product could be a salt shaker"
+  es: "El mejor producto antiedad podría ser un salero"
 summary:
   de: "Salz, das zum Teil aus Kalium besteht, kostet wenig und senkt den Blutdruck. Wir wetten: Als Standard in Küche und Fertigessen würde es mehr Leben retten als alle Longevity-Pillen zusammen."
   en: "Salt that is partly made of potassium costs little and lowers blood pressure. Our bet: as the standard in kitchens and ready-made food, it would save more lives than all longevity pills combined."
+  es: "La sal que contiene en parte potasio cuesta poco y baja la tensión. Nuestra apuesta: como estándar en cocinas y alimentos preparados salvaría más vidas que todas las pastillas de longevidad juntas."
 article: blood-pressure
 confidence: 60
 pro:
   - text:
       de: "In einer Studie mit 20.995 Menschen in China gab es mit Salzersatz 14 % weniger Schlaganfälle und 12 % weniger Todesfälle."
       en: "In a study of 20,995 people in China, salt substitutes led to 14% fewer strokes and 12% fewer deaths."
+      es: "En un estudio con 20.995 personas en China, la sal con potasio supuso un 14 % menos de ictus y un 12 % menos de muertes."
     sources: [neal-2021]
   - text:
       de: "Bei älteren Menschen mit normalem Blutdruck entstand mit Salzersatz seltener Bluthochdruck: 12 statt 24 Fälle je 100 Personen und Jahr."
       en: "Older people with normal blood pressure developed high blood pressure less often with a salt substitute: 12 instead of 24 cases per 100 people a year."
+      es: "Las personas mayores con tensión normal desarrollaron hipertensión con menos frecuencia usando esta sal: 12 en lugar de 24 casos por cada 100 personas al año."
     sources: [zhang-2024]
   - text:
       de: "Multivitamine verlängern das Leben laut Studien dagegen nicht, und für Rapamycin fehlt jeder Nachweis."
       en: "In studies, by contrast, multivitamins do not extend life, and for rapamycin there is no proof at all."
+      es: "En los estudios, en cambio, las multivitaminas no alargan la vida, y para la rapamicina no hay ninguna prueba."
     sources: [macpherson-2013, lee-2024]
 contra:
   - text:
       de: "Der Nutzen bei Todesfällen hängt fast ganz an dieser einen chinesischen Studie. Ohne sie ist er statistisch nicht mehr belegt."
       en: "The benefit on deaths rests almost entirely on this one Chinese study. Without it, the effect is no longer statistically supported."
+      es: "El beneficio en las muertes depende casi por completo de este único estudio chino. Sin él, el efecto deja de estar respaldado estadísticamente."
     sources: [lai-2026]
   - text:
       de: "Dort wird viel Salz selbst zugegeben. Für westliche Länder ist die Sicherheit der Belege geringer."
       en: "People there add much of their salt themselves. For Western countries, the evidence is less certain."
+      es: "Allí, gran parte de la sal la añade uno mismo. Para los países occidentales, los datos son menos seguros."
     sources: [greenwood-2024]
 refute:
   de: "Eine große Studie in Europa oder den USA, in der Salzersatz Schlaganfälle nicht verringert oder häufiger gefährlich hohe Kaliumwerte auslöst."
   en: "A large trial in Europe or the USA in which salt substitutes do not reduce strokes or more often cause dangerously high potassium."
+  es: "Un gran ensayo en Europa o EE. UU. en el que esta sal no reduzca los ictus o cause con más frecuencia un potasio peligrosamente alto."
 action:
   de: "Der sichere erste Schritt für alle: weniger Salz und mehr Kräuter, Gemüse und Hülsenfrüchte. Kaliumsalz ist ein möglicher zweiter Schritt, wenn deine Nieren gesund sind."
   en: "The safe first step for everyone: less salt and more herbs, vegetables and pulses. Potassium salt is a possible second step if your kidneys are healthy."
+  es: "El primer paso seguro para todos: menos sal y más hierbas, verduras y legumbres. La sal con potasio es un posible segundo paso si tus riñones están sanos."
 warning:
   de: "Frag vorher ärztlich nach, wenn du nierenkrank bist, Diabetes oder Herzschwäche hast oder Medikamente für Blutdruck, Herz oder Nieren nimmst. Zu viel Kalium kann dann lebensgefährliche Herzrhythmusstörungen auslösen."
   en: "Ask your doctor first if you have kidney disease, diabetes or heart failure, or take medicines for blood pressure, heart or kidneys. Too much potassium can then cause life-threatening heart rhythm problems."
+  es: "Consulta antes con tu médico si tienes una enfermedad renal, diabetes o insuficiencia cardíaca, o si tomas medicamentos para la tensión, el corazón o los riñones. En esos casos, demasiado potasio puede causar arritmias mortales."
 status: open
 published: "2026-12-26"
 history:
@@ -46,3 +56,4 @@ history:
     reason:
       de: "Erste Einschätzung"
       en: "First assessment"
+      es: "Primera valoración"

@@ -3,9 +3,11 @@ topic: physical-activity
 short:
   de: "Auch wenig Bewegung zählt"
   en: "Small amounts count"
+  es: "Lo poco cuenta"
 statement:
   de: "Der größte Unterschied liegt zwischen gar keiner und etwas Bewegung. Schon rund 60 Minuten anstrengende oder 100 Minuten moderate Freizeitbewegung pro Woche gingen mit einem um 10 bis 15 % niedrigeren Sterberisiko einher."
   en: "The biggest difference is between no activity and some. As little as about 60 minutes of vigorous or 100 minutes of moderate leisure-time activity a week went along with a 10 to 15% lower risk of death."
+  es: "La mayor diferencia está entre nada de actividad y un poco. Unos 60 minutos de actividad intensa o 100 de moderada por semana en el tiempo libre ya iban unidos a un riesgo de muerte entre un 10 y un 15 % menor."
 certainty: moderate
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [ahmadi-2026, garcia-2023]
 caveat:
   de: "Auch hier handelt es sich um Beobachtungsdaten, meist aus Fragebögen."
   en: "This is also observational data, mostly from questionnaires."
+  es: "También son datos de observación, casi siempre de cuestionarios."
 rationale: "IPD mit 964.923 Personen: HR 0,86 (60 min anstrengend) und 0,88 (100 min moderat). Garcia: Risikounterschiede am größten zwischen 0 und 8,75 mMET-h. \"Meist aus Fragebögen\" ist aus \"leisure-time\" und dem Umfang erschlossen, im Volltext prüfen."
 status: reviewed
 updated: "2026-12-26"

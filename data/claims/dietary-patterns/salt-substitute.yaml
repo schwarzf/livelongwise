@@ -3,9 +3,11 @@ topic: dietary-patterns
 short:
   de: "Salzersatz mit Kalium"
   en: "Potassium salt substitutes"
+  es: "Sal con potasio"
 statement:
   de: "Kochsalz teilweise durch Kaliumsalz zu ersetzen, senkt den Blutdruck und beugt Herz-Kreislauf-Erkrankungen vor. In einer großen Studie sank die Zahl der Schlaganfälle um 14 %."
   en: "Replacing part of table salt with potassium salt lowers blood pressure and prevents cardiovascular disease. In one large trial, strokes fell by 14%."
+  es: "Sustituir parte de la sal de mesa por sal de potasio baja la tensión arterial y previene enfermedades cardiovasculares. En un gran ensayo hubo un 14 % menos de ictus."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [yin-2022, neal-2021]
 caveat:
   de: "Die große Studie untersuchte Menschen in China mit früherem Schlaganfall oder hohem Blutdruck. Für Menschen mit Nierenkrankheit oder bestimmten Medikamenten kann Kalium gefährlich sein."
   en: "The large trial studied people in China with a previous stroke or high blood pressure. Potassium can be dangerous for people with kidney disease or on certain medicines."
+  es: "El gran ensayo incluyó a personas de China con un ictus previo o hipertensión. El potasio puede ser peligroso con una enfermedad renal o con ciertos medicamentos."
 rationale: "yin-2022: 21 RCTs, Mortalität RR 0,89, kardiovaskuläre Ereignisse RR 0,89. neal-2021: 20.995 Personen, Schlaganfall RR 0,86. Übertragbarkeit auf Gesunde in Europa unsicher, deshalb moderat."
 status: reviewed
 updated: "2026-12-26"

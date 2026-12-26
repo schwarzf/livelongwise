@@ -2,35 +2,43 @@ id: upf-overeating
 title:
   de: "Fertigessen ist vor allem eine Kalorienfalle, kein Gift"
   en: "Ultra-processed food is mainly a calorie trap, not a poison"
+  es: "Los ultraprocesados son sobre todo una trampa de calorías, no un veneno"
 summary:
   de: "Hochverarbeitetes gilt inzwischen fast als Giftstoff. Wir vermuten: Der größte Schaden entsteht, weil man davon leicht zu viel isst und dafür Besseres weglässt. Zusatzstoffe spielen eine kleinere Rolle."
   en: "Ultra-processed food is now treated almost like a toxin. We suspect that most of the harm arises because it is easy to eat too much of it and leave out better food. Additives play a smaller part."
+  es: "Los alimentos ultraprocesados se tratan ya casi como una toxina. Sospechamos que la mayor parte del daño se debe a que es fácil comer demasiado y dejar de lado alimentos mejores. Los aditivos tienen un papel menor."
 article: dietary-patterns
 confidence: 65
 pro:
   - text:
       de: "Im Versuch aßen Menschen mit Hochverarbeitetem rund 500 Kilokalorien am Tag mehr und nahmen zu. Wer mehr aß, nahm mehr zu."
       en: "In a trial, people ate about 500 more kilocalories a day on ultra-processed food and gained weight. Those who ate more gained more."
+      es: "En un ensayo, las personas comieron unas 500 kilocalorías más al día con ultraprocesados y engordaron. Quien comió más, engordó más."
     sources: [hall-2019]
   - text:
       de: "Folgte das Hochverarbeitete den Ernährungsempfehlungen, nahmen die Menschen in acht Wochen sogar etwas ab."
       en: "When the ultra-processed food followed dietary guidelines, people even lost a little weight over eight weeks."
+      es: "Cuando los ultraprocesados seguían las recomendaciones de alimentación, las personas incluso perdieron algo de peso en ocho semanas."
     sources: [dicken-2025]
 contra:
   - text:
       de: "In derselben Studie nahmen sie mit wenig Verarbeitetem doppelt so viel ab. Die Verarbeitung macht also auch bei guter Auswahl einen Unterschied."
       en: "In the same trial they lost twice as much on minimally processed food. So processing matters even when the food is well chosen."
+      es: "En el mismo ensayo perdieron el doble con alimentos poco procesados. Así que el procesado importa aunque se elija bien."
     sources: [dicken-2025]
   - text:
       de: "Hoher Konsum hängt mit vielen Krankheiten zusammen, auch mit psychischen. Ob das allein am Zuvielessen liegt, ist offen. Die meisten dieser Daten sind schwach."
       en: "High intake is linked to many diseases, including mental ones. Whether overeating alone explains this is open. Most of these data are weak."
+      es: "Un consumo alto está asociado a muchas enfermedades, también mentales. No se sabe si comer de más lo explica por sí solo. La mayoría de estos datos son débiles."
     sources: [lane-2024]
 refute:
   de: "Versuche mit genau gleicher Kalorienmenge und gleichen Nährstoffen, in denen Hochverarbeitetes trotzdem deutlich schadet."
   en: "Trials with exactly the same calories and nutrients in which ultra-processed food still does clear harm."
+  es: "Ensayos con exactamente las mismas calorías y nutrientes en los que los ultraprocesados sigan causando un daño claro."
 action:
   de: "Hab keine Angst vor einzelnen Produkten. Achte auf die, von denen du nicht aufhören kannst: Kauf sie seltener und in kleinen Packungen."
   en: "Do not fear single products. Watch out for the ones you cannot stop eating: buy them less often and in small packs."
+  es: "No temas a productos sueltos. Fíjate en los que no puedes dejar de comer: cómpralos menos y en envases pequeños."
 status: open
 published: "2026-12-26"
 history:
@@ -39,3 +47,4 @@ history:
     reason:
       de: "Erste Einschätzung"
       en: "First assessment"
+      es: "Primera valoración"

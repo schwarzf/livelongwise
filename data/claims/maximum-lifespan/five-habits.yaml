@@ -3,9 +3,11 @@ topic: maximum-lifespan
 short:
   de: "Fünf gute Gewohnheiten"
   en: "Five good habits"
+  es: "Cinco buenos hábitos"
 statement:
   de: "Menschen, die mit 50 alle fünf gesunden Gewohnheiten hatten, lebten rechnerisch 12 bis 14 Jahre länger als Menschen mit keiner davon."
   en: "People who had all five healthy habits at 50 lived an estimated 12 to 14 years longer than people with none of them."
+  es: "Quienes a los 50 años tenían los cinco hábitos saludables vivían según los cálculos entre 12 y 14 años más que quienes no tenían ninguno."
 certainty: low
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [li-2018, li-2020]
 caveat:
   de: "US-Gesundheitsberufe, eigene Angaben. Nicht rauchen zählt dabei mit, und mäßiger Alkohol galt damals als gesund. Ohne ihn waren es 10 bis 11 Jahre."
   en: "US health professionals, self-reported. Not smoking is one of the five, and moderate drinking was counted as healthy. Without it, the gap was 10 to 11 years."
+  es: "Profesionales sanitarios de EE. UU., con datos propios. No fumar es uno de los cinco, y beber con moderación contaba como saludable. Sin ese punto, la diferencia era de 10 a 11 años."
 rationale: "li-2018: 14,0 Jahre Frauen, 12,2 Männer; ohne Alkohol 11,4 und 10,0. li-2020: krankheitsfreie Jahre 34,4 statt 23,7 (Frauen), 31,1 statt 23,5 (Männer) bei 4 bis 5 Faktoren."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: alcohol
 short:
   de: "Beratung hilft beim Reduzieren"
   en: "Advice helps people cut down"
+  es: "El consejo ayuda a beber menos"
 statement:
   de: "Schon ein kurzes Gespräch in der Arztpraxis hilft: Menschen mit riskantem Konsum tranken ein Jahr später rund 20 Gramm Alkohol pro Woche weniger als ohne Beratung."
   en: "Even a short talk with a doctor or nurse helps: a year later, people with risky drinking drank about 20 grams less alcohol a week than without advice."
+  es: "Incluso una breve conversación con personal médico o de enfermería ayuda: un año después, las personas con consumo de riesgo bebían unos 20 gramos menos de alcohol por semana que sin consejo."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [kaner-2018]
 caveat:
   de: "20 Gramm sind etwa ein halber Liter Bier. Rauschtrinken wurde durch das Gespräch kaum seltener."
   en: "20 grams is about half a litre of beer. Binge drinking hardly became less common."
+  es: "20 gramos equivalen a medio litro de cerveza. Los atracones de alcohol apenas disminuyeron."
 rationale: "Cochrane, 34 RCTs in der Hauptanalyse, -20 g/Woche (-28 bis -12), moderate Qualität. Ausgangswert 244 g/Woche."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: blood-pressure
 short:
   de: "Weniger Salz"
   en: "Less salt"
+  es: "Menos sal"
 statement:
   de: "Weniger Salz senkt den Blutdruck, im Schnitt der Studien um rund 4 mmHg. Je größer die Einsparung, desto stärker die Wirkung."
   en: "Less salt lowers blood pressure, by about 4 mmHg on average across studies. The bigger the cut, the stronger the effect."
+  es: "Menos sal baja la tensión arterial, unos 4 mmHg de media en los estudios. Cuanto mayor es la reducción, mayor es el efecto."
 certainty: high
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [huang-2020]
 caveat:
   de: "In den Studien wurde Salz stark verringert, um etwa 7 bis 8 Gramm am Tag. Bei Älteren und bei höheren Werten wirkt es stärker, bei niedrigen schwächer."
   en: "The studies cut salt heavily, by about 7 to 8 grams a day. It works better in older people and at higher values, and less at low ones."
+  es: "Los estudios redujeron mucho la sal, unos 7 a 8 gramos al día. Funciona mejor en personas mayores y con valores altos, y menos con valores bajos."
 rationale: "133 RCTs, 12.197 Personen, -4,26/-2,07 mmHg bei 130 mmol Natrium (130 x 58,44 mg = 7,6 g Salz). Dosis-Wirkung, auch bei Normotonen."
 status: reviewed
 updated: "2026-12-26"

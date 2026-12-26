@@ -3,9 +3,11 @@ topic: smoking-nicotine
 short:
   de: "Schäden durch E-Zigaretten"
   en: "Harm from e-cigarettes"
+  es: "Daños de los cigarrillos electrónicos"
 statement:
   de: "Wer dampft, hat häufiger Herz-, Gefäß- und Lungenkrankheiten als Menschen, die es nicht tun. Dampfen und Rauchen zusammen ging mit den höchsten Risiken einher."
   en: "People who vape have heart, vascular and lung disease more often than people who do not. Vaping and smoking together went along with the highest risks."
+  es: "Quienes vapean tienen con más frecuencia enfermedades del corazón, de los vasos y de los pulmones que quienes no lo hacen. Vapear y fumar a la vez iba unido a los riesgos más altos."
 certainty: low
 direction: harm
 basis: association
@@ -13,6 +15,7 @@ sources: [glantz-2026, kaur-2025]
 caveat:
   de: "Die meisten Studien sind Momentaufnahmen, und viele Dampfende haben früher geraucht. Fachleute streiten, wie viel weniger schädlich Dampfen ist als Rauchen."
   en: "Most studies are snapshots, and many people who vape used to smoke. Experts disagree on how much less harmful vaping is than smoking."
+  es: "La mayoría de los estudios son fotos fijas, y muchas personas que vapean fumaban antes. Los expertos discuten cuánto menos dañino es vapear que fumar."
 rationale: "glantz-2026: 124 Arbeiten, 75 % Querschnitt; gegen Nichtnutzung OR 1,24 bis 1,53, gegen Zigaretten COPD 0,55 und Herz-Kreislauf 0,76; Doppelnutzung 1,49 bis 3,17. kaur-2025: 69 Übersichten, gleiche Richtung."
 status: reviewed
 updated: "2026-12-26"

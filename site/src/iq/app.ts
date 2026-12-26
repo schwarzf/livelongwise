@@ -7,7 +7,7 @@ type Texts = (typeof iq)['de'] & { sleepUrl: string; studyUrl: string; minutes: 
 type Details = { age: string; sleep?: string; focus?: string; native?: string };
 const $ = <T extends HTMLElement = HTMLElement>(s: string, from: ParentNode = document) => from.querySelector<T>(s)!;
 const t = JSON.parse($('#iq-texts').textContent!) as Texts;
-const lang = document.documentElement.lang as 'de' | 'en';
+const lang = document.documentElement.lang as 'de' | 'en' | 'es';
 const root = $('#iq');
 const [intro, quiz, result] = ['.intro', '.quiz', '.result'].map((s) => $(s, root));
 const live = $('#iq-live');

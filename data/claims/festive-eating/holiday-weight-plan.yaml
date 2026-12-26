@@ -3,9 +3,11 @@ topic: festive-eating
 short:
   de: "Kleiner Plan gegen das Plus"
   en: "A small plan against the gain"
+  es: "Un pequeño plan contra el aumento"
 statement:
   de: "Mit regelmäßigem Wiegen und ein paar Tipps nahmen Menschen über Weihnachten rund ein halbes Kilo weniger zu als ohne."
   en: "With regular weighing and a few tips, people gained about half a kilo less over Christmas than without."
+  es: "Pesándose con regularidad y con algunos consejos, las personas ganaron en Navidad cerca de medio kilo menos que sin ellos."
 certainty: low
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [mason-2018, guerrero-magana-2025]
 caveat:
   de: "Das zeigte eine britische Studie mit 272 Menschen. Über mehrere Studien hinweg ist der Nutzen nicht gesichert."
   en: "This was shown in one British study of 272 people. Across several studies, the benefit is not certain."
+  es: "Lo mostró un estudio británico con 272 personas. En el conjunto de varios estudios, el beneficio no es seguro."
 rationale: "mason-2018: RCT, -0,49 kg (-0,85 bis -0,13), aber Anteil mit höchstens 0,5 kg Zunahme nicht signifikant. guerrero-magana-2025: 5 Studien, -0,99 kg (-2,15 bis 0,18), sehr niedrige Sicherheit."
 status: reviewed
 updated: "2026-12-26"

@@ -1,6 +1,6 @@
 # Livelongwise
 
-Zweisprachige Website (Deutsch/Englisch) über Gesundheit und Langlebigkeit für weitgehend gesunde Erwachsene. Mit bewerteten Studienaussagen, [Gesamtübersicht](https://livelongwise.com/de/was-wirkt/) und [gewagten Thesen](https://livelongwise.com/de/thesen/).
+Website auf Deutsch, Englisch und Spanisch über Gesundheit und Langlebigkeit für weitgehend gesunde Erwachsene. Mit bewerteten Studienaussagen, [Gesamtübersicht](https://livelongwise.com/de/was-wirkt/) und [gewagten Thesen](https://livelongwise.com/de/thesen/).
 
 *Bilingual website (German/English) about health and longevity for generally healthy adults. With rated study findings, an [overview of all statements](https://livelongwise.com/en/what-works/) and [bold theses](https://livelongwise.com/en/theses/).*
 

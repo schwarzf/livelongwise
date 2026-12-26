@@ -3,9 +3,11 @@ topic: smoking-nicotine
 short:
   de: "Nur eine Zigarette am Tag"
   en: "Just one cigarette a day"
+  es: "Solo un cigarrillo al día"
 statement:
   de: "Schon eine Zigarette am Tag geht mit einem deutlich höheren Herzrisiko einher: etwa der Hälfte des Zusatzrisikos einer ganzen Schachtel bei Männern, einem Drittel bei Frauen."
   en: "Even one cigarette a day goes along with a clearly higher heart risk: about half the extra risk of a whole pack in men and a third in women."
+  es: "Un solo cigarrillo al día ya va unido a un riesgo cardíaco claramente mayor: cerca de la mitad del riesgo añadido de un paquete entero en los hombres y un tercio en las mujeres."
 certainty: moderate
 direction: harm
 basis: association
@@ -13,6 +15,7 @@ sources: [hackshaw-2018]
 caveat:
   de: "Das gilt für Herzkrankheiten. Bei Lungenkrebs steigt das Risiko nach allgemeinem Kenntnisstand stärker mit der Menge."
   en: "This is about heart disease. For lung cancer, the risk is generally understood to rise more with the amount."
+  es: "Se refiere a las enfermedades del corazón. En el cáncer de pulmón, según el conocimiento general, el riesgo aumenta más con la cantidad."
 rationale: "141 Kohorten; KHK Männer 1,48 gegen 2,04 (46 %), Frauen 1,57 gegen 2,84 (31 %). Zwei Korrekturen, nicht gelesen."
 status: reviewed
 updated: "2026-12-26"

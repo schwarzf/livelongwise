@@ -3,9 +3,11 @@ topic: blood-pressure
 short:
   de: "Sehr niedrige Zielwerte"
   en: "Very low targets"
+  es: "Objetivos muy bajos"
 statement:
   de: "Bei Menschen mit hohem Herzrisiko verhindert eine Behandlung bis unter 120 mmHg mehr schwere Ereignisse als bis unter 140 mmHg. Dafür treten Nebenwirkungen häufiger auf."
   en: "In people at high heart risk, treatment to below 120 mmHg prevents more serious events than treatment to below 140 mmHg. In return, side effects are more common."
+  es: "En personas con alto riesgo cardíaco, un tratamiento hasta menos de 120 mmHg evita más complicaciones graves que uno hasta menos de 140 mmHg. A cambio, los efectos secundarios son más frecuentes."
 certainty: moderate
 direction: mixed
 basis: causal
@@ -13,6 +15,7 @@ sources: [lewis-2021]
 caveat:
   de: "Welcher Zielwert passt, hängt von Alter, Gesundheit und Verträglichkeit ab. Das gehört in die Arztpraxis."
   en: "The right target depends on age, health and how well treatment is tolerated. That is a decision to make with a doctor."
+  es: "El objetivo adecuado depende de la edad, la salud y la tolerancia. Es una decisión que se toma con el médico."
 rationale: "SPRINT: 1,77 gegen 2,40 % pro Jahr, HR 0,73; Mortalität HR 0,75. Mehr Hypotonie, Synkopen, Elektrolytstörungen, Nierenschäden."
 status: reviewed
 updated: "2026-12-26"

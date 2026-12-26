@@ -14,7 +14,7 @@ import MythQuiz from '../../components/MythQuiz.astro';
 import TypeTest from '../../components/TypeTest.astro';
 import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
-import { articlePath, contactEmail, href, langs, planned, ui, type Lang } from '../../i18n';
+import { articlePath, contactEmail, href, langs, planned, ui, type Lang, longDate } from '../../i18n';
 import { knowledge, thesesPaths } from '../../i18n/knowledge';
 import { readNext, theses } from '../../i18n/topics';
 import { evidence } from '../../i18n/evidence';
@@ -72,7 +72,7 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
         )}
         {article.data.kind === 'topic' && <TestPromo lang={lang} />}
         {more.length > 0 && <section class="more"><h2>{t.more}</h2><ul>{more.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.seoTitle ?? a.data.title}</a></li>)}</ul></section>}
-        <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{new Date(article.data.updated).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>
+        <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{longDate(article.data.updated, lang)}</time></p>
       </div>
     </div>
   )}

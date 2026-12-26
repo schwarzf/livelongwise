@@ -3,9 +3,11 @@ topic: sleep
 short:
   de: "Alkohol am Abend"
   en: "Alcohol in the evening"
+  es: "Alcohol por la noche"
 statement:
   de: "Alkohol stört den Traumschlaf (REM-Schlaf), und zwar schon ab etwa zwei Standardgetränken. Schneller einschlafen lässt er erst in großen Mengen."
   en: "Alcohol disrupts dream sleep (REM sleep), starting at about two standard drinks. It only helps people fall asleep faster in large amounts."
+  es: "El alcohol altera el sueño REM, en el que más soñamos, a partir de unas dos copas. Solo en grandes cantidades ayuda a dormirse antes."
 certainty: moderate
 direction: harm
 basis: causal
@@ -13,6 +15,7 @@ sources: [gardiner-2025]
 caveat:
   de: "Wie sich Alkohol auf die gesamte Schlafdauer auswirkt, ist unklar."
   en: "How alcohol affects total sleep time is unclear."
+  es: "No está claro cómo afecta el alcohol a la duración total del sueño."
 rationale: "27 Studien; bis 0,5 g/kg bereits weniger REM-Schlaf, mit der Dosis zunehmend. Einschlaflatenz erst ab 0,85 g/kg kürzer."
 status: reviewed
 updated: "2026-12-26"

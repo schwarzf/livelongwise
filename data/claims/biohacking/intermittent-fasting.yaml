@@ -3,9 +3,11 @@ topic: biohacking
 short:
   de: "Intervallfasten zum Abnehmen"
   en: "Intermittent fasting for weight loss"
+  es: "Ayuno intermitente para adelgazar"
 statement:
   de: "Intervallfasten hilft beim Abnehmen, aber etwa genauso gut wie normales Kaloriensparen. Im Schnitt waren es je nach Methode rund 2 bis 3 Kilo mehr als ohne Diät."
   en: "Intermittent fasting helps with weight loss, but about as well as ordinary calorie cutting. On average, people lost about 2 to 3 kilos more than without a diet, depending on the method."
+  es: "El ayuno intermitente ayuda a adelgazar, pero más o menos igual que reducir calorías de la forma habitual. De media se perdieron unos 2 a 3 kilos más que sin dieta, según el método."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [semnani-azad-2025]
 caveat:
   de: "Die meisten Studien dauerten weniger als 24 Wochen, und fast alle Teilnehmenden hatten Übergewicht oder Krankheiten. Dass Fasten beim Menschen das Leben verlängert, ist nicht gezeigt."
   en: "Most trials lasted less than 24 weeks, and almost all participants had overweight or a health condition. Nobody has shown that fasting extends human life."
+  es: "La mayoría de los ensayos duró menos de 24 semanas y casi todos los participantes tenían sobrepeso o alguna enfermedad. No se ha demostrado que el ayuno alargue la vida humana."
 rationale: "99 RCTs, 6.582 Menschen. Gegenüber freiem Essen: ADF -3,40 kg, Fastentage -2,36, Zeitfenster -1,72, Kaloriensparen -2,11. ADF gegen Kaloriensparen -1,29 kg, in Studien ab 24 Wochen kein Unterschied. Erratum vorhanden, nicht gelesen."
 status: reviewed
 updated: "2026-12-26"

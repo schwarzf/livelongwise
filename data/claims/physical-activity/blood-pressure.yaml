@@ -3,9 +3,11 @@ topic: physical-activity
 short:
   de: "Niedrigerer Blutdruck"
   en: "Lower blood pressure"
+  es: "Tensión arterial más baja"
 statement:
   de: "Regelmäßiges Ausdauertraining senkt den Ruheblutdruck im Schnitt um etwa 4,5 mmHg (oberer Wert) und 2,5 mmHg (unterer Wert)."
   en: "Regular aerobic training lowers resting blood pressure by about 4.5 mmHg (upper value) and 2.5 mmHg (lower value) on average."
+  es: "El entrenamiento de resistencia regular baja la tensión en reposo unos 4,5 mmHg (valor superior) y 2,5 mmHg (valor inferior) de media."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [edwards-2023]
 caveat:
   de: "Das ist ein Durchschnitt. Training ersetzt keine verordneten Medikamente."
   en: "This is an average. Training does not replace prescribed medication."
+  es: "Es un promedio. El entrenamiento no sustituye a los medicamentos recetados."
 rationale: "270 RCTs, 15.827 Teilnehmende. Moderat statt hoch, weil viele kleine Studien; formale GRADE-Bewertung im Abstract nicht genannt."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: maximum-lifespan
 short:
   de: "Multivitamintabletten"
   en: "Multivitamin tablets"
+  es: "Comprimidos multivitamínicos"
 statement:
   de: "Multivitamintabletten verlängern das Leben nicht."
   en: "Multivitamin tablets do not extend life."
+  es: "Los comprimidos multivitamínicos no alargan la vida."
 certainty: moderate
 direction: none
 basis: causal
@@ -13,6 +15,7 @@ sources: [macpherson-2013, wang-2026]
 caveat:
   de: "Bei einem nachgewiesenen Mangel oder in der Schwangerschaft gelten andere Regeln."
   en: "Different rules apply to a proven deficiency or during pregnancy."
+  es: "Con un déficit demostrado o durante el embarazo valen otras reglas."
 rationale: "macpherson-2013: RCTs, RR 0,98 (0,94 bis 1,02), im Schnitt 43 Monate. wang-2026: 19 Meta-Analysen, kein Nutzen für die Gesamtsterblichkeit."
 status: reviewed
 updated: "2026-12-26"

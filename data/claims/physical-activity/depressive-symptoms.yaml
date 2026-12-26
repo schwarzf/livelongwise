@@ -3,9 +3,11 @@ topic: physical-activity
 short:
   de: "Weniger depressive Beschwerden"
   en: "Fewer depressive symptoms"
+  es: "Menos síntomas depresivos"
 statement:
   de: "Bewegung kann depressive Beschwerden bei Menschen mit einer Depression lindern."
   en: "Exercise may ease depressive symptoms in people with depression."
+  es: "El ejercicio puede aliviar los síntomas depresivos en personas con depresión."
 certainty: low
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [clegg-2026]
 caveat:
   de: "Viele Studien sind klein und fehleranfällig, in den besseren war der Effekt kleiner. Bewegung ersetzt keine Behandlung."
   en: "Many trials are small and prone to bias, and the effect was smaller in the better ones. Exercise does not replace treatment."
+  es: "Muchos ensayos son pequeños y poco fiables, y en los mejores el efecto fue menor. El ejercicio no sustituye a un tratamiento."
 rationale: "Cochrane 2026: SMD -0,67 (57 Studien), niedrige Sicherheit; nur methodisch gute Studien SMD -0,46."
 status: reviewed
 updated: "2026-12-26"

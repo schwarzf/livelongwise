@@ -5,7 +5,7 @@ import { href, langs, type Lang } from '../../i18n';
 import { iq, iqPaths } from '../../i18n/iq';
 import { ages, minutes } from '../../iq/quiz.mjs';
 
-export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang, iq: iqPaths[lang].split('/')[1] }, props: { lang } }));
 const { lang } = Astro.props as { lang: Lang };
 const t = iq[lang];
 const study = (await getEntry('sources', 'hartshorne-2015'))!.data;

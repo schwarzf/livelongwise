@@ -2,46 +2,57 @@ id: regular-sleep-first
 title:
   de: "Feste Schlafzeiten sind wichtiger als acht Stunden"
   en: "A regular bedtime matters more than eight hours"
+  es: "Acostarse a una hora regular importa más que dormir ocho horas"
 summary:
   de: "Fast alle reden über die Schlafdauer. Wir halten den Rhythmus für den unterschätzten Teil, zumindest für Menschen, die halbwegs genug schlafen."
   en: "Almost everyone talks about how long we sleep. We think rhythm is the underrated part, at least for people who get roughly enough sleep."
+  es: "Casi todo el mundo habla de cuánto dormimos. Creemos que el ritmo es la parte infravalorada, al menos en quienes duermen más o menos lo suficiente."
 article: sleep
 confidence: 60
 pro:
   - text:
       de: "Bei fast 61.000 Menschen mit Messgerät am Handgelenk sagte die Regelmäßigkeit das Sterberisiko besser voraus als die Dauer."
       en: "In almost 61,000 people wearing a wrist device, regularity predicted the risk of death better than duration did."
+      es: "En casi 61.000 personas con un dispositivo en la muñeca, la regularidad predijo el riesgo de muerte mejor que la duración."
     sources: [windred-2024]
   - text:
       de: "Eine Übersicht aus 59 Studien findet bei unregelmäßigem Schlaf häufiger Bluthochdruck, Übergewicht und Herz-Kreislauf-Ereignisse."
       en: "A review of 59 studies finds more high blood pressure, excess weight and cardiovascular events in people with irregular sleep."
+      es: "Una revisión de 59 estudios encuentra más hipertensión, sobrepeso y complicaciones cardiovasculares en quienes duermen de forma irregular."
     sources: [kalkanis-2025]
   - text:
       de: "Regelmäßige Schläfer erkrankten seltener an Demenz, rund 26 % weniger."
       en: "Regular sleepers developed dementia less often, by about 26%."
+      es: "Quienes dormían con regularidad desarrollaron demencia con menos frecuencia, cerca de un 26 % menos."
     sources: [bian-2025]
 contra:
   - text:
       de: "Der Unterschied zwischen beiden Maßen war in der größten Studie statistisch nicht eindeutig."
       en: "In the largest study, the difference between the two measures was not statistically clear."
+      es: "En el estudio más grande, la diferencia entre las dos medidas no era estadísticamente clara."
     sources: [windred-2024]
   - text:
       de: "Bei der Demenz zeigte sich der Vorteil nur bei Menschen, die weniger als 7 oder ab 8 Stunden schliefen."
       en: "For dementia, the advantage appeared only in people who slept less than 7 hours, or 8 hours or more."
+      es: "En la demencia, la ventaja solo apareció en personas que dormían menos de 7 horas, u 8 horas o más."
     sources: [bian-2025]
   - text:
       de: "Schichtarbeit, Schmerzen oder Sorgen stören den Rhythmus und schaden zugleich der Gesundheit. Der unregelmäßige Schlaf könnte nur das Zeichen dafür sein."
       en: "Shift work, pain or worries disturb the rhythm and also harm health. Irregular sleep could simply be the sign of that."
+      es: "El trabajo por turnos, el dolor o las preocupaciones alteran el ritmo y además dañan la salud. Dormir de forma irregular podría ser solo la señal."
     sources: []
 refute:
   de: "Versuche, in denen festere Schlafzeiten bei gleicher Schlafdauer weder Blutdruck noch Blutzucker oder Befinden verbessern."
   en: "Trials in which more regular sleep times at the same duration improve neither blood pressure nor blood sugar nor wellbeing."
+  es: "Ensayos en los que unos horarios más regulares con la misma duración no mejoren ni la tensión, ni la glucosa, ni el bienestar."
 action:
   de: "Steh jeden Tag etwa zur gleichen Zeit auf, auch am Wochenende. Das ist einfacher zu steuern als das Einschlafen."
   en: "Get up at about the same time every day, including weekends. That is easier to control than falling asleep."
+  es: "Levántate cada día más o menos a la misma hora, también el fin de semana. Es más fácil de controlar que quedarse dormido."
 warning:
   de: "Das ist kein Freibrief für zu wenig Schlaf. Fahr nie müde Auto."
   en: "This is no excuse for too little sleep. Never drive when tired."
+  es: "Esto no es una excusa para dormir demasiado poco. Nunca conduzcas con sueño."
 status: open
 published: "2026-12-26"
 history:
@@ -50,3 +61,4 @@ history:
     reason:
       de: "Erste Einschätzung"
       en: "First assessment"
+      es: "Primera valoración"

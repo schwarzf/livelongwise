@@ -3,9 +3,11 @@ topic: dietary-patterns
 short:
   de: "Obst und Gemüse"
   en: "Fruit and vegetables"
+  es: "Fruta y verdura"
 statement:
   de: "Etwa fünf Portionen Obst und Gemüse am Tag gehen mit dem niedrigsten Sterberisiko einher, 13 % niedriger als bei zwei Portionen. Noch mehr brachte in dieser Auswertung nichts zusätzlich."
   en: "About five servings of fruit and vegetables a day go along with the lowest risk of death, 13% lower than with two servings. Eating more added nothing further in this analysis."
+  es: "Unas cinco raciones de fruta y verdura al día van unidas al menor riesgo de muerte, un 13 % menos que con dos raciones. Comer más no aportó nada adicional en este análisis."
 certainty: low
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [wang-2021, schwingshackl-2017]
 caveat:
   de: "Es sind Beobachtungsdaten. Für Fruchtsaft und Kartoffeln zeigte sich der Zusammenhang nicht."
   en: "These are observational data. The link did not appear for fruit juice or potatoes."
+  es: "Son datos de observación. La relación no apareció con los zumos de fruta ni con las patatas."
 rationale: "wang-2021: 26 Kohorten, 1,89 Mio. Personen, RR 0,87 bei 5 gegen 2 Portionen. Zwei Portionen Obst, drei Gemüse."
 status: reviewed
 updated: "2026-12-26"

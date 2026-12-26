@@ -3,9 +3,11 @@ topic: physical-activity
 short:
   de: "Länger mobil im Alter"
   en: "Staying mobile in older age"
+  es: "Mantener la movilidad en la vejez"
 statement:
   de: "Training hilft gefährdeten älteren Menschen, mobil zu bleiben: Nach durchschnittlich 2,6 Jahren konnten 30 % der Trainingsgruppe zeitweise oder dauerhaft keine 400 Meter mehr gehen, in der Vergleichsgruppe 36 %."
   en: "Training helps older people at risk stay mobile: after an average of 2.6 years, 30% of the training group had at some point lost the ability to walk 400 metres, compared with 36% of the comparison group."
+  es: "El entrenamiento ayuda a las personas mayores vulnerables a mantener la movilidad: tras una media de 2,6 años, el 30 % del grupo de entrenamiento había perdido en algún momento la capacidad de caminar 400 metros, frente al 36 % del grupo de comparación."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [pahor-2014]
 caveat:
   de: "Untersucht wurden 70- bis 89-Jährige mit wenig Bewegung und ersten körperlichen Einschränkungen."
   en: "The study looked at inactive people aged 70 to 89 who already had some physical limitations."
+  es: "El estudio incluyó a personas inactivas de 70 a 89 años que ya tenían algunas limitaciones físicas."
 rationale: "LIFE-Studie, 1.635 Teilnehmende, 30,1 % gegen 35,5 %, HR 0,82 (0,69-0,98). Eine einzelne große RCT, deshalb moderat."
 status: reviewed
 updated: "2026-12-26"

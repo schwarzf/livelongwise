@@ -1,7 +1,14 @@
 // Neue Sprache: hier ergänzen, TypeScript meldet dann alle fehlenden Texte.
-export const languages = { de: 'Deutsch', en: 'English' } as const;
+export const languages = { de: 'Deutsch', en: 'English', es: 'Español' } as const;
 export type Lang = keyof typeof languages;
 export const langs = Object.keys(languages) as Lang[];
+
+/** Gebietsschema für Datumsangaben. */
+export const locales: Record<Lang, string> = { de: 'de-DE', en: 'en-GB', es: 'es-ES' };
+/** Datum ausgeschrieben, z. B. „26. Dezember 2026“. */
+export const longDate = (date: string, lang: Lang) => new Date(date).toLocaleDateString(locales[lang], { dateStyle: 'long', timeZone: 'UTC' });
+/** Startseite je Sprache. */
+export const homePaths = Object.fromEntries(langs.map((l) => [l, `${l}/`])) as Record<Lang, string>;
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 /** Interner Link inklusive Basispfad von GitHub Pages. */
@@ -63,6 +70,29 @@ export const ui: Record<Lang, {
     pilotNotice: 'An AI researched and wrote this article. It has not yet been reviewed by a medical professional.',
     footer: 'General information, not a substitute for medical advice. Private, non-commercial project under construction.',
     copyright: '© 2026 Livelongwise. All rights reserved. Links and short quotations with attribution are welcome.',
+  },
+  es: {
+    locale: 'es_ES',
+    homeTitle: 'Vivir muchos años con salud: lo que muestran los estudios',
+    darkMode: 'Modo oscuro',
+    more: 'Sigue leyendo',
+    tests: 'Tests',
+    description: 'Consejos prácticos para una vida larga y sana. Cada afirmación importante lleva sus fuentes y una valoración honesta de lo bien demostrada que está.',
+    skip: 'Saltar al contenido',
+    home: 'Inicio',
+    language: 'Idioma',
+    notice: 'Borrador: este artículo aún no está escrito.',
+    intro: 'Lo que muestran de verdad los estudios y qué puedes hacer con ello.',
+    articles: 'Artículos nuevos',
+    allArticles: 'Todos los artículos por tema',
+    topics: 'Temas previstos',
+    heading: 'Vivir mucho, decidir bien',
+    read: 'Leer el artículo',
+    methodText: 'Cada afirmación importante recibe un veredicto. Así ves de un vistazo de qué te puedes fiar y qué sigue abierto.',
+    method: 'Cómo valoramos los estudios',
+    pilotNotice: 'Una IA ha investigado, escrito y traducido este artículo. Ningún profesional sanitario lo ha revisado todavía.',
+    footer: 'Información general, no sustituye el consejo médico. Proyecto privado y no comercial en construcción.',
+    copyright: '© 2026 Livelongwise. Todos los derechos reservados. Los enlaces y las citas breves con mención de la fuente son bienvenidos.',
   },
 };
 

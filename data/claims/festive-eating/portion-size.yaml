@@ -3,9 +3,11 @@ topic: festive-eating
 short:
   de: "Größe von Teller und Portion"
   en: "Plate and portion size"
+  es: "Tamaño del plato y de la ración"
 statement:
   de: "Von größeren Portionen, Packungen und Tellern essen Menschen mehr. Kleinere helfen, ohne Zählen weniger zu essen."
   en: "People eat more from larger portions, packages and plates. Smaller ones help you eat less without counting."
+  es: "Con raciones, envases y platos más grandes se come más. Los más pequeños ayudan a comer menos sin contar."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [hollands-2015]
 caveat:
   de: "Die meisten Studien liefen kurz und in den USA. Der Effekt gilt für Portion, Packung und Geschirr zusammen, über den Teller allein sagt er weniger."
   en: "Most studies were short and from the USA. The effect is about portion, package and tableware size taken together, so it says less about plates alone."
+  es: "La mayoría de los estudios fueron cortos y de EE. UU. El efecto se refiere a raciones, envases y vajilla en conjunto, así que dice menos sobre los platos por sí solos."
 rationale: "Cochrane: 58 Studien, 6603 Personen, SMD 0,38 (Erwachsene 0,46), moderate Sicherheit laut Autoren."
 status: reviewed
 updated: "2026-12-26"

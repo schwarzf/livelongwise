@@ -3,9 +3,11 @@ topic: sleep
 short:
   de: "Genug Schlaf für das Herz"
   en: "Enough sleep for the heart"
+  es: "Dormir lo suficiente para el corazón"
 statement:
   de: "Dauerhaft zu kurzer Schlaf erhöht möglicherweise das Risiko für Herzkrankheiten. Dafür sprechen nicht nur Beobachtungen, sondern auch genetische Studien."
   en: "Regularly sleeping too little may increase the risk of heart disease. Not only observations but also genetic studies point in this direction."
+  es: "Dormir demasiado poco de forma habitual podría aumentar el riesgo de enfermedades del corazón. Lo sugieren las observaciones y también estudios genéticos."
 certainty: low
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [wang-2022, wu-2024]
 caveat:
   de: "Genetische Studien sind ein Hinweis, kein Beweis. Ob längeres Schlafen das Risiko senkt, wurde nicht direkt getestet."
   en: "Genetic studies are a clue, not proof. Whether sleeping longer lowers the risk has not been tested directly."
+  es: "Los estudios genéticos son un indicio, no una prueba. No se ha probado directamente si dormir más reduce el riesgo."
 rationale: "Mendelsche Randomisierung: kurzer Schlaf wahrscheinlich ursächlich für KHK und Herzinsuffizienz (Wang), genetisch kurzer Schlaf mit kürzerer Lebensspanne verbunden (Wu). Richtung \"benefit\" bezieht sich auf ausreichenden Schlaf."
 status: reviewed
 updated: "2026-12-26"

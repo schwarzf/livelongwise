@@ -1,7 +1,7 @@
 ---
 // Was neu ist: Artikel und Einträge aus dem Verlauf der Thesen. Entsteht ganz aus den vorhandenen Daten.
 import Base from '../../layouts/Base.astro';
-import { articlePath, href, langs } from '../../i18n';
+import { articlePath, href, langs, longDate } from '../../i18n';
 import { knowledge, newsPaths, thesesPaths } from '../../i18n/knowledge';
 import { theses, topics } from '../../i18n/topics';
 
@@ -16,7 +16,7 @@ const entries = [
   }))),
 ].sort((a, b) => b.at.slice(0, 10).localeCompare(a.at.slice(0, 10)) || b.at.localeCompare(a.at));
 const days = [...new Set(entries.map((e) => e.at.slice(0, 10)))];
-const long = (d: string) => new Date(d).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+const long = (d: string) => longDate(d, lang);
 const feed = new URL(href(`${lang}/feed.xml`), Astro.site).href;
 ---
 <Base lang={lang} title={t.news} heading={t.news} seoTitle={t.newsSeo} lead={t.newsLead} description={t.newsLead} notice={t.newsNotice} paths={newsPaths}>

@@ -3,9 +3,11 @@ topic: sleep
 short:
   de: "Allgemeine Schlaftipps bei Schlafstörungen"
   en: "General sleep tips for insomnia"
+  es: "Consejos generales para el insomnio"
 statement:
   de: "Allgemeine Schlaftipps allein reichen bei einer chronischen Schlafstörung meist nicht aus. Sie wirken deutlich schwächer als eine Verhaltenstherapie."
   en: "General sleep tips alone are usually not enough for chronic insomnia. They work much less well than behavioural therapy."
+  es: "Los consejos generales para dormir no suelen bastar por sí solos en el insomnio crónico. Funcionan mucho peor que la terapia conductual."
 certainty: low
 direction: mixed
 basis: causal
@@ -13,6 +15,7 @@ sources: [edinger-2021, chung-2018, furukawa-2024]
 caveat:
   de: "Für Menschen ohne Schlafstörung können die Tipps trotzdem sinnvoll sein. Das ist wenig untersucht."
   en: "The tips may still make sense for people without insomnia. This has hardly been studied."
+  es: "En personas sin insomnio pueden tener sentido. Apenas se ha estudiado."
 rationale: "AASM: bedingte Empfehlung gegen Schlafhygiene als alleinige Therapie. Furukawa: kein Zusatznutzen als Baustein (iOR 1,01). Chung: Verbesserung vorher/nachher, aber keine Studie gegen Nichtbehandlung. \"Wenig untersucht\" ist eine Einschätzung."
 status: reviewed
 updated: "2026-12-26"

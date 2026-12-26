@@ -3,9 +3,11 @@ topic: smoking-nicotine
 short:
   de: "Beratung zum Rauchstopp"
   en: "Counselling to quit"
+  es: "Asesoramiento para dejarlo"
 statement:
   de: "Beratung erhöht die Chance, dauerhaft rauchfrei zu werden, mit und ohne Medikamente."
   en: "Counselling raises the chance of staying smoke-free, with or without medication."
+  es: "El asesoramiento aumenta las posibilidades de dejar de fumar de forma duradera, con y sin medicamentos."
 certainty: high
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [hartmann-boyce-2021]
 caveat:
   de: "Bei Apps und SMS-Programmen ist die Wirkung weniger sicher."
   en: "For apps and text message programmes, the effect is less certain."
+  es: "Con las aplicaciones y los programas por SMS, el efecto es menos seguro."
 rationale: "Cochrane-Übersicht, 312 RCTs, 250.563 Menschen; Beratung OR 1,44 (1,22 bis 1,70), garantierte finanzielle Anreize OR 1,46."
 status: reviewed
 updated: "2026-12-26"

@@ -4,7 +4,8 @@ import '../styles/global.css';
 import { getCollection } from 'astro:content';
 import Landscape from '../components/Landscape.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
-import { articlePath, href, langs, languages, ui, type Lang } from '../i18n';
+import LanguageMenu from '../components/LanguageMenu.astro';
+import { articlePath, href, langs, ui, type Lang, longDate } from '../i18n';
 import { bio, bioPaths } from '../i18n/bio';
 import { iq, iqPaths } from '../i18n/iq';
 import { findingsPaths, hubPath, knowledge, newsPaths, thesesPaths } from '../i18n/knowledge';
@@ -48,7 +49,7 @@ const crumbs = title ? [
   { name: title, path: paths[lang] },
 ] : [];
 const cited = (await getCollection('sources', (s) => citations.includes(s.id))).map((s) => s.data.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${s.data.pmid}/` : s.data.doi ? `https://doi.org/${s.data.doi}` : s.data.url!);
-const day = (d: string) => new Date(d).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+const day = (d: string) => longDate(d, lang);
 const publisher = { '@type': 'Organization', name: 'Livelongwise', url: Astro.site!.href, logo: new URL(href('icon.png'), Astro.site).href };
 // Strukturierte Daten nur mit Angaben, die auch auf der Seite stehen.
 const structured = {
@@ -113,11 +114,7 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
           <a class="test-link" href={href(bioPaths[lang])} aria-current={paths[lang] === bioPaths[lang] ? 'page' : undefined}>{bio[lang].link}</a>
           <a class="test-link" href={href(iqPaths[lang])} aria-current={paths[lang] === iqPaths[lang] ? 'page' : undefined}>{iq[lang].link}</a>
         </nav>
-        <nav aria-label={t.language}>
-          {langs.map((l) => (
-            <a href={href(paths[l])} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}><span class="lang-long">{languages[l]}</span><span class="lang-short" aria-label={languages[l]}>{l.toUpperCase()}</span></a>
-          ))}
-        </nav>
+        <LanguageMenu lang={lang} paths={paths} />
         <ThemeToggle lang={lang} />
       </div>
     </header>

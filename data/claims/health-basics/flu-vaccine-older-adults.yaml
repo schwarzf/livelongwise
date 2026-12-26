@@ -3,9 +3,11 @@ topic: health-basics
 short:
   de: "Grippeimpfung im Alter"
   en: "Flu vaccination in older age"
+  es: "Vacuna de la gripe en la vejez"
 statement:
   de: "Die Grippeimpfung schützt ältere Menschen vor grippeähnlichen Erkrankungen: In einer Saison traf es rund 3,5 statt 6 von 100."
   en: "Flu vaccination protects older people from flu-like illness: in one season it affected about 3.5 instead of 6 in 100."
+  es: "La vacuna de la gripe protege a las personas mayores de enfermedades de tipo gripal: en una temporada afectó a unas 3,5 en lugar de 6 de cada 100."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [demicheli-2018]
 caveat:
   de: "Die Studien sind alt und zu klein, um etwas über Todesfälle zu sagen. Wie gut die Impfung wirkt, schwankt von Jahr zu Jahr."
   en: "The trials are old and too small to say anything about deaths. How well the vaccine works varies from year to year."
+  es: "Los ensayos son antiguos y demasiado pequeños para decir algo sobre las muertes. La eficacia de la vacuna cambia de un año a otro."
 rationale: "Cochrane, 8 RCTs, über 5.000 Menschen; ILI RR 0,59 (0,47 bis 0,73), moderate Sicherheit; bestätigte Influenza RR 0,42, niedrige Sicherheit."
 status: reviewed
 updated: "2026-12-26"

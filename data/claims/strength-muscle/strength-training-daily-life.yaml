@@ -3,9 +3,11 @@ topic: strength-muscle
 short:
   de: "Alltag im Alter"
   en: "Everyday life in later years"
+  es: "La vida diaria en la vejez"
 statement:
   de: "Ältere Menschen stehen nach regelmäßigem Krafttraining deutlich leichter vom Stuhl auf und gehen etwas schneller."
   en: "After regular strength training, older people find it much easier to get up from a chair and walk slightly faster."
+  es: "Tras un entrenamiento de fuerza regular, a las personas mayores les cuesta mucho menos levantarse de una silla y caminan algo más rápido."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [liu-2009]
 caveat:
   de: "Auf alle Alltagsfähigkeiten zusammen war der Effekt klein."
   en: "Across all everyday abilities combined, the effect was small."
+  es: "En el conjunto de las capacidades diarias, el efecto fue pequeño."
 rationale: "Cochrane, 121 Studien. Aufstehen SMD -0,94 (11 Studien), Gehtempo +0,08 m/s, körperliche Fähigkeit insgesamt SMD 0,14."
 status: reviewed
 updated: "2026-12-26"

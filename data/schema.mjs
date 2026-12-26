@@ -3,8 +3,8 @@ import { z } from 'zod';
 
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
-export const languages = ['de', 'en'];
-const translated = z.strictObject({ de: z.string().min(1), en: z.string().min(1) });
+export const languages = ['de', 'en', 'es'];
+const translated = z.strictObject({ de: z.string().min(1), en: z.string().min(1), es: z.string().min(1) });
 
 export const sourceSchema = z.strictObject({
   id,
@@ -67,7 +67,8 @@ export const thesisSchema = z.strictObject({
 
 export const topicSchema = z.strictObject({
   id,
-  title: translated,
+  // Nur für die interne Themenliste, deshalb ohne weitere Sprachen.
+  title: translated.partial({ es: true }),
   area: z.enum(['lifestyle', 'prevention', 'mind-social', 'environment', 'biology', 'experimental']),
   priority: z.number().int().min(1).max(3),
   status: z.enum(['planned', 'researching', 'synthesized', 'published']),

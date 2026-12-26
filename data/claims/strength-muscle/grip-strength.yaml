@@ -3,9 +3,11 @@ topic: strength-muscle
 short:
   de: "Handkraft"
   en: "Grip strength"
+  es: "Fuerza de agarre"
 statement:
   de: "Wer kräftiger zudrücken kann, stirbt seltener früh. Handkraft gilt deshalb als einfacher Hinweis auf die Gesundheit."
   en: "People with a stronger grip are less likely to die early. Grip strength is therefore seen as a simple indicator of health."
+  es: "Quienes tienen más fuerza en las manos mueren menos de forma prematura. Por eso la fuerza de agarre se considera un indicador sencillo de salud."
 certainty: low
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [lopez-bueno-2022]
 caveat:
   de: "Handkraft ist ein Anzeiger, keine erwiesene Ursache. Nur die Hand zu trainieren, verlängert das Leben vermutlich nicht."
   en: "Grip strength is a marker, not a proven cause. Training only your hands probably does not extend life."
+  es: "La fuerza de agarre es una señal, no una causa demostrada. Entrenar solo las manos probablemente no alarga la vida."
 rationale: "Dosis-Wirkungs-Meta-Analyse von Kohorten. Nur Schlussfolgerung im Abstract ohne Zahlen, deshalb keine Zahl genannt."
 status: reviewed
 updated: "2026-12-26"

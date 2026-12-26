@@ -3,9 +3,11 @@ topic: festive-eating
 short:
   de: "Langsamer essen"
   en: "Eating more slowly"
+  es: "Comer más despacio"
 statement:
   de: "Wer langsamer isst, nimmt bei derselben Mahlzeit im Schnitt weniger Energie auf und ist danach nicht hungriger."
   en: "People who eat more slowly take in less energy at the same meal on average and are no hungrier afterwards."
+  es: "Quienes comen más despacio toman de media menos energía en la misma comida y después no tienen más hambre."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [robinson-2014]
 caveat:
   de: "Gemessen wurde meist eine einzelne Mahlzeit im Labor. Wie man sich langsames Essen dauerhaft angewöhnt, ist offen."
   en: "Most studies measured a single meal in the lab. How to make slow eating a lasting habit is still open."
+  es: "La mayoría de los estudios midió una sola comida en el laboratorio. Queda abierto cómo convertirlo en una costumbre."
 rationale: "22 Studien, SMD 0,45 (0,25 bis 0,65), große Heterogenität, aber über alle Methoden gleiche Richtung."
 status: reviewed
 updated: "2026-12-26"

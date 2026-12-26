@@ -3,9 +3,11 @@ topic: maximum-lifespan
 short:
   de: "Rauchstopp"
   en: "Quitting smoking"
+  es: "Dejar de fumar"
 statement:
   de: "Aufhören zu rauchen senkt das Sterberisiko, und zwar in jedem Alter. Je früher, desto mehr Jahre bringt es."
   en: "Quitting smoking lowers the risk of death at any age. The earlier you quit, the more years you gain."
+  es: "Dejar de fumar reduce el riesgo de muerte a cualquier edad. Cuanto antes, más años se ganan."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [anthonisen-2005, cho-2024, le-2024]
 caveat:
   de: "Die gewonnenen Jahre sind Durchschnittswerte aus US-Daten. Die randomisierte Studie lief bei Menschen mit beginnender Lungenerkrankung."
   en: "The years gained are averages from US data. The randomised trial included people with early lung disease."
+  es: "Los años ganados son promedios de datos de EE. UU. El ensayo aleatorizado incluyó a personas con una enfermedad pulmonar incipiente."
 rationale: "anthonisen-2005 (RCT, 14,5 Jahre) zeigt weniger Todesfälle durch ein Programm zum Rauchstopp. cho-2024: 1,48 Mio. Erwachsene. le-2024: Modell nach Ausstiegsalter."
 status: reviewed
 updated: "2026-12-26"

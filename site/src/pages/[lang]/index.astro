@@ -3,7 +3,7 @@ import TestPromo from '../../components/TestPromo.astro';
 import Daily from '../../components/Daily.astro';
 import Legend from '../../components/Legend.astro';
 import Base from '../../layouts/Base.astro';
-import { articlePath, planned, href, langs, ui } from '../../i18n';
+import { articlePath, planned, homePaths, href, langs, ui } from '../../i18n';
 import Confidence from '../../components/Confidence.astro';
 import { findingsPaths, hubPath, knowledge, newsPaths, thesesPaths } from '../../i18n/knowledge';
 import { categories, findings, hubs, newest, theses, topics, type Category } from '../../i18n/topics';
@@ -18,7 +18,7 @@ const claims = await findings(lang);
 const latest = (await theses()).slice(0, 3);
 const groups = Object.entries(categories[lang]).map(([key, name]) => ({ key, name, items: articles.filter((a) => a.data.category === key) })).filter((g) => g.items.length);
 ---
-<Base lang={lang} heading={t.heading} lead={t.intro} paths={{ de: 'de/', en: 'en/' }}>
+<Base lang={lang} heading={t.heading} lead={t.intro} paths={homePaths}>
   <div class="wrap">
     <TestPromo lang={lang} />
     <h2>{t.articles}</h2>

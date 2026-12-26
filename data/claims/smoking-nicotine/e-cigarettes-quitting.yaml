@@ -3,9 +3,11 @@ topic: smoking-nicotine
 short:
   de: "E-Zigaretten zum Aufhören"
   en: "E-cigarettes for quitting"
+  es: "Cigarrillos electrónicos para dejarlo"
 statement:
   de: "Nikotinhaltige E-Zigaretten bringen etwas mehr Menschen vom Rauchen weg als Pflaster oder Kaugummi, etwa 3 zusätzlich je 100."
   en: "Nicotine e-cigarettes get slightly more people off smoking than patches or gum, about 3 more in 100."
+  es: "Los cigarrillos electrónicos con nicotina logran que dejen de fumar algunas personas más que los parches o los chicles, unas 3 más de cada 100."
 certainty: high
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [lindson-2025]
 caveat:
   de: "Das gilt nur für Menschen, die rauchen und ganz umsteigen. Wer nicht raucht, sollte nicht damit anfangen. Langzeitfolgen sind offen."
   en: "This only applies to people who smoke and switch completely. People who do not smoke should not start. Long-term effects are open."
+  es: "Solo vale para quienes fuman y cambian por completo. Quien no fuma no debería empezar. Las consecuencias a largo plazo no se conocen."
 rationale: "Cochrane, 9 Studien, 2.703 Menschen, RR 1,55 (1,28 bis 1,88), hohe Sicherheit. Neuere Fassung August 2026 nicht gelesen."
 status: reviewed
 updated: "2026-12-26"

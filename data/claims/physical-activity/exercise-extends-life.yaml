@@ -3,9 +3,11 @@ topic: physical-activity
 short:
   de: "Längeres Leben durch Training"
   en: "Longer life through training"
+  es: "Vivir más gracias al entrenamiento"
 statement:
   de: "Ob ein Trainingsprogramm das Leben tatsächlich verlängert, ist nicht bewiesen. Randomisierte Studien konnten es bisher nicht zeigen."
   en: "It is not proven that an exercise programme actually extends life. Randomised trials have not been able to show it so far."
+  es: "No está demostrado que un programa de ejercicio alargue realmente la vida. Los ensayos aleatorizados no han podido mostrarlo hasta ahora."
 certainty: low
 direction: mixed
 basis: causal
@@ -13,6 +15,7 @@ sources: [ballin-2021, stensvold-2020, kankaanpaa-2025, han-2026, bahls-2026]
 caveat:
   de: "Solche Studien sind kurz, und die Vergleichsgruppen sind oft selbst aktiv. Ein Nutzen ist damit auch nicht widerlegt."
   en: "Such trials are short, and the comparison groups are often active themselves. So a benefit has not been ruled out either."
+  es: "Esos ensayos son cortos y los grupos de comparación suelen ser también activos. Por eso tampoco se ha descartado un beneficio."
 rationale: "RCTs mit rund 50.000 Teilnehmenden ohne Effekt auf die Gesamtsterblichkeit (Ältere, chronisch Kranke). Generation 100: kein Unterschied, aber 80 % schon zu Beginn mittel bis hoch aktiv. Zwillingsstudie und Mendelsche Randomisierung sprechen für Verzerrung in Kohorten. Gegen \"none\" spricht die geringe Aussagekraft der RCTs."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: alcohol
 short:
   de: "Ein Glas am Tag für die Gesundheit"
   en: "A daily drink for your health"
+  es: "Una copa al día por la salud"
 statement:
   de: "Kleine Mengen Alkohol verlängern das Leben nicht. Ältere Studien überschätzten den Nutzen, weil sie frühere Trinker zu den Nichttrinkern zählten."
   en: "Small amounts of alcohol do not make people live longer. Older studies overestimated the benefit because they counted former drinkers as non-drinkers."
+  es: "Las pequeñas cantidades de alcohol no alargan la vida. Los estudios antiguos exageraron el beneficio porque contaban a los exbebedores como abstemios."
 certainty: moderate
 direction: none
 basis: association
@@ -13,6 +15,7 @@ sources: [zhao-2023, sarich-2024, kassaw-2024]
 caveat:
   de: "Wie groß das Risiko kleiner Mengen ist, bleibt umstritten. Bei bis zu 24 Gramm am Tag war das Sterberisiko weder klar niedriger noch klar höher."
   en: "How large the risk of small amounts is remains disputed. At up to 24 grams a day, the risk of death was neither clearly lower nor clearly higher."
+  es: "Sigue en discusión cuánto riesgo suponen las pequeñas cantidades. Con hasta 24 gramos al día, el riesgo de muerte no era claramente menor ni mayor."
 rationale: "zhao-2023: 107 Kohorten, RR 0,93 (p = 0,07) bei 1,3 bis 24 g/Tag. sarich-2024: Sick-Quitter-Verzerrung in über 70 % der Übersichten. kassaw-2024: Mendelsche Randomisierung linear."
 status: reviewed
 updated: "2026-12-26"

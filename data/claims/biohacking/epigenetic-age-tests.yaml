@@ -3,9 +3,11 @@ topic: biohacking
 short:
   de: "Epigenetische Alterstests"
   en: "Epigenetic age tests"
+  es: "Tests epigenéticos de edad"
 statement:
   de: "Ältere epigenetische Uhren können bei zwei Messungen derselben Probe bis zu 9 Jahre auseinanderliegen."
   en: "Older epigenetic clocks can differ by up to 9 years when the same sample is measured twice."
+  es: "Los relojes epigenéticos antiguos pueden diferir hasta 9 años al medir dos veces la misma muestra."
 certainty: low
 direction: mixed
 basis: association
@@ -13,6 +15,7 @@ sources: [higgins-chen-2022]
 caveat:
   de: "Verbesserte Verfahren kommen meist auf Abweichungen unter 1,5 Jahren. Welches ein gekaufter Test nutzt, ist oft nicht erkennbar."
   en: "Improved methods mostly stay within 1.5 years. Which one a commercial test uses is often unclear."
+  es: "Los métodos mejorados se quedan casi siempre por debajo de 1,5 años. A menudo no se sabe cuál usa un test comercial."
 rationale: "Sechs Uhren, technisches Rauschen bis 9 Jahre; Hauptkomponenten-Version meist unter 1,5. Autoren haben die verbesserte Methode selbst entwickelt. Der Satz zu gekauften Tests ist eigene Einschätzung."
 status: reviewed
 updated: "2026-12-26"

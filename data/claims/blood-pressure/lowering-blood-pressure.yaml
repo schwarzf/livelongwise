@@ -3,9 +3,11 @@ topic: blood-pressure
 short:
   de: "Hohen Blutdruck senken"
   en: "Lowering high blood pressure"
+  es: "Bajar la tensión alta"
 statement:
   de: "Je 10 mmHg weniger im oberen Wert gibt es rund 27 % weniger Schlaganfälle, 20 % weniger schwere Herz-Kreislauf-Ereignisse und 13 % weniger Todesfälle."
   en: "For every 10 mmHg drop in the upper value, there are about 27% fewer strokes, 20% fewer major cardiovascular events and 13% fewer deaths."
+  es: "Por cada 10 mmHg menos en el valor superior hay cerca de un 27 % menos de ictus, un 20 % menos de complicaciones cardiovasculares graves y un 13 % menos de muertes."
 certainty: high
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [ettehad-2016, bplttc-2021]
 caveat:
   de: "Die Zahlen stammen überwiegend aus Studien mit Medikamenten und Menschen mit erhöhtem Risiko. Bei normalen Werten ist der Nutzen von Medikamenten umstritten."
   en: "The figures come mostly from studies of medicines and people at increased risk. The benefit of medicines at normal values is disputed."
+  es: "Las cifras proceden sobre todo de estudios con medicamentos y con personas de mayor riesgo. Con valores normales, el beneficio de los medicamentos es discutido."
 rationale: "ettehad-2016: 123 RCTs, 613.815 Personen, RR 0,73, 0,80, 0,87. bplttc-2021: Einzeldaten aus 48 RCTs, 5 mmHg etwa 10 %. Gegenposition kreutz-2022 im Text genannt."
 status: reviewed
 updated: "2026-12-26"

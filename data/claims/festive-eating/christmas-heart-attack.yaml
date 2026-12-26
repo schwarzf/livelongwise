@@ -3,9 +3,11 @@ topic: festive-eating
 short:
   de: "Herzinfarkte an Weihnachten"
   en: "Heart attacks at Christmas"
+  es: "Infartos en Navidad"
 statement:
   de: "In Schweden gab es rund um Weihnachten und Neujahr 15 % mehr Herzinfarkte als sonst, an Heiligabend sogar 37 % mehr."
   en: "In Sweden, there were 15% more heart attacks than usual around Christmas and New Year, and as many as 37% more on Christmas Eve."
+  es: "En Suecia hubo un 15 % más de infartos de lo habitual en torno a Navidad y Año Nuevo, y hasta un 37 % más en Nochebuena."
 certainty: low
 direction: harm
 basis: association
@@ -13,6 +15,7 @@ sources: [mohammad-2018, lipovetzky-2004]
 caveat:
   de: "Betroffen waren vor allem Menschen über 75, mit Diabetes oder Herzkrankheit. Ob Essen, Stress oder etwas anderes dahintersteckt, ist offen."
   en: "Mostly people over 75 or with diabetes or heart disease were affected. Whether food, stress or something else is behind it is unclear."
+  es: "Afectó sobre todo a personas de más de 75 años o con diabetes o una enfermedad cardíaca. No se sabe si se debe a la comida, al estrés o a otra cosa."
 rationale: "mohammad-2018: Registerdaten 1998 bis 2013, IRR 1,15 und 1,37, Neujahr 1,20. lipovetzky-2004: 209 Befragte, schweres Essen RR 4 (1,9 bis 8,6), Erinnerungsfehler möglich. Nur Zusammenhang."
 status: reviewed
 updated: "2026-12-26"

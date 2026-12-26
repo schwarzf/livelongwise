@@ -3,9 +3,11 @@ topic: blood-pressure
 short:
   de: "Blutdruck und Gedächtnis"
   en: "Blood pressure and memory"
+  es: "Tensión arterial y memoria"
 statement:
   de: "Eine intensive Blutdruckbehandlung verringerte leichte Gedächtnis- und Denkstörungen. Ob sie auch Demenz verhindert, ist nicht bewiesen."
   en: "Intensive blood pressure treatment reduced mild memory and thinking problems. Whether it also prevents dementia is not proven."
+  es: "Un tratamiento intensivo de la tensión arterial redujo los problemas leves de memoria y pensamiento. No está demostrado que también evite la demencia."
 certainty: low
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [williamson-2019]
 caveat:
   de: "Die Studie endete vorzeitig und hatte weniger Demenzfälle als erwartet."
   en: "The trial ended early and had fewer dementia cases than expected."
+  es: "El ensayo terminó antes de lo previsto y tuvo menos casos de demencia de los esperados."
 rationale: "SPRINT MIND: MCI HR 0,81 (0,69 bis 0,95), Demenz HR 0,83 (0,67 bis 1,04). Hauptendpunkt nicht signifikant."
 status: reviewed
 updated: "2026-12-26"

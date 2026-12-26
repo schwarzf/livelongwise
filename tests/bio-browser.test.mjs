@@ -6,7 +6,7 @@ import { launch, origin, visitor } from './visitor.mjs';
 let browser;
 before(async () => { browser = await launch(); });
 after(() => browser?.close());
-const url = { de: `${origin}/de/biologisches-alter-test/`, en: `${origin}/en/biological-age-test/` };
+const url = { de: `${origin}/de/biologisches-alter-test/`, en: `${origin}/en/biological-age-test/`, es: `${origin}/es/test-edad-biologica/` };
 
 async function solve(page, age, picks) {
   await page.selectOption('#bio-age', String(age));
@@ -17,23 +17,23 @@ async function solve(page, age, picks) {
   }
 }
 
-for (const lang of ['de', 'en']) test(`Biologisches Alter (${lang}): Durchlauf, Hinweise, nichts gespeichert oder gesendet`, async () => {
+for (const lang of ['de', 'en', 'es']) test(`Biologisches Alter (${lang}): Durchlauf, Hinweise, nichts gespeichert oder gesendet`, async () => {
   const { context, page, external, errors, requests } = await visitor(browser);
   await page.goto(url[lang]);
   await page.waitForLoadState('networkidle');
   const before = requests.length;
-  assert.match(await page.innerText('.private'), lang === 'de' ? /Nichts wird gespeichert/ : /Nothing is stored/);
+  assert.match(await page.innerText('.private'), { de: /Nichts wird gespeichert/, en: /Nothing is stored/, es: /No se guarda nada/ }[lang]);
   await page.click('#bio-start');
   assert.notEqual(await page.innerText('#bio-error'), '');
   // Raucht, hoher Blutdruck, sonst neutral: 9,9 + 3,3 / 2 = 12
   await solve(page, 50, [2, 1, 1, 0, 0, 1, 1, 2, 1, 0, 0, 1]);
   assert.equal(await page.innerText('.iq-score strong'), '62');
   const text = await page.innerText('.result');
-  assert.match(text, lang === 'de' ? /12 Jahre älter[\s\S]*keine Diagnose/ : /12 years older[\s\S]*not a diagnosis/);
-  assert.match(await page.innerText('.result .warn'), lang === 'de' ? /Blutdruck[\s\S]*ärztlich/ : /Blood pressure[\s\S]*doctor/);
-  assert.match(await page.innerText('.levers'), lang === 'de' ? /Rauchen/ : /Smoking/);
+  assert.match(text, { de: /12 Jahre älter[\s\S]*keine Diagnose/, en: /12 years older[\s\S]*not a diagnosis/, es: /12 años más[\s\S]*ni un diagnóstico/ }[lang]);
+  assert.match(await page.innerText('.result .warn'), { de: /Blutdruck[\s\S]*ärztlich/, en: /Blood pressure[\s\S]*doctor/, es: /Tensión arterial[\s\S]*médico/ }[lang]);
+  assert.match(await page.innerText('.levers'), { de: /Rauchen/, en: /Smoking/, es: /Tabaco/ }[lang]);
   assert.equal(await page.innerText('.share .link'), `${url[lang]}#a=50-211001121001`);
-  assert.match(await page.innerText('.share'), lang === 'de' ? /Angaben zu deiner Gesundheit/ : /details about your health/);
+  assert.match(await page.innerText('.share'), { de: /Angaben zu deiner Gesundheit/, en: /details about your health/, es: /datos sobre tu salud/ }[lang]);
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 390);
 
   assert.equal(requests.length, before, 'Test sendet Anfragen');

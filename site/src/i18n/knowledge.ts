@@ -2,21 +2,22 @@
 import type { Lang } from '.';
 import type { Category } from './topics';
 
-export const thesesPaths: Record<Lang, string> = { de: 'de/thesen/', en: 'en/theses/' };
-export const findingsPaths: Record<Lang, string> = { de: 'de/was-wirkt/', en: 'en/what-works/' };
+export const thesesPaths: Record<Lang, string> = { de: 'de/thesen/', en: 'en/theses/', es: 'es/tesis/' };
+export const findingsPaths: Record<Lang, string> = { de: 'de/was-wirkt/', en: 'en/what-works/', es: 'es/que-funciona/' };
 
-export const newsPaths: Record<Lang, string> = { de: 'de/neu/', en: 'en/new/' };
+export const newsPaths: Record<Lang, string> = { de: 'de/neu/', en: 'en/new/', es: 'es/novedades/' };
 
 /** Adressen der Themenseiten. Eine Seite entsteht erst ab `hubMinimum` Artikeln, vorher wäre sie zu dünn. */
 export const hubMinimum = 3;
 export const hubSlugs: Record<Category, Record<Lang, string>> = {
-  food: { de: 'ernaehrung', en: 'food' },
-  movement: { de: 'bewegung', en: 'movement' },
-  mind: { de: 'schlaf-und-psyche', en: 'sleep-and-mind' },
-  prevention: { de: 'vorsorge', en: 'prevention' },
-  science: { de: 'forschung', en: 'research' },
+  food: { de: 'ernaehrung', en: 'food', es: 'alimentacion' },
+  movement: { de: 'bewegung', en: 'movement', es: 'movimiento' },
+  mind: { de: 'schlaf-und-psyche', en: 'sleep-and-mind', es: 'sueno-y-mente' },
+  prevention: { de: 'vorsorge', en: 'prevention', es: 'prevencion' },
+  science: { de: 'forschung', en: 'research', es: 'investigacion' },
 };
-export const hubPath = (lang: Lang, category: Category) => `${lang}/${lang === 'de' ? 'themen' : 'topics'}/${hubSlugs[category][lang]}/`;
+const hubGroups: Record<Lang, string> = { de: 'themen', en: 'topics', es: 'temas' };
+export const hubPath = (lang: Lang, category: Category) => `${lang}/${hubGroups[lang]}/${hubSlugs[category][lang]}/`;
 
 const de = {
   theses: 'Gewagte Thesen',
@@ -94,7 +95,45 @@ const en: typeof de = {
   anchor: 'Link to this statement', cite: 'Cite or link to this article', citeText: 'Links and short quotations are welcome. You can use this reference:', citeDate: 'as of',
   published: 'Published', feed: 'New articles as a feed', feedTitle: 'Livelongwise: new articles', breadcrumb: 'You are here',
 };
-export const knowledge: Record<Lang, typeof de> = { de, en };
+const es: typeof de = {
+  theses: 'Tesis atrevidas',
+  thesesSeo: 'Tesis sobre longevidad: lo que creemos contra corriente',
+  thesesLead: 'Aquí tomamos partido. Cada tesis lleva argumentos a favor, argumentos en contra y lo que nos haría abandonarla.',
+  thesesNotice: 'Una IA ha deducido estas tesis a partir de estudios. Son suposiciones razonadas, no conocimiento seguro. Ningún profesional sanitario las ha revisado todavía.',
+  thesesHow: 'Cómo leer nuestras tesis',
+  thesesHowText: [
+    'Los artículos dicen lo que muestran los estudios. Aquí damos un paso más y decimos qué concluimos de ellos. Podemos equivocarnos.',
+    'La confianza es nuestra propia valoración, no una medición. 60 de 100 significa que apostaríamos por ello, pero no mucho. Si la investigación nos hace cambiar de opinión, ajustamos el número. El valor anterior sigue visible.',
+  ],
+  confidence: 'Nuestra confianza', of: '{n} de 100',
+  pro: 'A favor', contra: 'En contra', own: 'reflexión propia',
+  refute: 'Qué nos haría cambiar de opinión', action: 'Qué puedes hacer con esto', history: 'Historial', background: 'Más sobre el contexto',
+  status: { open: 'Abierta', confirmed: 'Confirmada', refuted: 'Refutada' },
+  allTheses: 'Ver todas las tesis', articleTheses: 'Nuestra tesis al respecto', doctorTitle: 'Cuándo consultar al médico',
+  doctor: 'No cambies ningún medicamento ni tratamiento por una tesis. Habla antes con tu médico, sobre todo si tienes una enfermedad o tomas medicamentos con regularidad.',
+  findings: '¿Qué funciona de verdad?',
+  findingsSeo: '¿Qué funciona de verdad? {n} consejos a examen',
+  findingsDescription: 'De la dieta mediterránea a las multivitaminas: {n} afirmaciones de nuestros artículos de un vistazo, ordenadas por lo bien demostradas que están.',
+  findingsLead: '{n} afirmaciones valoradas de un vistazo, ordenadas por lo bien demostradas que están.',
+  findingsNotice: 'Una IA ha investigado y valorado estas afirmaciones. Ningún profesional sanitario las ha revisado todavía.',
+  findingsHow: 'Cómo leer la lista',
+  findingsHowText: 'Toca un título para ver la afirmación en el artículo, con su limitación, su certeza y sus fuentes. Sin la limitación, una afirmación es solo media verdad.',
+  findingsChart: 'Así se reparten nuestros veredictos',
+  all: 'Ver todas',
+  hubMore: 'Todas las afirmaciones valoradas', hubArticles: 'Artículos sobre este tema', hubFindings: 'Lo mejor demostrado aquí',
+  knowledge: 'Más que artículos sueltos',
+  news: 'Novedades en Livelongwise', newsLink: 'Novedades', newsAll: 'Ver todas las novedades',
+  newsSeo: 'Novedades: artículos y valoraciones revisadas',
+  newsLead: 'Artículos nuevos y tesis en las que ha cambiado nuestra confianza, lo más reciente primero.',
+  newsNotice: 'Una IA investiga, escribe y traduce estos contenidos. Ningún profesional sanitario los ha revisado todavía.',
+  newsArticle: 'Artículo nuevo', newsThesis: 'Tesis nueva', newsChanged: 'Tesis revisada', newsConfidence: 'confianza {n} de 100',
+  newsStay: 'Mantente al día sin boletín', newsStayText: 'Con un lector de feeds recibes los artículos nuevos automáticamente, sin correo electrónico y sin cuenta. Copia esta dirección en tu programa:',
+  daily: 'Pregunta del día', dailyAsk: '¿Qué muestran los estudios?', dailyPrivate: 'Tu respuesta se queda en el navegador. Mañana habrá otra pregunta.',
+  dailyChoices: { yes: 'Bien demostrado', open: 'Aún abierto', no: 'Sin beneficio o con riesgo' }, dailyRight: 'Correcto.', dailyWrong: 'No del todo.', dailyVerdict: 'Nuestro veredicto', dailyMore: 'Leer la limitación y las fuentes',
+  anchor: 'Enlace a esta afirmación', cite: 'Citar o enlazar este artículo', citeText: 'Los enlaces y las citas breves son bienvenidos. Puedes usar esta referencia:', citeDate: 'actualizado el',
+  published: 'Publicado', feed: 'Artículos nuevos por feed', feedTitle: 'Livelongwise: artículos nuevos', breadcrumb: 'Estás aquí',
+};
+export const knowledge: Record<Lang, typeof de> = { de, en, es };
 
 export const hubTexts: Record<Lang, Record<Category, { seo: string; text: string }>> = {
   de: {
@@ -110,5 +149,12 @@ export const hubTexts: Record<Lang, Record<Category, { seo: string; text: string
     mind: { seo: 'Sleep and mind: the essentials', text: 'How to sleep better, handle stress and look after your mental health, with an honest view of the evidence.' },
     prevention: { seo: 'Prevention: which numbers and tests matter', text: 'Which numbers you should know, which check-ups are worth it and where prevention promises more than it delivers.' },
     science: { seo: 'Longevity research explained clearly', text: 'Records, riddles and disputes about ageing. Explained clearly and sorted by the evidence.' },
+  },
+  es: {
+    food: { seo: 'Alimentación para una vida larga: lo esencial', text: 'Lo que comes y bebes influye en el corazón, el peso y la tensión. Aquí verás qué está bien demostrado y qué solo suena bien.' },
+    movement: { seo: 'Movimiento y fuerza: lo esencial', text: 'Cuánto movimiento y entrenamiento necesitas, qué aportan de forma demostrada y cómo empezar sin gimnasio.' },
+    mind: { seo: 'Sueño y mente: lo esencial', text: 'Cómo dormir mejor, llevar el estrés y cuidar tu salud mental, con una mirada honesta a las pruebas.' },
+    prevention: { seo: 'Prevención: qué valores y pruebas importan', text: 'Qué valores conviene conocer, qué revisiones sirven y dónde la prevención promete más de lo que cumple.' },
+    science: { seo: 'Longevidad: la investigación explicada con claridad', text: 'Récords, enigmas y debates sobre el envejecimiento. Explicados con claridad y ordenados según las pruebas.' },
   },
 };

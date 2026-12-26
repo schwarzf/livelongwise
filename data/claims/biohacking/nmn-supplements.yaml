@@ -3,9 +3,11 @@ topic: biohacking
 short:
   de: "NMN und NR"
   en: "NMN and NR"
+  es: "NMN y NR"
 statement:
   de: "NMN hebt den NAD-Spiegel im Blut. Ein klarer Nutzen für Blutzucker, Blutfette, Muskeln oder Griffkraft ist bisher nicht gezeigt."
   en: "NMN raises NAD levels in the blood. No clear benefit for blood sugar, blood lipids, muscle or grip strength has been shown so far."
+  es: "El NMN eleva el nivel de NAD en sangre. Hasta ahora no se ha demostrado un beneficio claro para la glucosa, las grasas en sangre, los músculos o la fuerza de agarre."
 certainty: low
 direction: none
 basis: causal
@@ -13,6 +15,7 @@ sources: [zhang-2025b, prokopidis-2025]
 caveat:
   de: "Es gibt nur kleine, kurze Studien. Ob NMN das Leben verlängert, wurde beim Menschen nicht untersucht."
   en: "There are only small, short trials. Whether NMN extends life has not been tested in humans."
+  es: "Solo hay ensayos pequeños y cortos. No se ha estudiado en humanos si el NMN alarga la vida."
 rationale: "zhang-2025b: 12 RCTs, 513 Menschen, klinische Werte überwiegend ohne Unterschied, Autoren sehen Übertreibung im Feld. prokopidis-2025: Muskelmasse, Griffkraft, Gehtempo ohne Unterschied. Aussage zur fehlenden Lebensdauerstudie: keine in den gelesenen Übersichten."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: physical-activity
 short:
   de: "7.000 Schritte pro Tag"
   en: "7,000 steps a day"
+  es: "7.000 pasos al día"
 statement:
   de: "Erwachsene mit etwa 7.000 Schritten pro Tag hatten in Beobachtungsstudien ein um 47 % geringeres Sterberisiko als Erwachsene mit 2.000 Schritten. Ab etwa 5.000 bis 7.000 Schritten flacht die Kurve ab."
   en: "In observational studies, adults taking about 7,000 steps a day had a 47% lower risk of death than adults taking 2,000 steps. The curve flattens from around 5,000 to 7,000 steps."
+  es: "En estudios de observación, los adultos que daban unos 7.000 pasos al día tenían un riesgo de muerte un 47 % menor que los que daban 2.000. La curva se aplana a partir de unos 5.000 a 7.000 pasos."
 certainty: moderate
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [ding-2025]
 caveat:
   de: "Wer krank ist, geht weniger. Der wahre Effekt ist deshalb wahrscheinlich kleiner. Zur Studie gibt es eine Korrektur, die wir noch nicht einsehen konnten."
   en: "People who are ill walk less, so the true effect is probably smaller. A correction to this study has been published that we have not yet been able to read."
+  es: "Las personas enfermas caminan menos, así que el efecto real es probablemente menor. Hay una corrección publicada de este estudio que aún no hemos podido leer."
 rationale: "HR 0,53 (95 % KI 0,46-0,60) aus 14 Studien, laut Abstract moderate Sicherheit nach GRADE. Inhalt der Korrektur 10.1016/S2468-2667(25)00199-9 nicht zugänglich."
 status: reviewed
 updated: "2026-12-26"

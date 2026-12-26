@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { articlePath, href, type Lang } from '../i18n';
+import { articlePath, href, type Lang, longDate } from '../i18n';
 import { knowledge } from '../i18n/knowledge';
 import { topics } from '../i18n/topics';
 import Cite from './Cite.astro';
@@ -9,7 +9,7 @@ interface Props { thesis: CollectionEntry<'theses'>['data']; lang: Lang }
 const { thesis, lang } = Astro.props;
 const t = knowledge[lang];
 const article = (await topics(lang)).find((a) => a.data.key === thesis.article)!;
-const day = (d: string) => new Date(d).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+const day = (d: string) => longDate(d, lang);
 ---
 <section class="thesis" aria-labelledby={thesis.id}>
   <h2 id={thesis.id}>{thesis.title[lang]}</h2>

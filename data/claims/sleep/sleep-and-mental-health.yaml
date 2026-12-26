@@ -3,9 +3,11 @@ topic: sleep
 short:
   de: "Besserer Schlaf, bessere Psyche"
   en: "Better sleep, better mental health"
+  es: "Dormir mejor, sentirse mejor"
 statement:
   de: "Wer seinen Schlaf verbessert, fühlt sich oft auch psychisch besser. In 65 randomisierten Studien gingen depressive Beschwerden, Ängste und Stress zurück."
   en: "Improving sleep often improves mental health too. In 65 randomised trials, depressive symptoms, anxiety and stress decreased."
+  es: "Mejorar el sueño suele mejorar también la salud mental. En 65 ensayos aleatorizados disminuyeron los síntomas depresivos, la ansiedad y el estrés."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [scott-2021]
 caveat:
   de: "Die Teilnehmenden wussten meist, dass sie behandelt wurden. Das kann den Effekt vergrößern."
   en: "Participants usually knew they were being treated, which can make the effect look larger."
+  es: "Los participantes solían saber que recibían un tratamiento. Eso puede hacer que el efecto parezca mayor."
 rationale: "8.608 Teilnehmende, g -0,53 für psychische Gesundheit insgesamt, Dosis-Wirkungs-Beziehung. Fehlende Verblindung ist aus der Art der Maßnahmen erschlossen, GRADE im Abstract nicht genannt."
 status: reviewed
 updated: "2026-12-26"

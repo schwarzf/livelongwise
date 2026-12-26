@@ -3,9 +3,11 @@ topic: sleep
 short:
   de: "Übermüdet Auto fahren"
   en: "Driving while tired"
+  es: "Conducir con sueño"
 statement:
   de: "Unter Fahrern, die einen Unfall hatten, waren die mit weniger als 4 Stunden Schlaf in den letzten 24 Stunden viel häufiger selbst schuld als ausgeschlafene. Das Chancenverhältnis lag bei rund 15."
   en: "Among drivers who had a crash, those with less than 4 hours of sleep in the past 24 hours were much more often to blame than well-rested drivers. The odds ratio was about 15."
+  es: "Entre los conductores que tuvieron un accidente, quienes habían dormido menos de 4 horas en las últimas 24 fueron responsables con mucha más frecuencia que los descansados. La razón de probabilidades fue de alrededor de 15."
 certainty: low
 direction: harm
 basis: association
@@ -13,6 +15,7 @@ sources: [tefft-2018]
 caveat:
   de: "Die genaue Zahl ist sehr unsicher und sagt nicht, wie oft Übermüdete insgesamt Unfälle haben. Der Zusammenhang wurde aber mit jeder fehlenden Stunde stärker."
   en: "The exact figure is very uncertain and does not show how often tired drivers crash overall. The link did, however, grow stronger with every missing hour."
+  es: "La cifra exacta es muy incierta y no indica cuántos accidentes tienen en total los conductores con sueño. Pero la relación aumentaba con cada hora que faltaba."
 rationale: "OR 15,1 (4,2-54,4), gemeint sind Odds für die Schuld am Unfall. Klare Dosis-Wirkung. Quelle ist eine Unfallanalyse; Einstufung niedrig, weil nur eine Beobachtungsstudie."
 status: reviewed
 updated: "2026-12-26"

@@ -9,6 +9,7 @@ export type Category = NonNullable<CollectionEntry<'articles'>['data']['category
 export const categories: Record<Lang, Record<Category, string>> = {
   de: { food: 'Ernährung und Genuss', movement: 'Bewegung und Kraft', mind: 'Schlaf und Psyche', prevention: 'Vorsorge und Werte', science: 'Forschung und Kurioses' },
   en: { food: 'Food and drink', movement: 'Movement and strength', mind: 'Sleep and mind', prevention: 'Prevention and numbers', science: 'Research and curiosities' },
+  es: { food: 'Comida y bebida', movement: 'Movimiento y fuerza', mind: 'Sueño y mente', prevention: 'Prevención y valores', science: 'Investigación y curiosidades' },
 };
 
 /** So viele neue Artikel stehen auf der Startseite groß oben. */

@@ -20,7 +20,17 @@ const en: typeof de = {
   again: 'Try again',
   open: 'Answer all questions and your result will appear here.',
 };
-export const quizTexts: Record<Lang, typeof de> = { de, en };
+const es: typeof de = {
+  private: 'Funciona solo en tu navegador. Tus respuestas no se guardan ni se envían.',
+  fact: 'Verdad', myth: 'Mito',
+  right: '¡Correcto!', wrong: 'No es así.',
+  factAnswer: 'Es verdad.', mythAnswer: 'Es un mito.',
+  score: '{n} de {all} correctas.',
+  best: 'A ti nadie te engaña.', good: 'Nada mal, algunos mitos son muy tercos.', low: 'No pasa nada. Ahora ya lo sabes.',
+  again: 'Otra vez',
+  open: 'Responde a todas las preguntas y aquí aparecerá tu resultado.',
+};
+export const quizTexts: Record<Lang, typeof de> = { de, en, es };
 
 const coinDe = {
   title: 'Münzwurf ab 110: Wie weit kommst du?',
@@ -42,4 +52,14 @@ const coinEn: typeof coinDe = {
   best: 'Your best result on this page: {age} years.',
   plain: 'Twelve heads in a row: that is how much luck it would take to get from 110 to 122. The chance is 1 in 4,096.',
 };
-export const coinTexts: Record<Lang, typeof coinDe> = { de: coinDe, en: coinEn };
+const coinEs: typeof coinDe = {
+  title: 'Cara o cruz desde los 110: ¿hasta dónde llegas?',
+  intro: 'Celebras tu 110.º cumpleaños. A partir de ahora, cada año lo decide una moneda.',
+  flip: 'Probar un año más', again: 'Otra vez desde los 110',
+  alive: '¡Conseguido! Cumples {age}.',
+  record: '¡Increíble! Cumples {age} y has alcanzado el récord de 122 años.',
+  over: 'Cruz. Tu viaje termina a los {age} años. El récord está en 122.',
+  best: 'Tu mejor resultado en esta página: {age} años.',
+  plain: 'Doce caras seguidas: esa suerte haría falta para llegar de los 110 a los 122. La probabilidad es de 1 entre 4.096.',
+};
+export const coinTexts: Record<Lang, typeof coinDe> = { de: coinDe, en: coinEn, es: coinEs };

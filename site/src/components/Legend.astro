@@ -20,6 +20,14 @@ const text: Record<Lang, Record<(typeof verdicts)[number], string>> = {
     'no-benefit': 'Studies found no benefit, with high or moderate certainty.',
     unknown: 'There is hardly any human data, or it does not allow a judgement.',
   },
+  es: {
+    supported: 'Los estudios sobre el efecto, casi siempre aleatorizados, muestran un beneficio con certeza alta o moderada.',
+    linked: 'Los estudios de observación muestran una asociación favorable. No se sabe si la medida es la causa.',
+    uncertain: 'Hay indicios, pero los estudios son débiles o se contradicen.',
+    risk: 'Los estudios apuntan a un riesgo.',
+    'no-benefit': 'Los estudios no han encontrado ningún beneficio, con certeza alta o moderada.',
+    unknown: 'Apenas hay datos en humanos, o no permiten un veredicto.',
+  },
 };
 ---
 <dl class="legend">

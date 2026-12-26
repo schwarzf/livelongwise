@@ -19,7 +19,7 @@ const isNoindex = (p) => p.root.querySelector('meta[name=robots]')?.getAttribute
 const indexable = inner.filter((p) => !isNoindex(p));
 const attr = (p, selector, name) => p.root.querySelector(selector)?.getAttribute(name);
 const lang = (p) => attr(p, 'html', 'lang');
-const legal = { de: { imprint: '/de/impressum/', privacy: '/de/datenschutz/' }, en: { imprint: '/en/legal-notice/', privacy: '/en/privacy/' } };
+const legal = { de: { imprint: '/de/impressum/', privacy: '/de/datenschutz/' }, en: { imprint: '/en/legal-notice/', privacy: '/en/privacy/' }, es: { imprint: '/es/aviso-legal/', privacy: '/es/privacidad/' } };
 const operator = ['Florian Matthias Schwarz', 'Altvaterring 3', '86415 Mering', 'crowtech1322@gmail.com'];
 
 /** Sammelt Fehler, damit ein Lauf alle Probleme auf einmal zeigt. */
@@ -73,7 +73,7 @@ check('Bilder haben einen Alternativtext', function* () {
 check('Suchmaschinen: Adresse, Sprachfassungen und strukturierte Daten stimmen', function* () {
   for (const p of indexable) {
     if (attr(p, 'link[rel=canonical]', 'href') !== origin + p.path) yield `${p.path}: canonical falsch`;
-    for (const l of ['de', 'en']) {
+    for (const l of ['de', 'en', 'es']) {
       const other = byPath.get(attr(p, `link[hreflang=${l}]`, 'href')?.replace(origin, ''));
       if (!other || lang(other) !== l) yield `${p.path}: hreflang ${l} falsch`;
       else if (attr(other, `link[hreflang=${lang(p)}]`, 'href') !== origin + p.path) yield `${p.path}: ${other.path} verweist nicht zurück`;
@@ -102,8 +102,10 @@ check('Impressum und Datenschutz enthalten die Pflichtangaben', function* () {
   const needed = {
     [legal.de.imprint]: [...operator, '§ 5 DDG', '§ 18 Abs. 2 MStV'],
     [legal.en.imprint]: operator,
+    [legal.es.imprint]: operator,
     [legal.de.privacy]: [...operator, 'GitHub', 'Trackboxx', 'Art. 28', 'Art. 6 Abs. 1 lit. f', 'Art. 15', 'Art. 16', 'Art. 17', 'Art. 18', 'Art. 20', 'Art. 21', 'Art. 77', 'Landesamt für Datenschutzaufsicht'],
     [legal.en.privacy]: [...operator, 'GitHub', 'Trackboxx', 'Art. 28', 'Art. 6(1)(f)', 'Art. 21', 'Art. 77'],
+    [legal.es.privacy]: [...operator, 'GitHub', 'Trackboxx', 'art. 28', 'art. 6.1.f', 'art. 15', 'art. 16', 'art. 17', 'art. 18', 'art. 20', 'art. 21', 'art. 77'],
   };
   for (const [path, texts] of Object.entries(needed)) {
     const text = byPath.get(path)?.root.querySelector('main').text.replace(/\s+/g, ' ') ?? '';
@@ -137,13 +139,14 @@ check('Keine Cookies, Formulare, eingebetteten Seiten oder nicht beschriebene Sp
     for (const [, key] of js.matchAll(/localStorage\.(?:set|get)Item\(\s*[`'"]([^`'"]*)/g)) if (key !== 'theme') yield `${name}: speichert „${key}“`;
   }
   for (const p of pages) if (p.root.querySelector('form, iframe, input, textarea')) yield `${p.path}: Formular oder eingebettete Seite`;
-  for (const path of [legal.de.privacy, legal.en.privacy]) if (!byPath.get(path).root.querySelectorAll('code').some((c) => c.text === 'theme')) yield `${path}: Speicherung der Darstellung nicht beschrieben`;
+  for (const path of [legal.de.privacy, legal.en.privacy, legal.es.privacy]) if (!byPath.get(path).root.querySelectorAll('code').some((c) => c.text === 'theme')) yield `${path}: Speicherung der Darstellung nicht beschrieben`;
 });
 
 check('Artikel nennen KI, fehlende Prüfung, Quellen und Grenzen', function* () {
   const texts = {
     de: { notice: /Eine KI hat diesen Artikel recherchiert und geschrieben/, footer: /kein Ersatz für ärztlichen Rat/, doctor: /ärztlich/i },
     en: { notice: /An AI researched and wrote this article/, footer: /not a substitute for medical advice/, doctor: /doctor/i },
+    es: { notice: /Una IA ha investigado, escrito y traducido este artículo/, footer: /no sustituye el consejo médico/, doctor: /médico/i },
   };
   for (const p of inner) {
     const t = texts[lang(p)];

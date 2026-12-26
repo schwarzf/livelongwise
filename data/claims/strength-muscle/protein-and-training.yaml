@@ -3,9 +3,11 @@ topic: strength-muscle
 short:
   de: "Mehr Eiweiß zum Training"
   en: "Extra protein with training"
+  es: "Más proteína al entrenar"
 statement:
   de: "Zusätzliches Eiweiß verstärkt den Trainingseffekt ein wenig: im Schnitt 0,3 Kilogramm mehr fettfreie Masse und 2,5 Kilogramm mehr beim Maximalgewicht."
   en: "Extra protein slightly boosts the effect of training: on average 0.3 kilograms more lean mass and 2.5 kilograms more on the maximum lift."
+  es: "Algo más de proteína refuerza un poco el efecto del entrenamiento: de media 0,3 kilos más de masa magra y 2,5 kilos más en el peso máximo."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [morton-2018]
 caveat:
   de: "Bei Älteren war der Zusatznutzen kleiner. Ab etwa 1,6 Gramm Eiweiß je Kilogramm Körpergewicht am Tag kam nichts mehr dazu."
   en: "The added benefit was smaller in older people. Beyond about 1.6 grams of protein per kilogram of body weight a day, nothing more was gained."
+  es: "En personas mayores el beneficio adicional fue menor. Más allá de unos 1,6 gramos de proteína por kilo de peso al día no se ganó nada más."
 rationale: "49 RCTs, 1.863 Personen. FFM +0,30 kg, 1RM +2,49 kg, Plateau bei 1,62 g/kg/Tag."
 status: reviewed
 updated: "2026-12-26"

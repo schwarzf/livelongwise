@@ -2,42 +2,52 @@ id: no-longevity-drug-by-2040
 title:
   de: "Bis 2040 verlängert keine Pille nachweislich das Leben Gesunder"
   en: "By 2040, no pill will be proven to extend healthy lives"
+  es: "Hasta 2040 ninguna pastilla demostrará que alarga la vida sana"
 summary:
   de: "Alle paar Monate wird ein Durchbruch gegen das Altern verkündet. Wir wetten dagegen: Bis Ende 2040 wird kein Mittel in einem Versuch mit gesunden Menschen gezeigt haben, dass sie damit länger leben."
   en: "Every few months, a breakthrough against ageing is announced. We bet against it: by the end of 2040, no drug will have shown in a trial that healthy people live longer with it."
+  es: "Cada pocos meses se anuncia un gran avance contra el envejecimiento. Apostamos en contra: hasta finales de 2040, ningún medicamento habrá mostrado en un ensayo que las personas sanas viven más con él."
 article: maximum-lifespan
 confidence: 80
 pro:
   - text:
       de: "Selbst zu Rapamycin, dem bekanntesten Kandidaten, fand eine Übersicht 19 Studien am Menschen. Sie maßen Körperwerte und Krankheitszeichen, nicht die Lebensdauer."
       en: "Even for rapamycin, the best-known candidate, a review found 19 human studies. They measured body functions and signs of disease, not lifespan."
+      es: "Incluso para la rapamicina, el candidato más conocido, una revisión encontró 19 estudios en humanos. Medían funciones del cuerpo y signos de enfermedad, no la duración de la vida."
     sources: [lee-2024]
   - text:
       de: "Bei Multivitaminen brauchte es viele Versuche mit Zehntausenden Menschen, um zu zeigen, dass sie nichts bringen."
       en: "For multivitamins, it took many trials with tens of thousands of people to show that they do nothing."
+      es: "Con las multivitaminas hicieron falta muchos ensayos con decenas de miles de personas para mostrar que no aportan nada."
     sources: [macpherson-2013]
   - text:
       de: "Gesunde sterben selten. Ein Nachweis braucht deshalb sehr viele Menschen, sehr viele Jahre und sehr viel Geld."
       en: "Healthy people rarely die. Proof therefore needs very many people, very many years and a great deal of money."
+      es: "Las personas sanas mueren pocas veces. Por eso, demostrarlo exige muchísimas personas, muchísimos años y muchísimo dinero."
     sources: []
 contra:
   - text:
       de: "Rapamycin verbesserte auch bei Gesunden einzelne Werte, etwa beim Immunsystem. Das könnte ein erstes Zeichen sein."
       en: "Rapamycin improved some measures in healthy people too, for example in the immune system. That could be an early sign."
+      es: "La rapamicina mejoró algunos valores también en personas sanas, por ejemplo del sistema inmunitario. Podría ser una primera señal."
     sources: [lee-2024]
   - text:
       de: "Vielleicht zeigt ein bekanntes Mittel, etwa gegen Diabetes oder Übergewicht, den Nutzen nebenbei."
       en: "Perhaps a familiar drug, for example against diabetes or obesity, will show the benefit along the way."
+      es: "Quizá un medicamento conocido, por ejemplo contra la diabetes o la obesidad, muestre ese beneficio de paso."
     sources: []
 refute:
   de: "Ein Versuch mit Zufallsgruppen bis Ende 2040, in dem gesunde Menschen mit einem Mittel nachweislich seltener sterben."
   en: "A randomised trial by the end of 2040 in which healthy people taking a drug demonstrably die less often."
+  es: "Un ensayo aleatorizado antes de finales de 2040 en el que personas sanas mueran de forma demostrada con menos frecuencia gracias a un medicamento."
 action:
   de: "Warte nicht auf die Pille. Nicht rauchen, Blutdruck kennen und stark bleiben kannst du heute."
   en: "Do not wait for the pill. Not smoking, knowing your blood pressure and staying strong are things you can do today."
+  es: "No esperes a la pastilla. No fumar, conocer tu tensión y mantenerte fuerte es algo que puedes hacer hoy."
 warning:
   de: "Nimm keine Mittel gegen das Altern auf eigene Faust."
   en: "Do not take drugs against ageing on your own."
+  es: "No tomes medicamentos contra el envejecimiento por tu cuenta."
 status: open
 published: "2026-12-26"
 history:
@@ -46,3 +56,4 @@ history:
     reason:
       de: "Erste Einschätzung"
       en: "First assessment"
+      es: "Primera valoración"

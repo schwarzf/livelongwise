@@ -1,5 +1,5 @@
 ---
-import { href, langs } from '../i18n';
+import { homePaths, href, langs, languages } from '../i18n';
 ---
 <!doctype html>
 <html lang="de">
@@ -7,16 +7,16 @@ import { href, langs } from '../i18n';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Livelongwise</title>
-    <meta name="description" content="Gesund lange leben: was Studien wirklich zeigen. Living long and healthy: what studies really show." />
+    <meta name="description" content="Gesund lange leben: was Studien wirklich zeigen. Living long and healthy: what studies really show. Vivir mucho y con salud: lo que muestran los estudios." />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
     <link rel="canonical" href={Astro.site} />
     {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(`${l}/`), Astro.site)} />)}
     <link rel="alternate" hreflang="x-default" href={Astro.site} />
-    <script is:inline define:vars={{ de: href('de/'), en: href('en/') }}>
-      location.replace((navigator.language || '').toLowerCase().startsWith('de') ? de : en);
+    <script is:inline define:vars={{ homes: Object.fromEntries(langs.map((l) => [l, href(homePaths[l])])) }}>
+      location.replace(homes[(navigator.language || '').toLowerCase().slice(0, 2)] || homes.en);
     </script>
   </head>
   <body>
-    <p><a href={href('de/')}>Deutsch</a> · <a href={href('en/')} lang="en">English</a></p>
+    <p>{langs.map((l) => <><a href={href(homePaths[l])} lang={l}>{languages[l]}</a>{' '}</>)}</p>
   </body>
 </html>

@@ -7,7 +7,7 @@ import { parse } from 'node-html-parser';
 const root = new URL('../site/', import.meta.url);
 const read = (path) => readFileSync(new URL(path, root), 'utf8');
 
-for (const lang of ['de', 'en']) test(`Startseite und Weiterlesen (${lang}): neueste zuerst, alle Artikel nach Thema`, () => {
+for (const lang of ['de', 'en', 'es']) test(`Startseite und Weiterlesen (${lang}): neueste zuerst, alle Artikel nach Thema`, () => {
   const info = Object.fromEntries(readdirSync(new URL(`src/content/articles/${lang}`, root)).map((f) => {
     const s = read(`src/content/articles/${lang}/${f}`);
     return [`/${lang}/${f.replace('.mdx', '')}/`, { date: s.match(/^published: "(.+)"$/m)?.[1], category: s.match(/^category: (.+)$/m)?.[1] }];
@@ -35,7 +35,8 @@ for (const lang of ['de', 'en']) test(`Startseite und Weiterlesen (${lang}): neu
   }
 });
 
-test('Beide Sprachen nennen dieselbe Veröffentlichung und denselben Bereich', () => {
+test('Alle Sprachen nennen dieselbe Veröffentlichung und denselben Bereich', () => {
   const byKey = (lang) => Object.fromEntries(readdirSync(new URL(`src/content/articles/${lang}`, root)).map((f) => read(`src/content/articles/${lang}/${f}`)).map((s) => [s.match(/^key: (.+)$/m)[1], s.match(/^published: "(.+)"$/m)?.[1] + s.match(/^category: (.+)$/m)?.[1]]));
   assert.deepEqual(byKey('de'), byKey('en'));
+  assert.deepEqual(byKey('de'), byKey('es'));
 });

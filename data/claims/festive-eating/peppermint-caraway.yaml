@@ -3,9 +3,11 @@ topic: festive-eating
 short:
   de: "Pfefferminz- und Kümmelöl"
   en: "Peppermint and caraway oil"
+  es: "Aceite de menta y de alcaravea"
 statement:
   de: "Bei einem Reizmagen lindern Kapseln mit Pfefferminz- und Kümmelöl die Beschwerden wahrscheinlich deutlich."
   en: "In functional dyspepsia, capsules with peppermint and caraway oil probably ease symptoms considerably."
+  es: "En la dispepsia funcional, las cápsulas con aceite de menta y de alcaravea probablemente alivian bastante las molestias."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [baez-2023]
 caveat:
   de: "Untersucht wurden Menschen mit länger bestehenden Beschwerden über vier Wochen. Ob das nach einem Festessen hilft, ist nicht geprüft. Tee ist auch nicht dasselbe."
   en: "The studies covered people with ongoing symptoms over four weeks. Whether it helps after a feast has not been tested. Tea is not the same thing either."
+  es: "Los estudios incluyeron a personas con molestias persistentes durante cuatro semanas. No se ha probado si ayuda tras un banquete. Una infusión tampoco es lo mismo."
 rationale: "Cochrane: SMD -0,87 (2 Studien, 210 Personen), RR 1,53 (3 Studien, 305), moderate Sicherheit laut Autoren. Indirekt für einmaliges Überessen, steht im Hinweis."
 status: reviewed
 updated: "2026-12-26"

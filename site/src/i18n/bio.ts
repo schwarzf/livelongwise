@@ -1,6 +1,6 @@
 import type { Lang } from '.';
 
-export const bioPaths: Record<Lang, string> = { de: 'de/biologisches-alter-test/', en: 'en/biological-age-test/' };
+export const bioPaths: Record<Lang, string> = { de: 'de/biologisches-alter-test/', en: 'en/biological-age-test/', es: 'es/test-edad-biologica/' };
 
 type Question = { name: string; ask: string; help?: string; options: string[]; /** Zusätzliche Auswahl ohne Einfluss auf das Ergebnis. */ none?: string; tip: string; path?: string; more?: string };
 
@@ -126,4 +126,65 @@ const en: typeof de = {
     'The test does not know your illnesses, genes, medicines or lab values. A good result does not replace check-ups. If you have symptoms or worries, please talk to your doctor.',
   ],
 };
-export const bio: Record<Lang, typeof de> = { de, en };
+const es: typeof de = {
+  link: 'Test de edad',
+  title: 'Calcula tu edad biológica',
+  seoTitle: 'Test de edad biológica: gratis en 5 minutos',
+  description: '¿Qué edad tiene tu cuerpo? 12 preguntas y dos pequeños ejercicios, resultado inmediato y tus mayores palancas. No se guarda nada.',
+  lead: '12 preguntas, dos pequeños ejercicios y un resultado inmediato con tus mayores palancas.',
+  notice: 'Una IA ha creado este test a partir de estudios. Ningún profesional sanitario lo ha revisado todavía.',
+  promoTitle: '¿Qué edad tiene tu cuerpo?',
+  promoText: 'Estima tu edad biológica: 12 preguntas en 5 minutos, resultado inmediato y no se guarda nada.',
+  promoButton: 'Calcular mi edad biológica',
+  noscript: 'El test necesita JavaScript. Actívalo para esta página, por favor.',
+  before: 'Antes de empezar',
+  privacy: 'No se guarda nada.',
+  privacyText: 'Respondes a preguntas sobre tu salud. Todo se queda en tu dispositivo y no se transmite. Si cierras o recargas la página, desaparece.',
+  tips: 'Solo la edad es obligatoria, puedes saltarte cualquier otra pregunta. Viene bien tener una cinta o un cordón y, si los conoces, tus valores de tensión arterial.',
+  notFor: 'El test está pensado para adultos. En el embarazo o con una enfermedad grave, el cálculo no sirve.',
+  age: 'Tu edad en años', choose: 'Elige una opción', required: 'Obligatorio', ageMissing: 'Elige primero tu edad.',
+  start: 'Empezar el test',
+  question: 'Pregunta {n} de {total}', jump: 'Todas las preguntas', answered: 'respondida', back: 'Atrás', skip: 'Saltar', next: 'Siguiente', finish: 'Ver el resultado',
+  tool: 'Iniciar {n} segundos', running: 'Quedan {n}', over: 'Se acabó el tiempo.',
+  questions: {
+    smoking: { name: 'Tabaco', ask: '¿Fumas?', options: ['No, nunca de forma habitual', 'No, lo he dejado', 'Sí'], tip: 'Dejar de fumar es tu mayor palanca a cualquier edad. El asesoramiento y las ayudas autorizadas mejoran tus posibilidades.', path: 'es/dejar-de-fumar/', more: 'Qué ayuda a dejarlo' },
+    activity: { name: 'Actividad', ask: 'En una semana normal, ¿cuánto tiempo te mueves tanto que respiras más rápido?', help: 'Por ejemplo, caminar deprisa, ir en bici, nadar o trabajar duro en el jardín.', options: ['Al menos 150 minutos', 'Algo, pero menos de 150 minutos', 'Casi nada'], tip: 'Lo poco también cuenta. Empieza con 10 minutos al día caminando deprisa.', path: 'es/actividad-fisica/', more: 'Más sobre la actividad física' },
+    pace: { name: 'Ritmo al caminar', ask: '¿A qué ritmo sueles caminar?', options: ['Rápido, a menudo adelanto a otros', 'Normal', 'Despacio'], tip: 'Añade tramos cortos más rápidos a tus paseos. Unas piernas fuertes también ayudan.', path: 'es/entrenamiento-de-fuerza/', more: 'Más sobre el entrenamiento de fuerza' },
+    sleep: { name: 'Horas de sueño', ask: '¿Cuánto sueles dormir?', options: ['Unas 7 a 8 horas', 'Unas 6 horas', '5 horas o menos', '9 horas o más'], tip: 'Levantarse siempre a la misma hora es un buen comienzo. Dormir muchísimo suele ser más una señal de otra cosa que la causa.', path: 'es/sueno/', more: 'Más sobre el sueño' },
+    alcohol: { name: 'Alcohol', ask: '¿Cuánto alcohol bebes al día de media?', help: 'Una copa equivale aquí a 0,3 litros de cerveza o a un vaso pequeño de vino. Suma toda la semana y divide entre 7.', options: ['Como mucho 2 copas, o nada', 'Unas 3 copas', 'De 4 a 5 copas', '6 copas o más'], tip: 'Cada copa menos ayuda. Si bebes mucho a diario, no lo dejes de golpe por tu cuenta: la abstinencia puede ser peligrosa. Busca ayuda médica.', path: 'es/alcohol/', more: 'Más sobre el alcohol' },
+    plants: { name: 'Fruta y verdura', ask: '¿Cuántas raciones de fruta y verdura comes al día?', help: 'Una ración es más o menos un puñado. El zumo y las patatas no cuentan.', options: ['5 o más', 'De 3 a 4', '2 o menos'], tip: 'Añade un puñado de verdura o fruta a cada comida.', path: 'es/alimentacion/', more: 'Más sobre la alimentación' },
+    waist: { name: 'Cintura', ask: '¿Te rodea la barriga una cinta de la mitad de tu altura?', help: 'Corta una cinta de tu altura y dóblala por la mitad. Colócala a la altura del ombligo sin meter la barriga.', options: ['Sí, me rodea', 'No, falta como mucho el ancho de una mano', 'No, falta más del ancho de una mano'], tip: 'Más movimiento y menos ultraprocesados suelen ayudar más que una dieta corta.', path: 'es/alimentacion/', more: 'Más sobre la alimentación' },
+    pressure: { name: 'Tensión arterial', ask: '¿Cómo es tu tensión arterial la mayoría de las veces?', help: 'Si no la conoces, elige «Prefiero no decirlo o no lo sé». Si tus dos valores caen en rangos distintos, cuenta el más alto.', options: ['Por debajo de 130/80', 'De 130 a 139 arriba o de 80 a 89 abajo', '140 o más arriba, o 90 o más abajo'], none: 'Prefiero no decirlo o no lo sé', tip: 'Mídela en reposo varios días. Si sigue en 140/90 o más, consulta al médico. No dejes nunca un medicamento por tu cuenta.', path: 'es/tension-arterial/', more: 'Más sobre la tensión arterial' },
+    pulse: { name: 'Pulso en reposo', ask: '¿A qué ritmo late tu corazón en reposo?', help: 'Siéntate 5 minutos. Pon dos dedos en la cara interna de la muñeca, inicia el reloj y cuenta los latidos durante 30 segundos.', options: ['Menos de 30 latidos en 30 segundos', 'De 30 a 40 latidos en 30 segundos', 'Más de 40 latidos en 30 segundos'], tip: 'El entrenamiento de resistencia baja el pulso en reposo con el tiempo. Los medicamentos, el café, la fiebre y los nervios lo cambian. Si tu corazón late a menudo muy rápido o de forma irregular en reposo, consulta al médico.', path: 'es/actividad-fisica/', more: 'Más sobre la actividad física' },
+    balance: { name: 'Equilibrio', ask: '¿Puedes mantenerte 10 segundos sobre una pierna?', help: 'Ponte junto a una pared o una mesa firme. Ojos abiertos, brazos relajados; el pie libre no toca ni el suelo ni la otra pierna. Tienes tres intentos. Salta el ejercicio si te mareas o te caes con facilidad.', options: ['Sí, lo he conseguido', 'No, no lo he conseguido'], tip: 'El equilibrio se puede practicar, por ejemplo al cepillarte los dientes con una mano en el lavabo. Si te has caído hace poco, díselo a tu médico.', path: 'es/entrenamiento-de-fuerza/', more: 'Más sobre el entrenamiento de fuerza' },
+    people: { name: 'Contactos', ask: '¿Con qué frecuencia ves o hablas con personas cercanas?', options: ['Al menos una vez por semana', 'Algunas veces al mes', 'Menos'], tip: 'Queda para algo fijo que se repita: una llamada, un paseo, una asociación.' },
+    feeling: { name: 'Cómo te sientes', ask: '¿Cómo describirías tu salud en general?', options: ['Excelente', 'Buena', 'Regular', 'Mala'], tip: 'Tu propia sensación dice mucho. Si llevas tiempo sin encontrarte bien, consulta al médico.' },
+  },
+  result: 'Tu resultado', shared: 'Resultado compartido',
+  bio: 'Edad biológica estimada', years: 'años',
+  younger: '{n} menos que en tu documento de identidad', older: '{n} más que en tu documento de identidad', same: 'Exactamente la edad de tu documento de identidad',
+  sharedYounger: 'Biológicamente unos {n} menos', sharedOlder: 'Biológicamente unos {n} más', sharedSame: 'Biológicamente la misma edad que en el documento',
+  oneYear: '1 año', manyYears: '{n} años',
+  inaccurate: 'Estimación aproximada para entretenerse, no es una medición ni un diagnóstico. Se basa en promedios de estudios que muestran asociaciones y casi nunca causas. En tu caso puede equivocarse en muchos años.',
+  few: 'Has respondido menos de {n} preguntas. Por eso el número dice poco.',
+  young: 'Por debajo de los 30 el cálculo encaja peor, porque los estudios incluyeron sobre todo a personas mayores.',
+  chart: 'Qué cambia tu resultado', chartNote: 'Valores individuales en años. Juntos cuentan menos, porque se solapan.',
+  sharedChart: 'Qué cambia el resultado', sharedLevers: 'Las mayores palancas', sharedLeversText: 'Aquí es donde más se podría cambiar. No está demostrado en todos los puntos que el riesgo baje en la misma medida.',
+  copyText: 'Copiar como texto', copiedText: 'Texto copiado.', copyShort: 'Copiar enlace corto', shortText: '¿Prefieres contar menos? El enlace corto muestra solo la diferencia en años, sin edad ni detalles.',
+  plus: '{n} años más', minus: '{n} años menos',
+  levers: 'Tus mayores palancas', leversText: 'Aquí es donde más podrías cambiar. No está demostrado en todos los puntos que tu riesgo baje en la misma medida.',
+  good: 'Nada llama la atención para mal en los hábitos que has indicado. Sigue así.',
+  alerts: 'Tómate esto en serio, por favor',
+  share: 'Compartir el resultado', copy: 'Copiar el enlace', copied: 'Enlace copiado.', copyFailed: 'No se ha podido copiar. Selecciona el enlace y cópialo a mano.', linkLabel: 'Enlace a tu resultado',
+  linkText: 'El enlace muestra el resultado completo. Contiene tu edad y tus respuestas, es decir, también datos sobre tu salud. Cualquiera que tenga el enlace puede verlos. Envíalo solo a personas de confianza. Un enlace enviado no se puede retirar.',
+  shareText: '¿Y tú?',
+  again: 'Repetir el test', own: 'Hacer el test',
+  aboutTitle: 'Cómo calcula el test y qué no puede hacer',
+  about: [
+    'Los grandes estudios comparan cuántas personas con y sin una característica mueren en un periodo. Como ese riesgo sube cerca de un 10 % con cada año de vida, una diferencia se puede convertir en años. El método está publicado y se llama «edad efectiva».',
+    'Los valores proceden de estudios distintos y se solapan: quien se mueve suele caminar también más rápido. Por eso contamos por completo la característica más fuerte y cada una de las demás a la mitad. Esa regla y algunos pasos intermedios los hemos fijado nosotros. No hemos comprobado el test con personas reales.',
+    'Algunas características son más una señal que una causa. Quien está enfermo camina más despacio y se siente peor. Así que caminar más rápido no te hace automáticamente años más joven.',
+    'El test no conoce tus enfermedades, genes, medicamentos ni análisis. Un buen resultado no sustituye las revisiones médicas. Si tienes molestias o preocupaciones, habla con tu médico.',
+  ],
+};
+export const bio: Record<Lang, typeof de> = { de, en, es };

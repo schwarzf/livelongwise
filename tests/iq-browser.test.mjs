@@ -6,7 +6,7 @@ import { origin, launch, visitor } from './visitor.mjs';
 let browser;
 before(async () => { browser = await launch(); });
 after(() => browser?.close());
-const url = { de: `${origin}/de/iq-test/`, en: `${origin}/en/iq-test/` };
+const url = { de: `${origin}/de/iq-test/`, en: `${origin}/en/iq-test/`, es: `${origin}/es/test-de-ci/` };
 
 async function begin(page, age = '40') {
   await page.selectOption('#iq-age', age);
@@ -24,7 +24,7 @@ const iq = (page) => page.innerText('.iq-score strong');
 
 test('IQ-Test ist überall in der Kopfzeile und auf Startseite und Artikeln groß verlinkt', async () => {
   const { context, page } = await visitor(browser);
-  for (const [path, target] of [['/de/', url.de], ['/en/', url.en], ['/de/schlaf/', url.de], ['/de/impressum/', url.de]]) {
+  for (const [path, target] of [['/de/', url.de], ['/en/', url.en], ['/es/', url.es], ['/de/schlaf/', url.de], ['/de/impressum/', url.de]]) {
     await page.goto(origin + path);
     assert.equal(await page.locator('header .test-link:visible').count(), 2, path);
     // Beide Tests sehen im Kopf gleich aus.
@@ -49,7 +49,7 @@ test('Altersgruppe ist Pflicht, der Rest freiwillig, der Speicherhinweis ist sic
   await context.close();
 });
 
-for (const lang of ['de', 'en']) test(`Ganzer Durchlauf (${lang}): Ergebnis, Link, nichts gespeichert oder gesendet`, async () => {
+for (const lang of ['de', 'en', 'es']) test(`Ganzer Durchlauf (${lang}): Ergebnis, Link, nichts gespeichert oder gesendet`, async () => {
   const { context, page, external, errors, requests } = await visitor(browser);
   await page.goto(url[lang]);
   await page.waitForLoadState('networkidle');
@@ -59,12 +59,12 @@ for (const lang of ['de', 'en']) test(`Ganzer Durchlauf (${lang}): Ergebnis, Lin
   await solve(page, (i) => [0, i < 12 ? 0 : 1, i < 12 ? 0 : 1, 1][i % 4]);
   assert.equal(await iq(page), '97');
   const text = await page.innerText('.result');
-  assert.match(text, lang === 'de' ? /12 von 24 richtig/ : /12 of 24 correct/);
-  assert.match(text, lang === 'de' ? /nicht an einer Vergleichsgruppe geeicht/ : /not been calibrated/);
-  assert.match(text, lang === 'de' ? /40 bis 49/ : /40 to 49/);
+  assert.match(text, { de: /12 von 24 richtig/, en: /12 of 24 correct/, es: /12 de 24 correctas/ }[lang]);
+  assert.match(text, { de: /nicht an einer Vergleichsgruppe geeicht/, en: /not been calibrated/, es: /no está calibrado/ }[lang]);
+  assert.match(text, { de: /40 bis 49/, en: /40 to 49/, es: /De 40 a 49/ }[lang]);
   const [strong, weak] = await page.locator('.profile > div').allInnerTexts();
-  assert.match(strong, lang === 'de' ? /Muster/ : /Patterns/);
-  assert.match(weak, lang === 'de' ? /Räumliches Denken/ : /Spatial thinking/);
+  assert.match(strong, { de: /Muster/, en: /Patterns/, es: /Patrones/ }[lang]);
+  assert.match(weak, { de: /Räumliches Denken/, en: /Spatial thinking/, es: /Pensamiento espacial/ }[lang]);
   assert.equal(await page.innerText('.share .link'), `${url[lang]}#e=40-6.3.3.0`);
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 390);
 

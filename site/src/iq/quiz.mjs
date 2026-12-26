@@ -42,20 +42,20 @@ const series = [
   [[2, 20, 4, 17, 8, 14, 16], [11, 32, 12, 18, 10]],
 ];
 
-/** @type {{ text: { de: string, en: string }, options: { de: string[], en: string[] } }[]} */
+/** @type {{ text: Record<'de' | 'en' | 'es', string>, options: Record<'de' | 'en' | 'es', string[]> }[]} */
 const logic = [
-  { text: { de: 'Buch verhält sich zu Kapitel wie Theaterstück zu …', en: 'Book is to chapter as play is to …' },
-    options: { de: ['Akt', 'Bühne', 'Schauspieler', 'Vorhang', 'Publikum'], en: ['act', 'stage', 'actor', 'curtain', 'audience'] } },
-  { text: { de: 'Anna ist älter als Ben. Carla ist jünger als Ben. David ist älter als Anna. Wer ist am zweitältesten?', en: 'Anna is older than Ben. Carla is younger than Ben. David is older than Anna. Who is the second oldest?' },
-    options: { de: ['Anna', 'Ben', 'Carla', 'David'], en: ['Anna', 'Ben', 'Carla', 'David'] } },
-  { text: { de: 'Alle Lumen sind Taren. Kein Tare ist ein Vok. Was folgt daraus sicher?', en: 'All lumes are tares. No tare is a vok. What follows for certain?' },
-    options: { de: ['Kein Lume ist ein Vok.', 'Alle Taren sind Lumen.', 'Einige Lumen sind Voks.', 'Alle Voks sind Lumen.'], en: ['No lume is a vok.', 'All tares are lumes.', 'Some lumes are voks.', 'All voks are lumes.'] } },
-  { text: { de: 'Wenn die Lampe leuchtet, ist jemand zu Hause. Es ist niemand zu Hause. Was folgt daraus sicher?', en: 'If the lamp is on, someone is at home. Nobody is at home. What follows for certain?' },
-    options: { de: ['Die Lampe leuchtet nicht.', 'Die Lampe leuchtet.', 'Die Lampe ist kaputt.', 'Über die Lampe lässt sich nichts sagen.'], en: ['The lamp is off.', 'The lamp is on.', 'The lamp is broken.', 'Nothing can be said about the lamp.'] } },
-  { text: { de: 'Einige blaue Steine sind rund. Alle runden Steine sind schwer. Was folgt daraus sicher?', en: 'Some blue stones are round. All round stones are heavy. What follows for certain?' },
-    options: { de: ['Einige blaue Steine sind schwer.', 'Alle blauen Steine sind schwer.', 'Alle schweren Steine sind rund.', 'Einige blaue Steine sind nicht schwer.'], en: ['Some blue stones are heavy.', 'All blue stones are heavy.', 'All heavy stones are round.', 'Some blue stones are not heavy.'] } },
-  { text: { de: 'In genau einer Kiste liegt ein Schlüssel. Auf A steht: „Er ist hier.“ Auf B steht: „Er ist nicht hier.“ Auf C steht: „Er ist nicht in A.“ Genau eine Aufschrift stimmt. Wo ist der Schlüssel?', en: 'Exactly one box holds a key. Box A says: “It is here.” Box B says: “It is not here.” Box C says: “It is not in A.” Exactly one label is true. Where is the key?' },
-    options: { de: ['In B', 'In A', 'In C', 'Das lässt sich nicht sagen.'], en: ['In B', 'In A', 'In C', 'It cannot be determined.'] } },
+  { text: { de: 'Buch verhält sich zu Kapitel wie Theaterstück zu …', en: 'Book is to chapter as play is to …', es: 'Libro es a capítulo como obra de teatro es a…' },
+    options: { de: ['Akt', 'Bühne', 'Schauspieler', 'Vorhang', 'Publikum'], en: ['act', 'stage', 'actor', 'curtain', 'audience'], es: ['acto', 'escenario', 'actor', 'telón', 'público'] } },
+  { text: { de: 'Anna ist älter als Ben. Carla ist jünger als Ben. David ist älter als Anna. Wer ist am zweitältesten?', en: 'Anna is older than Ben. Carla is younger than Ben. David is older than Anna. Who is the second oldest?', es: 'Ana es mayor que Bruno. Carla es menor que Bruno. David es mayor que Ana. ¿Quién es la segunda persona de más edad?' },
+    options: { de: ['Anna', 'Ben', 'Carla', 'David'], en: ['Anna', 'Ben', 'Carla', 'David'], es: ['Ana', 'Bruno', 'Carla', 'David'] } },
+  { text: { de: 'Alle Lumen sind Taren. Kein Tare ist ein Vok. Was folgt daraus sicher?', en: 'All lumes are tares. No tare is a vok. What follows for certain?', es: 'Todos los lumes son tares. Ningún tare es un vok. ¿Qué se deduce con seguridad?' },
+    options: { de: ['Kein Lume ist ein Vok.', 'Alle Taren sind Lumen.', 'Einige Lumen sind Voks.', 'Alle Voks sind Lumen.'], en: ['No lume is a vok.', 'All tares are lumes.', 'Some lumes are voks.', 'All voks are lumes.'], es: ['Ningún lume es un vok.', 'Todos los tares son lumes.', 'Algunos lumes son voks.', 'Todos los voks son lumes.'] } },
+  { text: { de: 'Wenn die Lampe leuchtet, ist jemand zu Hause. Es ist niemand zu Hause. Was folgt daraus sicher?', en: 'If the lamp is on, someone is at home. Nobody is at home. What follows for certain?', es: 'Si la lámpara está encendida, hay alguien en casa. No hay nadie en casa. ¿Qué se deduce con seguridad?' },
+    options: { de: ['Die Lampe leuchtet nicht.', 'Die Lampe leuchtet.', 'Die Lampe ist kaputt.', 'Über die Lampe lässt sich nichts sagen.'], en: ['The lamp is off.', 'The lamp is on.', 'The lamp is broken.', 'Nothing can be said about the lamp.'], es: ['La lámpara está apagada.', 'La lámpara está encendida.', 'La lámpara está rota.', 'No se puede decir nada sobre la lámpara.'] } },
+  { text: { de: 'Einige blaue Steine sind rund. Alle runden Steine sind schwer. Was folgt daraus sicher?', en: 'Some blue stones are round. All round stones are heavy. What follows for certain?', es: 'Algunas piedras azules son redondas. Todas las piedras redondas son pesadas. ¿Qué se deduce con seguridad?' },
+    options: { de: ['Einige blaue Steine sind schwer.', 'Alle blauen Steine sind schwer.', 'Alle schweren Steine sind rund.', 'Einige blaue Steine sind nicht schwer.'], en: ['Some blue stones are heavy.', 'All blue stones are heavy.', 'All heavy stones are round.', 'Some blue stones are not heavy.'], es: ['Algunas piedras azules son pesadas.', 'Todas las piedras azules son pesadas.', 'Todas las piedras pesadas son redondas.', 'Algunas piedras azules no son pesadas.'] } },
+  { text: { de: 'In genau einer Kiste liegt ein Schlüssel. Auf A steht: „Er ist hier.“ Auf B steht: „Er ist nicht hier.“ Auf C steht: „Er ist nicht in A.“ Genau eine Aufschrift stimmt. Wo ist der Schlüssel?', en: 'Exactly one box holds a key. Box A says: “It is here.” Box B says: “It is not here.” Box C says: “It is not in A.” Exactly one label is true. Where is the key?', es: 'Exactamente una caja contiene una llave. En A pone: «Está aquí». En B pone: «No está aquí». En C pone: «No está en A». Exactamente una etiqueta es cierta. ¿Dónde está la llave?' },
+    options: { de: ['In B', 'In A', 'In C', 'Das lässt sich nicht sagen.'], en: ['In B', 'In A', 'In C', 'It cannot be determined.'], es: ['En B', 'En A', 'En C', 'No se puede saber.'] } },
 ];
 
 /** An den Ursprung geschoben und sortiert, damit sich Figuren vergleichen lassen. @param {Shape} p @returns {Shape} */
@@ -82,7 +82,7 @@ const nets = [
   { net: { A: [0, 0], B: [1, 0], C: [1, 1], D: [2, 1], E: [2, 2], F: [3, 2] }, ask: 'C', options: ['F', 'A', 'B', 'D', 'E'] },
 ];
 
-/** @typedef {{ kind: 'patterns', cells: Cell[], options: Cell[] } | { kind: 'numbers', series: number[], options: number[] } | { kind: 'logic', text: { de: string, en: string }, options: { de: string[], en: string[] } } | { kind: 'shape', base: Shape, options: Shape[] } | { kind: 'net', net: Record<string, [number, number]>, ask: string, options: string[] }} Item */
+/** @typedef {{ kind: 'patterns', cells: Cell[], options: Cell[] } | { kind: 'numbers', series: number[], options: number[] } | { kind: 'logic', text: Record<'de' | 'en' | 'es', string>, options: Record<'de' | 'en' | 'es', string[]> } | { kind: 'shape', base: Shape, options: Shape[] } | { kind: 'net', net: Record<string, [number, number]>, ask: string, options: string[] }} Item */
 /** @type {Item[]} */
 const space = [
   ...shapes.map(({ base, turns, changed }) => ({ kind: /** @type {const} */ ('shape'), base, options: [turn(base, turns), turn(mirror(base), turns), turn(mirror(base), (turns + 1) % 4), ...changed.map((c, i) => turn(c, turns + i))] })),

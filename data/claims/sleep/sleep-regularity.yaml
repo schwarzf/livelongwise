@@ -3,9 +3,11 @@ topic: sleep
 short:
   de: "Regelmäßige Schlafzeiten"
   en: "Regular sleep times"
+  es: "Horarios de sueño regulares"
 statement:
   de: "Regelmäßig zur gleichen Zeit zu schlafen, hängt mit einem geringeren Sterberisiko zusammen: je nach Gruppe 20 bis 48 % weniger als bei den unregelmäßigsten Schläfern."
   en: "Sleeping at regular times is linked to a lower risk of death: 20 to 48% lower, depending on the group, than in the most irregular sleepers."
+  es: "Dormir a horas regulares va unido a un menor riesgo de muerte: entre un 20 y un 48 % menor, según el grupo, que en quienes duermen de forma más irregular."
 certainty: low
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [windred-2024, kalkanis-2025]
 caveat:
   de: "Krankheit, Stress oder Schichtarbeit bringen den Rhythmus durcheinander und können selbst die Ursache sein."
   en: "Illness, stress or shift work disrupt the rhythm and may themselves be the cause."
+  es: "La enfermedad, el estrés o el trabajo por turnos alteran el ritmo y pueden ser ellos mismos la causa."
 rationale: "UK Biobank, 60.977 Personen, 1.859 Todesfälle; Regelmäßigkeit sagte Sterblichkeit besser voraus als Dauer. Keine RCTs mit harten Endpunkten."
 status: reviewed
 updated: "2026-12-26"

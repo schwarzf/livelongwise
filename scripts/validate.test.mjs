@@ -5,7 +5,7 @@ import { validate } from './validate.mjs';
 
 const topic = { id: 'sleep', title: { de: 'Schlaf', en: 'Sleep' }, area: 'lifestyle', priority: 1, status: 'planned' };
 const source = { id: 'a-2020', title: 'T', authors: 'A', year: 2020, type: 'meta-analysis', pmid: '1', checked: { level: 'abstract', date: '2026-01-01' } };
-const claim = { id: 'c', topic: 'sleep', short: { de: 'x', en: 'x' }, statement: { de: 'x', en: 'x' }, certainty: 'moderate', direction: 'benefit', basis: 'association', sources: ['a-2020'], caveat: { de: 'x', en: 'x' }, rationale: 'r', status: 'reviewed', updated: '2026-01-01' };
+const claim = { id: 'c', topic: 'sleep', short: { de: 'x', en: 'x', es: 'x' }, statement: { de: 'x', en: 'x', es: 'x' }, certainty: 'moderate', direction: 'benefit', basis: 'association', sources: ['a-2020'], caveat: { de: 'x', en: 'x', es: 'x' }, rationale: 'r', status: 'reviewed', updated: '2026-01-01' };
 const run = ({ s = {}, c = {}, extra = [], articles } = {}) => validate({
   articles,
   topics: [{ file: 't', data: topic }],
@@ -29,12 +29,12 @@ test('Suchtreffer reicht nicht für reviewed', () => {
 });
 test('doppelte PMID', () => assert.match(run({ extra: [{ file: 's2', name: 'b', data: { ...source, id: 'b' } }] }), /pmid steht schon/));
 test('Thesen', () => {
-  const x = { de: 'x', en: 'x' };
+  const x = { de: 'x', en: 'x', es: 'x' };
   const arg = { text: x, sources: ['a-2020'] };
   const thesis = { id: 't', title: x, summary: x, article: 'k', confidence: 60, pro: [arg, { text: x }], contra: [arg], refute: x, action: x, status: 'open', published: '2026-01-01', history: [{ date: '2026-01-01', confidence: 60, reason: x }] };
   const check = (change) => validate({
     topics: [{ file: 't', data: topic }], sources: [{ file: 's', name: 'a-2020', data: source }], claims: [],
-    articles: ['de', 'en'].map((lang) => ({ file: lang, lang, key: 'k', body: '' })), theses: [{ file: 'th', name: 't', data: { ...thesis, ...change } }],
+    articles: ['de', 'en', 'es'].map((lang) => ({ file: lang, lang, key: 'k', body: '' })), theses: [{ file: 'th', name: 't', data: { ...thesis, ...change } }],
   }).join('\n');
   assert.equal(check({}), '');
   assert.match(check({ contra: [] }), /contra/);
@@ -47,11 +47,11 @@ test('Thesen', () => {
 test('Artikel', () => {
   const a = (lang, body) => ({ file: lang, lang, key: 'k', body });
   const ok = '<Claim id="c" /> <Cite id="a-2020" />';
-  assert.equal(run({ articles: [a('de', ok), a('en', ok)] }), '');
-  assert.match(run({ articles: [a('de', ok)] }), /Sprache en fehlt/);
-  assert.match(run({ articles: [a('de', ok), a('en', '')] }), /verschiedene/);
-  assert.match(run({ articles: [a('de', ok), a('en', ok)], c: { status: 'draft' } }), /nicht "reviewed"/);
-  assert.match(run({ articles: [a('de', '<Cite id="weg" />'), a('en', '<Cite id="weg" />')] }), /nicht gelesen/);
+  assert.equal(run({ articles: [a('de', ok), a('en', ok), a('es', ok)] }), '');
+  assert.match(run({ articles: [a('de', ok), a('es', ok)] }), /Sprache en fehlt/);
+  assert.match(run({ articles: [a('de', ok), a('en', ''), a('es', ok)] }), /verschiedene/);
+  assert.match(run({ articles: [a('de', ok), a('en', ok), a('es', ok)], c: { status: 'draft' } }), /nicht "reviewed"/);
+  assert.match(run({ articles: [a('de', '<Cite id="weg" />'), a('en', '<Cite id="weg" />'), a('es', '<Cite id="weg" />')] }), /nicht gelesen/);
 });
 test('Ampel', () => {
   const l = (certainty, direction, basis = 'causal') => light({ certainty, direction, basis });

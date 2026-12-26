@@ -3,7 +3,7 @@
 ```
 research/  Recherche und Auswertung, nicht Teil der Website
    ↓
-data/      Quellen und Aussagen mit Evidenzgrad, zweisprachig
+data/      Quellen und Aussagen mit Evidenzgrad, in allen Sprachen
    ↓
 site/      Astro-Website → GitHub Pages
 ```
@@ -21,7 +21,7 @@ site/      Astro-Website → GitHub Pages
 
 ## Grundsätze
 - **Eine Aussage, eine Stelle.** Artikel in allen Sprachen zeigen dieselbe Aussage aus `data/claims/` mit `<Claim id="…" />`. Einzelne Quellen im Text: `<Cite id="…" />`.
-- **Sprachen sind erweiterbar.** Jede Sprache hat eigene URLs (`/de/…`, `/en/…`). Neue Sprache: `site/src/i18n/index.ts` und `languages`/`translated` in `data/schema.mjs` ergänzen.
+- **Sprachen sind erweiterbar.** Jede Sprache hat eigene URLs (`/de/…`, `/en/…`, `/es/…`). Die Sprachauswahl (`LanguageMenu.astro`) zeigt automatisch alle Sprachen aus `site/src/i18n/index.ts`. Neue Sprache: Abschnitt „Neue Sprache“.
 - **Statisch zuerst.** Rechner und Selbstchecks laufen nur im Browser und übertragen keine Eingaben.
 - **KI später.** Ein Assistent braucht ein eigenes Backend, weil ein API-Schlüssel nie in die statische Website gehört. Er soll nur auf geprüfte Aussagen aus `data/` zurückgreifen und Quellen nennen.
 
@@ -90,3 +90,12 @@ Vor jeder Veröffentlichung laufen die ersten beiden Zeilen, bei Fehlern geht ni
 ## Suchmaschinen benachrichtigen
 
 Nach jedem Deployment meldet `scripts/indexnow.mjs` neue und geänderte Seiten per IndexNow an Bing und weitere Suchmaschinen. Google nutzt das Verfahren nicht und liest die Sitemap. Verglichen wird die gebaute mit der veröffentlichten Sitemap, eine Änderung zählt also nur mit neuem `updated`. Gesendet werden nur Adressen aus der Sitemap, nie Daten von Besuchern. Impressum und Datenschutz stehen dort nicht. Die Datei mit dem langen Namen in `site/public/` ist der öffentliche Schlüssel und muss liegen bleiben. Schlägt die Meldung fehl, geht die Website trotzdem online, im Protokoll steht eine Warnung.
+
+## Neue Sprache
+
+1. `languages` in `site/src/i18n/index.ts` sowie `languages` und `translated` in `data/schema.mjs` ergänzen. `npm run check` und `npm run validate` melden danach jeden fehlenden Text.
+2. Oberfläche und beide Tests: `site/src/i18n/*.ts`, `site/src/components/Legend.astro`, Sprachaufgaben in `site/src/iq/quiz.mjs`, Fehlerseite `404.astro`.
+3. Alle Aussagen und Thesen in `data/`, alle Artikel nach `site/src/content/articles/<sprache>/` mit gleichem `key`, `published` und denselben `<Claim>` und `<Cite>`. Der Dateiname ist die Adresse, nur a bis z, Ziffern und Bindestriche.
+4. Adressen von Impressum, Datenschutz und Übersichten in `site/astro.config.mjs`, Vorschaubild `site/public/social-<sprache>.png` samt Eintrag in `docs/image-licenses.md`.
+5. Tests in `tests/` um die Sprache erweitern, besonders Pflichtangaben und Hinweise in `site.test.mjs`.
+6. Warnhinweise und Notrufnummern möglichst von einer Person mit dieser Muttersprache lesen lassen.

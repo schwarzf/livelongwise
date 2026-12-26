@@ -3,9 +3,11 @@ topic: smoking-nicotine
 short:
   de: "Zunehmen nach dem Rauchstopp"
   en: "Weight gain after quitting"
+  es: "Engordar al dejar de fumar"
 statement:
   de: "Wer aufhört, nimmt im Schnitt rund 3 Kilo mehr zu als Menschen, die weiterrauchen. Das Sterberisiko war trotzdem deutlich niedriger."
   en: "People who quit gain about 3 kilos more on average than people who keep smoking. Their risk of death was still clearly lower."
+  es: "Quienes lo dejan engordan de media unos 3 kilos más que quienes siguen fumando. Aun así, su riesgo de muerte fue claramente menor."
 certainty: low
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [sahle-2021]
 caveat:
   de: "Eine australische Beobachtungsstudie. Die genauen Risikozahlen je Gewichtsgruppe sind unsicher."
   en: "One Australian observational study. The exact risk figures by weight group are uncertain."
+  es: "Un estudio de observación australiano. Las cifras exactas de riesgo por grupo de peso son inciertas."
 rationale: "16.663 Menschen; +3,14 kg (1,39 bis 4,87); HR Tod bei über 10 kg Zunahme 0,36 (0,16 bis 0,82)."
 status: reviewed
 updated: "2026-12-26"

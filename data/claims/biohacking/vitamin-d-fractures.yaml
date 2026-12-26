@@ -3,9 +3,11 @@ topic: biohacking
 short:
   de: "Vitamin D ohne Mangel"
   en: "Vitamin D without a deficiency"
+  es: "Vitamina D sin déficit"
 statement:
   de: "Vitamin-D-Tabletten verhindern bei gesunden Erwachsenen ab 50 ohne nachgewiesenen Mangel keine Knochenbrüche."
   en: "Vitamin D tablets do not prevent fractures in healthy adults over 50 without a known deficiency."
+  es: "Los comprimidos de vitamina D no evitan fracturas en adultos sanos a partir de 50 años sin déficit conocido."
 certainty: moderate
 direction: none
 basis: causal
@@ -13,6 +15,7 @@ sources: [leboff-2022, bouillon-2023]
 caveat:
   de: "Das gilt nicht bei Mangel, Osteoporose oder im Pflegeheim. Bei der Sterblichkeit gibt es Hinweise auf einen kleinen Nutzen, die noch umstritten sind."
   en: "This does not apply to a deficiency, osteoporosis or care home residents. For mortality, there are hints of a small benefit that are still disputed."
+  es: "No se aplica a personas con déficit, con osteoporosis o que viven en residencias. En la mortalidad hay indicios de un pequeño beneficio, aún discutidos."
 rationale: "leboff-2022 (VITAL): 25.871 Menschen, 5,3 Jahre, HR 0,98 (0,89 bis 1,08). bouillon-2023: gleiche Richtung, Hinweis auf Krebssterblichkeit und Gesamtsterblichkeit."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: dietary-patterns
 short:
   de: "Hochverarbeitetes und Kalorien"
   en: "Ultra-processed food and calories"
+  es: "Ultraprocesados y calorías"
 statement:
   de: "Von hochverarbeiteten Lebensmitteln essen Menschen leicht zu viel. In einem Versuch waren es rund 500 Kilokalorien mehr am Tag, und die Teilnehmenden nahmen in zwei Wochen fast ein Kilo zu."
   en: "It is easy to eat too much ultra-processed food. In one experiment, people ate about 500 kilocalories more a day and gained almost a kilogram in two weeks."
+  es: "Con los alimentos ultraprocesados es fácil comer demasiado. En un experimento, las personas comieron unas 500 kilocalorías más al día y ganaron casi un kilo en dos semanas."
 certainty: low
 direction: harm
 basis: causal
@@ -13,6 +15,7 @@ sources: [hall-2019, dicken-2025]
 caveat:
   de: "Die Versuche waren klein und kurz. In einer zweiten Studie nahmen Menschen auch mit gut ausgewählter hochverarbeiteter Kost ab, nur weniger."
   en: "The experiments were small and short. In a second trial, people also lost weight on a well-chosen ultra-processed diet, just less."
+  es: "Los experimentos fueron pequeños y cortos. En un segundo ensayo también se perdió peso con ultraprocesados bien elegidos, solo que menos."
 rationale: "hall-2019: 20 Personen, 2 mal 2 Wochen, +508 kcal/Tag. dicken-2025: 55 Personen, 8 Wochen, 2,06 gegen 1,05 % Gewichtsverlust."
 status: reviewed
 updated: "2026-12-26"

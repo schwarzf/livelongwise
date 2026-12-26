@@ -2,39 +2,48 @@ id: exercise-healthy-years
 title:
   de: "Sport schenkt dir gute Jahre, aber kaum zusätzliche"
   en: "Exercise gives you good years, but hardly any extra ones"
+  es: "El ejercicio te da buenos años, pero apenas años de más"
 summary:
   de: "Aktive Menschen leben länger. Wir vermuten, dass Bewegung selbst nur einen kleinen Teil davon bewirkt. Ihr wahrer Wert liegt woanders: Du bleibst beweglich, stark und selbstständig."
   en: "Active people live longer. We suspect that exercise itself causes only a small part of this. Its true value lies elsewhere: you stay mobile, strong and independent."
+  es: "Las personas activas viven más. Sospechamos que el ejercicio en sí solo causa una pequeña parte. Su verdadero valor es otro: sigues siendo ágil, fuerte e independiente."
 article: physical-activity
 confidence: 65
 pro:
   - text:
       de: "In randomisierten Studien mit zusammen rund 50.000 Menschen senkten Trainingsprogramme die Gesamtsterblichkeit nicht nachweisbar."
       en: "In randomised trials with about 50,000 people in total, exercise programmes did not measurably lower overall mortality."
+      es: "En ensayos aleatorizados con unas 50.000 personas en total, los programas de ejercicio no redujeron de forma medible la mortalidad general."
     sources: [ballin-2021]
   - text:
       de: "Auch eine finnische Zwillingsstudie spricht dafür, dass andere Unterschiede einen Teil des Zusammenhangs erklären."
       en: "A Finnish twin study also suggests that other differences explain part of the link."
+      es: "Un estudio finlandés con gemelos también indica que otras diferencias explican parte de la relación."
     sources: [kankaanpaa-2025]
   - text:
       de: "Bei Stürzen und beim Gehen ist der Nutzen dagegen in Versuchen gezeigt: rund 23 % weniger Stürze, und mehr Menschen bleiben gut zu Fuß."
       en: "For falls and walking, by contrast, trials have shown the benefit: about 23% fewer falls, and more people keep walking well."
+      es: "En las caídas y al caminar, en cambio, los ensayos sí han mostrado el beneficio: cerca de un 23 % menos de caídas, y más personas siguen caminando bien."
     sources: [sherrington-2019, pahor-2014]
 contra:
   - text:
       de: "In 94 Beobachtungsstudien lag das Sterberisiko bei der empfohlenen Menge Bewegung rund 31 % niedriger. Ein so stabiles Muster kann kaum nur Zufall sein."
       en: "In 94 observational studies, the risk of death was about 31% lower with the recommended amount of activity. Such a stable pattern can hardly be pure chance."
+      es: "En 94 estudios de observación, el riesgo de muerte era cerca de un 31 % menor con la cantidad de actividad recomendada. Un patrón tan estable difícilmente es pura casualidad."
     sources: [garcia-2023]
   - text:
       de: "Die Versuche dauerten nur wenige Jahre, und auch die Vergleichsgruppen bewegten sich. Ein Nutzen über Jahrzehnte könnte ihnen entgehen."
       en: "The trials lasted only a few years, and the comparison groups were active too. They could miss a benefit that builds over decades."
+      es: "Los ensayos duraron pocos años y los grupos de comparación también eran activos. Podrían pasar por alto un beneficio que crece durante décadas."
     sources: [stensvold-2020]
 refute:
   de: "Eine lange randomisierte Studie mit vorher inaktiven Menschen, in der die Trainingsgruppe deutlich seltener stirbt."
   en: "A long randomised trial in previously inactive people in which the exercise group dies clearly less often."
+  es: "Un ensayo aleatorizado largo con personas antes inactivas en el que el grupo de ejercicio muera con clara menor frecuencia."
 action:
   de: "Trainiere für das, was du mit 80 noch können willst: Treppen, Koffer, Tanzen. Diese Gründe halten, auch wenn die Lebensverlängerung kleiner ausfällt."
   en: "Train for what you still want to do at 80: stairs, suitcases, dancing. Those reasons hold even if the extra years turn out to be fewer."
+  es: "Entrena para lo que quieras seguir haciendo a los 80: escaleras, maletas, bailar. Esos motivos valen aunque los años de más resulten ser pocos."
 status: open
 published: "2026-12-26"
 history:
@@ -43,3 +52,4 @@ history:
     reason:
       de: "Erste Einschätzung"
       en: "First assessment"
+      es: "Primera valoración"

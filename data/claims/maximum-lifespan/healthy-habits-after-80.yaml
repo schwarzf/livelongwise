@@ -3,9 +3,11 @@ topic: maximum-lifespan
 short:
   de: "Gute Gewohnheiten mit 80 plus"
   en: "Good habits past 80"
+  es: "Buenos hábitos después de los 80"
 statement:
   de: "Auch über 80 zählt der Lebensstil: Wer nie rauchte, sich bewegte und abwechslungsreich aß, wurde in China häufiger 100 Jahre alt."
   en: "Lifestyle still matters past 80: in China, people who never smoked, exercised and ate a varied diet reached 100 more often."
+  es: "El estilo de vida sigue contando después de los 80: en China, quienes nunca habían fumado, hacían ejercicio y comían variado llegaban con más frecuencia a los 100."
 certainty: low
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [li-2024]
 caveat:
   de: "Wer mit 80 fit ist, bewegt sich auch leichter. Die Studie kann Ursache und Folge nicht trennen."
   en: "People who are fit at 80 also find it easier to exercise. The study cannot separate cause and effect."
+  es: "A quien está en forma a los 80 también le resulta más fácil hacer ejercicio. El estudio no puede separar causa y efecto."
 rationale: "li-2024: 1454 Hundertjährige, 3768 Vergleichspersonen, OR 1,61 (1,32 bis 1,96). 276 von 851 gegen 373 von 1486. Alkohol und BMI ohne klaren Zusammenhang."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: dietary-patterns
 short:
   de: "Nüsse und Hülsenfrüchte statt Wurst"
   en: "Nuts and legumes instead of processed meat"
+  es: "Frutos secos y legumbres en lugar de embutido"
 statement:
   de: "Wer verarbeitetes Fleisch durch Nüsse, Hülsenfrüchte oder Vollkorn ersetzt, erkrankt in Beobachtungsstudien seltener an Herz und Gefäßen, je nach Tausch um 23 bis 36 %."
   en: "In observational studies, people who replace processed meat with nuts, legumes or whole grains develop cardiovascular disease less often, by 23 to 36% depending on the swap."
+  es: "En estudios de observación, quienes sustituyen la carne procesada por frutos secos, legumbres o cereales integrales tienen menos enfermedades cardiovasculares, entre un 23 y un 36 % menos según el cambio."
 certainty: moderate
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [neuenschwander-2023, schwingshackl-2017]
 caveat:
   de: "Der Tausch wurde rechnerisch aus Ernährungsdaten abgeleitet und nicht im Experiment getestet."
   en: "The swap was calculated from dietary data and not tested in an experiment."
+  es: "El cambio se calculó a partir de datos de alimentación y no se probó en un experimento."
 rationale: "24 Kohorten, verarbeitetes Fleisch gegen Nüsse SHR 0,73, Hülsenfrüchte 0,77, Vollkorn 0,64; Sicherheit laut Autoren moderat."
 status: reviewed
 updated: "2026-12-26"

@@ -7,7 +7,7 @@ import { launch, origin, visitor } from './visitor.mjs';
 let browser;
 before(async () => { browser = await launch(); });
 after(() => browser?.close());
-const paths = ['/de/zu-viel-gegessen/', '/en/ate-too-much/'];
+const paths = ['/de/zu-viel-gegessen/', '/en/ate-too-much/', '/es/comer-demasiado/'];
 
 test('Häufigste Antwort gewinnt, bei Gleichstand mehrere', () => {
   assert.deepEqual(winners(['a', 'b', 'a']), ['a']);
@@ -43,7 +43,7 @@ for (const path of paths) test(`Quiz und Selbsttests funktionieren, ohne etwas z
     await a.locator(`[data-pick="${i === 0 ? fact !== 'true' : fact}"]`).click();
     assert.ok((await a.locator('.why').innerText()).length > 30);
   }
-  assert.match(await myths.locator('.total').innerText(), /^4 (von|of) 5/);
+  assert.match(await myths.locator('.total').innerText(), /^4 (von|of|de) 5/);
   await myths.locator('[data-again]').click();
   assert.equal(await myths.locator('.total').innerText(), '');
 
@@ -63,7 +63,7 @@ test('Ohne JavaScript stehen alle Auflösungen offen da', async () => {
   await context.close();
 });
 
-for (const path of ['/de/wie-alt-kann-ein-mensch-werden/', '/en/how-old-can-humans-get/']) test(`Münzwurf ab 110 (${path})`, async () => {
+for (const path of ['/de/wie-alt-kann-ein-mensch-werden/', '/en/how-old-can-humans-get/', '/es/cuanto-puede-vivir-una-persona/']) test(`Münzwurf ab 110 (${path})`, async () => {
   const { context, page, errors, requests } = await visitor(browser);
   await page.goto(origin + path, { waitUntil: 'networkidle' });
   const sent = requests.length;

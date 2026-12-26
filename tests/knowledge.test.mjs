@@ -17,6 +17,7 @@ const urls = [...read('site/dist/sitemap-0.xml').matchAll(/<loc>([^<]+)/g)].map(
 const special = {
   de: { theses: '/de/thesen/', findings: '/de/was-wirkt/', hubs: '/de/themen/' },
   en: { theses: '/en/theses/', findings: '/en/what-works/', hubs: '/en/topics/' },
+  es: { theses: '/es/tesis/', findings: '/es/que-funciona/', hubs: '/es/temas/' },
 };
 const articles = (lang) => readdirSync(path(`site/src/content/articles/${lang}`)).map((f) => {
   const s = read(`site/src/content/articles/${lang}/${f}`);
@@ -24,12 +25,12 @@ const articles = (lang) => readdirSync(path(`site/src/content/articles/${lang}`)
 }).filter((a) => a.published);
 const graph = (root, type) => JSON.parse(root.querySelector('script[type="application/ld+json"]').text)['@graph'].find((x) => x['@type'] === type);
 
-for (const lang of ['de', 'en']) {
+for (const lang of ['de', 'en', 'es']) {
   const s = special[lang];
 
   test(`Thesen (${lang}): Gegenargumente, Zuversicht, Abbruchbedingung und Hinweise sind sichtbar`, () => {
     const root = page(s.theses);
-    assert.match(text(root.querySelector('.notice')), lang === 'de' ? /KI.*kein gesichertes Wissen.*noch nicht geprüft/ : /AI.*not established knowledge.*not yet been reviewed/);
+    assert.match(text(root.querySelector('.notice')), { de: /KI.*kein gesichertes Wissen.*noch nicht geprüft/, en: /AI.*not established knowledge.*not yet been reviewed/, es: /IA.*no conocimiento seguro.*Ningún profesional sanitario/ }[lang]);
     assert.ok(root.querySelector('#doctor') && root.querySelector('.refs li'));
     assert.equal(root.querySelectorAll('.thesis').length, theses.length);
     for (const t of theses) {
@@ -73,7 +74,7 @@ for (const lang of ['de', 'en']) {
 }
 
 test('Suchmaschinen: Artikel nennen Datum, Bereich und Quellen so, wie sie auf der Seite stehen', () => {
-  for (const a of [...articles('de'), ...articles('en')]) {
+  for (const a of [...articles('de'), ...articles('en'), ...articles('es')]) {
     const root = page(a.url);
     const data = graph(root, 'Article');
     assert.equal(data.datePublished, a.published.slice(0, 10), a.url);
@@ -84,7 +85,7 @@ test('Suchmaschinen: Artikel nennen Datum, Bereich und Quellen so, wie sie auf d
 });
 
 test('Brotkrumen: sichtbar und in den strukturierten Daten gleich', () => {
-  for (const u of urls.filter((x) => !/^\/(de|en)\/$/.test(x))) {
+  for (const u of urls.filter((x) => !/^\/(de|en|es)\/$/.test(x))) {
     const root = page(u);
     const shown = root.querySelectorAll('.meta ol li').map((li) => text(li));
     assert.deepEqual(graph(root, 'BreadcrumbList').itemListElement.map((x) => parse(x.name).text), shown, u);
@@ -93,7 +94,7 @@ test('Brotkrumen: sichtbar und in den strukturierten Daten gleich', () => {
 });
 
 test('Jede Seite ist von der Startseite aus mit höchstens zwei Klicks erreichbar', () => {
-  for (const lang of ['de', 'en']) {
+  for (const lang of ['de', 'en', 'es']) {
     const links = (u) => page(u).querySelectorAll('a[href]').map((a) => new URL(a.getAttribute('href'), origin + u)).filter((x) => x.origin === origin && x.pathname.endsWith('/')).map((x) => x.pathname);
     const first = new Set(links(`/${lang}/`));
     const near = new Set([`/${lang}/`, ...first, ...[...first].filter((u) => urls.includes(u)).flatMap(links)]);

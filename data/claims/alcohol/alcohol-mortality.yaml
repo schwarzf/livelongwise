@@ -3,9 +3,11 @@ topic: alcohol
 short:
   de: "Viel Alkohol und Lebensdauer"
   en: "Heavy drinking and lifespan"
+  es: "Beber mucho y esperanza de vida"
 statement:
   de: "Mit der Menge steigt das Sterberisiko. Mit 40 Jahren entsprachen 100 bis 200 Gramm pro Woche rund sechs Monaten weniger Lebenserwartung, über 350 Gramm vier bis fünf Jahren."
   en: "The risk of death rises with the amount. At age 40, 100 to 200 grams a week corresponded to about six months less life expectancy, and more than 350 grams to four to five years."
+  es: "El riesgo de muerte aumenta con la cantidad. A los 40 años, entre 100 y 200 gramos por semana correspondían a unos seis meses menos de esperanza de vida, y más de 350 gramos, a entre cuatro y cinco años."
 certainty: moderate
 direction: harm
 basis: association
@@ -13,6 +15,7 @@ sources: [wood-2018, zhao-2023]
 caveat:
   de: "Verglichen wurde mit Menschen, die bis zu 100 Gramm pro Woche trinken. Es sind Beobachtungsdaten."
   en: "The comparison was with people who drink up to 100 grams a week. These are observational data."
+  es: "La comparación se hizo con personas que beben hasta 100 gramos por semana. Son datos de observación."
 rationale: "wood-2018: 599.912 Trinkende, 83 Kohorten. zhao-2023: RR 1,19 ab 45 g/Tag, 1,35 ab 65 g/Tag. Frauen früher betroffen."
 status: reviewed
 updated: "2026-12-26"

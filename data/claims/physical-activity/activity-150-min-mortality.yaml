@@ -3,9 +3,11 @@ topic: physical-activity
 short:
   de: "Sterberisiko bei 150 Minuten pro Woche"
   en: "Risk of death at 150 minutes a week"
+  es: "Riesgo de muerte con 150 minutos por semana"
 statement:
   de: "Wer sich in der Freizeit so viel bewegt wie empfohlen, hat ein geringeres Sterberisiko: In Beobachtungsstudien lag es bei rund 150 Minuten pro Woche etwa 31 % niedriger als bei Inaktiven."
   en: "People who are as active in their free time as recommended have a lower risk of death: in observational studies it was about 31% lower at around 150 minutes a week than in inactive people."
+  es: "Quienes se mueven en su tiempo libre tanto como se recomienda tienen un menor riesgo de muerte: en estudios de observación, con unos 150 minutos por semana era cerca de un 31 % menor que en personas inactivas."
 certainty: moderate
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [garcia-2023]
 caveat:
   de: "Das ist ein Zusammenhang, kein Beweis. Gesündere Menschen bewegen sich auch eher."
   en: "This is an association, not proof. Healthier people are also more likely to be active."
+  es: "Es una asociación, no una prueba. Las personas más sanas también se mueven más."
 rationale: "RR 0,69 (95 % KI 0,65-0,73) bei 8,75 mMET-h/Woche, 94 Kohorten. Sehr große, konsistente Datenbasis, aber Restverzerrung; siehe exercise-extends-life."
 status: reviewed
 updated: "2026-12-26"

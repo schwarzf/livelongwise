@@ -43,4 +43,15 @@ export const evidence: Record<Lang, Texts> = {
     caveat: 'Limitation', sources: 'Sources', references: 'Sources', details: 'Certainty and sources', overview: 'At a glance', toc: 'On this page', updated: 'Last updated', abstractOnly: 'abstract read, not the full text',
     report: 'Report an error', reportText: 'Is something wrong? Send me an email, but please leave out personal health data.', reportSubject: 'Error in the article',
   },
+  es: {
+    verdict: { supported: 'Bien demostrado', linked: 'Asociación, causa no aclarada', uncertain: 'Aún incierto', risk: 'Posible riesgo', 'no-benefit': 'Sin beneficio demostrado', unknown: 'Faltan datos' },
+    certainty: { high: 'certeza alta', moderate: 'certeza moderada', low: 'certeza baja', 'very-low': 'certeza muy baja' },
+    basis: { causal: 'de estudios sobre el efecto', association: 'solo asociación' },
+    type: {
+      guideline: 'Guía clínica', 'meta-analysis': 'Metaanálisis', 'systematic-review': 'Revisión sistemática', rct: 'Ensayo aleatorizado',
+      cohort: 'Estudio de cohortes', 'other-human': 'Otro estudio en humanos', 'narrative-review': 'Artículo de revisión', animal: 'Estudio en animales', 'in-vitro': 'Estudio de laboratorio',
+    },
+    caveat: 'Limitación', sources: 'Fuentes', references: 'Fuentes', details: 'Certeza y fuentes', overview: 'De un vistazo', toc: 'En esta página', updated: 'Última actualización', abstractOnly: 'leído el resumen, no el texto completo',
+    report: 'Avisar de un error', reportText: '¿Hay algo que no cuadra? Escríbeme un correo, por favor sin datos personales de salud.', reportSubject: 'Error en el artículo',
+  },
 };

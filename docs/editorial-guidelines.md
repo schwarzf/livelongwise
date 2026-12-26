@@ -8,10 +8,10 @@
 5. Quellen und Datum der letzten Prüfung
 
 ## Sprache
-- Du-Form im Deutschen, "you" im Englischen. Klar, ruhig, ohne Heilsversprechen.
+- Du-Form im Deutschen, "you" im Englischen, "tú" im Spanischen (neutral, möglichst ohne grammatisches Geschlecht; „tensión arterial“, Dezimalkomma, „31 %“). Klar, ruhig, ohne Heilsversprechen.
 - "Ist verbunden mit" bei Beobachtungsstudien, "senkt" nur bei kausaler Evidenz.
 - Relative Risiken möglichst durch absolute ergänzen.
-- Beide Sprachfassungen sagen inhaltlich dasselbe. Bei nationalen Empfehlungen (z. B. STIKO, USPSTF) das Land nennen.
+- Alle Sprachfassungen sagen inhaltlich dasselbe. Bei nationalen Empfehlungen (z. B. STIKO, USPSTF) das Land nennen.
 
 ## Sicherheit
 - Allgemeine Information, keine Diagnose oder Behandlung.
@@ -23,7 +23,7 @@
 
 - Jeder Artikel sagt oben, dass eine KI ihn recherchiert und geschrieben hat und ob eine Fachperson ihn geprüft hat. Den Hinweis (`pilotNotice`) erst ändern, wenn die Prüfung stattgefunden hat.
 - Angaben, die nur aus Suchergebnissen stammen, werden direkt im Artikel gekennzeichnet, nicht nur in `data/sources/`.
-- Unter jedem Artikel steht „Fehler melden“ per E-Mail. Gemeldete Fehler zuerst in `data/` prüfen, dann in beiden Sprachen korrigieren.
+- Unter jedem Artikel steht „Fehler melden“ per E-Mail. Gemeldete Fehler zuerst in `data/` prüfen, dann in allen Sprachen korrigieren.
 
 ## Thesen
 

@@ -3,9 +3,11 @@ topic: festive-eating
 short:
   de: "Gewicht über die Feiertage"
   en: "Weight over the holidays"
+  es: "El peso en las fiestas"
 statement:
   de: "Über die Feiertage nehmen Erwachsene im Schnitt nur knapp 0,4 Kilo zu, nicht mehrere Kilo."
   en: "Over the holidays, adults gain only just under 0.4 kg on average, not several kilos."
+  es: "Durante las fiestas, los adultos ganan de media algo menos de 0,4 kg, no varios kilos."
 certainty: low
 direction: harm
 basis: association
@@ -13,6 +15,7 @@ sources: [yanovski-2000, mason-2018]
 caveat:
   de: "In der US-Studie mit 195 Erwachsenen ging das Plus bis zum Frühjahr aber nicht wieder weg. Einzelne nahmen deutlich mehr oder auch ab."
   en: "In the US study of 195 adults, however, the gain had not gone away by spring. Some people gained much more, others lost weight."
+  es: "En el estudio estadounidense con 195 adultos, sin embargo, ese aumento seguía ahí en primavera. Algunas personas ganaron mucho más y otras perdieron peso."
 rationale: "yanovski-2000: +0,37 kg (SD 1,52), netto +0,48 kg bis Februar oder März. mason-2018, Vergleichsgruppe: +0,37 kg (0,12 bis 0,62). Beobachtung, Gelegenheitsstichprobe."
 status: reviewed
 updated: "2026-12-26"

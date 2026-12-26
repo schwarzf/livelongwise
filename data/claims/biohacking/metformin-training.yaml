@@ -3,9 +3,11 @@ topic: biohacking
 short:
   de: "Metformin zum Training"
   en: "Metformin alongside training"
+  es: "Metformina junto al entrenamiento"
 statement:
   de: "Bei älteren Menschen ohne Diabetes bremste das Diabetesmittel Metformin einen Teil des Trainingserfolgs."
   en: "In older people without diabetes, the diabetes drug metformin blunted part of the benefit of training."
+  es: "En personas mayores sin diabetes, la metformina, un medicamento para la diabetes, frenó parte del beneficio del entrenamiento."
 certainty: low
 direction: harm
 basis: causal
@@ -13,6 +15,7 @@ sources: [konopka-2019]
 caveat:
   de: "Eine kleine Studie über 12 Wochen. Wer Metformin wegen Diabetes nimmt, sollte es auf keinen Fall deshalb absetzen."
   en: "One small 12-week trial. Anyone taking metformin for diabetes should not stop because of this."
+  es: "Un ensayo pequeño de 12 semanas. Quien toma metformina por diabetes no debe dejarla por este motivo."
 rationale: "RCT, 53 Menschen um 62 Jahre; geringerer Zuwachs bei VO2max und Insulinempfindlichkeit. Laut Volltext ohne chronische Krankheit, aber mit mindestens einem Risikofaktor für Typ-2-Diabetes."
 status: reviewed
 updated: "2026-12-26"

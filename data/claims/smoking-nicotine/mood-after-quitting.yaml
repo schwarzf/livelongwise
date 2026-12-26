@@ -3,9 +3,11 @@ topic: smoking-nicotine
 short:
   de: "Stimmung nach dem Rauchstopp"
   en: "Mood after quitting"
+  es: "El ánimo después de dejarlo"
 statement:
   de: "Menschen, die aufhören, geht es seelisch später nicht schlechter, sondern eher besser als Menschen, die weiterrauchen."
   en: "People who quit do not feel worse mentally later on. If anything, they feel better than people who keep smoking."
+  es: "Quienes dejan de fumar no se sienten peor anímicamente con el tiempo, sino más bien mejor que quienes siguen fumando."
 certainty: low
 direction: benefit
 basis: association
@@ -13,6 +15,7 @@ sources: [taylor-2021]
 caveat:
   de: "In den ersten Wochen sind Unruhe und Gereiztheit normal. Hattest du schon Depressionen, plane den Ausstieg mit ärztlicher Begleitung."
   en: "Restlessness and irritability are normal in the first weeks. If you have had depression, plan quitting with medical support."
+  es: "En las primeras semanas son normales la inquietud y la irritabilidad. Si has tenido depresión, planifica el abandono con apoyo médico."
 rationale: "Cochrane, 102 Studien; Angst SMD -0,28, Depression -0,30, gemischt -0,31; Sicherheit sehr niedrig bis moderat."
 status: reviewed
 updated: "2026-12-26"

@@ -3,9 +3,11 @@ topic: biohacking
 short:
   de: "Rotlichttherapie"
   en: "Red light therapy"
+  es: "Terapia con luz roja"
 statement:
   de: "Rotlicht könnte bei einzelnen Beschwerden wie Kniearthrose oder erblichem Haarausfall helfen. Für gesundes Altern gibt es keinen Nachweis."
   en: "Red light may help with specific problems such as knee osteoarthritis or hereditary hair loss. There is no proof for healthy ageing."
+  es: "La luz roja podría ayudar en problemas concretos, como la artrosis de rodilla o la caída hereditaria del cabello. Para un envejecimiento sano no hay pruebas."
 certainty: low
 direction: mixed
 basis: causal
@@ -13,6 +15,7 @@ sources: [son-2025]
 caveat:
   de: "Geräte und Lichtmengen unterscheiden sich stark. Untersucht wurden vor allem Behandlungen bei Krankheiten, nicht Lampen für zu Hause."
   en: "Devices and light doses vary widely. Studies mainly looked at treating diseases, not lamps for home use."
+  es: "Los aparatos y las cantidades de luz varían mucho. Se estudiaron sobre todo tratamientos de enfermedades, no lámparas para casa."
 rationale: "15 Meta-Analysen, 204 RCTs, über 9.000 Menschen; 12 von 35 Endpunkten mit Wirkung, meist niedrige Sicherheit."
 status: reviewed
 updated: "2026-12-26"

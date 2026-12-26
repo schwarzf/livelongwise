@@ -3,9 +3,11 @@ topic: sleep
 short:
   de: "Blaulichtfilter-Brillen"
   en: "Blue-light filtering glasses"
+  es: "Gafas con filtro de luz azul"
 statement:
   de: "Ob Brillen mit Blaulichtfilter den Schlaf verbessern, lässt sich nicht sagen. Die Studien sind klein und widersprechen sich."
   en: "It is not possible to say whether blue-light filtering glasses improve sleep. The studies are small and contradict each other."
+  es: "No se puede decir si las gafas con filtro de luz azul mejoran el sueño. Los estudios son pequeños y se contradicen."
 certainty: very-low
 direction: mixed
 basis: causal
@@ -13,6 +15,7 @@ sources: [singh-2023]
 caveat:
   de: "Untersucht wurden sehr verschiedene Gruppen über höchstens fünf Wochen."
   en: "Very different groups were studied, for five weeks at most."
+  es: "Se estudiaron grupos muy distintos, durante cinco semanas como máximo."
 rationale: "Cochrane, 17 RCTs mit 5 bis 156 Teilnehmenden, Schlaf: unbestimmt."
 status: reviewed
 updated: "2026-12-26"

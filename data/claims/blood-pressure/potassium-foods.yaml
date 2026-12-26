@@ -3,9 +3,11 @@ topic: blood-pressure
 short:
   de: "Mehr Kalium"
   en: "More potassium"
+  es: "Más potasio"
 statement:
   de: "Mehr Kalium senkt den oberen Wert bei Menschen mit Bluthochdruck, im Schnitt aller Studien um rund 3,5 mmHg."
   en: "More potassium lowers the upper value in people with high blood pressure, by about 3.5 mmHg on average across all studies."
+  es: "Más potasio baja el valor superior en personas con hipertensión, unos 3,5 mmHg de media en todos los estudios."
 certainty: moderate
 direction: benefit
 basis: causal
@@ -13,6 +15,7 @@ sources: [aburto-2013, filippini-2020]
 caveat:
   de: "Ohne Bluthochdruck war keine Wirkung zu sehen. Sehr viel Kalium aus Präparaten kann den Blutdruck sogar erhöhen und bei Nierenkrankheit gefährlich sein."
   en: "There was no visible effect without high blood pressure. Very large amounts from supplements can even raise blood pressure and be dangerous in kidney disease."
+  es: "Sin hipertensión no se vio ningún efecto. Cantidades muy grandes en suplementos pueden incluso subir la tensión y son peligrosas con una enfermedad renal."
 rationale: "aburto-2013: 22 RCTs, -3,49 mmHg. filippini-2020: 32 RCTs, U-förmig, Anstieg bei sehr hoher Zufuhr."
 status: reviewed
 updated: "2026-12-26"

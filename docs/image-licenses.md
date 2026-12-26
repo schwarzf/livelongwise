@@ -16,6 +16,7 @@ Jedes Bild auf der Website steht hier. `tests/images.test.mjs` prüft das.
 | `site/public/icon.png` | eigens erstellt | wie oben |
 | `site/public/social-de.png` | eigens erstellt | wie oben |
 | `site/public/social-en.png` | eigens erstellt | wie oben |
+| `site/public/social-es.png` | eigens erstellt | wie oben |
 | `site/src/components/Landscape.astro` | eigens gezeichnet | wie oben |
 | `site/src/components/Drawing.astro` (Fondue, Plätzchenteller, Geburtstagstorte) | eigens gezeichnet, keine fremden Vorlagen | wie oben |
 

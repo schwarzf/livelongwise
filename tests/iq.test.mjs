@@ -11,7 +11,7 @@ test('24 Aufgaben, sechs je Bereich, Antworten eindeutig', () => {
   for (const area of areas) assert.equal(items.filter((q) => q.area === area).length, perArea);
   for (const { item } of items) {
     assert.ok(optionCount(item) >= 4);
-    for (const options of item.kind === 'logic' ? [item.options.de, item.options.en] : [item.options]) assert.equal(new Set(options.map(key)).size, optionCount(item), key(item));
+    for (const options of item.kind === 'logic' ? Object.values(item.options) : [item.options]) assert.equal(new Set(options.map(key)).size, optionCount(item), key(item));
   }
 });
 
