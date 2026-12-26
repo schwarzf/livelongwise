@@ -1,0 +1,18 @@
+id: healthy-habits-after-80
+topic: maximum-lifespan
+short:
+  de: "Gute Gewohnheiten mit 80 plus"
+  en: "Good habits past 80"
+statement:
+  de: "Auch über 80 zählt der Lebensstil: Wer nie rauchte, sich bewegte und abwechslungsreich aß, wurde in China häufiger 100 Jahre alt."
+  en: "Lifestyle still matters past 80: in China, people who never smoked, exercised and ate a varied diet reached 100 more often."
+certainty: low
+direction: benefit
+basis: association
+sources: [li-2024]
+caveat:
+  de: "Wer mit 80 fit ist, bewegt sich auch leichter. Die Studie kann Ursache und Folge nicht trennen."
+  en: "People who are fit at 80 also find it easier to exercise. The study cannot separate cause and effect."
+rationale: "li-2024: 1454 Hundertjährige, 3768 Vergleichspersonen, OR 1,61 (1,32 bis 1,96). 276 von 851 gegen 373 von 1486. Alkohol und BMI ohne klaren Zusammenhang."
+status: reviewed
+updated: "2026-12-26"

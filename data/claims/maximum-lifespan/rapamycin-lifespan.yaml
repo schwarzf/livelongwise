@@ -1,0 +1,18 @@
+id: rapamycin-lifespan
+topic: maximum-lifespan
+short:
+  de: "Rapamycin"
+  en: "Rapamycin"
+statement:
+  de: "Ob das Medikament Rapamycin gesunde Menschen länger leben lässt, weiß niemand. Eine Übersicht nennt nur Wirkungen auf einzelne Körperfunktionen."
+  en: "Nobody knows whether the drug rapamycin helps healthy people live longer. A review reports effects on individual body functions only."
+certainty: very-low
+direction: mixed
+basis: causal
+sources: [lee-2024]
+caveat:
+  de: "Es dämpft das Immunsystem und ist verschreibungspflichtig. Bei Menschen mit Alterskrankheiten kamen mehr Infektionen und höhere Blutfette vor. Nimm es nicht auf eigene Faust."
+  en: "It dampens the immune system and needs a prescription. In people with age-related diseases, infections and higher blood lipids were more common. Do not take it on your own."
+rationale: "lee-2024: 19 Studien, nur Zwischenwerte zu Immunsystem, Gefäßen und Haut."
+status: reviewed
+updated: "2026-12-26"

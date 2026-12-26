@@ -1,0 +1,20 @@
+---
+// Spielt nach, dass ab 110 etwa jedes zweite Jahr das letzte ist. Ohne JavaScript steht nur die Erklärung da.
+import { coinTexts, quizTexts } from '../i18n/quiz';
+import type { Lang } from '../i18n';
+const lang = Astro.params.lang as Lang;
+const t = coinTexts[lang];
+---
+<section class="play coin" data-coin data-texts={JSON.stringify(t)}>
+  <h3>{t.title}</h3>
+  <p>{t.intro}</p>
+  <p class="small">{quizTexts[lang].private}</p>
+  <div data-game hidden>
+    <p class="age" data-age>110</p>
+    <p class="coin-text" role="status" data-status></p>
+    <p class="small" data-best></p>
+    <button type="button" class="quiet" data-flip>{t.flip}</button>
+  </div>
+  <p>{t.plain}</p>
+</section>
+<script>import '../quiz/coin';</script>

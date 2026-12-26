@@ -7,6 +7,7 @@ import Legend from '../../components/Legend.astro';
 import Bars from '../../components/Bars.astro';
 import Overview from '../../components/Overview.astro';
 import Scale from '../../components/Scale.astro';
+import CoinFlip from '../../components/CoinFlip.astro';
 import Drawing from '../../components/Drawing.astro';
 import MythQuiz from '../../components/MythQuiz.astro';
 import TypeTest from '../../components/TypeTest.astro';
@@ -49,7 +50,7 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
         <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
       </nav>
       <div class="content">
-        <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, Drawing, MythQuiz, TypeTest }} /></article>
+        <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, CoinFlip, Drawing, MythQuiz, TypeTest }} /></article>
         <References body={article.body ?? ''} lang={lang} />
         {article.data.kind === 'topic' && <p>{evidence[lang].reportText} <a href={report}>{evidence[lang].report}</a></p>}
         {article.data.kind === 'topic' && <IqPromo lang={lang} />}

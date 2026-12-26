@@ -1,0 +1,18 @@
+id: five-risk-factors
+topic: maximum-lifespan
+short:
+  de: "Fünf Risikofaktoren mit 50"
+  en: "Five risk factors at 50"
+statement:
+  de: "Wer mit 50 weder raucht noch Bluthochdruck, Diabetes, hohe Blutfette oder ein ungünstiges Gewicht hat, lebt rechnerisch 12 bis 14 Jahre länger als jemand mit allen fünf."
+  en: "People who at 50 do not smoke and have no high blood pressure, diabetes, high blood lipids or unfavourable weight live an estimated 12 to 14 years longer than people with all five."
+certainty: low
+direction: benefit
+basis: association
+sources: [magnussen-2025]
+caveat:
+  de: "Verglichen werden die beiden Extreme. Die meisten Menschen liegen dazwischen, ihr möglicher Gewinn ist kleiner."
+  en: "This compares the two extremes. Most people are somewhere in between, so their possible gain is smaller."
+rationale: "magnussen-2025: 14,5 Jahre (Frauen), 11,8 (Männer). Bluthochdruck mit 55 bis 60 behandelt: meiste herzgesunde Jahre; Rauchstopp: meiste Lebensjahre. Beobachtung."
+status: reviewed
+updated: "2026-12-26"

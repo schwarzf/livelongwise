@@ -37,6 +37,7 @@ Umgesetzt: Datenmodell, Prüfung, Artikelseiten mit Evidenz-Ampel, Deployment.
 ## Quiz und Bilder in Artikeln
 
 - `<MythQuiz>` (Mythos oder wahr) und `<TypeTest>` (Selbsttest mit Ergebnis je Typ) laufen nur im Browser, speichern und senden nichts. Ohne JavaScript stehen alle Auflösungen offen da. Bei Gesundheitsthemen braucht ein Selbsttest einen Ausgang für Warnzeichen (`alert`).
+- `<CoinFlip>` spielt das Sterberisiko ab 110 als Münzwurf nach.
 - `<Drawing>` enthält eigens gezeichnete Bilder. Regeln für fremde Bilder und das Verzeichnis stehen in `docs/image-licenses.md`.
 
 ## ESLint

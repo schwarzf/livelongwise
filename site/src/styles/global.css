@@ -260,3 +260,8 @@ main:has(> .method) + footer { margin-top: 0; }
 .topics h3 { margin: 0; }
 .topics ul { list-style: none; margin: .5rem 0 0; padding: 0; }
 .topics a { display: inline-block; padding-block: .4rem; }
+
+.coin .age { margin: .5rem 0 0; font-size: clamp(3.5rem, 14vw, 5rem); font-weight: 800; line-height: 1; letter-spacing: -.03em; }
+.coin .coin-text { min-height: 3.4em; margin: .5rem 0; }
+.coin [data-best]:empty { display: none; }
+.coin [data-flip] { margin-bottom: 1.25rem; }

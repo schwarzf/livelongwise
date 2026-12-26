@@ -1,0 +1,18 @@
+id: genes-lifespan
+topic: maximum-lifespan
+short:
+  de: "Gene und Lebensdauer"
+  en: "Genes and lifespan"
+statement:
+  de: "Wie stark Gene die Lebensdauer bestimmen, ist umstritten. Schätzungen reichen von unter 10 % bis über 50 %."
+  en: "How strongly genes determine lifespan is disputed. Estimates range from below 10% to above 50%."
+certainty: low
+direction: mixed
+basis: association
+sources: [ruby-2018, shenhar-2026, bian-2024]
+caveat:
+  de: "Der hohe Wert rechnet Unfälle und Infektionen heraus. Beide Zahlen gelten für Gruppen und sagen nichts über dich persönlich."
+  en: "The high figure excludes accidents and infections. Both numbers describe groups and say nothing about you personally."
+rationale: "ruby-2018: Stammbäume, deutlich unter 10 %. shenhar-2026: Zwillinge, über 50 % nach Abzug äußerer Todesursachen. bian-2024: ungünstiger Lebensstil HR 1,78, ungünstige Gene HR 1,21, keine Wechselwirkung."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,18 @@
+id: lifespan-limit
+topic: maximum-lifespan
+short:
+  de: "Feste Altersgrenze"
+  en: "A fixed age limit"
+statement:
+  de: "Ob es eine feste Obergrenze für das menschliche Leben gibt, ist offen. Studien kommen je nach Methode zu entgegengesetzten Ergebnissen."
+  en: "It is unclear whether human life has a fixed upper limit. Depending on the method, studies reach opposite conclusions."
+certainty: low
+direction: mixed
+basis: causal
+sources: [dong-2016, mccarthy-2023, pyrkov-2021, pearce-2021]
+caveat:
+  de: "Alle Studien rechnen Daten in Bereiche hoch, für die es kaum Menschen gibt."
+  en: "All of these studies extrapolate into ages that hardly anyone has reached."
+rationale: "dong-2016: Rekordalter seit den 1990ern nicht gestiegen, Grenze. mccarthy-2023: Jahrgänge 1900 bis 1950 verschieben die Sterblichkeit, Grenze nicht in Sicht. pyrkov-2021: Hochrechnung 120 bis 150. pearce-2021: Rekord fällt sehr wahrscheinlich bis 2100."
+status: reviewed
+updated: "2026-12-26"

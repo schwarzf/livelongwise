@@ -17,6 +17,6 @@ Jedes Bild auf der Website steht hier. `tests/images.test.mjs` prüft das.
 | `site/public/social-de.png` | eigens erstellt | wie oben |
 | `site/public/social-en.png` | eigens erstellt | wie oben |
 | `site/src/components/Landscape.astro` | eigens gezeichnet | wie oben |
-| `site/src/components/Drawing.astro` (Fondue, Plätzchenteller) | eigens gezeichnet, keine fremden Vorlagen | wie oben |
+| `site/src/components/Drawing.astro` (Fondue, Plätzchenteller, Geburtstagstorte) | eigens gezeichnet, keine fremden Vorlagen | wie oben |
 
 Schrift: Hanken Grotesk, SIL Open Font License 1.1, liegt auf der eigenen Website.

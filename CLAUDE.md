@@ -2,7 +2,7 @@
 
 Zweisprachige (de/en) Website zu Gesundheit und Langlebigkeit für weitgehend gesunde Erwachsene. Überblick: `docs/architecture.md`.
 
-- Vor Recherche `docs/research-workflow.md` und `docs/evidence-grading.md` lesen, vor Artikeln `docs/editorial-guidelines.md`.
+- Vor Recherche `docs/research-workflow.md` und `docs/evidence-grading.md` lesen, vor Artikeln `docs/editorial-guidelines.md`. Aktuelle Forschung und Trends: `npm run radar -- 14`, Seiten und Regeln in `docs/news-sources.md`.
 - Quellen, DOIs, PMIDs und Zahlen nie aus dem Gedächtnis eintragen. `checked.level` gibt an, was wirklich gelesen wurde.
 - `research/` nie in die Website einbinden oder dort verlinken.
 - Das Repo ist öffentlich: keine persönlichen Daten (Ausnahme: Impressum, vom Betreiber freigegeben), Schlüssel oder kopierten Volltexte.

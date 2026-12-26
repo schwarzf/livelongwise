@@ -62,3 +62,23 @@ test('Ohne JavaScript stehen alle Auflösungen offen da', async () => {
   assert.equal(await page.locator('.play button:visible').count(), 0);
   await context.close();
 });
+
+for (const path of ['/de/wie-alt-kann-ein-mensch-werden/', '/en/how-old-can-humans-get/']) test(`Münzwurf ab 110 (${path})`, async () => {
+  const { context, page, errors, requests } = await visitor(browser);
+  await page.goto(origin + path, { waitUntil: 'networkidle' });
+  const sent = requests.length;
+  const box = page.locator('[data-coin]');
+  const age = async () => Number(await box.locator('[data-age]').innerText());
+  await page.evaluate(() => { Math.random = () => 0.1; });
+  for (let i = 0; i < 12; i++) await box.locator('[data-flip]').click();
+  assert.equal(await age(), 122);
+  await page.evaluate(() => { Math.random = () => 0.9; });
+  await box.locator('[data-flip]').click();
+  assert.match(await box.locator('[data-best]').innerText(), /122/);
+  await box.locator('[data-flip]').click();
+  assert.equal(await age(), 110);
+  assert.equal(requests.length, sent);
+  assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length), 0);
+  assert.deepEqual(errors, []);
+  await context.close();
+});

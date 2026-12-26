@@ -1,0 +1,18 @@
+id: mortality-plateau
+topic: maximum-lifespan
+short:
+  de: "Sterberisiko ab 105"
+  en: "Risk of death from 105"
+statement:
+  de: "Ab etwa 105 Jahren scheint das jährliche Sterberisiko nicht weiter zu steigen. Es liegt dann sehr hoch, bei rund 50 % pro Jahr."
+  en: "From about 105, the yearly risk of death appears to stop rising. By then it is very high, at around 50% a year."
+certainty: low
+direction: mixed
+basis: association
+sources: [barbi-2018, gavrilov-2019, gavrilova-2017, pearce-2021]
+caveat:
+  de: "Umstritten. Falsche Altersangaben können ein solches Plateau vortäuschen, und andere Auswertungen finden einen weiteren Anstieg."
+  en: "Disputed. Wrong ages can create a false plateau, and other analyses find that the risk keeps rising."
+rationale: "barbi-2018: 3836 Menschen ab 105 in Italien, Plateau. gavrilova-2017: Gompertz passt besser. gavrilov-2019: 35 % der US-Angaben ab 109 nicht bestätigt."
+status: reviewed
+updated: "2026-12-26"

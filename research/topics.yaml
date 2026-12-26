@@ -24,6 +24,11 @@
   area: lifestyle
   priority: 2
   status: published
+- id: maximum-lifespan
+  title: { de: "Wie alt kann ein Mensch werden?", en: "How old can a human get?" }
+  area: biology
+  priority: 2
+  status: published
 - id: smoking-nicotine
   title: { de: "Rauchen und Nikotin", en: "Smoking and nicotine" }
   area: lifestyle

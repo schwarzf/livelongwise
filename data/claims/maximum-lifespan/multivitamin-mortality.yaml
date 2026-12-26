@@ -1,0 +1,18 @@
+id: multivitamin-mortality
+topic: maximum-lifespan
+short:
+  de: "Multivitamintabletten"
+  en: "Multivitamin tablets"
+statement:
+  de: "Multivitamintabletten verlängern das Leben nicht."
+  en: "Multivitamin tablets do not extend life."
+certainty: moderate
+direction: none
+basis: causal
+sources: [macpherson-2013, wang-2026]
+caveat:
+  de: "Bei einem nachgewiesenen Mangel oder in der Schwangerschaft gelten andere Regeln."
+  en: "Different rules apply to a proven deficiency or during pregnancy."
+rationale: "macpherson-2013: RCTs, RR 0,98 (0,94 bis 1,02), im Schnitt 43 Monate. wang-2026: 19 Meta-Analysen, kein Nutzen für die Gesamtsterblichkeit."
+status: reviewed
+updated: "2026-12-26"

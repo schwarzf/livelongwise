@@ -1,0 +1,18 @@
+id: food-life-expectancy
+topic: maximum-lifespan
+short:
+  de: "Essen und Lebensjahre"
+  en: "Food and years of life"
+statement:
+  de: "Mehr Hülsenfrüchte, Vollkorn und Nüsse und weniger verarbeitetes Fleisch könnten auch mit 60 noch mehrere Lebensjahre bringen."
+  en: "More legumes, whole grains and nuts and less processed meat could add several years of life even at 60."
+certainty: low
+direction: benefit
+basis: association
+sources: [fadnes-2022]
+caveat:
+  de: "Das ist eine Modellrechnung aus Beobachtungsstudien. Der wahre Gewinn ist vermutlich kleiner."
+  en: "This is a model based on observational studies. The true gain is probably smaller."
+rationale: "fadnes-2022: Umstellung mit 60 rechnerisch 8,0 (Frauen) und 8,8 Jahre (Männer), mit 80 noch 3,4. Annahmen: volle Ursächlichkeit, dauerhafte Umstellung. Daher bewusst keine Jahreszahl in der Aussage."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,18 @@
+id: social-ties-mortality
+topic: maximum-lifespan
+short:
+  de: "Kontakt zu anderen"
+  en: "Contact with others"
+statement:
+  de: "Menschen mit wenig sozialen Kontakten haben ein um rund 30 % höheres Sterberisiko. Bei gefühlter Einsamkeit sind es rund 14 %."
+  en: "People with few social contacts have a risk of death that is about 30% higher. For feeling lonely it is about 14%."
+certainty: moderate
+direction: benefit
+basis: association
+sources: [wang-2023]
+caveat:
+  de: "Kranke Menschen ziehen sich oft zurück. Wir kennen kein Experiment, das zeigt, dass mehr Kontakte das Leben verlängern."
+  en: "People who are ill often withdraw. We know of no experiment showing that more contact extends life."
+rationale: "wang-2023: 90 Kohorten, 2,2 Mio. Menschen, 1,32 (1,26 bis 1,39) und 1,14 (1,08 bis 1,20). Richtung als Nutzen von Kontakten formuliert."
+status: reviewed
+updated: "2026-12-26"
