@@ -11,6 +11,13 @@
   "scripts": {
     "dev": "npm run dev -w site",
     "check": "npm run check -w site",
-    "build": "npm run build -w site"
+    "build": "npm run build -w site",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test scripts/*.test.mjs",
+    "source:add": "node scripts/add-source.mjs"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
   }
 }

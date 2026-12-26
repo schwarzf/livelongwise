@@ -1,0 +1,14 @@
+id: steps-7000-mortality
+topic: physical-activity
+statement:
+  de: Erwachsene mit etwa 7.000 Schritten pro Tag hatten in Beobachtungsstudien ein um 47 % geringeres Sterberisiko als Erwachsene mit 2.000 Schritten.
+  en: In observational studies, adults taking about 7,000 steps a day had a 47% lower risk of death than adults taking 2,000 steps.
+certainty: moderate
+direction: benefit
+basis: association
+sources: [ding-2025]
+rationale: >-
+  HR 0,53 (95 % KI 0,46-0,60) aus 14 Studien. Die Einstufung ist vorläufig, weil die GRADE-Bewertung im Volltext
+  noch nicht gelesen wurde. Umgekehrte Kausalität ist möglich, da kranke Menschen weniger gehen.
+status: draft
+updated: "2026-12-26"

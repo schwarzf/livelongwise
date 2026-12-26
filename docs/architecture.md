@@ -1,0 +1,29 @@
+# Architektur
+
+```
+research/  Recherche und Auswertung, nicht Teil der Website
+   ↓
+data/      Quellen und Aussagen mit Evidenzgrad, zweisprachig
+   ↓
+site/      Astro-Website → GitHub Pages
+```
+
+| Pfad | Zweck |
+|---|---|
+| `research/` | Themenliste, Protokolle, Suchprotokolle, Synthesen |
+| `data/schema.mjs` | Datenmodell und Berechnung der Ampel |
+| `data/sources/` | Eine YAML-Datei je Quelle |
+| `data/claims/<thema>/` | Eine YAML-Datei je Aussage |
+| `scripts/` | Prüfung der Daten, Import aus PubMed |
+| `site/` | Website |
+| `docs/` | Regeln und Entscheidungen |
+
+## Grundsätze
+- **Eine Aussage, eine Stelle.** Artikel in allen Sprachen sollen dieselbe Aussage aus `data/claims/` anzeigen, statt Zahlen zu wiederholen.
+- **Sprachen sind erweiterbar.** Jede Sprache hat eigene URLs (`/de/…`, `/en/…`). Neue Sprache: `site/src/i18n/index.ts` und `languages`/`translated` in `data/schema.mjs` ergänzen.
+- **Statisch zuerst.** Rechner und Selbstchecks laufen nur im Browser und übertragen keine Eingaben.
+- **KI später.** Ein Assistent braucht ein eigenes Backend, weil ein API-Schlüssel nie in die statische Website gehört. Er soll nur auf geprüfte Aussagen aus `data/` zurückgreifen und Quellen nennen.
+
+## Stand
+Umgesetzt: Datenmodell, Prüfung, Platzhalterseiten, Deployment.
+Noch nicht umgesetzt: Artikelseiten mit Evidenz-Ampel, Suche, Rechner, KI-Assistent.

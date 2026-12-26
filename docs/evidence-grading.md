@@ -1,0 +1,23 @@
+# Evidenzbewertung
+
+Jede Aussage hat drei getrennte Angaben:
+
+- **Sicherheit** (`certainty`), angelehnt an GRADE: `high`, `moderate`, `low`, `very-low`. Es ist eine eigene Einschätzung und kein formales GRADE-Verfahren.
+- **Richtung** (`direction`): `benefit`, `none`, `harm`, `mixed`
+- **Grundlage** (`basis`): `causal` nur bei randomisierten Studien oder anderer belastbarer kausaler Evidenz, sonst `association`
+
+Die Ampel wird daraus berechnet:
+
+| Ampel | Bedeutung | Regel |
+|---|---|---|
+| Grün | Nutzen gut belegt | Nutzen, hohe oder moderate Sicherheit |
+| Gelb | Hinweise, aber unsicher | Nutzen mit niedriger Sicherheit oder gemischte Ergebnisse |
+| Rot | Kein Nutzen oder Schaden | Schaden ab niedriger Sicherheit; kein Nutzen ab moderater Sicherheit |
+| Grau | Zu wenig Daten | Sehr niedrige Sicherheit; kein Nutzen bei niedriger Sicherheit |
+
+Farbe steht auf der Website nie allein, sondern immer mit Text.
+
+## Automatisch geprüft
+- Hohe oder moderate Sicherheit braucht mindestens eine Leitlinie, systematische Übersicht, Meta-Analyse oder RCT.
+- Reine Tier- und Laborstudien ergeben immer `very-low`.
+- `reviewed` ist erst möglich, wenn alle Quellen mindestens als Abstract gelesen wurden.

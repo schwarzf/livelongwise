@@ -1,0 +1,52 @@
+// Gemeinsames Datenmodell für Prüfskripte und Website.
+import { z } from 'zod';
+
+const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
+export const languages = ['de', 'en'];
+const translated = z.strictObject({ de: z.string().min(1), en: z.string().min(1) });
+
+export const sourceSchema = z.strictObject({
+  id,
+  title: z.string().min(1),
+  authors: z.string().min(1),
+  year: z.number().int().min(1900),
+  journal: z.string().optional(),
+  type: z.enum(['guideline', 'meta-analysis', 'systematic-review', 'rct', 'cohort', 'other-human', 'narrative-review', 'animal', 'in-vitro']),
+  doi: z.string().regex(/^10\.\S+\/\S+$/).optional(),
+  pmid: z.string().regex(/^\d+$/).optional(),
+  url: z.url().optional(),
+  // Was tatsächlich gelesen wurde: nur Suchtreffer, Abstract oder Volltext.
+  checked: z.strictObject({ level: z.enum(['search-result', 'abstract', 'fulltext']), date }),
+  note: z.string().optional(),
+}).refine((s) => s.doi || s.pmid || s.url, 'doi, pmid oder url fehlt');
+
+export const claimSchema = z.strictObject({
+  id,
+  topic: id,
+  statement: translated,
+  certainty: z.enum(['high', 'moderate', 'low', 'very-low']),
+  direction: z.enum(['benefit', 'none', 'harm', 'mixed']),
+  basis: z.enum(['causal', 'association']),
+  sources: z.array(id).min(1),
+  rationale: z.string().min(1),
+  status: z.enum(['draft', 'reviewed']),
+  updated: date,
+});
+
+export const topicSchema = z.strictObject({
+  id,
+  title: translated,
+  area: z.enum(['lifestyle', 'prevention', 'mind-social', 'environment', 'biology', 'experimental']),
+  priority: z.number().int().min(1).max(3),
+  status: z.enum(['planned', 'researching', 'synthesized', 'published']),
+});
+
+/** Ampelfarbe. Wird immer berechnet und nie von Hand gesetzt. */
+export function light({ certainty, direction }) {
+  const solid = certainty === 'high' || certainty === 'moderate';
+  if (certainty === 'very-low') return 'grey';
+  if (direction === 'harm') return 'red';
+  if (direction === 'none') return solid ? 'red' : 'grey';
+  return direction === 'benefit' && solid ? 'green' : 'yellow';
+}

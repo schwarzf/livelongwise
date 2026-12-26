@@ -6,6 +6,13 @@ Zweisprachige Website (Deutsch/Englisch) über Gesundheit und Langlebigkeit für
 
 Website: https://schwarzf.github.io/longevity-compass/
 
+## Aufbau
+
+- `research/`: Recherche und Auswertung, nicht Teil der Website
+- `data/`: Quellen und Aussagen mit Evidenzgrad
+- `site/`: Website
+- `docs/`: [Architektur](docs/architecture.md), [Evidenzbewertung](docs/evidence-grading.md), [Fahrplan](docs/roadmap.md)
+
 ## Entwicklung
 
 Benötigt Node.js ab Version 22.23.4.
@@ -13,6 +20,8 @@ Benötigt Node.js ab Version 22.23.4.
 ```bash
 npm ci
 npm run dev    # lokale Vorschau
+npm run validate  # Quellen und Aussagen prüfen
+npm test       # Tests der Prüfregeln
 npm run check  # Typprüfung
 npm run build  # Ausgabe in site/dist
 ```

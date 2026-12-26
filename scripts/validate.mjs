@@ -1,0 +1,74 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { basename, dirname, join } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { parse } from 'yaml';
+import { claimSchema, sourceSchema, topicSchema } from '../data/schema.mjs';
+
+const strongTypes = ['guideline', 'meta-analysis', 'systematic-review', 'rct'];
+const nonHuman = ['animal', 'in-vitro'];
+
+/** Prüft geladene Daten und gibt eine Liste von Fehlern zurück. */
+export function validate({ topics, sources, claims }) {
+  const errors = [];
+  const load = (schema, items) => {
+    const valid = new Map();
+    for (const { file, name, data } of items) {
+      const result = schema.safeParse(data);
+      if (!result.success) {
+        for (const i of result.error.issues) errors.push(`${file}: ${i.path.join('.')} ${i.message}`);
+      } else if (name && name !== result.data.id) errors.push(`${file}: id "${result.data.id}" passt nicht zum Dateinamen`);
+      else if (valid.has(result.data.id)) errors.push(`${file}: id "${result.data.id}" doppelt`);
+      else valid.set(result.data.id, { ...result.data, file });
+    }
+    return valid;
+  };
+  const t = load(topicSchema, topics);
+  const s = load(sourceSchema, sources);
+  const c = load(claimSchema, claims);
+
+  for (const key of ['doi', 'pmid']) {
+    const seen = new Map();
+    for (const source of s.values()) {
+      const value = source[key]?.toLowerCase();
+      if (!value) continue;
+      if (seen.has(value)) errors.push(`${source.file}: ${key} steht schon in ${seen.get(value)}`);
+      seen.set(value, source.file);
+    }
+  }
+
+  for (const claim of c.values()) {
+    const fail = (message) => errors.push(`${claim.file}: ${message}`);
+    if (!t.has(claim.topic)) fail(`Thema "${claim.topic}" fehlt in research/topics.yaml`);
+    const used = [];
+    for (const ref of claim.sources) s.has(ref) ? used.push(s.get(ref)) : fail(`Quelle "${ref}" fehlt oder ist ungültig`);
+    if (!used.length) continue;
+    if (['high', 'moderate'].includes(claim.certainty) && !used.some((x) => strongTypes.includes(x.type)))
+      fail('hohe/moderate Sicherheit braucht Leitlinie, systematische Übersicht, Meta-Analyse oder RCT');
+    if (claim.certainty !== 'very-low' && used.every((x) => nonHuman.includes(x.type)))
+      fail('nur Tier-/Laborstudien: Sicherheit muss "very-low" sein');
+    if (claim.status === 'reviewed' && used.some((x) => x.checked.level === 'search-result'))
+      fail('"reviewed" ist erst möglich, wenn alle Quellen mindestens als Abstract gelesen wurden');
+  }
+  return errors;
+}
+
+export function loadAll(root) {
+  const yaml = (dir) => readdirSync(join(root, dir), { recursive: true })
+    .filter((f) => f.endsWith('.yaml')).sort()
+    .map((f) => ({ file: join(dir, f), name: basename(f, '.yaml'), data: parse(readFileSync(join(root, dir, f), 'utf8')) }));
+  return {
+    topics: parse(readFileSync(join(root, 'research/topics.yaml'), 'utf8')).map((data) => ({ file: 'research/topics.yaml', data })),
+    sources: yaml('data/sources'),
+    claims: yaml('data/claims'),
+  };
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const data = loadAll(join(dirname(fileURLToPath(import.meta.url)), '..'));
+  const errors = validate(data);
+  if (errors.length) {
+    console.error(errors.join('\n'));
+    process.exit(1);
+  }
+  console.log(`OK: ${data.topics.length} Themen, ${data.sources.length} Quellen, ${data.claims.length} Aussagen`);
+}

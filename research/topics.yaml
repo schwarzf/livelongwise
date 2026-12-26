@@ -1,0 +1,191 @@
+# Themenliste. Priorität 1 = zuerst. Status: planned, researching, synthesized, published
+- id: physical-activity
+  title: { de: "Bewegung und Ausdauer", en: "Physical activity and cardio" }
+  area: lifestyle
+  priority: 1
+  status: researching
+- id: strength-muscle
+  title: { de: "Krafttraining und Muskelerhalt", en: "Strength training and muscle" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: sleep
+  title: { de: "Schlaf", en: "Sleep" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: dietary-patterns
+  title: { de: "Ernährungsmuster", en: "Dietary patterns" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: smoking-nicotine
+  title: { de: "Rauchen und Nikotin", en: "Smoking and nicotine" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: alcohol
+  title: { de: "Alkohol", en: "Alcohol" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: body-weight
+  title: { de: "Körpergewicht und Bauchfett", en: "Body weight and abdominal fat" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: blood-pressure
+  title: { de: "Blutdruck", en: "Blood pressure" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: blood-lipids
+  title: { de: "Cholesterin, ApoB und Lp(a)", en: "Cholesterol, ApoB and Lp(a)" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: blood-glucose
+  title: { de: "Blutzucker und Diabetesprävention", en: "Blood glucose and diabetes prevention" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: cancer-screening
+  title: { de: "Krebsfrüherkennung", en: "Cancer screening" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: vaccination
+  title: { de: "Impfungen im Erwachsenenalter", en: "Adult vaccination" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: social-connection
+  title: { de: "Soziale Beziehungen", en: "Social connection" }
+  area: mind-social
+  priority: 1
+  status: planned
+- id: stress-mental-health
+  title: { de: "Stress und psychische Gesundheit", en: "Stress and mental health" }
+  area: mind-social
+  priority: 1
+  status: planned
+- id: brain-health
+  title: { de: "Demenzprävention und Gehirn", en: "Dementia prevention and brain health" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: protein
+  title: { de: "Eiweißbedarf", en: "Protein needs" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: sedentary-time
+  title: { de: "Sitzen", en: "Sedentary time" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: balance-falls
+  title: { de: "Gleichgewicht und Sturzprävention", en: "Balance and fall prevention" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: bone-health
+  title: { de: "Knochengesundheit", en: "Bone health" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: oral-health
+  title: { de: "Mundgesundheit", en: "Oral health" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: hearing-vision
+  title: { de: "Hören und Sehen", en: "Hearing and vision" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: menopause-hormones
+  title: { de: "Wechseljahre und Hormone", en: "Menopause and hormones" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: sun-skin
+  title: { de: "Sonne und Hautkrebs", en: "Sun and skin cancer" }
+  area: environment
+  priority: 2
+  status: planned
+- id: air-pollution
+  title: { de: "Luftschadstoffe", en: "Air pollution" }
+  area: environment
+  priority: 2
+  status: planned
+- id: vitamin-d-omega-3
+  title: { de: "Vitamin D und Omega-3", en: "Vitamin D and omega-3" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: creatine
+  title: { de: "Kreatin", en: "Creatine" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: fasting
+  title: { de: "Intervallfasten und Kalorienrestriktion", en: "Fasting and caloric restriction" }
+  area: experimental
+  priority: 2
+  status: planned
+- id: sauna-cold
+  title: { de: "Sauna und Kälte", en: "Sauna and cold exposure" }
+  area: experimental
+  priority: 2
+  status: planned
+- id: wearables
+  title: { de: "Wearables und Gesundheitsdaten", en: "Wearables and health data" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: hallmarks-of-aging
+  title: { de: "Biologie des Alterns", en: "Biology of aging" }
+  area: biology
+  priority: 2
+  status: planned
+- id: blue-zones
+  title: { de: "Hundertjährige und Blue Zones", en: "Centenarians and Blue Zones" }
+  area: biology
+  priority: 3
+  status: planned
+- id: biological-age-tests
+  title: { de: "Biologische Alterstests", en: "Biological age tests" }
+  area: experimental
+  priority: 2
+  status: planned
+- id: glp-1
+  title: { de: "GLP-1-Medikamente", en: "GLP-1 medications" }
+  area: experimental
+  priority: 3
+  status: planned
+- id: metformin
+  title: { de: "Metformin", en: "Metformin" }
+  area: experimental
+  priority: 3
+  status: planned
+- id: rapamycin
+  title: { de: "Rapamycin", en: "Rapamycin" }
+  area: experimental
+  priority: 3
+  status: planned
+- id: nad-boosters
+  title: { de: "NMN und NR", en: "NMN and NR" }
+  area: experimental
+  priority: 3
+  status: planned
+- id: senolytics
+  title: { de: "Senolytika", en: "Senolytics" }
+  area: experimental
+  priority: 3
+  status: planned
+- id: peptides
+  title: { de: "Peptide", en: "Peptides" }
+  area: experimental
+  priority: 3
+  status: planned
