@@ -14,11 +14,16 @@ export const contactEmail = 'crowtech1322@gmail.com';
 export const articlePath = (id: string) => `${id}/`;
 
 export const ui: Record<Lang, {
+  locale: string; homeTitle: string; darkMode: string; more: string;
   description: string; skip: string; home: string; language: string;
   notice: string; intro: string; articles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string; copyright: string;
 }> = {
   de: {
-    description: 'Wissen und praktische Tipps für ein langes, gesundes Leben.',
+    locale: 'de_DE',
+    homeTitle: 'Gesund lange leben: Was Studien wirklich zeigen',
+    darkMode: 'Dunkle Darstellung',
+    more: 'Weiterlesen',
+    description: 'Praktische Tipps für ein langes, gesundes Leben. Jede wichtige Aussage mit Quelle und ehrlicher Einschätzung, wie gut sie belegt ist.',
     skip: 'Zum Inhalt springen',
     home: 'Startseite',
     language: 'Sprache',
@@ -35,7 +40,11 @@ export const ui: Record<Lang, {
     copyright: '© 2026 Livelongwise. Alle Rechte vorbehalten. Links und kurze Zitate mit Quellenangabe sind willkommen.',
   },
   en: {
-    description: 'Knowledge and practical tips for a long, healthy life.',
+    locale: 'en_GB',
+    homeTitle: 'Living long and healthy: what studies really show',
+    darkMode: 'Dark mode',
+    more: 'Read next',
+    description: 'Practical tips for a long, healthy life. Every key statement comes with its sources and an honest rating of how well it is supported.',
     skip: 'Skip to content',
     home: 'Home',
     language: 'Language',

@@ -6,8 +6,9 @@ Zweisprachige (de/en) Website zu Gesundheit und Langlebigkeit für weitgehend ge
 - Quellen, DOIs, PMIDs und Zahlen nie aus dem Gedächtnis eintragen. `checked.level` gibt an, was wirklich gelesen wurde.
 - `research/` nie in die Website einbinden oder dort verlinken.
 - Das Repo ist öffentlich: keine persönlichen Daten (Ausnahme: Impressum, vom Betreiber freigegeben), Schlüssel oder kopierten Volltexte.
-- Jeder Push auf `main` geht live. Vorher `npm run validate && npm test && npm run check && npm run build`.
+- Jeder Push auf `main` geht live. Vorher `npm run validate && npm test && npm run check && npm run build && npm run test:site`.
 - Interne Links immer über `href()` aus `site/src/i18n`, wegen des Basispfads.
 - Suchmaschinen sind freigegeben. `noindex` haben nur Platzhalter, Fehlerseite, Impressum und Datenschutz. Neue Platzhalter auch im Sitemap-Filter (`site/astro.config.mjs`) ausschließen, fertige Artikel dort entfernen.
 - Neue Funktionen, die Daten speichern oder an Dritte senden: zuerst die Datenschutzerklärung (`datenschutz.mdx`, `privacy.mdx`) anpassen.
 - Dokumentation auf Deutsch, Bezeichner in Code und Daten auf Englisch.
+- `tests/` prüft die gebaute Website, auch ob sie zu Impressum und Datenschutzerklärung passt. Rechtliche Tests nie abschwächen, um einen Fehler zu beheben: zuerst klären, ob Website oder Rechtstext falsch ist.

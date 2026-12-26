@@ -26,6 +26,8 @@ jobs:
       - run: npm test
       - run: npm run check
       - run: npm run build
+      # Links, Suchmaschinen-Angaben, Rechtstexte und Browser-Verhalten. Schlägt etwas fehl, geht nichts online.
+      - run: npm run test:site
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site/dist

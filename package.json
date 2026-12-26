@@ -14,9 +14,13 @@
     "build": "npm run build -w site",
     "validate": "node scripts/validate.mjs",
     "test": "node --test scripts/*.test.mjs",
-    "source:add": "node --use-env-proxy scripts/add-source.mjs"
+    "source:add": "node --use-env-proxy scripts/add-source.mjs",
+    "test:site": "node --test tests/*.test.mjs",
+    "check:sources": "node --use-env-proxy scripts/check-sources.mjs"
   },
   "devDependencies": {
+    "node-html-parser": "^9.0.23",
+    "playwright-core": "^1.56.1",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },

@@ -30,4 +30,19 @@ Noch nicht umgesetzt: Suche, Rechner, KI-Assistent.
 
 ## Besucherzählung
 
-Trackboxx, Website-ID `TB-61828899`, Vertrag zur Auftragsverarbeitung vom 27.10.2026 (liegt beim Betreiber). Statt `tracker.js` lädt `Base.astro` dessen Zählbild direkt und ohne JavaScript. Das Originalskript würde Bildschirmgröße, Zeitzone, Herkunft und Klicks auf fremde Links übertragen und `localStorage` lesen. Der direkte Aufruf ist vom Anbieter nicht dokumentiert: Bleiben die Zahlen aus, zuerst hier nachsehen. Seiten mit `noindex` werden nicht gezählt. Änderungen immer zuerst in der Datenschutzerklärung nachziehen. GoatCounter wurde am 2026-12-26 entfernt, weil es keinen solchen Vertrag anbietet.
+Trackboxx, Website-ID `TB-61828899`, Vertrag zur Auftragsverarbeitung vom 27.10.2026 (liegt beim Betreiber). Statt `tracker.js` lädt `Base.astro` dessen Zählbild direkt und ohne JavaScript. Das Originalskript würde Bildschirmgröße, Zeitzone, Herkunft und Klicks auf fremde Links übertragen und `localStorage` lesen. Der direkte Aufruf ist vom Anbieter nicht dokumentiert: Bleiben die Zahlen aus, zuerst hier nachsehen. Seiten mit `noindex` werden nicht gezählt. Änderungen immer zuerst in der Datenschutzerklärung nachziehen.
+
+## Darstellung und Suchmaschinen
+
+- Hell oder dunkel folgt dem System. `ThemeToggle.astro` speichert nur eine Abweichung davon, in `localStorage` unter `theme`.
+- `Base.astro` setzt Titel, Beschreibung, `canonical`, `hreflang`, Vorschaubild und strukturierte Daten. `seoTitle` im Artikelkopf ist der Titel für Suchergebnisse.
+
+## Tests
+
+| Befehl | Prüft |
+|---|---|
+| `npm run validate`, `npm test` | Daten, Quellen, Übersetzungen, Bewertungsregeln |
+| `npm run test:site` | Gebaute Website: interne Links, Suchmaschinen-Angaben, Pflichtangaben, KI-Hinweis, keine Cookies und keine nicht beschriebenen fremden Server, Umschalter und Handybreite im Browser |
+| `npm run check:sources` | Bei PubMed: Studie zurückgezogen, verschwunden oder verwechselt? Läuft montags automatisch |
+
+Vor jeder Veröffentlichung laufen die ersten beiden Zeilen, bei Fehlern geht nichts online. Die Tests sichern ab, dass die Website zu den Rechtstexten passt. Eine Rechtsberatung ersetzen sie nicht.

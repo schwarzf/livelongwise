@@ -1,5 +1,5 @@
 ---
-import { href } from '../i18n';
+import { href, langs } from '../i18n';
 ---
 <!doctype html>
 <html lang="de">
@@ -7,6 +7,11 @@ import { href } from '../i18n';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Livelongwise</title>
+    <meta name="description" content="Gesund lange leben: was Studien wirklich zeigen. Living long and healthy: what studies really show." />
+    <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
+    <link rel="canonical" href={Astro.site} />
+    {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(`${l}/`), Astro.site)} />)}
+    <link rel="alternate" hreflang="x-default" href={Astro.site} />
     <script is:inline define:vars={{ de: href('de/'), en: href('en/') }}>
       location.replace((navigator.language || '').toLowerCase().startsWith('de') ? de : en);
     </script>

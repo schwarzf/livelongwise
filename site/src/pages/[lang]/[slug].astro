@@ -8,7 +8,7 @@ import Overview from '../../components/Overview.astro';
 import Scale from '../../components/Scale.astro';
 import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
-import { articlePath, contactEmail, langs, planned, ui, type Lang } from '../../i18n';
+import { articlePath, contactEmail, href, langs, planned, ui, type Lang } from '../../i18n';
 import { evidence } from '../../i18n/evidence';
 
 export const getStaticPaths = async () => {
@@ -33,9 +33,10 @@ const t = ui[lang];
 const { Content, headings = [] } = article ? await render(article) : {};
 const toc = headings.filter((h) => h.depth === 2);
 const heading = article?.data.title ?? page!.title;
+const more = article?.data.kind === 'topic' ? await getCollection('articles', (a) => a.data.kind === 'topic' && a.id.startsWith(`${lang}/`) && a.id !== article.id) : [];
 const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[lang].reportSubject}: ${heading}`)}`;
 ---
-<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} description={article?.data.description} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
+<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} seoTitle={article?.data.seoTitle} updated={article?.data.kind === 'topic' || article?.data.key === 'evidence' ? article.data.updated : undefined} description={article?.data.description} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
   {article && Content && (
     <div class="wrap layout">
       <nav class="toc" aria-label={evidence[lang].toc}>
@@ -46,6 +47,7 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
         <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview }} /></article>
         <References body={article.body ?? ''} lang={lang} />
         {article.data.kind === 'topic' && <p>{evidence[lang].reportText} <a href={report}>{evidence[lang].report}</a></p>}
+        {more.length > 0 && <section class="more"><h2>{t.more}</h2><ul>{more.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.seoTitle ?? a.data.title}</a></li>)}</ul></section>}
         <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{new Date(article.data.updated).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>
       </div>
     </div>

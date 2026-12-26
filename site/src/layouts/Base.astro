@@ -3,11 +3,14 @@ import '@fontsource-variable/hanken-grotesk';
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
 import Landscape from '../components/Landscape.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
 import { articlePath, href, langs, languages, ui, type Lang } from '../i18n';
 
 interface Props {
   lang: Lang;
   title?: string;
+  /** Titel für Suchmaschinen, falls er mehr sagen soll als die Überschrift. */
+  seoTitle?: string;
   description?: string;
   notice?: string;
   heading: string;
@@ -15,13 +18,29 @@ interface Props {
   scene?: 'walk' | 'night';
   /** Nicht in Suchmaschinen: Platzhalter, Fehlerseite, Impressum und Datenschutz. */
   noindex?: boolean;
+  /** Datum der letzten Änderung. Kennzeichnet die Seite als Artikel. */
+  updated?: string;
   /** Pfad derselben Seite in jeder Sprache, z. B. { de: 'de/schlaf/', en: 'en/sleep/' } */
   paths: Record<Lang, string>;
 }
-const { lang, title, paths, notice, heading, lead, scene = 'walk', noindex = false } = Astro.props;
+const { lang, title, paths, notice, heading, lead, scene = 'walk', noindex = false, updated } = Astro.props;
 const t = ui[lang];
 const description = Astro.props.description ?? t.description;
 const countUrl = `https://hit.trackboxx.info/visit-handler?${new URLSearchParams({ p: href(paths[lang]), h: Astro.site!.origin, sid: 'TB-61828899' })}`;
+const url = new URL(href(paths[lang]), Astro.site).href;
+const image = new URL(href(`social-${lang}.png`), Astro.site).href;
+const pageTitle = `${Astro.props.seoTitle ?? title ?? t.homeTitle} | Livelongwise`;
+const publisher = { '@type': 'Organization', name: 'Livelongwise', url: Astro.site!.href, logo: new URL(href('icon.png'), Astro.site).href };
+// Strukturierte Daten nur mit Angaben, die auch auf der Seite stehen.
+const structured = {
+  '@context': 'https://schema.org',
+  '@graph': updated
+    ? [
+        { '@type': 'Article', headline: Astro.props.seoTitle ?? title, description, inLanguage: lang, dateModified: updated, mainEntityOfPage: url, image, author: publisher, publisher },
+        { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t.home, item: new URL(href(`${lang}/`), Astro.site).href }, { '@type': 'ListItem', position: 2, name: title, item: url }] },
+      ]
+    : [{ '@type': 'WebSite', name: 'Livelongwise', url: Astro.site!.href, inLanguage: lang, description, publisher }],
+};
 const footerPages = (await getCollection('articles', (a) => a.data.kind === 'page' && a.id.startsWith(`${lang}/`)))
   .sort((a, b) => a.data.key.localeCompare(b.data.key));
 ---
@@ -31,20 +50,42 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={new URL(href(paths[lang]), Astro.site)} />}
-    <title>{title ? `${title} | Livelongwise` : 'Livelongwise'}</title>
+    <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
-    {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(paths[l]), Astro.site)} />)}
+    <link rel="apple-touch-icon" href={href('icon.png')} />
+    {!noindex && (
+      <Fragment>
+        {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(paths[l]), Astro.site)} />)}
+        <link rel="alternate" hreflang="x-default" href={title ? new URL(href(paths.en), Astro.site) : Astro.site} />
+        <meta property="og:site_name" content="Livelongwise" />
+        <meta property="og:type" content={updated ? 'article' : 'website'} />
+        <meta property="og:title" content={Astro.props.seoTitle ?? title ?? t.homeTitle} />
+        <meta property="og:description" content={description} />
+        <meta property="og:url" content={url} />
+        <meta property="og:locale" content={t.locale} />
+        <meta property="og:image" content={image} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={t.homeTitle} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <script type="application/ld+json" set:html={JSON.stringify(structured).replace(/</g, '\\u003c')} />
+      </Fragment>
+    )}
+    <script is:inline>try { const t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch {}</script>
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
     <header class="wrap top">
       <a class="brand" href={href(`${lang}/`)}><img src={href('favicon.svg')} alt="" width="28" height="28" />Livelongwise</a>
-      <nav aria-label={t.language}>
-        {langs.map((l) => (
-          <a href={href(paths[l])} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}>{languages[l]}</a>
-        ))}
-      </nav>
+      <div class="tools">
+        <nav aria-label={t.language}>
+          {langs.map((l) => (
+            <a href={href(paths[l])} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}>{languages[l]}</a>
+          ))}
+        </nav>
+        <ThemeToggle lang={lang} />
+      </div>
     </header>
     <main id="main">
       <div class:list={['hero', { night: scene === 'night' }]}>

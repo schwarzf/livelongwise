@@ -13,7 +13,9 @@ export const collections = {
       key: z.string(),
       kind: z.enum(['topic', 'page']),
       title: z.string(),
-      description: z.string(),
+      // Aussagekräftiger Titel für Suchergebnisse, höchstens 60 Zeichen.
+      seoTitle: z.string().max(60).optional(),
+      description: z.string().max(170),
       updated: z.string(),
       // Titelbild: Spaziergang am Tag oder Hütte bei Nacht.
       scene: z.enum(['walk', 'night']).default('walk'),
