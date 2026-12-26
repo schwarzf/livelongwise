@@ -4,6 +4,10 @@ short:
   de: "Mehr Eiweiß zum Training"
   en: "Extra protein with training"
   es: "Más proteína al entrenar"
+question:
+  de: "Verstärkt zusätzliches Eiweiß den Effekt von Krafttraining?"
+  en: "Does extra protein boost the effect of strength training?"
+  es: "¿Refuerza la proteína adicional el efecto del entrenamiento de fuerza?"
 statement:
   de: "Zusätzliches Eiweiß verstärkt den Trainingseffekt ein wenig: im Schnitt 0,3 Kilogramm mehr fettfreie Masse und 2,5 Kilogramm mehr beim Maximalgewicht."
   en: "Extra protein slightly boosts the effect of training: on average 0.3 kilograms more lean mass and 2.5 kilograms more on the maximum lift."

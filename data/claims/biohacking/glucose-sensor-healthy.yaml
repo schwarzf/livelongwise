@@ -4,6 +4,10 @@ short:
   de: "Blutzuckersensor ohne Diabetes"
   en: "Glucose sensor without diabetes"
   es: "Sensor de glucosa sin diabetes"
+question:
+  de: "Macht ein Blutzuckersensor Menschen ohne Diabetes gesünder?"
+  en: "Does a glucose sensor make people without diabetes healthier?"
+  es: "¿Mejora la salud de las personas sin diabetes un sensor de glucosa?"
 statement:
   de: "Ob ein Blutzuckersensor Menschen ohne Diabetes gesünder macht, ist nicht gezeigt."
   en: "It has not been shown that a glucose sensor makes people without diabetes healthier."

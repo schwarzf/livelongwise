@@ -4,6 +4,10 @@ short:
   de: "Genug Schlaf für das Herz"
   en: "Enough sleep for the heart"
   es: "Dormir lo suficiente para el corazón"
+question:
+  de: "Schadet zu wenig Schlaf dem Herzen?"
+  en: "Does too little sleep harm the heart?"
+  es: "¿Daña el corazón dormir demasiado poco?"
 statement:
   de: "Dauerhaft zu kurzer Schlaf erhöht möglicherweise das Risiko für Herzkrankheiten. Dafür sprechen nicht nur Beobachtungen, sondern auch genetische Studien."
   en: "Regularly sleeping too little may increase the risk of heart disease. Not only observations but also genetic studies point in this direction."

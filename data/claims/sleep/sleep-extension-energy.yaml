@@ -4,6 +4,10 @@ short:
   de: "Mehr Schlaf, weniger Kalorien"
   en: "More sleep, fewer calories"
   es: "Más sueño, menos calorías"
+question:
+  de: "Isst man weniger, wenn man länger schläft?"
+  en: "Do you eat less if you sleep longer?"
+  es: "¿Se come menos si se duerme más?"
 statement:
   de: "Kurzschläfer mit Übergewicht aßen rund 270 Kilokalorien pro Tag weniger, als sie gut eine Stunde länger schliefen."
   en: "Short sleepers with overweight ate about 270 fewer kilocalories a day when they slept a good hour longer."

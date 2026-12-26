@@ -4,6 +4,10 @@ short:
   de: "Mittelmeerkost und Lebensdauer"
   en: "Mediterranean diet and lifespan"
   es: "Dieta mediterránea y esperanza de vida"
+question:
+  de: "Verlängert Mittelmeerkost auch das Leben gesunder Menschen?"
+  en: "Does a Mediterranean diet extend the lives of healthy people too?"
+  es: "¿Alarga la dieta mediterránea también la vida de las personas sanas?"
 statement:
   de: "Wer sich näher an der Mittelmeerkost ernährt, stirbt in Beobachtungsstudien seltener früh: rund 10 % niedrigeres Sterberisiko je 2 Punkte mehr auf der Bewertungsskala."
   en: "In observational studies, people who eat closer to a Mediterranean diet are less likely to die early: about 10% lower risk of death for every 2 extra points on the scoring scale."

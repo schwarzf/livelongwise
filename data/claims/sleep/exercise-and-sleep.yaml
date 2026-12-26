@@ -4,6 +4,10 @@ short:
   de: "Bewegung für besseren Schlaf"
   en: "Exercise for better sleep"
   es: "Ejercicio para dormir mejor"
+question:
+  de: "Schläft man besser, wenn man sich mehr bewegt?"
+  en: "Do you sleep better if you move more?"
+  es: "¿Se duerme mejor si uno se mueve más?"
 statement:
   de: "Bewegung kann die Schlafqualität verbessern. Untersucht sind unter anderem Yoga und Pilates."
   en: "Exercise may improve sleep quality. Yoga and Pilates are among the types that have been studied."

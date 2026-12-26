@@ -4,6 +4,10 @@ short:
   de: "Feste Altersgrenze"
   en: "A fixed age limit"
   es: "Un límite fijo de edad"
+question:
+  de: "Gibt es für den Menschen eine feste Altersgrenze?"
+  en: "Is there a fixed upper limit to human age?"
+  es: "¿Existe un límite de edad fijo para el ser humano?"
 statement:
   de: "Ob es eine feste Obergrenze für das menschliche Leben gibt, ist offen. Studien kommen je nach Methode zu entgegengesetzten Ergebnissen."
   en: "It is unclear whether human life has a fixed upper limit. Depending on the method, studies reach opposite conclusions."

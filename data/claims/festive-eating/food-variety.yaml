@@ -4,6 +4,10 @@ short:
   de: "Vielfalt auf dem Buffet"
   en: "Variety at the buffet"
   es: "Variedad en el bufé"
+question:
+  de: "Isst man am Buffet genauso viel wie bei einem einzigen Gericht?"
+  en: "Do you eat the same amount at a buffet as with a single dish?"
+  es: "¿Se come lo mismo en un bufé que con un solo plato?"
 statement:
   de: "Je mehr Verschiedenes auf dem Tisch steht, desto mehr essen Menschen im Schnitt."
   en: "The more different foods are on the table, the more people eat on average."

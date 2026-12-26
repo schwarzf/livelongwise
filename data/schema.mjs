@@ -6,6 +6,8 @@ const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 export const languages = ['de', 'en', 'es'];
 const translated = z.strictObject({ de: z.string().min(1), en: z.string().min(1), es: z.string().min(1) });
 
+const question = z.string().regex(/^.{10,110}\?$/, 'muss eine ganze Frage sein');
+
 export const sourceSchema = z.strictObject({
   id,
   title: z.string().min(1),
@@ -26,6 +28,8 @@ export const claimSchema = z.strictObject({
   topic: id,
   // Kurztitel für Übersicht und Kopfzeile.
   short: translated,
+  // Frage des Tages, beantwortbar mit Ja (gut belegt), Nein (kein Nutzen, Risiko) oder „Noch offen“.
+  question: z.strictObject({ de: question, en: question, es: question }).optional(),
   statement: translated,
   certainty: z.enum(['high', 'moderate', 'low', 'very-low']),
   direction: z.enum(['benefit', 'none', 'harm', 'mixed']),

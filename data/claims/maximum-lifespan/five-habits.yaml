@@ -4,6 +4,10 @@ short:
   de: "Fünf gute Gewohnheiten"
   en: "Five good habits"
   es: "Cinco buenos hábitos"
+question:
+  de: "Bringen fünf gesunde Gewohnheiten wirklich mehr als zehn zusätzliche Lebensjahre?"
+  en: "Do five healthy habits really add more than ten years of life?"
+  es: "¿Suman de verdad cinco hábitos sanos más de diez años de vida?"
 statement:
   de: "Menschen, die mit 50 alle fünf gesunden Gewohnheiten hatten, lebten rechnerisch 12 bis 14 Jahre länger als Menschen mit keiner davon."
   en: "People who had all five healthy habits at 50 lived an estimated 12 to 14 years longer than people with none of them."

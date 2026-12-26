@@ -4,6 +4,10 @@ short:
   de: "Tempo-Training am Computer"
   en: "Speed training on a computer"
   es: "Entrenar la velocidad en el ordenador"
+question:
+  de: "Kann ein Tempo-Training am Computer Demenz verhindern?"
+  en: "Can speed training on a computer prevent dementia?"
+  es: "¿Puede un entrenamiento de velocidad en el ordenador evitar la demencia?"
 statement:
   de: "Wer am Computer schnelles Erkennen übte und später auffrischte, bekam in 20 Jahren seltener eine Demenz-Diagnose: 40 statt 49 von 100."
   en: "People who practised fast recognition on a computer and later had refreshers were diagnosed with dementia less often over 20 years: 40 instead of 49 in 100."

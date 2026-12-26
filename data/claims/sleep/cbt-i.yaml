@@ -4,6 +4,10 @@ short:
   de: "Verhaltenstherapie bei Schlafstörungen"
   en: "Behavioural therapy for insomnia"
   es: "Terapia conductual para el insomnio"
+question:
+  de: "Hilft eine Verhaltenstherapie gegen chronische Schlafstörungen?"
+  en: "Does behavioural therapy help with chronic insomnia?"
+  es: "¿Ayuda la terapia de conducta contra el insomnio crónico?"
 statement:
   de: "Die kognitive Verhaltenstherapie bei Insomnie (KVT-I) hilft bei chronischen Schlafstörungen. Betroffene schliefen im Schnitt 19 Minuten schneller ein und lagen nachts 26 Minuten weniger wach."
   en: "Cognitive behavioural therapy for insomnia (CBT-I) helps with chronic insomnia. On average, people fell asleep 19 minutes faster and spent 26 fewer minutes awake at night."

@@ -4,6 +4,10 @@ short:
   de: "Koffein früh genug weglassen"
   en: "Stopping caffeine early enough"
   es: "Dejar la cafeína a tiempo"
+question:
+  de: "Kann Kaffee am späten Nachmittag noch Schlaf kosten?"
+  en: "Can coffee in the late afternoon still cost you sleep?"
+  es: "¿Puede un café a última hora de la tarde quitarte sueño?"
 statement:
   de: "Koffein kostet Schlaf: In Studien waren es im Schnitt 45 Minuten pro Nacht. Eine Tasse Kaffee sollte den Berechnungen zufolge knapp 9 Stunden vor dem Schlafengehen getrunken sein."
   en: "Caffeine costs sleep: 45 minutes a night on average in studies. According to the calculations, a cup of coffee should be finished almost 9 hours before bedtime."

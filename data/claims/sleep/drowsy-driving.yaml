@@ -4,6 +4,10 @@ short:
   de: "Übermüdet Auto fahren"
   en: "Driving while tired"
   es: "Conducir con sueño"
+question:
+  de: "Kann man mit weniger als vier Stunden Schlaf sicher Auto fahren?"
+  en: "Can you drive safely on less than four hours of sleep?"
+  es: "¿Se puede conducir con seguridad habiendo dormido menos de cuatro horas?"
 statement:
   de: "Unter Fahrern, die einen Unfall hatten, waren die mit weniger als 4 Stunden Schlaf in den letzten 24 Stunden viel häufiger selbst schuld als ausgeschlafene. Das Chancenverhältnis lag bei rund 15."
   en: "Among drivers who had a crash, those with less than 4 hours of sleep in the past 24 hours were much more often to blame than well-rested drivers. The odds ratio was about 15."

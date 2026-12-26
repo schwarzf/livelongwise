@@ -4,6 +4,10 @@ short:
   de: "Kraft, Ausdauer und Knochenbrüche"
   en: "Strength, endurance and fractures"
   es: "Fuerza, resistencia y fracturas"
+question:
+  de: "Verhindert Kraft- und Ausdauertraining Hüftbrüche?"
+  en: "Does strength and endurance training prevent hip fractures?"
+  es: "¿Evita fracturas de cadera entrenar fuerza y resistencia?"
 statement:
   de: "Menschen ab 50, die Kraft und Ausdauer trainieren, brechen sich seltener die Hüfte. In einer Studie aus Südkorea mit zwei Millionen Menschen war das Risiko rund 40 % niedriger als bei Inaktiven."
   en: "People from age 50 who train both strength and endurance break a hip less often. In a South Korean study of two million people, the risk was about 40% lower than in inactive people."

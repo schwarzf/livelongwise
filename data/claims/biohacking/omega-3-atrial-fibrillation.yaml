@@ -4,6 +4,10 @@ short:
   de: "Omega-3-Kapseln und Herzrhythmus"
   en: "Omega-3 capsules and heart rhythm"
   es: "Cápsulas de omega-3 y ritmo cardíaco"
+question:
+  de: "Sind Omega-3-Kapseln völlig frei von Risiken?"
+  en: "Are omega-3 capsules completely free of risks?"
+  es: "¿Están las cápsulas de omega-3 totalmente libres de riesgos?"
 statement:
   de: "Omega-3-Kapseln erhöhen das Risiko für Vorhofflimmern, bei mehr als 1 Gramm am Tag stärker als bei weniger."
   en: "Omega-3 capsules raise the risk of atrial fibrillation, more so above 1 gram a day than below."

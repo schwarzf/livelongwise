@@ -4,6 +4,10 @@ short:
   de: "Vorhofflimmern bei sehr viel Training"
   en: "Atrial fibrillation with very high volumes"
   es: "Fibrilación auricular con volúmenes muy altos"
+question:
+  de: "Gilt beim Ausdauertraining für das Herz: je mehr, desto besser?"
+  en: "With endurance training, is more always better for the heart?"
+  es: "En el entrenamiento de resistencia, ¿cuanto más, mejor para el corazón?"
 statement:
   de: "Sehr viel Ausdauertraining, etwa ab 6 bis 7 Stunden pro Woche, geht mit mehr Vorhofflimmern einher. Moderate Mengen gehen mit weniger einher."
   en: "Very high endurance training volumes, from about 6 to 7 hours a week, are linked to more atrial fibrillation. Moderate amounts are linked to less."

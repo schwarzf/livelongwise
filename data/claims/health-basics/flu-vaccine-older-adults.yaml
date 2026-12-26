@@ -4,6 +4,10 @@ short:
   de: "Grippeimpfung im Alter"
   en: "Flu vaccination in older age"
   es: "Vacuna de la gripe en la vejez"
+question:
+  de: "Schützt die Grippeimpfung auch ältere Menschen?"
+  en: "Does the flu vaccine protect older people too?"
+  es: "¿Protege la vacuna de la gripe también a las personas mayores?"
 statement:
   de: "Die Grippeimpfung schützt ältere Menschen vor grippeähnlichen Erkrankungen: In einer Saison traf es rund 3,5 statt 6 von 100."
   en: "Flu vaccination protects older people from flu-like illness: in one season it affected about 3.5 instead of 6 in 100."

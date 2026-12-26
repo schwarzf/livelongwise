@@ -4,6 +4,10 @@ short:
   de: "Multivitamintabletten"
   en: "Multivitamin tablets"
   es: "Comprimidos multivitamínicos"
+question:
+  de: "Verlängern Multivitamintabletten das Leben?"
+  en: "Do multivitamin tablets extend life?"
+  es: "¿Alargan la vida los comprimidos multivitamínicos?"
 statement:
   de: "Multivitamintabletten verlängern das Leben nicht."
   en: "Multivitamin tablets do not extend life."

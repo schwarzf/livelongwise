@@ -4,6 +4,10 @@ short:
   de: "Rundum-Check ohne Anlass"
   en: "General check-ups without a reason"
   es: "Chequeo general sin motivo"
+question:
+  de: "Verlängert ein allgemeiner Gesundheits-Check ohne Anlass das Leben?"
+  en: "Does a general health check without a specific reason extend life?"
+  es: "¿Alarga la vida un chequeo general sin motivo concreto?"
 statement:
   de: "Allgemeine Gesundheits-Checks senken die Sterblichkeit nicht."
   en: "General health check-ups do not lower mortality."

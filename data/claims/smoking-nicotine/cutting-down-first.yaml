@@ -4,6 +4,10 @@ short:
   de: "Erst reduzieren statt sofort aufhören"
   en: "Cutting down first instead of stopping at once"
   es: "Reducir primero en lugar de dejarlo de golpe"
+question:
+  de: "Klappt der Rauchstopp besser, wenn man erst langsam reduziert?"
+  en: "Is it easier to quit smoking if you cut down slowly first?"
+  es: "¿Se deja de fumar mejor si primero se reduce poco a poco?"
 statement:
   de: "Schrittweises Reduzieren führt nicht häufiger zum Rauchstopp als ein fester Tag, an dem Schluss ist. Schlechter ist es aber auch nicht."
   en: "Cutting down step by step does not lead to quitting more often than a fixed quit day. But it is no worse either."

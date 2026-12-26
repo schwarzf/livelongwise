@@ -4,6 +4,10 @@ short:
   de: "Ein Monat ohne Alkohol"
   en: "A month without alcohol"
   es: "Un mes sin alcohol"
+question:
+  de: "Führt ein Monat ohne Alkohol dazu, dass man danach dauerhaft weniger trinkt?"
+  en: "Does a month without alcohol lead people to drink less in the long run?"
+  es: "¿Hace un mes sin alcohol que después se beba menos de forma duradera?"
 statement:
   de: "Wer einen Monat pausiert, trinkt im Schnitt auch ein halbes Jahr später weniger und fühlt sich wohler."
   en: "People who take a month off drink less on average six months later too, and feel better."

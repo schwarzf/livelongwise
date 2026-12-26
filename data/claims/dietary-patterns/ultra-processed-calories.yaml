@@ -4,6 +4,10 @@ short:
   de: "Hochverarbeitetes und Kalorien"
   en: "Ultra-processed food and calories"
   es: "Ultraprocesados y calorías"
+question:
+  de: "Isst man von Fertigprodukten genauso viel wie von wenig Verarbeitetem?"
+  en: "Do people eat the same amount of ultra-processed food as of less processed food?"
+  es: "¿Se come la misma cantidad de ultraprocesados que de alimentos poco procesados?"
 statement:
   de: "Von hochverarbeiteten Lebensmitteln essen Menschen leicht zu viel. In einem Versuch waren es rund 500 Kilokalorien mehr am Tag, und die Teilnehmenden nahmen in zwei Wochen fast ein Kilo zu."
   en: "It is easy to eat too much ultra-processed food. In one experiment, people ate about 500 kilocalories more a day and gained almost a kilogram in two weeks."

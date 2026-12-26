@@ -4,6 +4,10 @@ short:
   de: "Vitamin-E-Kapseln"
   en: "Vitamin E capsules"
   es: "Cápsulas de vitamina E"
+question:
+  de: "Schützen Vitamin-E-Kapseln das Herz?"
+  en: "Do vitamin E capsules protect the heart?"
+  es: "¿Protegen el corazón las cápsulas de vitamina E?"
 statement:
   de: "Vitamin-E-Kapseln verlängern das Leben nicht und beugen Herzkrankheiten insgesamt nicht nachweisbar vor."
   en: "Vitamin E capsules do not extend life and have not been shown to prevent heart disease overall."

@@ -4,6 +4,10 @@ short:
   de: "Herzinfarkte an Weihnachten"
   en: "Heart attacks at Christmas"
   es: "Infartos en Navidad"
+question:
+  de: "Sind Herzinfarkte an Heiligabend so selten wie an anderen Tagen?"
+  en: "Are heart attacks as rare on Christmas Eve as on other days?"
+  es: "¿Son los infartos en Nochebuena tan poco frecuentes como otros días?"
 statement:
   de: "In Schweden gab es rund um Weihnachten und Neujahr 15 % mehr Herzinfarkte als sonst, an Heiligabend sogar 37 % mehr."
   en: "In Sweden, there were 15% more heart attacks than usual around Christmas and New Year, and as many as 37% more on Christmas Eve."

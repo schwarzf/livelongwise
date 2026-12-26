@@ -4,6 +4,10 @@ short:
   de: "Cholesterin senken und Demenz"
   en: "Lowering cholesterol and dementia"
   es: "Bajar el colesterol y demencia"
+question:
+  de: "Schützt es vor Demenz, das Cholesterin zu senken?"
+  en: "Does lowering cholesterol protect against dementia?"
+  es: "¿Protege de la demencia bajar el colesterol?"
 statement:
   de: "In 15 Studien verhinderten Cholesterinsenker in knapp drei Jahren keine Demenz. Ob Jahrzehnte mit niedrigeren Werten schützen, ist offen."
   en: "In 15 trials, cholesterol-lowering medicines did not prevent dementia over almost three years. Whether decades of lower values protect is open."

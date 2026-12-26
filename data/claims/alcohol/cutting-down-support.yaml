@@ -4,6 +4,10 @@ short:
   de: "Beratung hilft beim Reduzieren"
   en: "Advice helps people cut down"
   es: "El consejo ayuda a beber menos"
+question:
+  de: "Hilft schon ein kurzes Gespräch in der Arztpraxis, weniger Alkohol zu trinken?"
+  en: "Does even a short talk with a doctor help people drink less alcohol?"
+  es: "¿Ayuda una breve charla en la consulta a beber menos alcohol?"
 statement:
   de: "Schon ein kurzes Gespräch in der Arztpraxis hilft: Menschen mit riskantem Konsum tranken ein Jahr später rund 20 Gramm Alkohol pro Woche weniger als ohne Beratung."
   en: "Even a short talk with a doctor or nurse helps: a year later, people with risky drinking drank about 20 grams less alcohol a week than without advice."

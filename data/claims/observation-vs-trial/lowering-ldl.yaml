@@ -4,6 +4,10 @@ short:
   de: "Hohes LDL-Cholesterin senken"
   en: "Lowering high LDL cholesterol"
   es: "Bajar el colesterol LDL alto"
+question:
+  de: "Verhindert es Herzinfarkte und Schlaganfälle, hohes LDL-Cholesterin zu senken?"
+  en: "Does lowering high LDL cholesterol prevent heart attacks and strokes?"
+  es: "¿Evita infartos e ictus bajar el colesterol LDL alto?"
 statement:
   de: "Je 1 mmol/l weniger LDL-Cholesterin gab es in 26 Studien rund 22 % weniger schwere Herz-Kreislauf-Ereignisse und 10 % weniger Todesfälle."
   en: "For each 1 mmol/l less LDL cholesterol, 26 trials found about 22% fewer major cardiovascular events and 10% fewer deaths."

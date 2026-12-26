@@ -4,6 +4,10 @@ short:
   de: "Weniger Stürze ab 60"
   en: "Fewer falls from age 60"
   es: "Menos caídas desde los 60"
+question:
+  de: "Können Übungsprogramme ab 60 Stürze verhindern?"
+  en: "Can exercise programmes prevent falls from age 60?"
+  es: "¿Pueden los programas de ejercicio evitar caídas a partir de los 60?"
 statement:
   de: "Bei Menschen ab 60 senken Übungsprogramme die Zahl der Stürze um etwa 23 %. Auf 1.000 Personen gerechnet sind das rund 195 Stürze weniger pro Jahr."
   en: "In people aged 60 and over, exercise programmes reduce the number of falls by about 23%. That is around 195 fewer falls a year per 1,000 people."

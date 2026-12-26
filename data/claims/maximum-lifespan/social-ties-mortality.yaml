@@ -4,6 +4,10 @@ short:
   de: "Kontakt zu anderen"
   en: "Contact with others"
   es: "Contacto con otras personas"
+question:
+  de: "Leben Menschen länger, weil sie viele Kontakte haben?"
+  en: "Do people live longer because they have many social contacts?"
+  es: "¿Viven más las personas porque tienen muchos contactos?"
 statement:
   de: "Menschen mit wenig sozialen Kontakten haben ein um rund 30 % höheres Sterberisiko. Bei gefühlter Einsamkeit sind es rund 14 %."
   en: "People with few social contacts have a risk of death that is about 30% higher. For feeling lonely it is about 14%."

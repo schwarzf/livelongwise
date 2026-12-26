@@ -4,6 +4,10 @@ short:
   de: "Besserer Schlaf, bessere Psyche"
   en: "Better sleep, better mental health"
   es: "Dormir mejor, sentirse mejor"
+question:
+  de: "Geht es der Psyche besser, wenn man seinen Schlaf verbessert?"
+  en: "Does mental health improve when you improve your sleep?"
+  es: "¿Mejora el ánimo cuando se mejora el sueño?"
 statement:
   de: "Wer seinen Schlaf verbessert, fühlt sich oft auch psychisch besser. In 65 randomisierten Studien gingen depressive Beschwerden, Ängste und Stress zurück."
   en: "Improving sleep often improves mental health too. In 65 randomised trials, depressive symptoms, anxiety and stress decreased."

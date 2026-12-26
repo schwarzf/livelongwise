@@ -4,6 +4,10 @@ short:
   de: "Gewicht über die Feiertage"
   en: "Weight over the holidays"
   es: "El peso en las fiestas"
+question:
+  de: "Nehmen Erwachsene über die Feiertage im Schnitt mehrere Kilo zu?"
+  en: "Do adults gain several kilos on average over the holidays?"
+  es: "¿Engordan los adultos varios kilos de media en las fiestas?"
 statement:
   de: "Über die Feiertage nehmen Erwachsene im Schnitt nur knapp 0,4 Kilo zu, nicht mehrere Kilo."
   en: "Over the holidays, adults gain only just under 0.4 kg on average, not several kilos."

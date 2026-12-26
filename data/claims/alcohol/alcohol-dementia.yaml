@@ -4,6 +4,10 @@ short:
   de: "Demenz"
   en: "Dementia"
   es: "Demencia"
+question:
+  de: "Schützt ein wenig Alkohol vor Demenz?"
+  en: "Does a little alcohol protect against dementia?"
+  es: "¿Protege de la demencia un poco de alcohol?"
 statement:
   de: "Genetische Auswertungen deuten darauf hin, dass das Demenzrisiko mit jeder Menge Alkohol steigt."
   en: "Genetic analyses suggest that the risk of dementia rises with any amount of alcohol."

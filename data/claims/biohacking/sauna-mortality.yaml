@@ -4,6 +4,10 @@ short:
   de: "Sauna und Lebenserwartung"
   en: "Sauna and life expectancy"
   es: "Sauna y esperanza de vida"
+question:
+  de: "Verlängert regelmäßiges Saunieren das Leben?"
+  en: "Does regular sauna use extend life?"
+  es: "¿Alarga la vida ir a la sauna con regularidad?"
 statement:
   de: "Finnische Männer, die 4- bis 7-mal pro Woche in die Sauna gingen, starben seltener als Männer mit einem Saunagang pro Woche."
   en: "Finnish men who used a sauna 4 to 7 times a week died less often than men who went once a week."

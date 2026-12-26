@@ -4,6 +4,10 @@ short:
   de: "Langsamer essen"
   en: "Eating more slowly"
   es: "Comer más despacio"
+question:
+  de: "Isst man weniger, wenn man langsamer isst?"
+  en: "Do you eat less if you eat more slowly?"
+  es: "¿Se come menos si se come más despacio?"
 statement:
   de: "Wer langsamer isst, nimmt bei derselben Mahlzeit im Schnitt weniger Energie auf und ist danach nicht hungriger."
   en: "People who eat more slowly take in less energy at the same meal on average and are no hungrier afterwards."

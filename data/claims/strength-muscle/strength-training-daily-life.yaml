@@ -4,6 +4,10 @@ short:
   de: "Alltag im Alter"
   en: "Everyday life in later years"
   es: "La vida diaria en la vejez"
+question:
+  de: "Stehen ältere Menschen nach regelmäßigem Krafttraining leichter vom Stuhl auf?"
+  en: "Do older people get up from a chair more easily after regular strength training?"
+  es: "¿Se levantan mejor de la silla las personas mayores tras entrenar fuerza con regularidad?"
 statement:
   de: "Ältere Menschen stehen nach regelmäßigem Krafttraining deutlich leichter vom Stuhl auf und gehen etwas schneller."
   en: "After regular strength training, older people find it much easier to get up from a chair and walk slightly faster."

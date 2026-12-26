@@ -4,6 +4,10 @@ short:
   de: "Melatonin"
   en: "Melatonin"
   es: "Melatonina"
+question:
+  de: "Hilft Melatonin Erwachsenen mit Schlafstörungen?"
+  en: "Does melatonin help adults with insomnia?"
+  es: "¿Ayuda la melatonina a los adultos con insomnio?"
 statement:
   de: "Bei Erwachsenen mit Schlafstörungen bringt Melatonin wenig: In einer Auswertung schliefen sie mit einem Retardpräparat etwa 5 bis 6 Minuten schneller ein, eine andere fand keinen Effekt."
   en: "Melatonin does little for adults with insomnia: in one analysis they fell asleep about 5 to 6 minutes faster with a prolonged-release product, another found no effect."

@@ -4,6 +4,10 @@ short:
   de: "Schrittzähler und Fitnessuhr"
   en: "Step counters and fitness watches"
   es: "Podómetro y reloj deportivo"
+question:
+  de: "Bringt ein Schrittzähler Menschen dazu, mehr zu gehen?"
+  en: "Does a step counter get people to walk more?"
+  es: "¿Hace un podómetro que la gente camine más?"
 statement:
   de: "Wer einen Schrittzähler oder eine Fitnessuhr trägt, geht im Schnitt rund 1.800 Schritte am Tag mehr."
   en: "People who wear a step counter or fitness watch walk about 1,800 more steps a day on average."

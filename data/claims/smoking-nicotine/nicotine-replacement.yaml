@@ -4,6 +4,10 @@ short:
   de: "Pflaster, Kaugummi und Spray"
   en: "Patches, gum and spray"
   es: "Parches, chicles y espray"
+question:
+  de: "Erhöhen Nikotinpflaster und -kaugummi die Chance, rauchfrei zu werden?"
+  en: "Do nicotine patches and gum raise the chance of becoming smoke-free?"
+  es: "¿Aumentan los parches y chicles de nicotina la probabilidad de dejar de fumar?"
 statement:
   de: "Nikotinpflaster, -kaugummi und ähnliche Mittel erhöhen die Chance, rauchfrei zu werden, um rund die Hälfte."
   en: "Nicotine patches, gum and similar products raise the chance of quitting by about half."

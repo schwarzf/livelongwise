@@ -20,6 +20,15 @@
 - Motivierend heißt: den nächsten machbaren Schritt zeigen. Nicht: mehr versprechen, als die Studien hergeben.
 - `npm test` prüft Satzlänge, ersten Schritt und gleichen Aufbau in allen Sprachen.
 
+## Frage des Tages
+
+Jede Aussage kann eine `question` in allen Sprachen haben. Dann erscheint sie auf der Startseite.
+
+- Eine ganze Frage, die ohne den Artikel verständlich ist: „Ist eine einzige Zigarette am Tag fast harmlos?“, nicht „Nur eine Zigarette am Tag“.
+- Die richtige Antwort ergibt sich aus dem Urteil: „Gut belegt“ heißt Ja, „Kein Nutzen gezeigt“ und „Mögliches Risiko“ heißen Nein, alles andere heißt „Noch offen“. Die Frage muss dazu passen.
+- Bei einem reinen Zusammenhang nach der Ursache fragen („Leben Menschen länger, weil …?“), sonst stimmt „Noch offen“ nicht.
+- Passt keine klare Frage, bleibt das Feld weg.
+
 ## Sicherheit
 - Allgemeine Information, keine Diagnose oder Behandlung.
 - Keine Dosierungen für verschreibungspflichtige oder experimentelle Mittel.

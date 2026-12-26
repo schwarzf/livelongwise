@@ -4,6 +4,10 @@ short:
   de: "Krafttraining und Lebensdauer"
   en: "Strength training and lifespan"
   es: "Entrenamiento de fuerza y esperanza de vida"
+question:
+  de: "Verlängert Krafttraining das Leben?"
+  en: "Does strength training extend life?"
+  es: "¿Alarga la vida entrenar la fuerza?"
 statement:
   de: "Menschen, die Krafttraining machen, sterben in Beobachtungsstudien seltener früh, rund 10 bis 17 % weniger. Am günstigsten waren etwa 30 bis 60 Minuten pro Woche."
   en: "In observational studies, people who do strength training are less likely to die early, by about 10 to 17%. Around 30 to 60 minutes a week looked best."

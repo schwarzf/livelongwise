@@ -4,6 +4,10 @@ short:
   de: "Schäden durch E-Zigaretten"
   en: "Harm from e-cigarettes"
   es: "Daños de los cigarrillos electrónicos"
+question:
+  de: "Sind E-Zigaretten harmlos?"
+  en: "Are e-cigarettes harmless?"
+  es: "¿Son inofensivos los cigarrillos electrónicos?"
 statement:
   de: "Wer dampft, hat häufiger Herz-, Gefäß- und Lungenkrankheiten als Menschen, die es nicht tun. Dampfen und Rauchen zusammen ging mit den höchsten Risiken einher."
   en: "People who vape have heart, vascular and lung disease more often than people who do not. Vaping and smoking together went along with the highest risks."

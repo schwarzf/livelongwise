@@ -177,10 +177,14 @@ Werte aus den unten zitierten Studien, umgerechnet auf 1.000. „Rechnung“ = v
 
 Achtung Falle: Dieselbe Seite nennt in der Liste schon „45 bis 75“ für die Mammographie, im Text aber „Ab August 2027“ für 45 bis 49. Heute (Dezember 2026) gilt der Anspruch also ab 50.
 
-**Aus Suchergebnissen (Seiten nicht selbst gelesen, vor Veröffentlichung prüfen):**
-- Lungen-CT als Kassenleistung seit April 2026; Voraussetzung mindestens 25 Jahre geraucht und mindestens 15 Packungsjahre (Bundesgesundheitsministerium).
-- Darm: Wahlfreiheit zwischen Spiegelung und Stuhltest für beide Geschlechter ab 50 seit April 2025; Einladungen mit 50, 55, 60 und 65 (KBV).
-- Mammographie ab 45: G-BA-Beschluss vom 15. Oktober 2026; persönliche Einladungen voraussichtlich ab Januar 2028 (KBV, Pharmazeutische Zeitung).
+**Gelesen auf g-ba.de (26. Dezember 2026):**
+- **Lunge:** Seit April 2026 für aktive und ehemalige stark Rauchende von 50 bis 75, mindestens 25 Jahre und mindestens 15 Packungsjahre, Rauchpausen höchstens 10 Jahre. Bei unauffälligem Befund erneut nach 12 Monaten.
+- **Darm:** Frauen und Männer ab 50 zweimal eine Spiegelung im Abstand von zehn Jahren oder alle zwei Jahre ein Stuhltest. Einladungen mit 50, 55, 60 und 65.
+- **Mammographie ab 45:** Beschluss vom 15. Oktober 2026, Selbstanmeldung voraussichtlich ab 1. August 2027, Einladungen ab 1. Januar 2028. Der Beschluss wurde laut Pressemitteilung noch vom Ministerium geprüft. Der G-BA nennt mehr Überdiagnosen ausdrücklich als möglichen Schaden, den er abgewogen hat.
+- **Haut und Check-up auf dem Prüfstand:** Der G-BA überprüft beide Angebote im Auftrag des Gesetzgebers bis Ende 2027, bei der Haut auch ein Screening nach Risiko. Bis dahin gilt: Haut ab 35 alle zwei Jahre, Check-up einmal zwischen 18 und 34, ab 35 alle drei Jahre.
+- **Widerspruch zwischen zwei amtlichen Seiten:** Abtasten der Brust laut G-BA-Seite ab 20, laut gesund.bund.de ab 30. Vor Veröffentlichung in der Krebsfrüherkennungs-Richtlinie nachsehen.
+
+**Weiter nur aus Suchergebnissen (vor Veröffentlichung prüfen):**
 - PSA: zur Früherkennung weiter Selbstzahlerleistung. Der G-BA berät seit 16. Oktober 2025 über PSA plus MRT; ein Beschluss wurde nicht gefunden.
 
 ## Widersprüche und Gegenbelege
@@ -239,5 +243,5 @@ Die ersten drei Punkte sind weitere Belege mit Zitat (Sicherheit in Klammern).
 Datum: 2026-12-26. Werkzeug: lit.py (PubMed, Europe PMC), WebSearch und gesund.bund.de für Behördenangaben.
 - Suchen unter anderem: Estimated Lifetime Gained With Cancer Screening Tests; NordICC; COLONPREV; SCREESCO; ERSPC 23-year; ProScreen; Göteborg-2; PROBASE; NHS-Galleri; PATHFINDER 2; whole-body MRI screening; skin cancer screening Germany; NELSON; National Lung Screening Trial; lung cancer screening overdiagnosis; mammography overdiagnosis; Independent UK Panel; WISDOM; MASAI; HPV vaccination cervical cancer mortality; HPV screening rural India; Helicobacter pylori eradication; CHALLENGE; smoking cessation; alcohol cancer; digital rectal examination; all-cause mortality cancer screening; Noncancer-related mortality.
 - Volltextteile gelesen: 38680938, 31422585, 40853661, 42776074, 42773209, 42773207, 30932247, 41290328.
-- Nicht zugänglich: Volltexte von NordICC 2026, ERSPC 2025, Bretthauer 2023; Seiten von G-BA, BMG und FDA (Netzwerkregeln der Sitzung). Inhalte der Korrekturen zu NordICC, COLONPREV, ERSPC und WISDOM nicht geprüft.
+- Nicht zugänglich: Volltexte von NordICC 2026, ERSPC 2025, Bretthauer 2023; Seiten von BMG und FDA (die G-BA-Seiten wurden später nachgelesen). Inhalte der Korrekturen zu NordICC, COLONPREV, ERSPC und WISDOM nicht geprüft.
 - Nicht erschöpfend: keine eigene systematische Übersicht; Komplikationsraten der Spiegelung im deutschen Alltag wurden nicht recherchiert.

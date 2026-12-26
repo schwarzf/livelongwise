@@ -4,6 +4,10 @@ short:
   de: "Größe von Teller und Portion"
   en: "Plate and portion size"
   es: "Tamaño del plato y de la ración"
+question:
+  de: "Isst man von größeren Tellern und aus größeren Packungen mehr?"
+  en: "Do people eat more from larger plates and packs?"
+  es: "¿Se come más con platos y envases más grandes?"
 statement:
   de: "Von größeren Portionen, Packungen und Tellern essen Menschen mehr. Kleinere helfen, ohne Zählen weniger zu essen."
   en: "People eat more from larger portions, packages and plates. Smaller ones help you eat less without counting."

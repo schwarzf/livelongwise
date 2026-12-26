@@ -4,6 +4,10 @@ short:
   de: "Blutdruck senken und Demenz"
   en: "Lowering blood pressure and dementia"
   es: "Bajar la tensión y demencia"
+question:
+  de: "Senkt die Behandlung von Bluthochdruck das Risiko für Demenz?"
+  en: "Does treating high blood pressure lower the risk of dementia?"
+  es: "¿Reduce el riesgo de demencia tratar la hipertensión?"
 statement:
   de: "Wird Bluthochdruck behandelt, erkranken etwas weniger Menschen an Demenz. In einer Studie mit fast 34.000 Menschen in China waren es 15 % weniger."
   en: "When high blood pressure is treated, slightly fewer people develop dementia. In a trial of almost 34,000 people in China, it was 15% fewer."

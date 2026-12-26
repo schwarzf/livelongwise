@@ -4,6 +4,10 @@ short:
   de: "Alkohol am Abend"
   en: "Alcohol in the evening"
   es: "Alcohol por la noche"
+question:
+  de: "Ist ein Glas Alkohol am Abend gut für den Schlaf?"
+  en: "Is a drink in the evening good for your sleep?"
+  es: "¿Es buena para el sueño una copa por la noche?"
 statement:
   de: "Alkohol stört den Traumschlaf (REM-Schlaf), und zwar schon ab etwa zwei Standardgetränken. Schneller einschlafen lässt er erst in großen Mengen."
   en: "Alcohol disrupts dream sleep (REM sleep), starting at about two standard drinks. It only helps people fall asleep faster in large amounts."

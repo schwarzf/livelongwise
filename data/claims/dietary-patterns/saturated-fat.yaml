@@ -4,6 +4,10 @@ short:
   de: "Weniger gesättigtes Fett"
   en: "Less saturated fat"
   es: "Menos grasa saturada"
+question:
+  de: "Nützt es dem Herzen, jahrelang weniger gesättigtes Fett zu essen?"
+  en: "Does eating less saturated fat for years benefit the heart?"
+  es: "¿Beneficia al corazón comer menos grasa saturada durante años?"
 statement:
   de: "Wer gesättigtes Fett mindestens zwei Jahre lang verringert, hat seltener Herz-Kreislauf-Ereignisse, im Schnitt 17 % weniger. Ohne Vorerkrankung müssen das etwa 56 Menschen vier Jahre lang tun, damit einer davon profitiert."
   en: "People who cut saturated fat for at least two years have fewer cardiovascular events, 17% fewer on average. Without existing disease, about 56 people need to do this for four years for one of them to benefit."

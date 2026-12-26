@@ -4,6 +4,10 @@ short:
   de: "Viel Wurst und verarbeitetes Fleisch"
   en: "Lots of processed meat"
   es: "Mucha carne procesada"
+question:
+  de: "Ist es unbedenklich, jeden Tag Wurst zu essen?"
+  en: "Is it fine to eat processed meat every day?"
+  es: "¿Es inofensivo comer embutido todos los días?"
 statement:
   de: "Jede tägliche Portion verarbeitetes Fleisch geht mit einem rund 23 % höheren Sterberisiko einher, bei unverarbeitetem rotem Fleisch sind es rund 10 %."
   en: "Each daily serving of processed meat goes along with a risk of death about 23% higher. For unprocessed red meat it is about 10%."

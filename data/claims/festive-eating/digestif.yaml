@@ -4,6 +4,10 @@ short:
   de: "Schnaps nach dem Essen"
   en: "Schnapps after a meal"
   es: "Licor después de comer"
+question:
+  de: "Hilft ein Schnaps nach dem Essen bei der Verdauung?"
+  en: "Does a shot of spirits after a meal help digestion?"
+  es: "¿Ayuda a la digestión un licor después de comer?"
 statement:
   de: "Ein Verdauungsschnaps leert den Magen nicht schneller. Mit Wein und Schnaps zum Käsefondue dauerte es sogar deutlich länger als mit Tee und Wasser."
   en: "A digestif does not empty the stomach faster. With wine and schnapps alongside a cheese fondue, it even took much longer than with tea and water."

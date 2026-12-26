@@ -4,6 +4,10 @@ short:
   de: "Gene und Lebensdauer"
   en: "Genes and lifespan"
   es: "Genes y duración de la vida"
+question:
+  de: "Bestimmen vor allem die Gene, wie alt wir werden?"
+  en: "Do our genes mainly decide how old we get?"
+  es: "¿Deciden sobre todo los genes la edad a la que llegamos?"
 statement:
   de: "Wie stark Gene die Lebensdauer bestimmen, ist umstritten. Schätzungen reichen von unter 10 % bis über 50 %."
   en: "How strongly genes determine lifespan is disputed. Estimates range from below 10% to above 50%."

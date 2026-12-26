@@ -4,6 +4,10 @@ short:
   de: "Nur eine Zigarette am Tag"
   en: "Just one cigarette a day"
   es: "Solo un cigarrillo al día"
+question:
+  de: "Ist eine einzige Zigarette am Tag fast harmlos?"
+  en: "Is just one cigarette a day almost harmless?"
+  es: "¿Es casi inofensivo un solo cigarrillo al día?"
 statement:
   de: "Schon eine Zigarette am Tag geht mit einem deutlich höheren Herzrisiko einher: etwa der Hälfte des Zusatzrisikos einer ganzen Schachtel bei Männern, einem Drittel bei Frauen."
   en: "Even one cigarette a day goes along with a clearly higher heart risk: about half the extra risk of a whole pack in men and a third in women."

@@ -4,6 +4,10 @@ short:
   de: "„Gutes“ HDL-Cholesterin erhöhen"
   en: "Raising “good” HDL cholesterol"
   es: "Subir el colesterol HDL «bueno»"
+question:
+  de: "Schützt ein Mittel das Herz, weil es das „gute“ HDL-Cholesterin erhöht?"
+  en: "Does a drug protect the heart because it raises “good” HDL cholesterol?"
+  es: "¿Protege un fármaco el corazón porque sube el colesterol HDL «bueno»?"
 statement:
   de: "Ein Mittel, das das HDL-Cholesterin mehr als verdoppelte, verhinderte keine Herz-Kreislauf-Ereignisse: 12,9 von 100 mit Mittel, 12,8 ohne."
   en: "A drug that more than doubled HDL cholesterol did not prevent cardiovascular events: 12.9 in 100 with the drug, 12.8 without."

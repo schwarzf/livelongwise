@@ -4,6 +4,10 @@ short:
   de: "Herzinfarkt"
   en: "Heart attack"
   es: "Infarto"
+question:
+  de: "Schützt ein wenig Alkohol vor einem Herzinfarkt?"
+  en: "Does a little alcohol protect against a heart attack?"
+  es: "¿Protege del infarto un poco de alcohol?"
 statement:
   de: "Ob wenig Alkohol das Herzinfarktrisiko verändert, ist umstritten. Beobachtungen sprechen für ein niedrigeres Risiko, genetische Studien für keines oder ein höheres."
   en: "Whether small amounts of alcohol change the risk of heart attack is disputed. Observations point to a lower risk, genetic studies to no change or a higher one."

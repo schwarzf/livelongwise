@@ -4,6 +4,10 @@ short:
   de: "Hohen Blutdruck senken"
   en: "Lowering high blood pressure"
   es: "Bajar la tensión alta"
+question:
+  de: "Verhindert es Schlaganfälle, hohen Blutdruck zu senken?"
+  en: "Does lowering high blood pressure prevent strokes?"
+  es: "¿Evita ictus bajar la tensión alta?"
 statement:
   de: "Je 10 mmHg weniger im oberen Wert gibt es rund 27 % weniger Schlaganfälle, 20 % weniger schwere Herz-Kreislauf-Ereignisse und 13 % weniger Todesfälle."
   en: "For every 10 mmHg drop in the upper value, there are about 27% fewer strokes, 20% fewer major cardiovascular events and 13% fewer deaths."

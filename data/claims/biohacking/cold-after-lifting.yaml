@@ -4,6 +4,10 @@ short:
   de: "Eisbad direkt nach dem Krafttraining"
   en: "Ice bath right after strength training"
   es: "Baño helado justo después de entrenar fuerza"
+question:
+  de: "Wird man stärker, wenn man direkt nach dem Krafttraining ins Eisbad geht?"
+  en: "Do you get stronger by taking an ice bath straight after strength training?"
+  es: "¿Se gana más fuerza con un baño de hielo justo después de entrenar?"
 statement:
   de: "Kaltes Wasser direkt nach dem Krafttraining bremst den Kraftzuwachs etwas."
   en: "Cold water right after strength training slightly slows strength gains."

@@ -4,6 +4,10 @@ short:
   de: "Mehr Kalium"
   en: "More potassium"
   es: "Más potasio"
+question:
+  de: "Senkt mehr Kalium einen hohen Blutdruck?"
+  en: "Does more potassium lower high blood pressure?"
+  es: "¿Baja la tensión alta tomar más potasio?"
 statement:
   de: "Mehr Kalium senkt den oberen Wert bei Menschen mit Bluthochdruck, im Schnitt aller Studien um rund 3,5 mmHg."
   en: "More potassium lowers the upper value in people with high blood pressure, by about 3.5 mmHg on average across all studies."

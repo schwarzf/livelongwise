@@ -4,6 +4,10 @@ short:
   de: "Weniger Alkohol"
   en: "Less alcohol"
   es: "Menos alcohol"
+question:
+  de: "Sinkt der Blutdruck, wenn Menschen, die viel trinken, ihren Alkohol reduzieren?"
+  en: "Does blood pressure fall when people who drink a lot cut down on alcohol?"
+  es: "¿Baja la tensión cuando quien bebe mucho reduce el alcohol?"
 statement:
   de: "Wer mehr als zwei Getränke am Tag trinkt und das verringert, senkt seinen Blutdruck. Bei sechs und mehr Getränken brachte eine Halbierung rund 5,5 mmHg."
   en: "People who drink more than two drinks a day and cut down lower their blood pressure. At six or more drinks, halving the amount brought about 5.5 mmHg."

@@ -4,6 +4,10 @@ short:
   de: "Knochendichte"
   en: "Bone density"
   es: "Densidad ósea"
+question:
+  de: "Macht Krafttraining die Knochen dichter?"
+  en: "Does strength training make bones denser?"
+  es: "¿Hace el entrenamiento de fuerza los huesos más densos?"
 statement:
   de: "Krafttraining kann die Knochendichte erhalten oder leicht erhöhen, vor allem an der Hüfte und mit schweren Gewichten."
   en: "Strength training can maintain or slightly increase bone density, mainly at the hip and with heavy weights."

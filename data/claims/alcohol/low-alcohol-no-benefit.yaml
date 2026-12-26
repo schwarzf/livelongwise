@@ -4,6 +4,10 @@ short:
   de: "Ein Glas am Tag für die Gesundheit"
   en: "A daily drink for your health"
   es: "Una copa al día por la salud"
+question:
+  de: "Ist es belegt, dass ein Glas Wein am Tag das Leben verlängert?"
+  en: "Is it proven that a glass of wine a day extends life?"
+  es: "¿Está demostrado que una copa de vino al día alarga la vida?"
 statement:
   de: "Dass kleine Mengen Alkohol das Leben verlängern, ist nicht belegt. Ältere Studien überschätzten den Nutzen, weil sie frühere Trinker zu den Nichttrinkern zählten."
   en: "It has not been shown that small amounts of alcohol make people live longer. Older studies overestimated the benefit because they counted former drinkers as non-drinkers."

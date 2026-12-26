@@ -4,6 +4,10 @@ short:
   de: "Abnehmen bei Übergewicht"
   en: "Losing excess weight"
   es: "Perder el exceso de peso"
+question:
+  de: "Sinkt der Blutdruck, wenn man bei Übergewicht abnimmt?"
+  en: "Does blood pressure fall when people with excess weight lose some?"
+  es: "¿Baja la tensión al adelgazar cuando hay sobrepeso?"
 statement:
   de: "Mit jedem verlorenen Kilogramm sinkt der Blutdruck um rund 1 mmHg."
   en: "With every kilogram lost, blood pressure falls by about 1 mmHg."

@@ -18,10 +18,12 @@ test('Frage des Tages wechselt täglich, löst auf und sendet und speichert nich
     await page.goto(`${origin}/de/`);
     await page.waitForLoadState('networkidle');
     const before = requests.length;
-    seen.add(await page.innerText('.daily .prompt'));
+    const question = await page.innerText('.daily .prompt');
+    assert.match(question, /^\p{Lu}.+\?$/u);
+    seen.add(question);
     assert.equal(await page.isVisible('.daily .solution'), false);
     await page.click('.daily [data-pick=open]');
-    assert.match(await page.innerText('.daily .solution'), /^(Richtig|Nicht ganz)\. Unser Urteil: \S/);
+    assert.match(await page.innerText('.daily .solution'), /^(Richtig|Nicht ganz)\. Die Antwort lautet: (Ja|Noch offen|Nein)\. \S/);
     assert.equal(requests.length, before);
     assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length), 0);
     assert.deepEqual(errors, []);
@@ -33,12 +35,13 @@ test('Frage des Tages wechselt täglich, löst auf und sendet und speichert nich
   assert.equal(seen.size, 4);
 });
 
-test('Richtige Antwort passt zum Urteil', () => {
-  for (const [lang, good] of [['de', 'Gut belegt'], ['en', 'Well supported'], ['es', 'Bien demostrado']]) {
+test('Frage des Tages ist eine echte Frage, die Antwort passt zum Urteil', () => {
+  for (const lang of ['de', 'en', 'es']) {
     const list = JSON.parse(dist(`${lang}/`).querySelector('#daily-data').rawText);
     assert.ok(list.length > 60);
     for (const x of list) {
-      assert.equal(x.answer === 'yes', x.verdict === good, x.name);
+      assert.match(x.name, lang === 'es' ? /¿.+\?$/ : /^\p{Lu}[^?]+\?$/u);
+      assert.equal(x.answer, { supported: 'yes', risk: 'no', 'no-benefit': 'no' }[x.verdict] ?? 'open', x.name);
       const [path, anchor] = x.path.slice(1).split('#');
       assert.ok(dist(path).querySelector(`.claim[id="${anchor}"]`), `${x.path} führt ins Leere`);
     }

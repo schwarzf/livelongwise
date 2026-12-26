@@ -4,6 +4,10 @@ short:
   de: "Magnesium für den Schlaf"
   en: "Magnesium for sleep"
   es: "Magnesio para dormir"
+question:
+  de: "Verbessert Magnesium den Schlaf?"
+  en: "Does magnesium improve sleep?"
+  es: "¿Mejora el magnesio el sueño?"
 statement:
   de: "Ob Magnesium den Schlaf verbessert, ist unklar. Die Studien widersprechen sich."
   en: "Whether magnesium improves sleep is unclear. The trials contradict each other."

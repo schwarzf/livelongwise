@@ -4,6 +4,10 @@ short:
   de: "Salzersatz mit Kalium"
   en: "Potassium salt substitutes"
   es: "Sal con potasio"
+question:
+  de: "Kann Salzersatz mit Kalium Schlaganfälle verhindern?"
+  en: "Can a potassium salt substitute prevent strokes?"
+  es: "¿Puede un sustituto de la sal con potasio evitar ictus?"
 statement:
   de: "Kochsalz teilweise durch Kaliumsalz zu ersetzen, senkt den Blutdruck und beugt Herz-Kreislauf-Erkrankungen vor. In einer großen Studie sank die Zahl der Schlaganfälle um 14 %."
   en: "Replacing part of table salt with potassium salt lowers blood pressure and prevents cardiovascular disease. In one large trial, strokes fell by 14%."

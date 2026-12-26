@@ -4,6 +4,10 @@ short:
   de: "Impfung gegen Gürtelrose"
   en: "Shingles vaccine"
   es: "Vacuna contra el herpes zóster"
+question:
+  de: "Schützt die Impfung gut vor Gürtelrose?"
+  en: "Does the vaccine protect well against shingles?"
+  es: "¿Protege bien la vacuna contra el herpes zóster?"
 statement:
   de: "Der heutige Totimpfstoff schützt gesunde Menschen ab 50 in Studien zu rund 95 % vor Gürtelrose."
   en: "In trials, today's non-live vaccine protects healthy people aged 50 and over from shingles by about 95%."

@@ -4,6 +4,10 @@ short:
   de: "Vitamin D ohne Mangel"
   en: "Vitamin D without a deficiency"
   es: "Vitamina D sin déficit"
+question:
+  de: "Schützen Vitamin-D-Tabletten gesunde Menschen ohne Mangel vor Knochenbrüchen?"
+  en: "Do vitamin D tablets protect healthy people without a deficiency from fractures?"
+  es: "¿Protegen de las fracturas los comprimidos de vitamina D a personas sanas sin déficit?"
 statement:
   de: "Vitamin-D-Tabletten verhindern bei gesunden Erwachsenen ab 50 ohne nachgewiesenen Mangel keine Knochenbrüche."
   en: "Vitamin D tablets do not prevent fractures in healthy adults over 50 without a known deficiency."

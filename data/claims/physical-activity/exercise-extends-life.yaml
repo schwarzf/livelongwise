@@ -4,6 +4,10 @@ short:
   de: "Längeres Leben durch Training"
   en: "Longer life through training"
   es: "Vivir más gracias al entrenamiento"
+question:
+  de: "Verlängert ein Trainingsprogramm das Leben?"
+  en: "Does an exercise programme extend life?"
+  es: "¿Alarga la vida un programa de entrenamiento?"
 statement:
   de: "Ob ein Trainingsprogramm das Leben tatsächlich verlängert, ist nicht bewiesen. Randomisierte Studien konnten es bisher nicht zeigen."
   en: "It is not proven that an exercise programme actually extends life. Randomised trials have not been able to show it so far."

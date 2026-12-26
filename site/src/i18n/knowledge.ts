@@ -53,8 +53,8 @@ const de = {
   newsNotice: 'Eine KI recherchiert und schreibt diese Inhalte. Eine medizinische Fachperson hat sie noch nicht geprüft.',
   newsArticle: 'Neuer Artikel', newsThesis: 'Neue These', newsChanged: 'These neu eingeschätzt', newsConfidence: 'Zuversicht {n} von 100',
   newsStay: 'Dranbleiben ohne Newsletter', newsStayText: 'Mit einem Feedreader bekommst du neue Artikel automatisch, ohne E-Mail-Adresse und ohne Konto. Kopiere dafür diese Adresse in dein Programm:',
-  daily: 'Frage des Tages', dailyAsk: 'Was zeigen die Studien dazu?', dailyPrivate: 'Deine Antwort bleibt im Browser. Morgen kommt eine neue Frage.',
-  dailyChoices: { yes: 'Gut belegt', open: 'Noch offen', no: 'Kein Nutzen oder Risiko' }, dailyRight: 'Richtig.', dailyWrong: 'Nicht ganz.', dailyVerdict: 'Unser Urteil', dailyMore: 'Einschränkung und Quellen lesen',
+  daily: 'Frage des Tages', dailyAsk: 'Was meinst du?', dailyOpen: '„Noch offen“ heißt: Die Studien reichen für ein klares Ja oder Nein nicht aus.', dailyPrivate: 'Deine Antwort bleibt im Browser. Morgen kommt eine neue Frage.',
+  dailyChoices: { yes: 'Ja', open: 'Noch offen', no: 'Nein' }, dailyRight: 'Richtig.', dailyWrong: 'Nicht ganz.', dailyAnswer: 'Die Antwort lautet:', dailyMore: 'Einschränkung und Quellen lesen',
   anchor: 'Link zu dieser Aussage', cite: 'Diesen Artikel zitieren oder verlinken', citeText: 'Links und kurze Zitate sind willkommen. Diese Angabe kannst du übernehmen:', citeDate: 'Stand',
   published: 'Veröffentlicht', feed: 'Neue Artikel als Feed', feedTitle: 'Livelongwise: Neue Artikel', breadcrumb: 'Du bist hier',
 };
@@ -92,8 +92,8 @@ const en: typeof de = {
   newsNotice: 'An AI researches and writes this content. It has not yet been reviewed by a medical professional.',
   newsArticle: 'New article', newsThesis: 'New thesis', newsChanged: 'Thesis reassessed', newsConfidence: 'confidence {n} out of 100',
   newsStay: 'Keep up without a newsletter', newsStayText: 'With a feed reader you get new articles automatically, without an email address or an account. Copy this address into your app:',
-  daily: 'Question of the day', dailyAsk: 'What do the studies show?', dailyPrivate: 'Your answer stays in your browser. A new question comes tomorrow.',
-  dailyChoices: { yes: 'Well supported', open: 'Still open', no: 'No benefit or a risk' }, dailyRight: 'Correct.', dailyWrong: 'Not quite.', dailyVerdict: 'Our verdict', dailyMore: 'Read the limits and sources',
+  daily: 'Question of the day', dailyAsk: 'What do you think?', dailyOpen: '“Still open” means that the studies are not enough for a clear yes or no.', dailyPrivate: 'Your answer stays in your browser. A new question comes tomorrow.',
+  dailyChoices: { yes: 'Yes', open: 'Still open', no: 'No' }, dailyRight: 'Correct.', dailyWrong: 'Not quite.', dailyAnswer: 'The answer is:', dailyMore: 'Read the limits and sources',
   anchor: 'Link to this statement', cite: 'Cite or link to this article', citeText: 'Links and short quotations are welcome. You can use this reference:', citeDate: 'as of',
   published: 'Published', feed: 'New articles as a feed', feedTitle: 'Livelongwise: new articles', breadcrumb: 'You are here',
 };
@@ -131,8 +131,8 @@ const es: typeof de = {
   newsNotice: 'Una IA investiga, escribe y traduce estos contenidos. Ningún profesional sanitario los ha revisado todavía.',
   newsArticle: 'Artículo nuevo', newsThesis: 'Tesis nueva', newsChanged: 'Tesis revisada', newsConfidence: 'confianza {n} de 100',
   newsStay: 'Mantente al día sin boletín', newsStayText: 'Con un lector de feeds recibes los artículos nuevos automáticamente, sin correo electrónico y sin cuenta. Copia esta dirección en tu programa:',
-  daily: 'Pregunta del día', dailyAsk: '¿Qué muestran los estudios?', dailyPrivate: 'Tu respuesta se queda en el navegador. Mañana habrá otra pregunta.',
-  dailyChoices: { yes: 'Bien demostrado', open: 'Aún abierto', no: 'Sin beneficio o con riesgo' }, dailyRight: 'Correcto.', dailyWrong: 'No del todo.', dailyVerdict: 'Nuestro veredicto', dailyMore: 'Leer la limitación y las fuentes',
+  daily: 'Pregunta del día', dailyAsk: '¿Qué opinas?', dailyOpen: '«Aún abierto» significa que los estudios no bastan para un sí o un no claro.', dailyPrivate: 'Tu respuesta se queda en el navegador. Mañana habrá otra pregunta.',
+  dailyChoices: { yes: 'Sí', open: 'Aún abierto', no: 'No' }, dailyRight: 'Correcto.', dailyWrong: 'No del todo.', dailyAnswer: 'La respuesta es:', dailyMore: 'Leer la limitación y las fuentes',
   anchor: 'Enlace a esta afirmación', cite: 'Citar o enlazar este artículo', citeText: 'Los enlaces y las citas breves son bienvenidos. Puedes usar esta referencia:', citeDate: 'actualizado el',
   published: 'Publicado', feed: 'Artículos nuevos por feed', feedTitle: 'Livelongwise: artículos nuevos', breadcrumb: 'Estás aquí',
 };

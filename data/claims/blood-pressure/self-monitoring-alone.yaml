@@ -4,6 +4,10 @@ short:
   de: "Nur selbst messen"
   en: "Measuring alone"
   es: "Solo medir"
+question:
+  de: "Sinkt der Blutdruck schon dadurch, dass man ihn regelmäßig selbst misst?"
+  en: "Does blood pressure fall simply because you measure it regularly yourself?"
+  es: "¿Baja la tensión solo por medírsela uno mismo con regularidad?"
 statement:
   de: "Selbst messen allein senkt den Blutdruck nicht. Zusammen mit Beratung und angepasster Behandlung waren es rund 6 mmHg."
   en: "Measuring at home does not lower blood pressure by itself. Combined with advice and adjusted treatment, the drop was about 6 mmHg."

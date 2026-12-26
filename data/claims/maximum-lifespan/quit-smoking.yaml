@@ -4,6 +4,10 @@ short:
   de: "Rauchstopp"
   en: "Quitting smoking"
   es: "Dejar de fumar"
+question:
+  de: "Lohnt es sich auch im höheren Alter noch, mit dem Rauchen aufzuhören?"
+  en: "Is it still worth quitting smoking at an older age?"
+  es: "¿Merece la pena dejar de fumar también a una edad avanzada?"
 statement:
   de: "Aufhören zu rauchen senkt das Sterberisiko, und zwar in jedem Alter. Je früher, desto mehr Jahre bringt es."
   en: "Quitting smoking lowers the risk of death at any age. The earlier you quit, the more years you gain."

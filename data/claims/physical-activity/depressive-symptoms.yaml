@@ -4,6 +4,10 @@ short:
   de: "Weniger depressive Beschwerden"
   en: "Fewer depressive symptoms"
   es: "Menos síntomas depresivos"
+question:
+  de: "Lindert Bewegung eine Depression?"
+  en: "Does exercise ease depression?"
+  es: "¿Alivia el ejercicio una depresión?"
 statement:
   de: "Bewegung kann depressive Beschwerden bei Menschen mit einer Depression lindern."
   en: "Exercise may ease depressive symptoms in people with depression."

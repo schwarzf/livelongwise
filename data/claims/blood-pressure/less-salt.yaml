@@ -4,6 +4,10 @@ short:
   de: "Weniger Salz"
   en: "Less salt"
   es: "Menos sal"
+question:
+  de: "Senkt weniger Salz den Blutdruck?"
+  en: "Does less salt lower blood pressure?"
+  es: "¿Baja la tensión tomar menos sal?"
 statement:
   de: "Weniger Salz senkt den Blutdruck, im Schnitt der Studien um rund 4 mmHg. Je größer die Einsparung, desto stärker die Wirkung."
   en: "Less salt lowers blood pressure, by about 4 mmHg on average across studies. The bigger the cut, the stronger the effect."
