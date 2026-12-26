@@ -326,3 +326,20 @@ h2 > .verdict { font-size: 1.35rem; }
 .promo.tests .button { margin-top: auto; }
 .result > .warn { margin-top: 1.25rem; }
 .share button { margin-block: .25rem; }
+.anchor { color: var(--muted); font-weight: 400; text-decoration: none; padding-inline: .3rem; }
+.anchor:hover { text-decoration: underline; }
+.reference { padding: .7rem 1rem; border: 1px solid var(--line); border-radius: .5rem; overflow-wrap: anywhere; user-select: all; }
+.cite-box { margin-block: 1.5rem; }
+.cite-box summary { cursor: pointer; padding-block: .5rem; }
+.daily { margin-block: 3rem; padding: 1.5rem; background: var(--tint); border-radius: .75rem; }
+.daily h2 { margin: 0; font-size: 1.15rem; }
+.daily .prompt { margin: .4rem 0 0; font-size: 1.6rem; font-weight: 700; line-height: 1.25; }
+.daily .picks:not([hidden]) { display: flex; flex-wrap: wrap; gap: .6rem; }
+.daily .picks p { flex-basis: 100%; margin: .8rem 0 0; }
+.daily button { min-height: 2.9rem; padding: .5rem 1rem; font: inherit; font-weight: 650; color: var(--ink); background: var(--bg); border: 1px solid var(--muted); border-radius: .5rem; cursor: pointer; }
+.daily button[aria-pressed='true'] { box-shadow: 0 0 0 3px var(--bar); border-color: var(--bar); }
+.news ul { list-style: none; margin: 0; padding: 0; max-width: 44rem; }
+.news li { padding-block: 1rem; border-top: 1px solid var(--line); }
+.news li > span { display: block; }
+.news li a { font-size: 1.15rem; font-weight: 650; }
+.news li p { margin: .3rem 0 0; }

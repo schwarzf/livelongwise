@@ -1,6 +1,6 @@
 ---
 // Eigens für Livelongwise gezeichnete Bilder, keine fremden Vorlagen. Farben passen sich hell und dunkel an.
-interface Props { name: 'fondue' | 'cookies' | 'birthday'; alt: string; caption?: string }
+interface Props { name: 'fondue' | 'cookies' | 'birthday' | 'icebath'; alt: string; caption?: string }
 const { name, alt, caption } = Astro.props;
 ---
 <figure class="drawing">
@@ -24,6 +24,22 @@ const { name, alt, caption } = Astro.props;
       <path d="M88 184H168Q166 230 128 230 90 230 88 184Z" fill="var(--accent)" /><path d="M166 194Q192 194 184 212 178 222 160 218" stroke="var(--accent)" stroke-width="8" fill="none" /><ellipse cx="128" cy="185" rx="38" ry="7" fill="#7a3f22" />
       <path d="M116 168Q108 156 118 146M138 168Q130 156 140 146" stroke="var(--muted)" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6" />
       <g fill="#d99a4e" stroke="#a96b2c" stroke-width="3"><rect x="212" y="206" width="26" height="24" rx="5" /><rect x="236" y="212" width="24" height="20" rx="5" /><rect x="224" y="188" width="24" height="22" rx="5" transform="rotate(-10 236 199)" /></g>
+    </svg>
+  ) : name === 'icebath' ? (
+    <svg viewBox="0 0 720 300" role="img" aria-label={alt}>
+      <rect width="720" height="300" rx="14" fill="var(--sky-2)" />
+      <path d="M0 190 120 90 210 160 330 60 470 180 590 100 720 190V300H0Z" fill="var(--far-shade)" opacity=".55" />
+      <path d="M0 214Q180 186 360 212T720 204V286Q720 300 706 300H14Q0 300 0 286Z" fill="var(--jacket)" />
+      <path d="M596 84V58H620V104Z" fill="var(--roof)" /><path d="M608 48Q596 36 610 26T606 4" stroke="var(--muted)" stroke-width="6" fill="none" stroke-linecap="round" opacity=".6" />
+      <rect x="480" y="128" width="160" height="104" fill="var(--wood)" /><path d="M480 154H640M480 180H640M480 206H640" stroke="var(--roof)" stroke-width="3" opacity=".5" />
+      <path d="M462 134 560 66 658 134Z" fill="var(--roof)" /><path d="M462 134 560 66 658 134 650 140 560 82 470 140Z" fill="var(--jacket)" />
+      <rect x="500" y="160" width="40" height="72" rx="3" fill="var(--roof)" /><rect x="572" y="156" width="44" height="34" rx="3" fill="var(--lamp)" /><path d="M594 156V190M572 173H616" stroke="var(--roof)" stroke-width="4" />
+      <path d="M130 134H350L334 252Q240 272 146 252Z" fill="var(--wood)" /><path d="M176 136 186 258M222 136 226 262M260 136 256 262M304 136 294 258" stroke="var(--roof)" stroke-width="3" opacity=".5" />
+      <path d="M136 166H344M144 226H336" stroke="var(--ink)" stroke-width="7" opacity=".75" />
+      <ellipse cx="240" cy="134" rx="110" ry="24" fill="var(--roof)" /><ellipse cx="240" cy="135" rx="98" ry="18" fill="#5fb4d6" />
+      <g fill="#eef9fd"><path d="M166 132 192 122 214 130 200 142 176 142Z" /><path d="M228 140 250 132 272 140 256 150 236 149Z" /><path d="M274 126 300 122 316 134 294 140Z" /></g>
+      <rect x="378" y="190" width="70" height="12" rx="4" fill="var(--wood)" /><path d="M388 202V244M438 202V244" stroke="var(--wood)" stroke-width="8" stroke-linecap="round" /><path d="M392 190V176Q392 170 398 170H430Q436 170 436 176V190Z" fill="var(--accent)" />
+      <g fill="var(--jacket)"><circle cx="60" cy="50" r="4" /><circle cx="150" cy="30" r="3" /><circle cx="250" cy="66" r="4" /><circle cx="400" cy="40" r="3" /><circle cx="440" cy="96" r="4" /><circle cx="690" cy="60" r="3" /><circle cx="90" cy="120" r="3" /></g>
     </svg>
   ) : name === 'birthday' ? (
     <svg viewBox="0 0 720 300" role="img" aria-label={alt}>

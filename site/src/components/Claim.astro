@@ -3,6 +3,7 @@ import { getEntry } from 'astro:content';
 import { verdict } from '../../../data/schema.mjs';
 import { evidence, type Verdict as V } from '../i18n/evidence';
 import type { Lang } from '../i18n';
+import { knowledge } from '../i18n/knowledge';
 import Cite from './Cite.astro';
 import Verdict from './Verdict.astro';
 interface Props { id: string }
@@ -14,7 +15,7 @@ const { short, statement, certainty, basis, caveat, sources } = claim.data;
 const t = evidence[lang];
 ---
 <section class="claim" id={id}>
-  <h4>{short[lang]}</h4>
+  <h4>{short[lang]} <a class="anchor" href={`#${id}`} aria-label={`${knowledge[lang].anchor}: ${short[lang]}`}>#</a></h4>
   <Verdict value={verdict(claim.data) as V} lang={lang} />
   <p>{statement[lang]}</p>
   <slot />

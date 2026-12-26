@@ -37,13 +37,13 @@ export const hubs = async (lang: Lang) => {
 /** Alle Aussagen, die in Artikeln stehen, mit Urteil und Adresse. */
 export const findings = async (lang: Lang) => {
   const claims = new Map((await getCollection('claims')).map((c) => [c.id, c.data]));
-  const seen = new Set<string>();
-  return (await topics(lang)).flatMap((article) => [...(article.body ?? '').matchAll(/<Claim\s+id="([^"]+)"/g)].flatMap(([, id]) => {
-    if (seen.has(id)) return [];
-    seen.add(id);
+  const found = new Map<string, { claim: CollectionEntry<'claims'>['data']; verdict: Verdict; category: Category; path: string }>();
+  for (const article of await topics(lang)) for (const [, id] of (article.body ?? '').matchAll(/<Claim\s+id="([^"]+)"/g)) {
     const claim = claims.get(id)!;
-    return [{ claim, verdict: verdict(claim) as Verdict, category: article.data.category!, path: `${articlePath(article.id)}#${id}` }];
-  }));
+    // Steht eine Aussage in mehreren Artikeln, zählt der Artikel zu ihrem Thema.
+    if (!found.has(id) || claim.topic === article.data.key) found.set(id, { claim, verdict: verdict(claim) as Verdict, category: article.data.category!, path: `${articlePath(article.id)}#${id}` });
+  }
+  return [...found.values()];
 };
 
 /** Thesen, neueste zuerst. */

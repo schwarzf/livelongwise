@@ -64,6 +64,12 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
           </section>
         )}
         {article.data.kind === 'topic' && <p>{evidence[lang].reportText} <a href={report}>{evidence[lang].report}</a></p>}
+        {article.data.kind === 'topic' && (
+          <details class="cite-box"><summary>{knowledge[lang].cite}</summary>
+            <p>{knowledge[lang].citeText}</p>
+            <p class="reference">Livelongwise ({article.data.published!.slice(0, 4)}): {article.data.seoTitle ?? article.data.title}. {new URL(href(articlePath(article.id)), Astro.site).href} ({knowledge[lang].citeDate} {article.data.updated})</p>
+          </details>
+        )}
         {article.data.kind === 'topic' && <TestPromo lang={lang} />}
         {more.length > 0 && <section class="more"><h2>{t.more}</h2><ul>{more.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.seoTitle ?? a.data.title}</a></li>)}</ul></section>}
         <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{new Date(article.data.updated).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>

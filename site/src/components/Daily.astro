@@ -1,0 +1,52 @@
+---
+// Frage des Tages: jeden Tag eine andere bewertete Aussage. Ohne JavaScript stehen Frage und Auflösung offen da.
+import { href, type Lang } from '../i18n';
+import { evidence } from '../i18n/evidence';
+import { knowledge } from '../i18n/knowledge';
+import { findings } from '../i18n/topics';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = knowledge[lang];
+const choice = { supported: 'yes', linked: 'open', uncertain: 'open', unknown: 'open', risk: 'no', 'no-benefit': 'no' } as const;
+const list = (await findings(lang)).sort((a, b) => a.claim.id.localeCompare(b.claim.id))
+  .map((f) => ({ name: f.claim.short[lang], text: f.claim.statement[lang], verdict: evidence[lang].verdict[f.verdict], answer: choice[f.verdict], path: href(f.path) }));
+const first = list[0];
+---
+<section class="daily" aria-labelledby="daily" data-right={t.dailyRight} data-wrong={t.dailyWrong}>
+  <h2 id="daily">{t.daily}</h2>
+  <p class="prompt" data-name>{first.name}</p>
+  <div class="picks" role="group" aria-label={t.dailyAsk} hidden>
+    <p>{t.dailyAsk}</p>
+    {Object.entries(t.dailyChoices).map(([key, text]) => <button type="button" data-pick={key}>{text}</button>)}
+  </div>
+  <div class="solution" role="status"><p><strong data-mark></strong> {t.dailyVerdict}: <strong data-verdict>{first.verdict}</strong>. <span data-text>{first.text}</span></p><p><a data-path href={first.path}>{t.dailyMore}</a></p></div>
+  <p class="small" data-private hidden>{t.dailyPrivate}</p>
+  <script type="application/json" id="daily-data" set:html={JSON.stringify(list).replace(/</g, '\\u003c')} />
+</section>
+<script>
+  type Item = { name: string; text: string; verdict: string; answer: string; path: string };
+  const root = document.querySelector<HTMLElement>('.daily');
+  if (root) {
+    const $ = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
+    const list = JSON.parse($('#daily-data').textContent!) as Item[];
+    // Tag nach der Uhr des Geräts. Die Schrittweite mischt die Themen, statt sie der Reihe nach zu zeigen.
+    const now = new Date();
+    const day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5);
+    const step = [37, 41, 43].find((n) => list.length % n !== 0)!;
+    const item = list[(day * step) % list.length];
+    $('[data-name]').textContent = item.name;
+    $('.solution').hidden = true;
+    $('.picks').hidden = false;
+    $('[data-private]').hidden = false;
+    $('.picks').addEventListener('click', (e) => {
+      const pick = (e.target as HTMLElement).closest<HTMLElement>('[data-pick]');
+      if (!pick) return;
+      root.querySelectorAll('[data-pick]').forEach((b) => b.setAttribute('aria-pressed', String(b === pick)));
+      $('.solution').hidden = false;
+      $('[data-mark]').textContent = pick.dataset.pick === item.answer ? root.dataset.right! : root.dataset.wrong!;
+      $('[data-verdict]').textContent = item.verdict;
+      $('[data-text]').textContent = item.text;
+      $<HTMLAnchorElement>('[data-path]').href = item.path;
+    });
+  }
+</script>

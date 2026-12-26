@@ -5,6 +5,8 @@ import type { Category } from './topics';
 export const thesesPaths: Record<Lang, string> = { de: 'de/thesen/', en: 'en/theses/' };
 export const findingsPaths: Record<Lang, string> = { de: 'de/was-wirkt/', en: 'en/what-works/' };
 
+export const newsPaths: Record<Lang, string> = { de: 'de/neu/', en: 'en/new/' };
+
 /** Adressen der Themenseiten. Eine Seite entsteht erst ab `hubMinimum` Artikeln, vorher wäre sie zu dünn. */
 export const hubMinimum = 3;
 export const hubSlugs: Record<Category, Record<Lang, string>> = {
@@ -43,6 +45,15 @@ const de = {
   all: 'Alle ansehen',
   hubMore: 'Alle bewerteten Aussagen', hubArticles: 'Artikel zu diesem Thema', hubFindings: 'Was hier am besten belegt ist',
   knowledge: 'Mehr als einzelne Artikel',
+  news: 'Neu auf Livelongwise', newsLink: 'Neu', newsAll: 'Alle Neuigkeiten',
+  newsSeo: 'Neu: Artikel und geänderte Einschätzungen',
+  newsLead: 'Neue Artikel und Thesen, bei denen wir unsere Zuversicht geändert haben, neueste zuerst.',
+  newsNotice: 'Eine KI recherchiert und schreibt diese Inhalte. Eine medizinische Fachperson hat sie noch nicht geprüft.',
+  newsArticle: 'Neuer Artikel', newsThesis: 'Neue These', newsChanged: 'These neu eingeschätzt', newsConfidence: 'Zuversicht {n} von 100',
+  newsStay: 'Dranbleiben ohne Newsletter', newsStayText: 'Mit einem Feedreader bekommst du neue Artikel automatisch, ohne E-Mail-Adresse und ohne Konto. Kopiere dafür diese Adresse in dein Programm:',
+  daily: 'Frage des Tages', dailyAsk: 'Was zeigen die Studien dazu?', dailyPrivate: 'Deine Antwort bleibt im Browser. Morgen kommt eine neue Frage.',
+  dailyChoices: { yes: 'Gut belegt', open: 'Noch offen', no: 'Kein Nutzen oder Risiko' }, dailyRight: 'Richtig.', dailyWrong: 'Nicht ganz.', dailyVerdict: 'Unser Urteil', dailyMore: 'Einschränkung und Quellen lesen',
+  anchor: 'Link zu dieser Aussage', cite: 'Diesen Artikel zitieren oder verlinken', citeText: 'Links und kurze Zitate sind willkommen. Diese Angabe kannst du übernehmen:', citeDate: 'Stand',
   published: 'Veröffentlicht', feed: 'Neue Artikel als Feed', feedTitle: 'Livelongwise: Neue Artikel', breadcrumb: 'Du bist hier',
 };
 const en: typeof de = {
@@ -72,6 +83,15 @@ const en: typeof de = {
   all: 'See all',
   hubMore: 'All rated statements', hubArticles: 'Articles on this topic', hubFindings: 'What is best supported here',
   knowledge: 'More than single articles',
+  news: 'New on Livelongwise', newsLink: 'New', newsAll: 'See everything new',
+  newsSeo: 'New: articles and changed assessments',
+  newsLead: 'New articles, and theses where our confidence has changed, newest first.',
+  newsNotice: 'An AI researches and writes this content. It has not yet been reviewed by a medical professional.',
+  newsArticle: 'New article', newsThesis: 'New thesis', newsChanged: 'Thesis reassessed', newsConfidence: 'confidence {n} out of 100',
+  newsStay: 'Keep up without a newsletter', newsStayText: 'With a feed reader you get new articles automatically, without an email address or an account. Copy this address into your app:',
+  daily: 'Question of the day', dailyAsk: 'What do the studies show?', dailyPrivate: 'Your answer stays in your browser. A new question comes tomorrow.',
+  dailyChoices: { yes: 'Well supported', open: 'Still open', no: 'No benefit or a risk' }, dailyRight: 'Correct.', dailyWrong: 'Not quite.', dailyVerdict: 'Our verdict', dailyMore: 'Read the limits and sources',
+  anchor: 'Link to this statement', cite: 'Cite or link to this article', citeText: 'Links and short quotations are welcome. You can use this reference:', citeDate: 'as of',
   published: 'Published', feed: 'New articles as a feed', feedTitle: 'Livelongwise: new articles', breadcrumb: 'You are here',
 };
 export const knowledge: Record<Lang, typeof de> = { de, en };
