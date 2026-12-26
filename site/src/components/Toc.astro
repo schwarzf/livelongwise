@@ -1,0 +1,14 @@
+---
+// Inhaltsverzeichnis: am großen Bildschirm offen neben dem Text, auf dem Handy zum Aufklappen.
+import { type Lang } from '../i18n';
+import { evidence } from '../i18n/evidence';
+interface Props { lang: Lang; links: { id: string; text: string }[] }
+const { lang, links } = Astro.props;
+---
+<nav class="toc" aria-label={evidence[lang].toc}>
+  <details>
+    <summary>{evidence[lang].toc}</summary>
+    <ul>{links.map((l) => <li><a href={`#${l.id}`}>{l.text}</a></li>)}</ul>
+  </details>
+  <script is:inline>document.querySelector('.toc details').open = matchMedia('(min-width: 64rem)').matches;</script>
+</nav>

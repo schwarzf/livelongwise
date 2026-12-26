@@ -43,6 +43,9 @@ for (const path of paths) test(`Quiz und Selbsttests funktionieren, ohne etwas z
     await a.locator(`[data-pick="${i === 0 ? fact !== 'true' : fact}"]`).click();
     assert.ok((await a.locator('.why').innerText()).length > 30);
   }
+  // Der Tastaturfokus bleibt auf der gewählten Antwort, ein zweiter Druck ändert nichts mehr.
+  assert.equal(await page.evaluate(() => document.activeElement.getAttribute('aria-pressed')), 'true');
+  await page.keyboard.press('Enter');
   assert.match(await myths.locator('.total').innerText(), /^4 (von|of|de) 5/);
   await myths.locator('[data-again]').click();
   assert.equal(await myths.locator('.total').innerText(), '');

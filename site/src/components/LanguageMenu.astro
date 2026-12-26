@@ -5,7 +5,7 @@ interface Props { lang: Lang; paths: Record<Lang, string> }
 const { lang, paths } = Astro.props;
 ---
 <details class="lang-menu">
-  <summary aria-label={`${ui[lang].language}: ${languages[lang]}`}>
+  <summary aria-label={`${lang.toUpperCase()}, ${ui[lang].language}: ${languages[lang]}`}>
     <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.2" /><path d="M2.8 12h18.4M12 2.8c5.4 5.6 5.4 12.8 0 18.4M12 2.8c-5.4 5.6-5.4 12.8 0 18.4" /></svg>
     <span class="lang-long">{languages[lang]}</span><span class="lang-short">{lang.toUpperCase()}</span>
   </summary>

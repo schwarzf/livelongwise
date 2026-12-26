@@ -160,3 +160,42 @@ for (const [age, name] of [['00', 'Unter 14'], ['14', '14 bis 17']]) test(`${nam
   assert.match(await page.innerText('.result'), new RegExp(`Altersgruppe: ${name}[\\s\\S]*Diese Person ist unter 18`));
   await context.close();
 });
+
+test('Offene Aufgaben: Hinweis vor dem Auswerten, Rückfrage vor dem Verwerfen', async () => {
+  const { context, page } = await visitor(browser);
+  await page.goto(url.de);
+  await begin(page);
+  assert.equal(await page.locator('.open-tasks').isVisible(), false);
+  await page.click('[data-option="0"]');
+  await page.click('[data-jump="23"]');
+  await page.click('[data-option="0"]');
+  assert.match(await page.innerText('.open-tasks'), /Offene Aufgaben: 22/);
+  await page.click('[data-go=open]');
+  assert.match(await page.innerText('#iq-count'), /2/);
+  await page.click('[data-jump="23"]');
+  await page.click('[data-go=next]');
+  const asked = [];
+  const answer = (accept) => page.once('dialog', (d) => { asked.push(d.message()); return accept ? d.accept() : d.dismiss(); });
+  answer(false);
+  await page.click('[data-do=again]');
+  assert.ok(await page.isVisible('.solutions'));
+  answer(true);
+  await page.click('[data-do=again]');
+  assert.ok(await page.isVisible('#iq-start'));
+  assert.equal(asked.length, 2);
+  assert.match(asked[0], /verloren/);
+  await context.close();
+});
+
+test('Mitten im Test fragt der Browser vor dem Verlassen nach, danach nicht mehr', async () => {
+  const { context, page } = await visitor(browser);
+  await page.goto(url.en);
+  const guarded = () => page.evaluate(() => !dispatchEvent(new Event('beforeunload', { cancelable: true })));
+  assert.equal(await guarded(), false);
+  await begin(page);
+  assert.equal(await guarded(), true);
+  await page.click('[data-jump="23"]');
+  await page.click('[data-go=next]');
+  assert.equal(await guarded(), false);
+  await context.close();
+});

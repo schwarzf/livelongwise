@@ -12,6 +12,7 @@ import CoinFlip from '../../components/CoinFlip.astro';
 import FirstStep from '../../components/FirstStep.astro';
 import Drawing from '../../components/Drawing.astro';
 import MythQuiz from '../../components/MythQuiz.astro';
+import Toc from '../../components/Toc.astro';
 import TypeTest from '../../components/TypeTest.astro';
 import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
@@ -52,10 +53,7 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
 <Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} seoTitle={article?.data.seoTitle} updated={article?.data.kind === 'topic' || article?.data.key === 'evidence' ? article.data.updated : undefined} description={article?.data.description} published={article?.data.published} category={article?.data.category} minutes={article && await readingTime(article, lang)} citations={citations} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
   {article && Content && (
     <div class="wrap layout">
-      <nav class="toc" aria-label={evidence[lang].toc}>
-        <strong>{evidence[lang].toc}</strong>
-        <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
-      </nav>
+      <Toc lang={lang} links={toc.map((h) => ({ id: h.slug, text: h.text }))} />
       <div class="content">
         <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, CoinFlip, Drawing, FirstStep, MythQuiz, TypeTest }} /></article>
         <References body={article.body ?? ''} lang={lang} />

@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import References from '../../components/References.astro';
 import Thesis from '../../components/Thesis.astro';
+import Toc from '../../components/Toc.astro';
 import { contactEmail, langs } from '../../i18n';
 import { evidence } from '../../i18n/evidence';
 import { knowledge, thesesPaths } from '../../i18n/knowledge';
@@ -17,10 +18,7 @@ const published = list.map((x) => x.published).sort()[0];
 ---
 <Base lang={lang} title={t.theses} heading={t.theses} seoTitle={t.thesesSeo} lead={t.thesesLead} description={t.thesesLead} notice={t.thesesNotice} paths={thesesPaths} published={published} updated={updated} citations={sources}>
   <div class="wrap layout">
-    <nav class="toc" aria-label={evidence[lang].toc}>
-      <strong>{evidence[lang].toc}</strong>
-      <ul>{list.map((x) => <li><a href={`#${x.id}`}>{x.title[lang]}</a></li>)}</ul>
-    </nav>
+    <Toc lang={lang} links={list.map((x) => ({ id: x.id, text: x.title[lang] }))} />
     <div class="content">
       <article>
         <div class="summary"><h2>{t.thesesHow}</h2>{t.thesesHowText.map((p) => <p>{p}</p>)}</div>

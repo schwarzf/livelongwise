@@ -1,9 +1,9 @@
 // Barrierefreiheit, Lesbarkeit der Diagramme und Navigation auf der gebauten Website.
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { after, before, test } from 'node:test';
-import { launch, origin, visitor } from './visitor.mjs';
+import { dist, launch, origin, visitor } from './visitor.mjs';
 
 const axe = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8');
 const rules = ['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa', 'best-practice'];
@@ -16,17 +16,89 @@ const audit = async (page) => {
   return page.evaluate(async (runOnly) => (await globalThis.axe.run(document, { runOnly })).violations.map((v) => `${v.id}: ${v.nodes[0].html.slice(0, 120)}`), rules);
 };
 
-const pages = ['/de/', '/en/ate-too-much/', '/de/bewegung/', '/es/sueno/', '/es/test-de-ci/', '/de/biologisches-alter-test/', '/de/thesen/', '/en/what-works/', '/de/neu/', '/es/privacidad/', '/de/themen/ernaehrung/', '/de/biohacking/'];
+// Alle deutschen Seiten, dazu je einige auf Englisch und Spanisch. Der Aufbau ist in allen Sprachen gleich.
+const german = readdirSync(`${dist}de`, { recursive: true }).filter((f) => f.endsWith('index.html')).map((f) => `/de/${f.slice(0, -10)}`);
+const pages = [...german, '/en/ate-too-much/', '/en/what-works/', '/es/sueno/', '/es/test-de-ci/', '/es/privacidad/'];
 for (const colorScheme of ['light', 'dark']) test(`Keine Barrieren nach WCAG 2.2 AA (${colorScheme})`, async () => {
   const width = colorScheme === 'dark' ? 390 : 1280;
-  const { context, page } = await visitor(browser, { colorScheme, viewport: { width, height: 900 } });
+  const { context } = await visitor(browser, { colorScheme, viewport: { width, height: 900 } });
+  assert.ok(german.length > 20);
+  const queue = [...pages];
   const found = [];
-  for (const path of pages) {
-    await page.goto(origin + path);
-    found.push(...(await audit(page)).map((v) => `${path} ${v}`));
-  }
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    const page = await context.newPage();
+    for (let path = queue.pop(); path; path = queue.pop()) {
+      await page.goto(origin + path);
+      found.push(...(await audit(page)).map((v) => `${path} ${v}`));
+    }
+  }));
   assert.deepEqual(found, []);
   await context.close();
+});
+
+test('Keine Barrieren während der Tests, auch auf kleinen Handys', async () => {
+  for (const colorScheme of ['light', 'dark']) {
+    const { context, page } = await visitor(browser, { colorScheme, viewport: { width: 320, height: 640 } });
+    for (const [path, age, start] of [['/de/iq-test/', '#iq-age', '#iq-start'], ['/de/biologisches-alter-test/', '#bio-age', '#bio-start']]) {
+      await page.goto(origin + path);
+      const field = page.locator(age);
+      if (await field.evaluate((e) => e.tagName) === 'SELECT') await field.selectOption('50'); else await field.fill('50');
+      await page.click(start);
+      assert.deepEqual(await audit(page), [], `${path} Aufgabe`);
+      const small = await page.locator('.quiz button:visible').evaluateAll((all) => all.map((b) => b.getBoundingClientRect()).filter((b) => b.width < 43 || b.height < 43).length);
+      assert.equal(small, 0, `${path}: zu kleine Tippflächen`);
+      await page.locator('[data-jump]').last().click();
+      await page.click('[data-go=next]');
+      assert.deepEqual(await audit(page), [], `${path} Ergebnis`);
+    }
+    await context.close();
+  }
+});
+
+for (const width of [320, 390]) test(`Doppelte Schriftgröße bei ${width} px: Kein Text wird abgeschnitten, das Sprachmenü bleibt im Bild`, async () => {
+  const { context, page } = await visitor(browser, { viewport: { width, height: 800 } });
+  for (const path of ['/de/', '/de/datenschutz/', '/de/was-wirkt/', '/de/ernaehrung/', '/de/iq-test/', '/es/privacidad/']) {
+    await page.goto(origin + path);
+    await page.addStyleTag({ content: 'html { font-size: 200% }' });
+    const cut = await page.evaluate(() => {
+      const walker = document.createTreeWalker(document.querySelector('main'), NodeFilter.SHOW_TEXT);
+      const range = document.createRange();
+      const found = [];
+      while (walker.nextNode()) {
+        if (!walker.currentNode.textContent.trim() || walker.currentNode.parentElement.closest('svg, script, style')) continue;
+        range.selectNodeContents(walker.currentNode);
+        if ([...range.getClientRects()].some((r) => r.width && r.right > innerWidth + 1)) found.push(walker.currentNode.textContent.trim().slice(0, 60));
+      }
+      return found;
+    });
+    assert.deepEqual(cut, [], path);
+    await page.click('.lang-menu summary');
+    const box = await page.locator('.lang-menu nav').boundingBox();
+    assert.ok(box.x >= 0 && box.x + box.width <= width, `${path}: Sprachmenü ragt hinaus`);
+  }
+  await context.close();
+});
+
+test('Kontrastmodus: Balken und gewählte Antworten bleiben sichtbar', async () => {
+  const { context, page } = await visitor(browser, { forcedColors: 'active' });
+  const color = (locator) => locator.evaluate((e) => getComputedStyle(e).backgroundColor);
+  await page.goto(`${origin}/de/bewegung/`);
+  assert.notEqual(await color(page.locator('.bar').first()), await color(page.locator('body')));
+  await page.goto(`${origin}/de/was-wirkt/`);
+  assert.notEqual(await color(page.locator('.chips [aria-pressed=true]')), await color(page.locator('.chips [aria-pressed=false]').first()));
+  await context.close();
+});
+
+test('Inhaltsverzeichnis: auf dem Handy zugeklappt, am Computer offen', async () => {
+  for (const [width, open] of [[390, false], [1280, true]]) {
+    const { context, page } = await visitor(browser, { viewport: { width, height: 800 } });
+    await page.goto(`${origin}/de/schlaf/`);
+    assert.equal(await page.locator('.toc li').first().isVisible(), open);
+    if (!open) await page.click('.toc summary');
+    await page.locator('.toc a').last().click();
+    assert.match(page.url(), /#/);
+    await context.close();
+  }
 });
 
 test('Gegenprobe: Die Prüfung erkennt zu schwachen Kontrast und fehlende Beschriftung', async () => {

@@ -12,6 +12,8 @@ export function sections(root: HTMLElement) {
   const show = (section: HTMLElement) => {
     for (const s of [intro, quiz, result]) s.hidden = s !== section;
     root.hidden = false;
+    // Mitten im Test fragt der Browser nach, bevor Zurück oder Neuladen alle Antworten verwirft.
+    window.onbeforeunload = section === quiz ? (e) => e.preventDefault() : null;
   };
   return { intro, quiz, result, show };
 }
@@ -46,13 +48,13 @@ export function markSteps(quiz: HTMLElement, current: number, done: (i: number) 
 export const stepButtons = (count: number, label: string) =>
   `<nav aria-label="${label}">${Array.from({ length: count }, (_, i) => `<button type="button" data-jump="${i}">${i + 1}</button>`).join('')}</nav>`;
 
-type ShareTexts = { share: string; linkText: string; linkLabel: string; copy: string; copyText: string; copied: string; copiedText: string; copyFailed: string };
+type ShareTexts = { share: string; linkText: string; linkLabel: string; copy: string; copyText: string; copied: string; copiedText: string; copyFailed: string; againSure: string };
 /** Kasten zum Teilen. Der Teilen-Knopf erscheint nur, wenn das Gerät ihn unterstützt. */
-export const shareBox = (t: ShareTexts, link: string, extra = '') => `<div class="share"><h3>${t.share}</h3><p>${t.linkText}</p><p class="link" aria-label="${t.linkLabel}">${link}</p>
+export const shareBox = (t: ShareTexts, link: string, extra = '') => `<div class="share"><h3>${t.share}</h3><p>${t.linkText}</p><p class="link" role="group" aria-label="${t.linkLabel}">${link}</p>
   <button type="button" class="button" data-do="copy">${t.copy}</button> <button type="button" class="quiet" data-do="text">${t.copyText}</button>${'share' in navigator ? ` <button type="button" class="quiet" data-do="share">${t.share}</button>` : ''}<p class="done" role="status"></p>${extra}</div>`;
 
 /** Knöpfe unter dem Ergebnis. `short` ist der kurze Link, falls es einen gibt. */
-export function resultActions(result: HTMLElement, t: ShareTexts, { link, summary, short, again }: { link: string; summary: () => string; short?: string; again: () => void }) {
+export function resultActions(result: HTMLElement, t: ShareTexts, { link, summary, short, own, again }: { link: string; summary: () => string; short?: string; own: boolean; again: () => void }) {
   const copy = async (text: string, done: string) => {
     const message = await navigator.clipboard.writeText(text).then(() => done, () => t.copyFailed);
     $('.done', result).textContent = message;
@@ -64,7 +66,7 @@ export function resultActions(result: HTMLElement, t: ShareTexts, { link, summar
       case 'short': return copy(short!, t.copied);
       // Abbrechen im Teilen-Menü ist kein Fehler.
       case 'share': return navigator.share({ text: summary(), url: link }).catch(() => {});
-      case 'again': return again();
+      case 'again': if (!own || confirm(t.againSure)) again();
     }
   };
 }

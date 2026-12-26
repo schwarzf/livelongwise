@@ -17,7 +17,7 @@ for (const box of document.querySelectorAll<HTMLElement>('[data-myths]')) {
     for (const a of asks) {
       a.querySelector<HTMLElement>('.picks')!.hidden = false;
       a.querySelector('.why')!.innerHTML = '';
-      a.querySelectorAll('button').forEach((b) => { b.disabled = false; b.className = ''; });
+      a.querySelectorAll('button').forEach((b) => { b.removeAttribute('aria-disabled'); b.removeAttribute('aria-pressed'); b.className = ''; });
     }
   };
   asks.forEach((a, i) => a.addEventListener('click', (e) => {
@@ -25,7 +25,8 @@ for (const box of document.querySelectorAll<HTMLElement>('[data-myths]')) {
     if (!b || picks.has(i)) return;
     const right = b.dataset.pick === a.dataset.fact;
     picks.set(i, right);
-    a.querySelectorAll('button').forEach((x) => { x.disabled = true; if (x.dataset.pick === a.dataset.fact) x.className = 'hit'; });
+    // aria-disabled statt disabled: Der Tastaturfokus bleibt auf der Antwort.
+    a.querySelectorAll('button').forEach((x) => { x.setAttribute('aria-disabled', 'true'); x.setAttribute('aria-pressed', String(x === b)); if (x.dataset.pick === a.dataset.fact) x.className = 'hit'; });
     if (!right) b.className = 'miss';
     a.querySelector('.why')!.innerHTML = `<strong>${right ? t.right : t.wrong}</strong> ${whys[i]}`;
     if (picks.size < asks.length) return;

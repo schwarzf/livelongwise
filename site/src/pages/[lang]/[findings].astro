@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Bars from '../../components/Bars.astro';
 import Findings from '../../components/Findings.astro';
+import Toc from '../../components/Toc.astro';
 import Verdict from '../../components/Verdict.astro';
 import { langs } from '../../i18n';
 import { evidence, verdicts } from '../../i18n/evidence';
@@ -17,10 +18,7 @@ const groups = verdicts.map((v) => ({ v, items: all.filter((f) => f.verdict === 
 ---
 <Base lang={lang} title={t.findings} heading={t.findings} seoTitle={n(t.findingsSeo)} lead={n(t.findingsLead)} description={n(t.findingsDescription)} notice={t.findingsNotice} paths={findingsPaths}>
   <div class="wrap layout">
-    <nav class="toc" aria-label={evidence[lang].toc}>
-      <strong>{evidence[lang].toc}</strong>
-      <ul>{groups.map((g) => <li><a href={`#${g.v}`}>{evidence[lang].verdict[g.v]}</a></li>)}</ul>
-    </nav>
+    <Toc lang={lang} links={groups.map((g) => ({ id: g.v, text: evidence[lang].verdict[g.v] }))} />
     <div class="content">
       <div class="summary"><h2>{t.findingsHow}</h2><p>{t.findingsHowText}</p></div>
       <Bars title={t.findingsChart} rows={groups.map((g) => ({ label: evidence[lang].verdict[g.v], value: g.items.length, text: String(g.items.length), strong: g.v === 'supported' }))} />

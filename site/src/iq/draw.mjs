@@ -1,7 +1,7 @@
 // Zeichnet die Aufgaben als SVG. Farben kommen aus global.css.
 /** @param {string} body @param {string} [box] */
 const svg = (body, box = '0 0 60 60') => `<svg viewBox="${box}" aria-hidden="true">${body}</svg>`;
-const fill = { none: 'none', mid: 'var(--bar)', full: 'var(--ink)' };
+const fill = { none: 'none', mid: 'var(--pattern)', full: 'var(--ink)' };
 
 /** @param {import('./quiz.mjs').Cell} cell */
 export function cell({ s, n = 1, small, f = 'full', arrow, dots, seg }) {

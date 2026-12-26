@@ -109,7 +109,7 @@ function render({ d, age, answers = [] }: NonNullable<ReturnType<typeof decode>>
   };
   show(result);
   if (own) focusOn(result, $('#bio-result'));
-  resultActions(result, t, { link, summary, short: `${page}${encodeShort(d)}`, again: reset });
+  resultActions(result, t, { link, summary, short: `${page}${encodeShort(d)}`, own, again: reset });
 }
 
 function reset() {

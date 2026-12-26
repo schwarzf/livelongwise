@@ -56,6 +56,7 @@ const de = {
   share: 'Ergebnis teilen', copy: 'Link kopieren', copied: 'Link kopiert.', copyFailed: 'Kopieren ging nicht. Markiere den Link und kopiere ihn von Hand.', linkLabel: 'Link zu deinem Ergebnis',
   linkText: 'Der Link zeigt das ganze Ergebnis. Er enthält dein Alter und deine Antworten, also auch Angaben zu deiner Gesundheit. Jeder mit dem Link kann sie sehen. Schick ihn nur Menschen, denen du vertraust. Einen verschickten Link kannst du nicht zurückholen.',
   shareText: 'Und bei dir?',
+  againSure: 'Dein Ergebnis geht dabei verloren. Trotzdem neu starten?',
   again: 'Noch einmal machen', own: 'Selbst testen',
   aboutTitle: 'Wie der Test rechnet und was er nicht kann',
   about: [
@@ -117,6 +118,7 @@ const en: typeof de = {
   share: 'Share result', copy: 'Copy link', copied: 'Link copied.', copyFailed: 'Copying did not work. Select the link and copy it by hand.', linkLabel: 'Link to your result',
   linkText: 'The link shows the whole result. It contains your age and your answers, including details about your health. Anyone with the link can see them. Send it only to people you trust. You cannot take back a link you have sent.',
   shareText: 'What about you?',
+  againSure: 'Your result will be lost. Start again anyway?',
   again: 'Take it again', own: 'Take the test yourself',
   aboutTitle: 'How the test calculates and what it cannot do',
   about: [
@@ -178,6 +180,7 @@ const es: typeof de = {
   share: 'Compartir el resultado', copy: 'Copiar el enlace', copied: 'Enlace copiado.', copyFailed: 'No se ha podido copiar. Selecciona el enlace y cópialo a mano.', linkLabel: 'Enlace a tu resultado',
   linkText: 'El enlace muestra el resultado completo. Contiene tu edad y tus respuestas, es decir, también datos sobre tu salud. Cualquiera que tenga el enlace puede verlos. Envíalo solo a personas de confianza. Un enlace enviado no se puede retirar.',
   shareText: '¿Y tú?',
+  againSure: 'Perderás tu resultado. ¿Quieres empezar de nuevo?',
   again: 'Repetir el test', own: 'Hacer el test',
   aboutTitle: 'Cómo calcula el test y qué no puede hacer',
   about: [
