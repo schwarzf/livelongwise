@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { light } from '../data/schema.mjs';
+import { light, verdict } from '../data/schema.mjs';
 import { validate } from './validate.mjs';
 
 const topic = { id: 'sleep', title: { de: 'Schlaf', en: 'Sleep' }, area: 'lifestyle', priority: 1, status: 'planned' };
 const source = { id: 'a-2020', title: 'T', authors: 'A', year: 2020, type: 'meta-analysis', pmid: '1', checked: { level: 'abstract', date: '2026-01-01' } };
-const claim = { id: 'c', topic: 'sleep', statement: { de: 'x', en: 'x' }, certainty: 'moderate', direction: 'benefit', basis: 'association', sources: ['a-2020'], caveat: { de: 'x', en: 'x' }, rationale: 'r', status: 'reviewed', updated: '2026-01-01' };
+const claim = { id: 'c', topic: 'sleep', short: { de: 'x', en: 'x' }, statement: { de: 'x', en: 'x' }, certainty: 'moderate', direction: 'benefit', basis: 'association', sources: ['a-2020'], caveat: { de: 'x', en: 'x' }, rationale: 'r', status: 'reviewed', updated: '2026-01-01' };
 const run = ({ s = {}, c = {}, extra = [], articles } = {}) => validate({
   articles,
   topics: [{ file: 't', data: topic }],
@@ -47,4 +47,14 @@ test('Ampel', () => {
   assert.equal(l('low', 'harm'), 'red');
   assert.equal(l('moderate', 'none'), 'red');
   assert.equal(l('low', 'none'), 'grey');
+});
+test('Urteil', () => {
+  const v = (certainty, direction, basis = 'causal') => verdict({ certainty, direction, basis });
+  assert.equal(v('high', 'benefit'), 'supported');
+  assert.equal(v('high', 'benefit', 'association'), 'linked');
+  assert.equal(v('low', 'benefit'), 'uncertain');
+  assert.equal(v('low', 'mixed', 'association'), 'uncertain');
+  assert.equal(v('low', 'harm', 'association'), 'risk');
+  assert.equal(v('moderate', 'none'), 'no-benefit');
+  assert.equal(v('very-low', 'benefit'), 'unknown');
 });

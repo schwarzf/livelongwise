@@ -1,5 +1,8 @@
 id: weekend-pattern
 topic: physical-activity
+short:
+  de: "Nur am Wochenende aktiv"
+  en: "Active only at weekends"
 statement:
   de: "Ob du deine Bewegung über die Woche verteilst oder auf ein bis zwei Tage legst, scheint für das Sterberisiko kaum einen Unterschied zu machen."
   en: "Whether you spread your activity across the week or fit it into one or two days seems to make little difference to the risk of death."

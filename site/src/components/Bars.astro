@@ -1,0 +1,17 @@
+---
+// Einfaches Balkendiagramm. Jeder Balken ist direkt beschriftet.
+interface Props { title: string; rows: { label: string; value: number; text: string; strong?: boolean }[] }
+const { title, rows } = Astro.props;
+const max = Math.max(...rows.map((r) => r.value));
+---
+<figure class="bars">
+  <figcaption>{title}</figcaption>
+  <dl>
+    {rows.map((r) => (
+      <div>
+        <dt>{r.label}</dt>
+        <dd><span class:list={['bar', { strong: r.strong }]} style={`--p:${r.value / max}`}></span><span class="val">{r.text}</span></dd>
+      </div>
+    ))}
+  </dl>
+</figure>

@@ -1,5 +1,8 @@
 id: high-volume-atrial-fibrillation
 topic: physical-activity
+short:
+  de: "Vorhofflimmern bei sehr viel Training"
+  en: "Atrial fibrillation with very high volumes"
 statement:
   de: "Sehr viel Ausdauertraining, etwa ab 6 bis 7 Stunden pro Woche, geht mit mehr Vorhofflimmern einher. Moderate Mengen gehen mit weniger einher."
   en: "Very high endurance training volumes, from about 6 to 7 hours a week, are linked to more atrial fibrillation. Moderate amounts are linked to less."

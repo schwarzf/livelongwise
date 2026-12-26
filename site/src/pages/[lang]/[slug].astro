@@ -3,9 +3,12 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Cite from '../../components/Cite.astro';
 import Claim from '../../components/Claim.astro';
 import Legend from '../../components/Legend.astro';
+import Bars from '../../components/Bars.astro';
+import Overview from '../../components/Overview.astro';
+import WeekScale from '../../components/WeekScale.astro';
 import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
-import { articlePath, href, langs, planned, ui, type Lang } from '../../i18n';
+import { articlePath, langs, planned, ui, type Lang } from '../../i18n';
 import { evidence } from '../../i18n/evidence';
 
 export const getStaticPaths = async () => {
@@ -27,15 +30,22 @@ export const getStaticPaths = async () => {
 
 const { lang, paths, article, page } = Astro.props;
 const t = ui[lang];
-const Content = article && (await render(article)).Content;
+const { Content, headings = [] } = article ? await render(article) : {};
+const toc = headings.filter((h) => h.depth === 2);
+const heading = article?.data.title ?? page!.title;
 ---
-<Base lang={lang} title={article?.data.title ?? page!.title} description={article?.data.description} paths={paths} notice={article ? t.pilotNotice : t.notice}>
-  <p><a href={href(`${lang}/`)}>{t.home}</a></p>
-  <h1>{article?.data.title ?? page!.title}</h1>
-  {article && Content ? (
-    <p class="lead">{article.data.description}</p>
-    <article><Content components={{ Claim, Cite, Legend }} /></article>
-    <References body={article.body ?? ''} lang={lang} />
-    <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{new Date(article.data.updated).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>
-  ) : <p>{page!.text}</p>}
+<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} description={article?.data.description} paths={paths} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
+  {article && Content && (
+    <div class="wrap layout">
+      <nav class="toc" aria-label={evidence[lang].toc}>
+        <strong>{evidence[lang].toc}</strong>
+        <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+      </nav>
+      <div class="content">
+        <article><Content components={{ Claim, Cite, Legend, Bars, WeekScale, Overview }} /></article>
+        <References body={article.body ?? ''} lang={lang} />
+        <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{new Date(article.data.updated).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>
+      </div>
+    </div>
+  )}
 </Base>

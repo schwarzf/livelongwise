@@ -1,0 +1,7 @@
+---
+import { evidence, symbols, type Verdict } from '../i18n/evidence';
+import type { Lang } from '../i18n';
+interface Props { value: Verdict; lang: Lang }
+const { value, lang } = Astro.props;
+---
+<span class:list={['verdict', value]}><span class="sym" aria-hidden="true">{symbols[value]}</span>{evidence[lang].verdict[value]}</span>

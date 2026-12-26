@@ -1,23 +1,27 @@
 ---
-import { lights } from '../i18n/evidence';
+import { verdicts } from '../i18n/evidence';
 import type { Lang } from '../i18n';
-import Light from './Light.astro';
+import Verdict from './Verdict.astro';
 const lang = Astro.params.lang as Lang;
-const text: Record<Lang, Record<(typeof lights)[number], string>> = {
+const text: Record<Lang, Record<(typeof verdicts)[number], string>> = {
   de: {
-    green: 'Studien zur Wirkung, meist randomisiert, zeigen einen Nutzen mit hoher oder moderater Sicherheit.',
-    yellow: 'Es gibt Hinweise auf einen Nutzen, aber die Studien sind schwach, widersprüchlich oder zeigen nur einen Zusammenhang.',
-    red: 'Studien zeigen keinen Nutzen oder deuten auf ein Risiko hin.',
-    grey: 'Es gibt kaum Daten vom Menschen, oder sie erlauben kein Urteil.',
+    supported: 'Studien zur Wirkung, meist randomisiert, zeigen einen Nutzen mit hoher oder moderater Sicherheit.',
+    linked: 'Beobachtungsstudien zeigen einen günstigen Zusammenhang. Ob die Maßnahme die Ursache ist, bleibt offen.',
+    uncertain: 'Es gibt Hinweise, aber die Studien sind schwach oder widersprechen sich.',
+    risk: 'Studien deuten auf ein Risiko hin.',
+    'no-benefit': 'Studien haben mit hoher oder moderater Sicherheit keinen Nutzen gefunden.',
+    unknown: 'Es gibt kaum Daten vom Menschen, oder sie erlauben kein Urteil.',
   },
   en: {
-    green: 'Studies of effects, usually randomised, show a benefit with high or moderate certainty.',
-    yellow: 'There are signs of a benefit, but the studies are weak, conflicting or only show an association.',
-    red: 'Studies show no benefit or point to a risk.',
-    grey: 'There is hardly any human data, or it does not allow a judgement.',
+    supported: 'Studies of effects, usually randomised, show a benefit with high or moderate certainty.',
+    linked: 'Observational studies show a favourable link. Whether the measure is the cause remains open.',
+    uncertain: 'There are signs, but the studies are weak or conflicting.',
+    risk: 'Studies point to a risk.',
+    'no-benefit': 'Studies found no benefit, with high or moderate certainty.',
+    unknown: 'There is hardly any human data, or it does not allow a judgement.',
   },
 };
 ---
 <dl class="legend">
-  {lights.map((l) => <div><dt><Light light={l} lang={lang} /></dt><dd>{text[lang][l]}</dd></div>)}
+  {verdicts.map((v) => <div><dt><Verdict value={v} lang={lang} /></dt><dd>{text[lang][v]}</dd></div>)}
 </dl>

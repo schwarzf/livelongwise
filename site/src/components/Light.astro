@@ -1,7 +1,0 @@
----
-import { evidence, type Light } from '../i18n/evidence';
-import type { Lang } from '../i18n';
-interface Props { light: Light; lang: Lang }
-const { light, lang } = Astro.props;
----
-<span class:list={['light', light]}>{evidence[lang].light[light]}</span>

@@ -15,6 +15,8 @@ Die Ampel wird daraus berechnet:
 | Rot | Kein Nutzen oder Risiko | Schaden ab niedriger Sicherheit; kein Nutzen ab moderater Sicherheit |
 | Grau | Zu wenig Daten | Sehr niedrige Sicherheit; kein Nutzen bei niedriger Sicherheit |
 
+Auf der Website steht statt der Farbe ein Urteil in Worten mit eigenem Symbol: Gut belegt (grün), Zusammenhang, Ursache offen (gelb), Noch unsicher (gelb), Mögliches Risiko (rot), Kein Nutzen gezeigt (rot), Zu wenig Daten (grau). Es wird in `verdict()` berechnet.
+
 Warum Beobachtungsdaten nie grün werden: Beim Pilotthema Bewegung zeigen Kohorten einen großen Zusammenhang mit der Sterblichkeit, den randomisierte Studien nicht bestätigen.
 
 Jede Aussage braucht außerdem eine Einschränkung (`caveat`), die auf der Website direkt daneben steht.

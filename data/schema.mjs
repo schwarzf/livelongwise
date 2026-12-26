@@ -24,6 +24,8 @@ export const sourceSchema = z.strictObject({
 export const claimSchema = z.strictObject({
   id,
   topic: id,
+  // Kurztitel für Übersicht und Kopfzeile.
+  short: translated,
   statement: translated,
   certainty: z.enum(['high', 'moderate', 'low', 'very-low']),
   direction: z.enum(['benefit', 'none', 'harm', 'mixed']),
@@ -53,4 +55,13 @@ export function light({ certainty, direction, basis }) {
   if (direction === 'none') return solid ? 'red' : 'grey';
   // Reine Zusammenhänge aus Beobachtungsstudien werden nie grün.
   return direction === 'benefit' && solid && basis === 'causal' ? 'green' : 'yellow';
+}
+
+/** Urteil in Worten. Trennt, was die Ampelfarbe allein zusammenwirft. */
+export function verdict(claim) {
+  const color = light(claim);
+  if (color === 'green') return 'supported';
+  if (color === 'grey') return 'unknown';
+  if (color === 'red') return claim.direction === 'harm' ? 'risk' : 'no-benefit';
+  return claim.basis === 'association' && claim.direction === 'benefit' ? 'linked' : 'uncertain';
 }

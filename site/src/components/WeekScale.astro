@@ -1,0 +1,19 @@
+---
+// Wochenziel auf einer Skala von 0 bis 350 Minuten moderater Bewegung.
+import type { Lang } from '../i18n';
+const lang = Astro.params.lang as Lang;
+const pos = (m: number) => `${(m / 350) * 100}%`;
+const t = {
+  de: { title: 'Moderate Bewegung pro Woche, in Minuten', first: 'Schon ab etwa 100 Minuten zeigen Studien ein geringeres Sterberisiko', target: 'Empfohlen: 150 bis 300' },
+  en: { title: 'Moderate activity per week, in minutes', first: 'From about 100 minutes, studies already show a lower risk of death', target: 'Recommended: 150 to 300' },
+}[lang];
+---
+<figure class="scale">
+  <figcaption>{t.title}</figcaption>
+  <div class="track">
+    <span class="target" style={`left:${pos(150)};width:${pos(150)}`}>{t.target}</span>
+    <span class="first" style={`left:${pos(100)}`}></span>
+  </div>
+  <div class="ticks" aria-hidden="true">{[0, 100, 150, 300].map((m) => <span style={`left:${pos(m)}`}>{m}</span>)}</div>
+  <p><span class="key"></span>{t.first}</p>
+</figure>

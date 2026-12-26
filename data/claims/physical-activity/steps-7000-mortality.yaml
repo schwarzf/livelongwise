@@ -1,5 +1,8 @@
 id: steps-7000-mortality
 topic: physical-activity
+short:
+  de: "7.000 Schritte pro Tag"
+  en: "7,000 steps a day"
 statement:
   de: "Erwachsene mit etwa 7.000 Schritten pro Tag hatten in Beobachtungsstudien ein um 47 % geringeres Sterberisiko als Erwachsene mit 2.000 Schritten. Ab etwa 5.000 bis 7.000 Schritten flacht die Kurve ab."
   en: "In observational studies, adults taking about 7,000 steps a day had a 47% lower risk of death than adults taking 2,000 steps. The curve flattens from around 5,000 to 7,000 steps."

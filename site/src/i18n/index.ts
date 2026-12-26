@@ -12,7 +12,7 @@ export const articlePath = (id: string) => `${id}/`;
 
 export const ui: Record<Lang, {
   description: string; skip: string; home: string; language: string;
-  notice: string; intro: string; articles: string; topics: string; method: string; pilotNotice: string; footer: string;
+  notice: string; intro: string; articles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string;
 }> = {
   de: {
     description: 'Wissen und praktische Tipps für ein langes, gesundes Leben.',
@@ -20,9 +20,12 @@ export const ui: Record<Lang, {
     home: 'Startseite',
     language: 'Sprache',
     notice: 'Platzhalter: Dieser Artikel ist noch nicht geschrieben.',
-    intro: 'Hier entsteht eine Website über Gesundheit und Langlebigkeit für weitgehend gesunde Erwachsene.',
+    intro: 'Was Studien wirklich zeigen und was du daraus machen kannst. Für weitgehend gesunde Erwachsene.',
     articles: 'Artikel',
     topics: 'Geplante Themen',
+    heading: 'Dein Kompass für ein langes, gesundes Leben',
+    read: 'Zum Artikel',
+    methodText: 'Jede zentrale Aussage bekommt ein Urteil. So siehst du auf einen Blick, worauf du dich verlassen kannst und was noch offen ist.',
     method: 'So bewerten wir Studien',
     pilotNotice: 'Pilotversion: mit KI-Unterstützung erstellt und noch nicht medizinisch geprüft.',
     footer: 'Allgemeine Informationen, kein Ersatz für ärztlichen Rat. Privates, nicht kommerzielles Projekt im Aufbau.',
@@ -33,9 +36,12 @@ export const ui: Record<Lang, {
     home: 'Home',
     language: 'Language',
     notice: 'Placeholder: this article has not been written yet.',
-    intro: 'A website about health and longevity for generally healthy adults is being built here.',
+    intro: 'What studies really show and what you can do with it. For generally healthy adults.',
     articles: 'Articles',
     topics: 'Planned topics',
+    heading: 'Your compass for a long, healthy life',
+    read: 'Read the article',
+    methodText: 'Every key statement gets a verdict, so you can see at a glance what you can rely on and what is still open.',
     method: 'How we rate studies',
     pilotNotice: 'Pilot version: created with AI support and not yet medically reviewed.',
     footer: 'General information, not a substitute for medical advice. Private, non-commercial project under construction.',

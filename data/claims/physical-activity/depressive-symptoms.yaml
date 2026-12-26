@@ -1,5 +1,8 @@
 id: depressive-symptoms
 topic: physical-activity
+short:
+  de: "Weniger depressive Beschwerden"
+  en: "Fewer depressive symptoms"
 statement:
   de: "Bewegung kann depressive Beschwerden bei Menschen mit einer Depression lindern."
   en: "Exercise may ease depressive symptoms in people with depression."

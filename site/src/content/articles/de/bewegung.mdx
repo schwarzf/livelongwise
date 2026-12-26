@@ -10,10 +10,12 @@ updated: "2026-12-26"
 
 ## Kurz gesagt
 
-- **Der erste Schritt zählt am meisten.** Der größte Unterschied liegt zwischen gar keiner und etwas Bewegung.
+- **Bewegung wirkt.** Training senkt nachweislich den Blutdruck, beugt Stürzen vor und hilft gefährdeten älteren Menschen, mobil zu bleiben.
+- **Du musst nicht viel tun, um anzufangen.** Der größte Unterschied liegt zwischen gar keiner und etwas Bewegung.
 - **Ein gutes Ziel** sind 150 bis 300 Minuten moderate Bewegung pro Woche, oder 75 bis 150 Minuten anstrengende. Dazu kommt Krafttraining an mindestens zwei Tagen <Cite id="bull-2020" />.
-- **Gut belegt** ist, dass Training den Blutdruck senkt, Stürzen vorbeugt und gefährdete ältere Menschen länger mobil hält.
-- **Nicht bewiesen** ist, dass Training das Leben verlängert. Aktive Menschen leben zwar länger, aber das kann auch andere Gründe haben.
+- **Aktive Menschen leben in Studien auch länger.** Wie viel davon an der Bewegung selbst liegt, wird noch erforscht.
+
+<WeekScale />
 
 </div>
 
@@ -37,13 +39,13 @@ Der Sprechtest ist einfach und in Studien geprüft <Cite id="reed-2014" />: Kann
 
 ### Eine Beispielwoche
 
-| Tag | Beispiel | Dauer |
-|---|---|---|
-| Montag | Zügig gehen | 30 Minuten |
-| Dienstag | Krafttraining für den ganzen Körper | 30 Minuten |
-| Mittwoch | Rad fahren im Alltag | 40 Minuten |
-| Freitag | Krafttraining, dazu Gleichgewicht | 30 Minuten |
-| Samstag | Längere Wanderung oder Radtour | 80 Minuten |
+<Bars title="Dauer je Einheit, Krafttraining heller" rows={[
+  { label: 'Montag: Zügig gehen', value: 30, text: '30 Min.', strong: true },
+  { label: 'Dienstag: Krafttraining für den ganzen Körper', value: 30, text: '30 Min.' },
+  { label: 'Mittwoch: Rad fahren im Alltag', value: 40, text: '40 Min.', strong: true },
+  { label: 'Freitag: Krafttraining, dazu Gleichgewicht', value: 30, text: '30 Min.' },
+  { label: 'Samstag: Längere Wanderung oder Radtour', value: 80, text: '80 Min.', strong: true },
+]} />
 
 Das ergibt 150 Minuten Ausdauer und zwei Krafteinheiten. Es ist ein Beispiel, kein Plan, den du einhalten musst.
 
@@ -57,15 +59,25 @@ Lass dich vorher beraten, wenn du
 - lange inaktiv warst und mit intensivem Training beginnen willst,
 - bei Belastung Brustschmerzen, ungewöhnliche Atemnot, Schwindel oder Herzstolpern bemerkst.
 
-**Brustschmerzen, plötzliche starke Atemnot oder Ohnmacht beim Sport sind ein Notfall. Wähle in Europa die 112.**
+<div class="warn">
+
+Brustschmerzen, plötzliche starke Atemnot oder Ohnmacht beim Sport sind ein Notfall. Wähle in Europa die 112.
+
+</div>
 
 ## Was die Forschung zeigt
+
+<Overview />
 
 ### Gut belegte Wirkungen
 
 <Claim id="blood-pressure" />
-<Claim id="falls" />
-<Claim id="mobility-older-adults" />
+<Claim id="falls">
+<Bars title="Stürze pro Jahr je 1.000 Personen ab 60" rows={[{ label: 'Ohne Übungsprogramm', value: 850, text: '850' }, { label: 'Mit Übungsprogramm', value: 655, text: '655', strong: true }]} />
+</Claim>
+<Claim id="mobility-older-adults">
+<Bars title="Verlust der Gehfähigkeit über 400 Meter in 2,6 Jahren" rows={[{ label: 'Vergleichsgruppe', value: 35.5, text: '35,5 %' }, { label: 'Trainingsgruppe', value: 30.1, text: '30,1 %', strong: true }]} />
+</Claim>
 
 ### Leben aktive Menschen länger?
 

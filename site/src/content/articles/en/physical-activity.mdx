@@ -10,10 +10,12 @@ updated: "2026-12-26"
 
 ## In short
 
-- **The first step counts most.** The biggest difference is between no activity and some.
+- **Activity works.** Training has been shown to lower blood pressure, prevent falls and help older people at risk stay mobile.
+- **You do not have to do much to get started.** The biggest difference is between no activity and some.
 - **A good target** is 150 to 300 minutes of moderate activity a week, or 75 to 150 minutes of vigorous activity, plus strength training on at least two days <Cite id="bull-2020" />.
-- **Well supported:** training lowers blood pressure, helps prevent falls and keeps older people at risk mobile for longer.
-- **Not proven:** that training extends life. Active people do live longer, but there may be other reasons for that.
+- **In studies, active people also live longer.** How much of that is due to the activity itself is still being researched.
+
+<WeekScale />
 
 </div>
 
@@ -37,13 +39,13 @@ The talk test is simple and has been tested in studies <Cite id="reed-2014" />: 
 
 ### An example week
 
-| Day | Example | Duration |
-|---|---|---|
-| Monday | Brisk walk | 30 minutes |
-| Tuesday | Full-body strength training | 30 minutes |
-| Wednesday | Cycling for everyday trips | 40 minutes |
-| Friday | Strength training plus balance | 30 minutes |
-| Saturday | Longer hike or bike ride | 80 minutes |
+<Bars title="Duration per session, strength training lighter" rows={[
+  { label: 'Monday: Brisk walk', value: 30, text: '30 min', strong: true },
+  { label: 'Tuesday: Full-body strength training', value: 30, text: '30 min' },
+  { label: 'Wednesday: Cycling for everyday trips', value: 40, text: '40 min', strong: true },
+  { label: 'Friday: Strength training plus balance', value: 30, text: '30 min' },
+  { label: 'Saturday: Longer hike or bike ride', value: 80, text: '80 min', strong: true },
+]} />
 
 That makes 150 minutes of cardio and two strength sessions. It is an example, not a plan you have to follow.
 
@@ -57,15 +59,25 @@ Get advice first if you
 - have been inactive for a long time and want to start intense training,
 - notice chest pain, unusual breathlessness, dizziness or an irregular heartbeat during effort.
 
-**Chest pain, sudden severe breathlessness or fainting during exercise is an emergency. Call your local emergency number (112 in Europe).**
+<div class="warn">
+
+Chest pain, sudden severe breathlessness or fainting during exercise is an emergency. Call your local emergency number (112 in Europe).
+
+</div>
 
 ## What the research shows
+
+<Overview />
 
 ### Well-supported effects
 
 <Claim id="blood-pressure" />
-<Claim id="falls" />
-<Claim id="mobility-older-adults" />
+<Claim id="falls">
+<Bars title="Falls per year per 1,000 people aged 60 and over" rows={[{ label: 'Without an exercise programme', value: 850, text: '850' }, { label: 'With an exercise programme', value: 655, text: '655', strong: true }]} />
+</Claim>
+<Claim id="mobility-older-adults">
+<Bars title="Lost the ability to walk 400 metres within 2.6 years" rows={[{ label: 'Comparison group', value: 35.5, text: '35.5%' }, { label: 'Training group', value: 30.1, text: '30.1%', strong: true }]} />
+</Claim>
 
 ### Do active people live longer?
 

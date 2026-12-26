@@ -1,5 +1,8 @@
 id: activity-150-min-mortality
 topic: physical-activity
+short:
+  de: "Sterberisiko bei 150 Minuten pro Woche"
+  en: "Risk of death at 150 minutes a week"
 statement:
   de: "Wer sich in der Freizeit so viel bewegt wie empfohlen, hat ein geringeres Sterberisiko: In Beobachtungsstudien lag es bei rund 150 Minuten pro Woche etwa 31 % niedriger als bei Inaktiven."
   en: "People who are as active in their free time as recommended have a lower risk of death: in observational studies it was about 31% lower at around 150 minutes a week than in inactive people."

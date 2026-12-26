@@ -1,7 +1,7 @@
 # Redaktionsregeln
 
 ## Aufbau eines Artikels
-1. Kurzfassung in drei bis fünf Sätzen
+1. Kurzfassung in drei bis fünf Punkten: zuerst der belegte Nutzen, motivierend, dann das Ziel. Unsicherheiten kurz nennen, im Forschungsteil erklären
 2. Konkrete Tipps
 3. Für wen das nicht gilt und wann ärztlicher Rat nötig ist
 4. Studienlage mit Zahlen und Grenzen

@@ -1,5 +1,8 @@
 id: falls
 topic: physical-activity
+short:
+  de: "Weniger Stürze ab 60"
+  en: "Fewer falls from age 60"
 statement:
   de: "Bei Menschen ab 60 senken Übungsprogramme die Zahl der Stürze um etwa 23 %. Auf 1.000 Personen gerechnet sind das rund 195 Stürze weniger pro Jahr."
   en: "In people aged 60 and over, exercise programmes reduce the number of falls by about 23%. That is around 195 fewer falls a year per 1,000 people."
