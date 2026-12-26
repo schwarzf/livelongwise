@@ -1,14 +1,13 @@
 ---
 // Übersicht aller Aussagen eines Artikels, in der Reihenfolge des Textes.
 import { getEntry } from 'astro:content';
-import { verdict } from '../../../data/schema.mjs';
+import { refs, verdict } from '../../../data/schema.mjs';
 import { evidence, verdicts, type Verdict as V } from '../i18n/evidence';
 import type { Lang } from '../i18n';
 import Verdict from './Verdict.astro';
 const { lang, slug } = Astro.params as { lang: Lang; slug: string };
 const article = await getEntry('articles', `${lang}/${slug}`);
-const body = article?.body ?? '';
-const ids = [...body.matchAll(/<Claim\s+id="([^"]+)"/g)].map((m) => m[1]);
+const ids = refs(article?.body ?? '', 'Claim');
 const claims = (await Promise.all(ids.map((id) => getEntry('claims', id)))).map((c) => c!.data);
 const groups = verdicts.map((v) => ({ v, items: claims.filter((c) => (verdict(c) as V) === v) })).filter((g) => g.items.length);
 ---

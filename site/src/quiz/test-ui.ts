@@ -48,6 +48,9 @@ export function markSteps(quiz: HTMLElement, current: number, done: (i: number) 
 export const stepButtons = (count: number, label: string) =>
   `<nav aria-label="${label}">${Array.from({ length: count }, (_, i) => `<button type="button" data-jump="${i}">${i + 1}</button>`).join('')}</nav>`;
 
+/** Sprungmarken wie „Zum Inhalt springen“ lassen einen laufenden Test und jedes Ergebnis stehen. */
+export const keepsView = (root: HTMLElement, fromLink: boolean) => !root.hidden && (!fromLink || !!document.getElementById(location.hash.slice(1)));
+
 type ShareTexts = { share: string; linkText: string; linkLabel: string; copy: string; copyText: string; copied: string; copiedText: string; copyFailed: string; againSure: string };
 /** Kasten zum Teilen. Der Teilen-Knopf erscheint nur, wenn das Gerät ihn unterstützt. */
 export const shareBox = (t: ShareTexts, link: string, extra = '') => `<div class="share"><h3>${t.share}</h3><p>${t.linkText}</p><p class="link" role="group" aria-label="${t.linkLabel}">${link}</p>
@@ -56,7 +59,8 @@ export const shareBox = (t: ShareTexts, link: string, extra = '') => `<div class
 /** Knöpfe unter dem Ergebnis. `short` ist der kurze Link, falls es einen gibt. */
 export function resultActions(result: HTMLElement, t: ShareTexts, { link, summary, short, own, again }: { link: string; summary: () => string; short?: string; own: boolean; again: () => void }) {
   const copy = async (text: string, done: string) => {
-    const message = await navigator.clipboard.writeText(text).then(() => done, () => t.copyFailed);
+    // Manche eingebetteten Browser haben keine Zwischenablage. Auch dann soll eine Meldung erscheinen.
+    const message = await Promise.resolve().then(() => navigator.clipboard.writeText(text)).then(() => done, () => t.copyFailed);
     $('.done', result).textContent = message;
   };
   result.onclick = async (event) => {

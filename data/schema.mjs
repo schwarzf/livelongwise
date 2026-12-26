@@ -96,3 +96,9 @@ export function verdict(claim) {
   if (color === 'red') return claim.direction === 'harm' ? 'risk' : 'no-benefit';
   return claim.basis === 'association' && claim.direction === 'benefit' ? 'linked' : 'uncertain';
 }
+
+/** IDs der Bausteine `Claim` oder `Cite` in einem Artikel, in Lesereihenfolge. */
+export const refs = (body, tag) => [...body.matchAll(new RegExp(`<${tag}\\s+id="([^"]+)"`, 'g'))].map((m) => m[1]);
+
+/** Adresse einer Quelle: PubMed, sonst DOI, sonst Link. */
+export const sourceUrl = (source) => source.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${source.pmid}/` : source.doi ? `https://doi.org/${source.doi}` : source.url;

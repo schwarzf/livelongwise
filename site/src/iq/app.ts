@@ -1,6 +1,6 @@
 // Bedienung des IQ-Tests. Alles bleibt in Variablen dieser Seite: kein Speicher, keine Anfragen.
 import type { iq } from '../i18n/iq';
-import { $, clearError, clearHash, fill, focusOn, markSteps, required, resultActions, sections, shareBox, stepButtons } from '../quiz/test-ui';
+import { $, clearError, clearHash, fill, focusOn, keepsView, markSteps, required, resultActions, sections, shareBox, stepButtons } from '../quiz/test-ui';
 import { cell, net, shape } from './draw.mjs';
 import { areas, decode, encode, estimate, items, optionCount, profile, score, youth } from './quiz.mjs';
 
@@ -145,6 +145,7 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
 }
 
 function reset() {
+  fromLink = false;
   clearHash();
   result.innerHTML = '';
   live.textContent = '';
@@ -152,11 +153,15 @@ function reset() {
   focusOn(intro, ageSelect);
 }
 
+let fromLink = false; // Ein geteiltes Ergebnis ist zu sehen.
 function open() {
   const shared = decode(location.hash);
-  if (!shared) return show(intro);
-  clearInterval(timer);
-  render({ age: shared.age }, shared.scores);
+  if (shared) {
+    clearInterval(timer);
+    fromLink = true;
+    render({ age: shared.age }, shared.scores);
+  } else if (keepsView(root, fromLink)) return;
+  else { fromLink = false; show(intro); }
 }
 
 $('#iq-start').addEventListener('click', start);

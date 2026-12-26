@@ -199,3 +199,21 @@ test('Mitten im Test fragt der Browser vor dem Verlassen nach, danach nicht mehr
   assert.equal(await guarded(), false);
   await context.close();
 });
+
+test('„Zum Inhalt springen“ verwirft weder einen laufenden Test noch ein Ergebnis', async () => {
+  const { context, page } = await visitor(browser);
+  const skip = async () => { await page.focus('.skip'); await page.keyboard.press('Enter'); await page.waitForURL(/#main$/); };
+  await page.goto(url.de);
+  await begin(page);
+  await skip();
+  assert.ok(await page.isVisible('[data-option="0"]'));
+  await solve(page, () => 0);
+  await skip();
+  assert.ok(await page.isVisible('.iq-score'));
+  await page.goto(`${origin}/de/biologisches-alter-test/`);
+  await page.selectOption('#bio-age', '50');
+  await page.click('#bio-start');
+  await skip();
+  assert.ok(await page.isVisible('[data-option="0"]'));
+  await context.close();
+});

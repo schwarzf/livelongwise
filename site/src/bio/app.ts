@@ -1,6 +1,6 @@
 // Bedienung des Tests „Biologisches Alter“. Alles bleibt in Variablen dieser Seite: kein Speicher, keine Anfragen.
 import type { bio } from '../i18n/bio';
-import { $, clearError, clearHash, fill, focusOn, markSteps, required, resultActions, sections, shareBox, stepButtons } from '../quiz/test-ui';
+import { $, clearError, clearHash, fill, focusOn, keepsView, markSteps, required, resultActions, sections, shareBox, stepButtons } from '../quiz/test-ui';
 import { decode, difference, encode, encodeShort, enough, parts, questions } from './model.mjs';
 
 type Texts = (typeof bio)['de'];
@@ -113,6 +113,7 @@ function render({ d, age, answers = [] }: NonNullable<ReturnType<typeof decode>>
 }
 
 function reset() {
+  fromLink = false;
   clearHash();
   answers = [];
   result.innerHTML = '';
@@ -120,10 +121,15 @@ function reset() {
   show(intro);
   focusOn(intro, ageSelect);
 }
+let fromLink = false; // Ein geteiltes Ergebnis ist zu sehen.
 function open() {
-  clearInterval(clock);
   const shared = decode(location.hash);
-  if (shared) render(shared, false); else show(intro);
+  if (shared) {
+    clearInterval(clock);
+    fromLink = true;
+    render(shared, false);
+  } else if (keepsView(root, fromLink)) return;
+  else { fromLink = false; show(intro); }
 }
 
 $('#bio-start').addEventListener('click', start);

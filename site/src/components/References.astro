@@ -1,20 +1,13 @@
 ---
-import { getCollection } from 'astro:content';
+import { getEntries } from 'astro:content';
+import { sourceUrl } from '../../../data/schema.mjs';
 import { evidence } from '../i18n/evidence';
 import type { Lang } from '../i18n';
-interface Props { body?: string; sources?: string[]; lang: Lang }
-const { body = '', sources: direct = [], lang } = Astro.props;
+interface Props { sources: string[]; lang: Lang }
+const { lang } = Astro.props;
 const t = evidence[lang];
-const ids = (tag: string) => [...body.matchAll(new RegExp(`<${tag}\\s+id="([^"]+)"`, 'g'))].map((m) => m[1]);
-const claimIds = ids('Claim');
-const used = new Set([
-  ...direct,
-  ...ids('Cite'),
-  ...(await getCollection('claims', (c) => claimIds.includes(c.id))).flatMap((c) => c.data.sources),
-]);
-const sources = (await getCollection('sources', (s) => used.has(s.id))).map((s) => s.data)
+const sources = (await getEntries([...new Set(Astro.props.sources)].map((id) => ({ collection: 'sources' as const, id })))).map((s) => s.data)
   .sort((a, b) => a.authors.localeCompare(b.authors) || a.year - b.year);
-const link = (s: (typeof sources)[number]) => s.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/` : s.doi ? `https://doi.org/${s.doi}` : s.url;
 ---
 {sources.length > 0 && (
   <section class="refs">
@@ -22,7 +15,7 @@ const link = (s: (typeof sources)[number]) => s.pmid ? `https://pubmed.ncbi.nlm.
     <ul>
       {sources.map((s) => (
         <li id={`ref-${s.id}`}>
-          {s.authors} ({s.year}). <a href={link(s)} lang="en">{s.title}</a>.{s.journal && <Fragment> <i lang="en">{s.journal}</i>.</Fragment>} {t.type[s.type]}{s.checked.level === 'abstract' && `, ${t.abstractOnly}`}.
+          {s.authors} ({s.year}). <a href={sourceUrl(s)} lang="en">{s.title}</a>.{s.journal && <Fragment> <i lang="en">{s.journal}</i>.</Fragment>} {t.type[s.type]}{s.checked.level === 'abstract' && `, ${t.abstractOnly}`}.
         </li>
       ))}
     </ul>

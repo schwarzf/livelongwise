@@ -29,6 +29,8 @@ const sources = ['spiegelhalter-2016', ...questions.map((q) => q.source)];
       <section class="result" aria-labelledby="bio-result" hidden></section>
       <p class="sr" aria-live="polite" id="bio-live"></p>
     </div>
+    {/* Sofort zeigen, nicht erst mit dem Skript des Tests: Sonst springt der Text darunter. */}
+    <script is:inline>if (!location.hash) document.getElementById('bio').hidden = false;</script>
     <section class="about"><h2>{t.aboutTitle}</h2>{t.about.map((p) => <p>{p}</p>)}</section>
     <References sources={sources} lang={lang} />
   </div>

@@ -69,6 +69,12 @@ Diese Hinweise stammen aus den Dossiers. Vor jeder Nutzung einer Studie den aktu
 | Chrono-Vax | Uhrzeit und Grippeimpfung ab 60, nur Immunwerte | offen |
 | TAME (Metformin) | Bremst Metformin das Altern? | im Register am 2026-12-26 nicht gefunden |
 
+## Technisch fällig
+
+- **Spätestens bei 35 Artikeln je Sprache „Was wirkt“ teilen** (`[findings].astro`): Übersicht mit Zahlen je Bereich, die vollständigen Listen auf den Themenseiten. Sonst erreicht die Seite die Grenze von 60 KB im Test, und nichts geht mehr online. Die Grenze nicht anheben.
+- Bei etwa 100 Artikeln: Startseite und „Neu“ auf die neuesten je Bereich begrenzen. Browsertest über alle Seiten auf neue Seiten und eine Stichprobe umstellen, alle Seiten dann wöchentlich.
+- Vor einer vierten Sprache entscheiden, ob einzelne Artikel fehlen dürfen.
+
 ## Nächste Artikel
 
 Reihenfolge und Termine stehen in [plan.yaml](plan.yaml), `npm run plan` zeigt den nächsten. Vorprüfungen zu 77 Themen liegen in [ideas/](ideas/), erwartete Studien für 2027 in [ideas/studien-2027.yaml](ideas/studien-2027.yaml), Ideen für Werkzeuge in [ideas/werkzeuge.yaml](ideas/werkzeuge.yaml).

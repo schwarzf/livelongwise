@@ -4,7 +4,7 @@ import Goals from '../../components/Goals.astro';
 import Daily from '../../components/Daily.astro';
 import Legend from '../../components/Legend.astro';
 import Base from '../../layouts/Base.astro';
-import { articlePath, planned, homePaths, href, langs, ui } from '../../i18n';
+import { articlePath, homePaths, href, langs, ui } from '../../i18n';
 import Confidence from '../../components/Confidence.astro';
 import { findingsPaths, hubPath, knowledge, newsPaths, thesesPaths } from '../../i18n/knowledge';
 import { categories, findings, hubs, newest, readingTime, theses, topics, type Category } from '../../i18n/topics';
@@ -52,12 +52,6 @@ const groups = Object.entries(categories[lang]).map(([key, name]) => ({ key, nam
         </section>
       ))}
     </div>
-    {planned.length > 0 && (<>
-      <h2>{t.topics}</h2>
-      <ul class="planned">
-        {planned.map((page) => <li><a href={href(`${lang}/${page[lang].slug}/`)}>{page[lang].title}</a><p>{page[lang].text}</p></li>)}
-      </ul>
-    </>)}
   </div>
   <div class="method"><div class="wrap"><h2>{t.method}</h2><p>{t.methodText}</p><Legend /></div></div>
 </Base>

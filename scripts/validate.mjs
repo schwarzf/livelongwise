@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parse } from 'yaml';
-import { claimSchema, languages, sourceSchema, thesisSchema, topicSchema } from '../data/schema.mjs';
+import { claimSchema, languages, refs, sourceSchema, thesisSchema, topicSchema } from '../data/schema.mjs';
 
 const strongTypes = ['guideline', 'meta-analysis', 'systematic-review', 'rct'];
 const nonHuman = ['animal', 'in-vitro'];
@@ -71,8 +71,8 @@ export function validate({ topics, sources, claims, articles = [], theses = [] }
   // Artikel: jede Sprache vorhanden, gleiche Belege, nur geprüfte Aussagen und gelesene Quellen.
   const byKey = new Map();
   for (const { file, lang, key, body } of articles) {
-    const refs = (tag) => [...new Set([...body.matchAll(new RegExp(`<${tag}\\s+id="([^"]+)"`, 'g'))].map((m) => m[1]))].sort();
-    const used = { claims: refs('Claim'), cites: refs('Cite') };
+    const unique = (tag) => [...new Set(refs(body, tag))].sort();
+    const used = { claims: unique('Claim'), cites: unique('Cite') };
     if (!key) errors.push(`${file}: key fehlt`);
     for (const ref of used.claims) if (c.get(ref)?.status !== 'reviewed') errors.push(`${file}: Aussage "${ref}" fehlt oder ist nicht "reviewed"`);
     for (const ref of used.cites) if (!s.has(ref) || s.get(ref).checked.level === 'search-result') errors.push(`${file}: Quelle "${ref}" fehlt oder ist nicht gelesen`);

@@ -18,7 +18,8 @@ export async function visitor(browser, options = {}) {
   const requests = [];
   await context.route('**/*', (route) => {
     const url = new URL(route.request().url());
-    requests.push(url.href);
+    // Das Symbol der Registerkarte holt der Browser irgendwann selbst, auch lange nach dem Laden.
+    if (url.pathname !== '/favicon.svg') requests.push(url.href);
     if (url.origin !== origin) { external.push(url); return route.fulfill({ status: 200, contentType: 'image/gif', body: '' }); }
     const file = join(dist, url.pathname.endsWith('/') ? `${url.pathname}index.html` : url.pathname);
     return existsSync(file) ? route.fulfill({ body: readFileSync(file), contentType: types[extname(file)] ?? 'text/plain' }) : route.fulfill({ status: 404, body: '' });

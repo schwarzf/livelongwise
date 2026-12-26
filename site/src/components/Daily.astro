@@ -7,8 +7,11 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = knowledge[lang];
 const choice = { supported: 'yes', linked: 'open', uncertain: 'open', unknown: 'open', risk: 'no', 'no-benefit': 'no' } as const;
-const list = (await findings(lang)).filter((f) => f.claim.question).sort((a, b) => a.claim.id.localeCompare(b.claim.id))
+const all = (await findings(lang)).filter((f) => f.claim.question).sort((a, b) => a.claim.id.localeCompare(b.claim.id))
   .map((f) => ({ name: f.claim.question![lang], text: f.claim.statement[lang], verdict: f.verdict, answer: choice[f.verdict], path: href(f.path) }));
+/** Höchstens 60 Fragen, gleichmäßig aus allen gewählt: Die Startseite lädt sie mit und soll klein bleiben. */
+const size = Math.min(60, all.length);
+const list = Array.from({ length: size }, (_, i) => all[Math.floor((i * all.length) / size)]);
 const first = list[0];
 ---
 <section class="daily" aria-labelledby="daily" data-right={t.dailyRight} data-wrong={t.dailyWrong}>

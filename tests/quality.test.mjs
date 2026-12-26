@@ -131,8 +131,9 @@ for (const width of [320, 390, 768, 1280]) test(`Navigation: alle Bereiche sind 
     await page.goto(`${origin}/${lang}/`);
     const links = page.locator('.top .sections a');
     assert.equal(await links.count(), count);
-    const boxes = await links.evaluateAll((all) => all.map((a) => { const r = a.getBoundingClientRect(); return [r.left, r.right, a.scrollWidth - a.clientWidth]; }));
-    boxes.forEach(([left, , cut], i) => assert.ok(cut <= 1 && (i === 0 || left >= boxes[i - 1][1]), `${lang}: Links überlagern sich`));
+    const boxes = await links.evaluateAll((all) => all.map((a) => { const r = a.getBoundingClientRect(); return [r.left, r.right, a.scrollWidth - a.clientWidth, r.top, r.bottom]; }));
+    // Nebeneinander oder in der nächsten Zeile, aber nie übereinander und immer im Bild.
+    boxes.forEach(([left, right, cut, top], i) => assert.ok(cut <= 1 && right <= width && (i === 0 || left >= boxes[i - 1][1] || top >= boxes[i - 1][4] - 1), `${lang}: Links überlagern sich`));
     await links.last().click();
     assert.notEqual(page.url(), `${origin}/${lang}/`);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${lang} läuft über`);
@@ -160,6 +161,33 @@ test('Urteile stehen überall in derselben Reihenfolge', async () => {
     const seen = await page.locator(box).first().locator('.verdict').evaluateAll((list, names) => [...new Set(list.map((v) => names.find((n) => v.classList.contains(n))))], order);
     assert.ok(seen.length > 1, path);
     assert.deepEqual(seen, all ? order : order.filter((v) => seen.includes(v)), path);
+  }
+  await context.close();
+});
+
+test('Beim Laden springt nichts, auch wenn die Schrift spät kommt', async () => {
+  for (const [path, width] of [['/de/', 390], ['/es/', 390], ['/es/', 1350], ['/de/schlaf/', 390], ['/de/iq-test/', 390], ['/es/test-edad-biologica/', 390]]) {
+    const { context, page } = await visitor(browser, { viewport: { width, height: 844 } });
+    await context.route('**/*.woff2', async (route) => { await new Promise((done) => setTimeout(done, 300)); await route.fallback(); });
+    await page.addInitScript(() => {
+      window.shift = 0;
+      new PerformanceObserver((list) => { for (const e of list.getEntries()) if (!e.hadRecentInput) window.shift += e.value; }).observe({ type: 'layout-shift', buffered: true });
+    });
+    await page.goto(origin + path, { waitUntil: 'networkidle' });
+    await page.evaluate(() => document.fonts.ready);
+    const shift = await page.evaluate(() => new Promise((done) => { requestAnimationFrame(() => setTimeout(() => done(window.shift), 100)); }));
+    assert.ok(shift < 0.1, `${path} bei ${width} Pixeln: ${shift}`);
+    await context.close();
+  }
+});
+
+test('Auf dem kleinsten Handy ist die ganze Navigation sichtbar und gut zu treffen', async () => {
+  const { context, page } = await visitor(browser, { viewport: { width: 320, height: 568 }, isMobile: true, hasTouch: true });
+  for (const path of ['/de/', '/es/', '/de/alkohol/', '/es/tesis/']) {
+    await page.goto(origin + path);
+    const bad = await page.locator('header a, header button, header summary, footer a, .meta a, .more a').evaluateAll((all) => all.map((e) => [e.textContent.trim(), e.getBoundingClientRect()])
+      .filter(([, r]) => r.width && (r.left < 0 || r.right > innerWidth || r.height < 40)).map(([name, r]) => `${name} ${Math.round(r.right)} ${Math.round(r.height)}`));
+    assert.deepEqual(bad, [], path);
   }
   await context.close();
 });

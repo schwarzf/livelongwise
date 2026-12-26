@@ -1,6 +1,7 @@
 ---
 // Alles für Suchmaschinen und Vorschauen: Titel, Beschreibung, Sprachfassungen, strukturierte Daten.
-import { getCollection } from 'astro:content';
+import { getEntries } from 'astro:content';
+import { sourceUrl } from '../../../data/schema.mjs';
 import { href, langs, ui, type Lang } from '../i18n';
 import { knowledge } from '../i18n/knowledge';
 import { categories, type Category } from '../i18n/topics';
@@ -25,7 +26,7 @@ const seoTitle = Astro.props.seoTitle ?? title ?? t.homeTitle;
 const absolute = (path: string) => new URL(href(path), Astro.site).href;
 const url = absolute(paths[lang]);
 const image = absolute(`social-${lang}.png`);
-const cited = (await getCollection('sources', (s) => citations.includes(s.id))).map((s) => s.data.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${s.data.pmid}/` : s.data.doi ? `https://doi.org/${s.data.doi}` : s.data.url!);
+const cited = (await getEntries(citations.map((id) => ({ collection: 'sources' as const, id })))).map((s) => sourceUrl(s.data));
 const publisher = { '@type': 'Organization', name: 'Livelongwise', url: Astro.site!.href, logo: absolute('icon.png') };
 // Strukturierte Daten nur mit Angaben, die auch auf der Seite stehen.
 const structured = {

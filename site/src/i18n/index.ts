@@ -23,7 +23,7 @@ export const articlePath = (id: string) => `${id}/`;
 export const ui: Record<Lang, {
   locale: string; homeTitle: string; darkMode: string; more: string; firstStep: string; minute: string; minutes: string; tests: string;
   description: string; skip: string; home: string; language: string;
-  notice: string; intro: string; articles: string; allArticles: string; topics: string; method: string; methodText: string; heading: string; reading: string; pilotNotice: string; footer: string; copyright: string;
+  intro: string; articles: string; allArticles: string; method: string; methodText: string; heading: string; reading: string; pilotNotice: string; footer: string; copyright: string;
 }> = {
   de: {
     locale: 'de_DE',
@@ -38,11 +38,9 @@ export const ui: Record<Lang, {
     skip: 'Zum Inhalt springen',
     home: 'Startseite',
     language: 'Sprache',
-    notice: 'Platzhalter: Dieser Artikel ist noch nicht geschrieben.',
     intro: 'Tipps für ein langes, gesundes Leben und die Studien, auf denen sie beruhen.',
     articles: 'Neue Artikel',
     allArticles: 'Alle Artikel nach Thema',
-    topics: 'Geplante Themen',
     heading: 'Lange leben, klug entscheiden',
     reading: '{n} Min. Lesezeit',
     methodText: 'Jede zentrale Aussage bekommt ein Urteil. Daran erkennst du, worauf du dich verlassen kannst und was noch offen ist.',
@@ -64,11 +62,9 @@ export const ui: Record<Lang, {
     skip: 'Skip to content',
     home: 'Home',
     language: 'Language',
-    notice: 'Placeholder: this article has not been written yet.',
     intro: 'Tips for a long, healthy life and the studies behind them.',
     articles: 'New articles',
     allArticles: 'All articles by topic',
-    topics: 'Planned topics',
     heading: 'Live long, choose wisely',
     reading: '{n} min read',
     methodText: 'Every key statement gets a verdict. It tells you what you can rely on and what is still open.',
@@ -90,11 +86,9 @@ export const ui: Record<Lang, {
     skip: 'Saltar al contenido',
     home: 'Inicio',
     language: 'Idioma',
-    notice: 'Borrador: este artículo aún no está escrito.',
     intro: 'Consejos para una vida larga y sana, y los estudios en los que se basan.',
     articles: 'Artículos nuevos',
     allArticles: 'Todos los artículos por tema',
-    topics: 'Temas previstos',
     heading: 'Vivir mucho, decidir bien',
     reading: '{n} min de lectura',
     methodText: 'Cada afirmación importante recibe un veredicto. Te indica de qué te puedes fiar y qué sigue abierto.',
@@ -104,6 +98,3 @@ export const ui: Record<Lang, {
     copyright: '© 2026 Livelongwise. Todos los derechos reservados. Los enlaces y las citas breves con mención de la fuente son bienvenidos.',
   },
 };
-
-/** Platzhalterseiten; `slug` ist je Sprache übersetzt. */
-export const planned: Record<Lang, { slug: string; title: string; text: string }>[] = [];

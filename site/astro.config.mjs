@@ -12,11 +12,18 @@ const updated = Object.fromEntries(readdirSync(root, { recursive: true }).filter
 }));
 
 const newest = Object.values(updated).filter(Boolean).sort().at(-1);
-const lastChange = (path) => updated[path] ?? (/^\/[a-z]{2}\/((was-wirkt|what-works|que-funciona|neu|new|novedades)\/)?$/.test(path) ? newest : undefined);
+// Thesen haben ein eigenes Datum: der letzte Eintrag in ihrem Verlauf.
+const thesesRoot = new URL('../data/theses/', import.meta.url);
+const thesesDate = readdirSync(thesesRoot).flatMap((f) => [...readFileSync(new URL(f, thesesRoot), 'utf8').matchAll(/^ {2}- date: "(.+)"$/gm)].map((m) => m[1])).sort().at(-1);
+// Übersichten ändern sich mit jedem Artikel. Die beiden Tests und die Sprachweiche haben kein eigenes Datum.
+const undated = /^\/$|\/(iq-test|test-de-ci|biologisches-alter-test|biological-age-test|test-edad-biologica)\/$/;
+const lastChange = (path) => updated[path] ?? (undated.test(path) ? undefined : /^\/[a-z]{2}\/(thesen|theses|tesis)\/$/.test(path) ? thesesDate : newest);
 
 export default defineConfig({
   site: 'https://livelongwise.com',
   trailingSlash: 'always',
+  // Alles CSS steckt in der Seite. Das spart vor dem ersten Text einen Weg zum Server.
+  build: { inlineStylesheets: 'always' },
   // Seiten mit noindex gehören nicht in die Sitemap.
   integrations: [mdx(), afterBuild(), sitemap({
     filter: (url) => !/\/(impressum|legal-notice|datenschutz|privacy|aviso-legal|privacidad)\/$/.test(url),

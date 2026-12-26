@@ -39,7 +39,7 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const base = source.id;
   for (let n = 0; existsSync(path(source.id)); n++) {
     if (readFileSync(path(source.id), 'utf8').includes(`"${pmid}"`)) throw new Error(`${source.id}.yaml ist schon diese Arbeit`);
-    source.id = base + 'bcdefgh'[n];
+    source.id = base + ('bcdefghijklmnopqrstuvwxyz'[n] ?? `-${n + 2}`);
   }
   const file = path(source.id);
   writeFileSync(file, stringify(source, { version: '1.1' }));

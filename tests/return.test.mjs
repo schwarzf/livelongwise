@@ -8,7 +8,11 @@ import { launch, origin, visitor } from './visitor.mjs';
 let browser;
 before(async () => { browser = await launch(); });
 after(() => browser?.close());
-const dist = (path) => parse(readFileSync(new URL(`../site/dist/${path}index.html`, import.meta.url), 'utf8'));
+const pages = new Map();
+const dist = (path) => {
+  if (!pages.has(path)) pages.set(path, parse(readFileSync(new URL(`../site/dist/${path}index.html`, import.meta.url), 'utf8')));
+  return pages.get(path);
+};
 
 test('Frage des Tages wechselt täglich, löst auf und sendet und speichert nichts', async () => {
   const seen = new Set();
@@ -38,7 +42,7 @@ test('Frage des Tages wechselt täglich, löst auf und sendet und speichert nich
 test('Frage des Tages ist eine echte Frage, die Antwort passt zum Urteil', () => {
   for (const lang of ['de', 'en', 'es']) {
     const list = JSON.parse(dist(`${lang}/`).querySelector('#daily-data').rawText);
-    assert.ok(list.length > 60);
+    assert.equal(list.length, 60, 'Die Startseite lädt höchstens 60 Fragen mit');
     for (const x of list) {
       assert.match(x.name, lang === 'es' ? /¿.+\?$/ : /^\p{Lu}[^?]+\?$/u);
       assert.equal(x.answer, { supported: 'yes', risk: 'no', 'no-benefit': 'no' }[x.verdict] ?? 'open', x.name);

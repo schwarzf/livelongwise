@@ -1,5 +1,5 @@
 ---
-import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { getCollection, getEntries, render, type CollectionEntry } from 'astro:content';
 import Cite from '../../components/Cite.astro';
 import Confidence from '../../components/Confidence.astro';
 import Claim from '../../components/Claim.astro';
@@ -16,14 +16,15 @@ import Toc from '../../components/Toc.astro';
 import TypeTest from '../../components/TypeTest.astro';
 import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
-import { articlePath, contactEmail, href, langs, planned, ui, type Lang, longDate } from '../../i18n';
+import { refs } from '../../../../data/schema.mjs';
+import { articlePath, contactEmail, href, ui, type Lang, longDate } from '../../i18n';
 import { knowledge, thesesPaths } from '../../i18n/knowledge';
 import { readingTime, readNext, theses } from '../../i18n/topics';
 import { evidence } from '../../i18n/evidence';
 
 export const getStaticPaths = async () => {
   const articles = await getCollection('articles');
-  type Props = { lang: Lang; paths: Record<Lang, string>; article?: CollectionEntry<'articles'>; page?: { title: string; text: string } };
+  type Props = { lang: Lang; paths: Record<Lang, string>; article: CollectionEntry<'articles'> };
   const routes: { params: { lang: Lang; slug: string }; props: Props }[] = [];
   for (const article of articles) {
     const [lang, slug] = article.id.split('/') as [Lang, string];
@@ -31,32 +32,27 @@ export const getStaticPaths = async () => {
       .map((a) => [a.id.split('/')[0], articlePath(a.id)])) as Record<Lang, string>;
     routes.push({ params: { lang, slug }, props: { lang, paths, article } });
   }
-  for (const page of planned) for (const lang of langs) {
-    const paths = Object.fromEntries(langs.map((l) => [l, articlePath(`${l}/${page[l].slug}`)])) as Record<Lang, string>;
-    routes.push({ params: { lang, slug: page[lang].slug }, props: { lang, paths, page: page[lang] } });
-  }
   return routes;
 };
 
-const { lang, paths, article, page } = Astro.props;
+const { lang, paths, article } = Astro.props;
 const t = ui[lang];
-const { Content, headings = [] } = article ? await render(article) : {};
+const { Content, headings } = await render(article);
 const toc = headings.filter((h) => h.depth === 2);
-const heading = article?.data.title ?? page!.title;
-const more = article?.data.kind === 'topic' ? await readNext(lang, article) : [];
-const own = article?.data.kind === 'topic' ? (await theses()).filter((x) => x.article === article.data.key) : [];
-const ids = (tag: string) => [...(article?.body ?? '').matchAll(new RegExp(`<${tag}\\s+id="([^"]+)"`, 'g'))].map((m) => m[1]);
-const claimIds = ids('Claim');
-const citations = [...new Set([...ids('Cite'), ...(await getCollection('claims', (c) => claimIds.includes(c.id))).flatMap((c) => c.data.sources)])];
+const heading = article.data.title;
+const more = article.data.kind === 'topic' ? await readNext(lang, article) : [];
+const own = article.data.kind === 'topic' ? (await theses()).filter((x) => x.article === article.data.key) : [];
+const body = article.body ?? '';
+const claims = await getEntries(refs(body, 'Claim').map((id) => ({ collection: 'claims' as const, id })));
+const citations = [...new Set([...refs(body, 'Cite'), ...claims.flatMap((c) => c.data.sources)])];
 const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[lang].reportSubject}: ${heading}`)}`;
 ---
-<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} seoTitle={article?.data.seoTitle} updated={article?.data.kind === 'topic' || article?.data.key === 'evidence' ? article.data.updated : undefined} description={article?.data.description} published={article?.data.published} category={article?.data.category} minutes={article && await readingTime(article, lang)} citations={citations} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
-  {article && Content && (
+<Base lang={lang} title={heading} heading={heading} lead={article.data.description} seoTitle={article.data.seoTitle} updated={article.data.kind === 'topic' || article.data.key === 'evidence' ? article.data.updated : undefined} description={article.data.description} published={article.data.published} category={article.data.category} minutes={await readingTime(article, lang)} citations={citations} paths={paths} scene={article.data.scene} noindex={['imprint', 'privacy'].includes(article.data.key)} notice={article.data.kind === 'topic' ? t.pilotNotice : undefined}>
     <div class="wrap layout">
       <Toc lang={lang} links={toc.map((h) => ({ id: h.slug, text: h.text }))} />
       <div class="content">
         <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, CoinFlip, Drawing, FirstStep, MythQuiz, TypeTest }} /></article>
-        <References body={article.body ?? ''} lang={lang} />
+        <References sources={citations} lang={lang} />
         {own.length > 0 && (
           <section class="own"><h2>{knowledge[lang].articleTheses}</h2>
             {own.map((x) => <div><h3><a href={`${href(thesesPaths[lang])}#${x.id}`}>{x.title[lang]}</a></h3><Confidence value={x.confidence} lang={lang} /></div>)}
@@ -74,5 +70,4 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
         <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{longDate(article.data.updated, lang)}</time></p>
       </div>
     </div>
-  )}
 </Base>

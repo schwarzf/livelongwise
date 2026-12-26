@@ -1,3 +1,6 @@
+/* Ersatzschrift mit den Maßen von Hanken Grotesk: Beim Wechsel zur eigenen Schrift springt der Text nicht. */
+@font-face { font-family: 'Hanken Ersatz'; src: local('Arial'), local('Liberation Sans'); font-weight: 100 500; ascent-override: 100%; descent-override: 30.3%; line-gap-override: 0%; }
+@font-face { font-family: 'Hanken Ersatz'; src: local('Arial Bold'), local('Liberation Sans Bold'); font-weight: 501 900; size-adjust: 94.6%; ascent-override: 105.7%; descent-override: 32%; line-gap-override: 0%; }
 :root[data-theme='light'] { color-scheme: light; }
 :root[data-theme='dark'] { color-scheme: dark; }
 :root {
@@ -33,7 +36,7 @@
 }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 1.5rem; -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 'Hanken Grotesk Variable', system-ui, sans-serif; overflow-x: clip; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 'Hanken Grotesk Variable', 'Hanken Ersatz', system-ui, sans-serif; overflow-x: clip; }
 /* Lange Wörter trennen, damit bei großer Schrift nichts abgeschnitten wird. */
 main { overflow-wrap: break-word; hyphens: auto; hyphenate-limit-chars: 14 6 6; }
 .wrap { max-width: 72rem; margin-inline: auto; padding-inline: max(1.25rem, 4vw); }
@@ -56,7 +59,7 @@ h3 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
 .top { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .25rem 1.5rem; padding-block: .6rem; }
 .top nav, .tools { display: flex; align-items: center; gap: 1rem; }
 .theme { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; margin-right: -.6rem; padding: 0; border: 0; border-radius: .5rem; background: none; color: var(--ink); cursor: pointer; }
-.theme[hidden] { display: none; }
+.theme[hidden] { visibility: hidden; } /* behält seinen Platz, damit der Kopf beim Laden nicht umbricht */
 .theme:hover { background: var(--tint); }
 .theme[aria-pressed='false'] .sun, .theme[aria-pressed='true'] .moon { display: none; }
 .top a { padding-block: .5rem; }
@@ -83,7 +86,7 @@ h3 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
 .planned { list-style: none; padding: 0; margin: 0; }
 .planned li { border-top: 1px solid var(--line); padding: 1rem 0; display: grid; gap: .1rem 1rem; }
 @media (min-width: 45rem) { .planned li { grid-template-columns: 1fr 1.6fr; } }
-.planned a { font-size: 1.15rem; font-weight: 650; }
+.planned a { display: block; padding-block: .45rem; font-size: 1.15rem; font-weight: 650; }
 .planned p { margin: 0; color: var(--muted); }
 .method { background: var(--tint); margin-top: 4rem; padding-block: .5rem 3rem; }
 .method h2 { margin-top: 2.5rem; }
@@ -93,7 +96,7 @@ h3 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
 .toc details { border-block: 1px solid var(--line); }
 .toc summary { padding-block: .7rem; font-weight: 650; }
 .toc ul { list-style: none; margin: 0; padding: 0 0 .5rem; }
-.toc a { display: block; padding-block: .6rem; line-height: 1.35; }
+.toc a { display: block; padding-block: .75rem; line-height: 1.35; }
 @media (min-width: 64rem) {
   .layout { display: grid; grid-template-columns: minmax(0, 44rem) 15rem; justify-content: space-between; }
   .toc { grid-column: 2; grid-row: 1; align-self: start; position: sticky; top: 1.5rem; padding-top: 1rem; }
@@ -160,7 +163,7 @@ li:target, .claim:target { background: var(--tint); }
 footer { background: var(--deep); color: #dce8f2; margin-top: 4rem; padding-block: 2.5rem; font-size: .95rem; }
 footer p { margin: 0 0 .75rem; max-width: 44rem; }
 footer a, .first-step a { color: #a9d8f5; }
-footer a { display: inline-block; padding-block: .6rem; }
+footer a { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; }
 footer ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; margin: 0; padding: 0; }
 main:has(> .method) + footer { margin-top: 0; }
 .summary figure { margin-bottom: 0; }
@@ -312,13 +315,13 @@ main:has(> .method) + footer { margin-top: 0; }
 .sections a { flex: none; white-space: nowrap; }
 .sections a[aria-current] { font-weight: 650; }
 @media (min-width: 60rem) { .top .sections { margin-right: auto; } }
-/* Schmal: oben Name, Sprache und Darstellung, darunter Tests und Bereiche zum Wischen. */
+/* Schmal: oben Name, Sprache und Darstellung, darunter Tests und Bereiche. */
 @media (max-width: 59.99rem) {
   .top .tools { display: contents; }
   .top .brand { margin-right: auto; }
   .top .tests-nav, .top .sections { order: 1; }
   .top .tests-nav { flex: none; }
-  .top .sections { order: 2; overflow-x: auto; scrollbar-width: none; gap: 1rem; }
+  .top .sections { order: 2; flex-wrap: wrap; gap: 0 1rem; }
   .top .theme { margin-left: -1rem; }
   .top::after { content: ''; order: 0; flex-basis: 100%; }
 }
@@ -326,7 +329,7 @@ main:has(> .method) + footer { margin-top: 0; }
 .meta p { margin: 0; padding-block: .3rem; }
 .meta ol { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
 .meta li + li::before { content: '›'; margin-inline: .6rem; }
-.meta li { display: flex; }
+.meta li { display: flex; align-items: center; }
 .meta li::before { padding-block: .3rem; }
 .meta li > * { display: inline-block; padding-block: .3rem; }
 .filter { margin-block: 2rem 0; }
@@ -380,7 +383,7 @@ h2 > .verdict { font-size: 1.35rem; }
 .promo.tests .button { margin-top: auto; }
 .result > .warn { margin-top: 1.25rem; }
 .share button { margin-block: .25rem; }
-.anchor { display: inline-block; margin-block: -.4rem; padding: .4rem .6rem; color: var(--muted); font-weight: 400; text-decoration: none; }
+.anchor { display: inline-grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; margin-block: -.7rem; color: var(--muted); font-weight: 400; text-decoration: none; }
 .anchor:hover { text-decoration: underline; }
 .reference { padding: .7rem 1rem; border: 1px solid var(--line); border-radius: .5rem; overflow-wrap: anywhere; user-select: all; }
 .cite-box { margin-block: 1.5rem; }
@@ -416,3 +419,5 @@ h2 > .verdict { font-size: 1.35rem; }
   .quiz nav .done { border: 4px double; }
   [aria-pressed='true']:not(.theme) { forced-color-adjust: none; background: Highlight; color: HighlightText; }
 }
+/* Links in Listen: mindestens 44 Pixel hoch, damit der Daumen trifft. */
+.meta li a, .more li a { display: inline-flex; align-items: center; min-height: 2.75rem; }

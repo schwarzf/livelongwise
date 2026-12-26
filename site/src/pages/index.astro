@@ -1,5 +1,8 @@
 ---
 import { homePaths, href, langs, languages } from '../i18n';
+const text = 'Gesund lange leben: was Studien wirklich zeigen. Living long and healthy: what studies really show. Vivir mucho y con salud: lo que muestran los estudios.';
+const image = new URL(href('social-en.png'), Astro.site).href;
+const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Livelongwise', url: Astro.site!.href };
 ---
 <!doctype html>
 <html lang="de">
@@ -7,11 +10,22 @@ import { homePaths, href, langs, languages } from '../i18n';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Livelongwise</title>
-    <meta name="description" content="Gesund lange leben: was Studien wirklich zeigen. Living long and healthy: what studies really show. Vivir mucho y con salud: lo que muestran los estudios." />
+    <meta name="description" content={text} />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
     <link rel="canonical" href={Astro.site} />
     {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(`${l}/`), Astro.site)} />)}
     <link rel="alternate" hreflang="x-default" href={Astro.site} />
+    {/* Messenger folgen der Weiterleitung nicht und brauchen die Vorschau schon hier. */}
+    <meta property="og:site_name" content="Livelongwise" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Livelongwise" />
+    <meta property="og:description" content={text} />
+    <meta property="og:url" content={Astro.site} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify(website)} />
     <script is:inline define:vars={{ homes: Object.fromEntries(langs.map((l) => [l, href(homePaths[l])])) }}>
       location.replace(homes[(navigator.language || '').toLowerCase().slice(0, 2)] || homes.en);
     </script>
