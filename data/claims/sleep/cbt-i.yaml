@@ -1,0 +1,18 @@
+id: cbt-i
+topic: sleep
+short:
+  de: "Verhaltenstherapie bei Schlafstörungen"
+  en: "Behavioural therapy for insomnia"
+statement:
+  de: "Die kognitive Verhaltenstherapie bei Insomnie (KVT-I) hilft bei chronischen Schlafstörungen. Betroffene schliefen im Schnitt 19 Minuten schneller ein und lagen nachts 26 Minuten weniger wach."
+  en: "Cognitive behavioural therapy for insomnia (CBT-I) helps with chronic insomnia. On average, people fell asleep 19 minutes faster and spent 26 fewer minutes awake at night."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [trauer-2015, riemann-2023, edinger-2021, hwang-2025]
+caveat:
+  de: "Online-Programme wirken auch, mit therapeutischer Begleitung ist der Effekt aber größer."
+  en: "Online programmes work too, but the effect is larger with support from a therapist."
+rationale: "Trauer: 20 RCTs, 1.162 Teilnehmende, SOL -19,0 min (14,1-23,9), WASO -26,0 min (15,5-36,5), TST nur +7,6 min (n. s.). Starke Empfehlung in AASM- und europäischer Leitlinie. Keine Verblindung möglich, deshalb moderat."
+status: reviewed
+updated: "2026-12-26"

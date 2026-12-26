@@ -15,6 +15,8 @@ export const collections = {
       title: z.string(),
       description: z.string(),
       updated: z.string(),
+      // Titelbild: Spaziergang am Tag oder Hütte bei Nacht.
+      scene: z.enum(['walk', 'night']).default('walk'),
     }),
   }),
   sources: defineCollection({ loader: glob({ pattern: '*.yaml', base: '../data/sources', generateId: byFileName }), schema: sourceSchema }),

@@ -51,10 +51,6 @@ export const ui: Record<Lang, {
 /** Platzhalterseiten; `slug` ist je Sprache übersetzt. */
 export const planned: Record<Lang, { slug: string; title: string; text: string }>[] = [
   {
-    de: { slug: 'schlaf', title: 'Schlaf', text: 'Platzhalter für den Artikel über Schlafdauer, Schlafqualität und Gewohnheiten.' },
-    en: { slug: 'sleep', title: 'Sleep', text: 'Placeholder for the article on sleep duration, sleep quality and habits.' },
-  },
-  {
     de: { slug: 'ernaehrung', title: 'Ernährung', text: 'Platzhalter für den Artikel über Ernährungsmuster und Lebensmittel.' },
     en: { slug: 'nutrition', title: 'Nutrition', text: 'Placeholder for the article on dietary patterns and foods.' },
   },

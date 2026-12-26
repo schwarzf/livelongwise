@@ -1,0 +1,18 @@
+id: sleep-duration-mortality
+topic: sleep
+short:
+  de: "Rund 7 Stunden Schlaf"
+  en: "About 7 hours of sleep"
+statement:
+  de: "Menschen, die etwa 7 Stunden schlafen, haben in Beobachtungsstudien das niedrigste Sterberisiko. Mit jeder Stunde weniger lag es rund 6 % höher, mit jeder Stunde mehr rund 13 %."
+  en: "In observational studies, people who sleep about 7 hours have the lowest risk of death. It was about 6% higher for each hour less and about 13% higher for each hour more."
+certainty: moderate
+direction: benefit
+basis: association
+sources: [yin-2017, kwok-2018, saint-maurice-2024]
+caveat:
+  de: "Langer Schlaf ist oft eher Zeichen als Ursache einer Krankheit. Beim kurzen Schlaf sind sich die Studien nicht ganz einig."
+  en: "Long sleep is often a sign of illness rather than its cause. For short sleep, studies do not fully agree."
+rationale: "Yin: RR 1,06 je Stunde weniger, 1,13 je Stunde mehr. Kwok: unter 7 h kein signifikanter Unterschied. Saint-Maurice (Messung am Handgelenk): 5 h gegen 7 h HR 1,29. Wang 2022: Mendelsche Randomisierung ohne kausalen Effekt langen Schlafs auf KHK und Schlaganfall."
+status: reviewed
+updated: "2026-12-26"

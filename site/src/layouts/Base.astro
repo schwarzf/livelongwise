@@ -12,10 +12,11 @@ interface Props {
   notice?: string;
   heading: string;
   lead?: string;
+  scene?: 'walk' | 'night';
   /** Pfad derselben Seite in jeder Sprache, z. B. { de: 'de/schlaf/', en: 'en/sleep/' } */
   paths: Record<Lang, string>;
 }
-const { lang, title, paths, notice, heading, lead } = Astro.props;
+const { lang, title, paths, notice, heading, lead, scene = 'walk' } = Astro.props;
 const t = ui[lang];
 const description = Astro.props.description ?? t.description;
 const [method] = await getCollection('articles', (a) => a.data.key === 'evidence' && a.id.startsWith(`${lang}/`));
@@ -42,8 +43,8 @@ const [method] = await getCollection('articles', (a) => a.data.key === 'evidence
       </nav>
     </header>
     <main id="main">
-      <div class="hero">
-        <Landscape />
+      <div class:list={['hero', { night: scene === 'night' }]}>
+        <Landscape scene={scene} />
         <div class="wrap"><div class="text"><h1>{heading}</h1>{lead && <p>{lead}</p>}</div></div>
       </div>
       {notice && <div class="notice"><p class="wrap">{notice}</p></div>}

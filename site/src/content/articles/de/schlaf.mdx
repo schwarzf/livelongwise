@@ -1,0 +1,104 @@
+---
+key: sleep
+kind: topic
+title: Schlaf
+description: Wie viel Schlaf sinnvoll ist, was ihn verbessert und was bei Schlafproblemen wirklich hilft.
+updated: "2026-12-26"
+scene: night
+---
+
+<div class="summary">
+
+## Kurz gesagt
+
+- **Schlafprobleme sind gut behandelbar.** Eine spezielle Verhaltenstherapie hilft nachweislich und ist die erste Wahl, noch vor Schlafmitteln.
+- **Besserer Schlaf tut auch der Psyche gut.** Depressive Beschwerden, Ängste und Stress nehmen ab.
+- **Ein gutes Ziel** sind mindestens 7 Stunden pro Nacht, möglichst zu regelmäßigen Zeiten <Cite id="watson-2015" />.
+- **Kaffee wirkt lange nach.** Trink die letzte Tasse am besten am frühen Nachmittag.
+- **Eine einzelne schlechte Nacht ist kein Drama.** Entscheidend ist, wie du meistens schläfst.
+
+<Scale title="Schlaf pro Nacht für Erwachsene, in Stunden" min={4} max={10} target={{ from: 7, to: 9, label: 'Empfohlen: 7 oder mehr' }} ticks={[4, 7, 9, 10]} note="Mehr als 9 Stunden können passen, etwa für junge Erwachsene, nach Schlafmangel oder bei Krankheit." />
+
+</div>
+
+## Was du tun kannst
+
+### Wenn du eigentlich gut schläfst
+
+1. **Plane genug Zeit ein.** Wer 7 Stunden schlafen will, sollte etwas länger im Bett sein, denn niemand schläft die ganze Zeit.
+2. **Steh möglichst immer zur gleichen Zeit auf,** auch am Wochenende. Regelmäßige Schläfer leben in Studien länger <Cite id="windred-2024" />.
+3. **Setz dir eine Koffein-Grenze.** Gehst du um 23 Uhr ins Bett, ist 14 Uhr ein guter Richtwert für den letzten Kaffee.
+4. **Nutze Alkohol nicht als Einschlafhilfe.** Schon etwa zwei Getränke stören den Traumschlaf, ohne dass du schneller einschläfst.
+5. **Leg das Handy abends weg.** Bei jungen Erwachsenen hängt die Nutzung am Abend mit schlechterem Schlaf zusammen. Ob sie die Ursache ist, ist offen <Cite id="brautsch-2023" />.
+
+Ein dunkles, ruhiges und eher kühles Schlafzimmer ist ein naheliegender Rat. Die Studien dazu haben wir noch nicht ausgewertet.
+
+### Wenn du nachts oft wach liegst
+
+Diese Regeln stammen aus der Verhaltenstherapie <Cite id="edinger-2021" />:
+
+1. **Geh erst ins Bett, wenn du müde bist.**
+2. **Steh wieder auf, wenn du nicht schlafen kannst.** Mach etwas Ruhiges und geh zurück, sobald du müde wirst.
+3. **Nutze das Bett nur zum Schlafen und für Sex,** nicht zum Arbeiten oder Fernsehen.
+4. **Steh jeden Morgen zur gleichen Zeit auf,** egal wie die Nacht war.
+5. **Verzichte tagsüber auf Nickerchen.**
+
+Halten die Probleme an, frag in deiner Arztpraxis nach einer kognitiven Verhaltenstherapie bei Insomnie (KVT-I). Es gibt sie auch als Online-Programm.
+
+### Brauchst du einen Schlaftracker?
+
+Nein. Uhren schätzen die Schlafdauer ordentlich, ersetzen aber keine Messung im Schlaflabor <Cite id="haghayegh-2019" />. Wenn dich die Zahlen beunruhigen, lass den Tracker weg.
+
+## Wann du ärztlich nachfragen solltest
+
+Lass dich beraten, wenn du
+
+- über mehrere Wochen an vielen Nächten schlecht schläfst und tagsüber darunter leidest,
+- laut schnarchst und andere Atempausen bemerken, oder trotz genug Schlaf ständig müde bist. Das kann eine Schlafapnoe sein, die je nach Studie 6 bis 17 % der Erwachsenen in mindestens mittelschwerer Form haben <Cite id="senaratna-2017" />,
+- unruhige Beine hast oder dich im Schlaf heftig bewegst,
+- regelmäßig Schlafmittel nimmst. Setz sie nicht plötzlich ab.
+
+<div class="warn">
+
+Fahr nicht Auto, wenn du übermüdet bist. Wenn Schlafprobleme mit tiefer Niedergeschlagenheit oder Gedanken an den Tod einhergehen, hol dir sofort Hilfe. In Deutschland erreichst du die Telefonseelsorge rund um die Uhr und kostenlos unter 0800 111 0 111, im Notfall die 112.
+
+</div>
+
+## Was die Forschung zeigt
+
+<Overview />
+
+### Was nachweislich hilft
+
+<Claim id="cbt-i" />
+<Claim id="sleep-and-mental-health" />
+<Claim id="caffeine-timing" />
+
+### Wie viel und wann?
+
+<Claim id="sleep-duration-mortality" />
+<Claim id="sleep-regularity" />
+<Claim id="short-sleep-heart" />
+
+Wer schlecht oder sehr kurz oder lang schläft, erkrankt später auch häufiger an Alzheimer <Cite id="li-2026" />. Ob besserer Schlaf davor schützt, ist nicht bewiesen, denn die Krankheit kann den Schlaf schon Jahre vorher stören.
+
+### Was vielleicht hilft
+
+<Claim id="exercise-and-sleep" />
+<Claim id="sleep-extension-energy" />
+<Claim id="melatonin" />
+<Claim id="sleep-hygiene-alone" />
+<Claim id="blue-light-glasses" />
+
+### Was dem Schlaf und dir schadet
+
+<Claim id="alcohol-and-sleep" />
+<Claim id="drowsy-driving">
+<Bars title="Unfallschuld nach Schlaf in den letzten 24 Stunden, verglichen mit 7 bis 9 Stunden" rows={[{ label: '7 bis 9 Stunden', value: 1, text: '1-fach' }, { label: '6 Stunden', value: 1.3, text: '1,3-fach', strong: true }, { label: '5 Stunden', value: 1.9, text: '1,9-fach', strong: true }, { label: '4 Stunden', value: 2.9, text: '2,9-fach', strong: true }, { label: 'Weniger als 4 Stunden', value: 15.1, text: '15,1-fach', strong: true }]} />
+</Claim>
+
+## Was wir noch nicht wissen
+
+- Ob Menschen länger leben, wenn sie ihre Schlafdauer oder ihren Rhythmus ändern. Solche Studien fehlen.
+- Warum Langschläfer in Studien früher sterben. Vieles spricht dafür, dass Krankheiten dahinterstecken <Cite id="wang-2022" />.
+- Wie stark Bildschirmlicht und Handynutzung den Schlaf Erwachsener wirklich stören.

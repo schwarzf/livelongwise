@@ -5,7 +5,7 @@ import Claim from '../../components/Claim.astro';
 import Legend from '../../components/Legend.astro';
 import Bars from '../../components/Bars.astro';
 import Overview from '../../components/Overview.astro';
-import WeekScale from '../../components/WeekScale.astro';
+import Scale from '../../components/Scale.astro';
 import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
 import { articlePath, langs, planned, ui, type Lang } from '../../i18n';
@@ -34,7 +34,7 @@ const { Content, headings = [] } = article ? await render(article) : {};
 const toc = headings.filter((h) => h.depth === 2);
 const heading = article?.data.title ?? page!.title;
 ---
-<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} description={article?.data.description} paths={paths} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
+<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} description={article?.data.description} paths={paths} scene={article?.data.scene} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
   {article && Content && (
     <div class="wrap layout">
       <nav class="toc" aria-label={evidence[lang].toc}>
@@ -42,7 +42,7 @@ const heading = article?.data.title ?? page!.title;
         <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
       </nav>
       <div class="content">
-        <article><Content components={{ Claim, Cite, Legend, Bars, WeekScale, Overview }} /></article>
+        <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview }} /></article>
         <References body={article.body ?? ''} lang={lang} />
         <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{new Date(article.data.updated).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>
       </div>

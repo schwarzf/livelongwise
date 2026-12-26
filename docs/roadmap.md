@@ -4,6 +4,7 @@
 - [x] Platzhalterseiten und GitHub Pages
 - [x] Pilotthema Bewegung recherchieren (offen: weitere Volltexte, medizinische Prüfung)
 - [x] Artikelseite mit Ampel und Quellen, am Pilotthema erprobt
+- [x] Schlaf
 - [ ] Übrige Themen mit Priorität 1
 - [ ] Impressum, Datenschutz, medizinischer Hinweis, Lizenz
 - [ ] `noindex` entfernen und offiziell veröffentlichen

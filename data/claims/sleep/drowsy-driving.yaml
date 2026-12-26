@@ -1,0 +1,18 @@
+id: drowsy-driving
+topic: sleep
+short:
+  de: "Übermüdet Auto fahren"
+  en: "Driving while tired"
+statement:
+  de: "Wer in den letzten 24 Stunden weniger als 4 Stunden geschlafen hatte, verursachte rund 15-mal so oft einen Unfall wie ausgeschlafene Fahrer."
+  en: "Drivers who had slept less than 4 hours in the past 24 hours were about 15 times as likely to be responsible for their crash as well-rested drivers."
+certainty: low
+direction: harm
+basis: association
+sources: [tefft-2018]
+caveat:
+  de: "Die genaue Zahl ist sehr unsicher. Das Risiko stieg aber mit jeder fehlenden Stunde."
+  en: "The exact figure is very uncertain, but the risk rose with every missing hour."
+rationale: "OR 15,1 (4,2-54,4), gemeint sind Odds für die Schuld am Unfall. Klare Dosis-Wirkung. Quelle ist eine Unfallanalyse; Einstufung niedrig, weil nur eine Beobachtungsstudie."
+status: reviewed
+updated: "2026-12-26"

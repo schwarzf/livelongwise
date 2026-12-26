@@ -1,0 +1,18 @@
+id: sleep-extension-energy
+topic: sleep
+short:
+  de: "Mehr Schlaf, weniger Kalorien"
+  en: "More sleep, fewer calories"
+statement:
+  de: "Kurzschläfer mit Übergewicht aßen rund 270 Kilokalorien pro Tag weniger, als sie gut eine Stunde länger schliefen."
+  en: "Short sleepers with overweight ate about 270 fewer kilocalories a day when they slept a good hour longer."
+certainty: low
+direction: benefit
+basis: causal
+sources: [tasali-2022]
+caveat:
+  de: "Das ist eine einzelne Studie mit 80 jungen Erwachsenen. Ob der Effekt anhält, ist offen."
+  en: "This is a single study with 80 young adults. Whether the effect lasts is unknown."
+rationale: "RCT, -270 kcal/Tag (95 % KI -393 bis -147), Schlaf +1,2 h. Gut gemacht, aber klein und kurz."
+status: reviewed
+updated: "2026-12-26"

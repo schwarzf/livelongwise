@@ -1,0 +1,18 @@
+id: caffeine-timing
+topic: sleep
+short:
+  de: "Koffein früh genug weglassen"
+  en: "Stopping caffeine early enough"
+statement:
+  de: "Koffein kostet Schlaf: In Studien waren es im Schnitt 45 Minuten pro Nacht. Eine Tasse Kaffee sollte den Berechnungen zufolge knapp 9 Stunden vor dem Schlafengehen getrunken sein."
+  en: "Caffeine costs sleep: 45 minutes a night on average in studies. According to the calculations, a cup of coffee should be finished almost 9 hours before bedtime."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [gardiner-2023]
+caveat:
+  de: "Menschen reagieren sehr unterschiedlich auf Koffein. Die Uhrzeit ist ein Richtwert."
+  en: "People react very differently to caffeine. Treat the time as a rough guide."
+rationale: "24 Studien; Tasse mit 107 mg: mindestens 8,8 h vorher. Richtung \"benefit\" bezieht sich auf das Weglassen. Unterschiedliche Empfindlichkeit ist Allgemeinwissen, nicht aus dem Abstract."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,18 @@
+id: exercise-and-sleep
+topic: sleep
+short:
+  de: "Bewegung für besseren Schlaf"
+  en: "Exercise for better sleep"
+statement:
+  de: "Bewegung kann die Schlafqualität verbessern. Untersucht sind unter anderem Yoga und Pilates."
+  en: "Exercise may improve sleep quality. Yoga and Pilates are among the types that have been studied."
+certainty: low
+direction: benefit
+basis: causal
+sources: [xie-2024, riemann-2023]
+caveat:
+  de: "Die Studien sind klein. Welche Sportart am besten hilft, lässt sich noch nicht sagen."
+  en: "The studies are small. It is not yet possible to say which type of exercise helps most."
+rationale: "27 RCTs mit nur 2.142 Teilnehmenden; Rangfolge der Sportarten nicht belastbar. Europäische Leitlinie: als Ergänzung zur KVT-I möglich (Grad B)."
+status: reviewed
+updated: "2026-12-26"

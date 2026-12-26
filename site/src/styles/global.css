@@ -23,6 +23,9 @@
   --tree: light-dark(#1f5a4c, #0f2b2e);
   --tree-shade: light-dark(#17463b, #0a2023);
   --jacket: light-dark(#f4f7fa, #c7d6e4);
+  --wood: light-dark(#8b5e45, #4a3a3c);
+  --roof: light-dark(#5a3b30, #2c2530);
+  --lamp: #ffd27a;
   --skin: #8a5a3c;
   --skin-2: #e2b08d;
 }
@@ -47,6 +50,7 @@ h3 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
 .top nav a[aria-current] { color: var(--ink); font-weight: 650; text-decoration: none; }
 
 .hero { position: relative; background: linear-gradient(var(--sky-1), var(--sky-2) 85%); overflow: hidden; }
+.hero.night { color-scheme: dark; color: var(--ink); }
 .hero .wrap { position: relative; padding-top: clamp(1.75rem, 5vw, 4rem); padding-bottom: clamp(11rem, 26vw, 17rem); }
 .hero .text { max-width: 35rem; }
 .hero p { font-size: 1.2rem; line-height: 1.5; margin: 1rem 0 0; }
@@ -99,7 +103,8 @@ figcaption { font-weight: 650; line-height: 1.35; }
 .scale .first { position: absolute; inset-block: -.3rem; width: 4px; margin-left: -2px; border-radius: 2px; background: var(--accent); }
 .scale .ticks { position: relative; height: 1.6rem; margin-top: .35rem; font-size: .9rem; }
 .scale .ticks span { position: absolute; transform: translateX(-50%); }
-.scale .ticks span:first-child { transform: none; }
+.scale .ticks .start { transform: none; }
+.scale .ticks .end { transform: translateX(-100%); }
 .scale p { margin: .25rem 0 0; font-size: .95rem; line-height: 1.4; }
 .key { display: inline-block; width: 4px; height: 1em; border-radius: 2px; background: var(--accent); margin-right: .5rem; vertical-align: -.12em; }
 .bars dl { margin: .75rem 0 0; display: grid; gap: .6rem; }

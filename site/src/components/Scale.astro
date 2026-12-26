@@ -1,0 +1,23 @@
+---
+// Skala mit empfohlenem Bereich und optionaler Marke.
+interface Props {
+  title: string;
+  min?: number;
+  max: number;
+  target: { from: number; to: number; label: string };
+  mark?: number;
+  ticks: number[];
+  note: string;
+}
+const { title, min = 0, max, target, mark, ticks, note } = Astro.props;
+const pct = (v: number) => (v / (max - min)) * 100;
+---
+<figure class="scale">
+  <figcaption>{title}</figcaption>
+  <div class="track">
+    <span class="target" style={`left:${pct(target.from - min)}%;width:${pct(target.to - target.from)}%`}>{target.label}</span>
+    {mark !== undefined && <span class="first" style={`left:${pct(mark - min)}%`}></span>}
+  </div>
+  <div class="ticks" aria-hidden="true">{ticks.map((v) => <span class={v === min ? 'start' : v === max ? 'end' : undefined} style={`left:${pct(v - min)}%`}>{v}</span>)}</div>
+  <p>{mark !== undefined && <span class="key"></span>}{note}</p>
+</figure>

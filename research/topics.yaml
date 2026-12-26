@@ -13,7 +13,7 @@
   title: { de: "Schlaf", en: "Sleep" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: published
 - id: dietary-patterns
   title: { de: "Ernährungsmuster", en: "Dietary patterns" }
   area: lifestyle
