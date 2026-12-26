@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import IqPromo from '../../components/IqPromo.astro';
 import Legend from '../../components/Legend.astro';
 import Base from '../../layouts/Base.astro';
 import { articlePath, planned, href, langs, ui } from '../../i18n';
@@ -12,6 +13,7 @@ const articles = own.filter((a) => a.data.kind === 'topic');
 ---
 <Base lang={lang} heading={t.heading} lead={t.intro} paths={{ de: 'de/', en: 'en/' }}>
   <div class="wrap">
+    <IqPromo lang={lang} />
     <h2>{t.articles}</h2>
     {articles.map((a) => (
       <div class="feature">

@@ -1,0 +1,129 @@
+// Spielt den IQ-Test in der gebauten Website durch und prüft, dass nichts gespeichert oder gesendet wird.
+import assert from 'node:assert/strict';
+import { after, before, test } from 'node:test';
+import { origin, launch, visitor } from './visitor.mjs';
+
+let browser;
+before(async () => { browser = await launch(); });
+after(() => browser?.close());
+const url = { de: `${origin}/de/iq-test/`, en: `${origin}/en/iq-test/` };
+
+async function begin(page, age = '40') {
+  await page.selectOption('#iq-age', age);
+  await page.click('#iq-start');
+}
+/** Beantwortet alle Aufgaben; `pick` liefert die Option (0 ist richtig) oder null zum Überspringen. */
+async function solve(page, pick) {
+  for (let i = 0; i < 24; i++) {
+    const option = pick(i);
+    if (option !== null) await page.click(`[data-option="${option}"]`);
+    await page.click('[data-go=next]');
+  }
+}
+const iq = (page) => page.innerText('.iq-score strong');
+
+test('IQ-Test ist überall in der Kopfzeile und auf Startseite und Artikeln groß verlinkt', async () => {
+  const { context, page } = await visitor(browser);
+  for (const [path, target] of [['/de/', url.de], ['/en/', url.en], ['/de/schlaf/', url.de], ['/de/impressum/', url.de]]) {
+    await page.goto(origin + path);
+    assert.ok(await page.isVisible('header .iq-link'), path);
+    if (!path.includes('impressum')) assert.ok(await page.isVisible('.promo .button'), path);
+    await page.click('header .iq-link');
+    assert.equal(page.url(), target);
+  }
+  await context.close();
+});
+
+test('Altersgruppe ist Pflicht, der Rest freiwillig, der Speicherhinweis ist sichtbar', async () => {
+  const { context, page } = await visitor(browser);
+  await page.goto(url.de);
+  assert.match(await page.innerText('.private'), /Nichts wird gespeichert/);
+  await page.click('#iq-start');
+  assert.match(await page.innerText('#iq-error'), /Altersgruppe/);
+  assert.equal(await page.isVisible('.quiz'), false);
+  await begin(page);
+  assert.ok(await page.isVisible('.quiz'));
+  await context.close();
+});
+
+for (const lang of ['de', 'en']) test(`Ganzer Durchlauf (${lang}): Ergebnis, Link, nichts gespeichert oder gesendet`, async () => {
+  const { context, page, external, errors, requests } = await visitor(browser);
+  await page.goto(url[lang]);
+  await page.waitForLoadState('networkidle');
+  const before = requests.length;
+  await begin(page);
+  // Je Bereich (Muster, Zahlen, Logik, Raum): Muster alle richtig, Raum alle falsch, Rest zur Hälfte.
+  await solve(page, (i) => [0, i < 12 ? 0 : 1, i < 12 ? 0 : 1, 1][i % 4]);
+  assert.equal(await iq(page), '97');
+  const text = await page.innerText('.result');
+  assert.match(text, lang === 'de' ? /12 von 24 richtig/ : /12 of 24 correct/);
+  assert.match(text, lang === 'de' ? /nicht an einer Vergleichsgruppe geeicht/ : /not been calibrated/);
+  assert.match(text, lang === 'de' ? /40 bis 49/ : /40 to 49/);
+  const [strong, weak] = await page.locator('.profile > div').allInnerTexts();
+  assert.match(strong, lang === 'de' ? /Muster/ : /Patterns/);
+  assert.match(weak, lang === 'de' ? /Räumliches Denken/ : /Spatial thinking/);
+  assert.equal(await page.innerText('.share .link'), `${url[lang]}#e=40-6.3.3.0`);
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 390);
+
+  assert.equal(requests.length, before, 'Test sendet Anfragen');
+  assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length), 0);
+  assert.deepEqual(await page.evaluate(() => indexedDB.databases()), []);
+  assert.deepEqual(await context.cookies(), []);
+  assert.ok(external.every((u) => u.host === 'hit.trackboxx.info' && !u.href.includes('e%3D')));
+  assert.deepEqual(errors, []);
+  await page.reload();
+  assert.equal(await page.isVisible('.result'), false);
+  assert.equal(await page.inputValue('#iq-age'), '');
+  await context.close();
+});
+
+test('Geteilter Link zeigt das Ergebnis, verrät es aber keinem Server', async () => {
+  const { context, page, requests } = await visitor(browser);
+  await page.goto(`${url.en}#e=60-6.6.6.6`);
+  assert.equal(await iq(page), '135');
+  assert.match(await page.innerText('.result'), /Shared result[\s\S]*60 to 69/);
+  assert.ok(requests.every((r) => !decodeURIComponent(r).includes('6.6.6.6')), 'Ergebnis steckt in einer Anfrage');
+  await page.click('[data-do=again]');
+  assert.equal(page.url(), url.en);
+  assert.ok(await page.isVisible('#iq-start'));
+  await context.close();
+});
+
+test('Ungültiger Link zeigt den Start und führt keinen Code aus', async () => {
+  const { context, page, errors } = await visitor(browser);
+  await page.goto(`${url.de}#e=40-9.9.9.9<img src=x onerror=alert(1)>`);
+  assert.ok(await page.isVisible('#iq-start'));
+  assert.equal(await page.locator('main img[src=x]').count(), 0);
+  assert.deepEqual(errors, []);
+  await context.close();
+});
+
+test('Nach 10 Minuten wird automatisch ausgewertet', async () => {
+  const { context, page } = await visitor(browser);
+  await page.clock.install();
+  await page.goto(url.de);
+  await begin(page);
+  await page.click('[data-option="0"]');
+  await page.clock.runFor(9 * 60_000 + 58_000);
+  assert.ok(await page.isVisible('.quiz'));
+  assert.match(await page.innerText('[role=timer]'), /^0:0/);
+  await page.clock.runFor(3_000);
+  assert.match(await page.innerText('.result'), /Die Zeit ist um[\s\S]*1 von 24 richtig[\s\S]*weniger als die Hälfte/);
+  await context.close();
+});
+
+test('Antworten bleiben beim Zurückgehen erhalten, Tastatur reicht zur Bedienung', async () => {
+  const { context, page } = await visitor(browser);
+  await page.goto(url.de);
+  await page.selectOption('#iq-age', '70');
+  await page.focus('#iq-start');
+  await page.keyboard.press('Enter');
+  await page.focus('[data-option="2"]');
+  await page.keyboard.press('Space');
+  await page.click('[data-go=next]');
+  await page.click('[data-go=back]');
+  assert.equal(await page.getAttribute('[data-option="2"]', 'aria-pressed'), 'true');
+  await page.click('[data-jump="23"]');
+  assert.equal(await page.innerText('[data-go=next]'), 'Auswerten');
+  await context.close();
+});

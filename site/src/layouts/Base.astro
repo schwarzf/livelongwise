@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 import Landscape from '../components/Landscape.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import { articlePath, href, langs, languages, ui, type Lang } from '../i18n';
+import { iq, iqPaths } from '../i18n/iq';
 
 interface Props {
   lang: Lang;
@@ -79,9 +80,10 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
     <header class="wrap top">
       <a class="brand" href={href(`${lang}/`)}><img src={href('favicon.svg')} alt="" width="28" height="28" />Livelongwise</a>
       <div class="tools">
+        <a class="iq-link" href={href(iqPaths[lang])} aria-current={paths[lang] === iqPaths[lang] ? 'page' : undefined}>{iq[lang].link}</a>
         <nav aria-label={t.language}>
           {langs.map((l) => (
-            <a href={href(paths[l])} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}>{languages[l]}</a>
+            <a href={href(paths[l])} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}><span class="lang-long">{languages[l]}</span><span class="lang-short" aria-label={languages[l]}>{l.toUpperCase()}</span></a>
           ))}
         </nav>
         <ThemeToggle lang={lang} />
@@ -95,7 +97,7 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
       {notice && <div class="notice"><p class="wrap">{notice}</p></div>}
       <slot />
     </main>
-    <footer><div class="wrap"><p>{t.footer}</p><p>{t.copyright}</p><ul>{footerPages.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul></div></footer>
+    <footer><div class="wrap"><p>{t.footer}</p><p>{t.copyright}</p><ul><li><a href={href(iqPaths[lang])}>{iq[lang].link}</a></li>{footerPages.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul></div></footer>
     {/* Besucherzählung ohne Skript, siehe Datenschutzerklärung. Seiten mit noindex werden nicht gezählt. */}
     {!noindex && <img class="count" src={countUrl} alt="" width="1" height="1" referrerpolicy="no-referrer" />}
   </body>

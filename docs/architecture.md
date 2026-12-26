@@ -26,7 +26,15 @@ site/      Astro-Website → GitHub Pages
 
 ## Stand
 Umgesetzt: Datenmodell, Prüfung, Artikelseiten mit Evidenz-Ampel, Deployment.
-Noch nicht umgesetzt: Suche, Rechner, KI-Assistent.
+## IQ-Test
+
+`site/src/iq/quiz.mjs` enthält Aufgaben und Auswertung, `draw.mjs` die Zeichnungen, `app.ts` die Bedienung, `site/src/i18n/iq.ts` alle Texte.
+
+- Kein Speicher, keine Anfragen. Das Ergebnis steht nur hinter dem `#` im geteilten Link. Datenschutzerklärung und `tests/iq-browser.test.mjs` hängen daran.
+- Der IQ-Wert ist nicht geeicht: angenommen sind im Schnitt 13 von 24 Punkten. Der Hinweis dazu bleibt direkt beim Ergebnis stehen.
+- `options[0]` ist immer richtig. Neue Aufgaben brauchen eine nachgerechnete Lösung in `tests/iq.test.mjs`. Wer Anzahl, Reihenfolge oder Formel ändert, verändert auch alte geteilte Links.
+
+Noch nicht umgesetzt: Suche, weitere Rechner, KI-Assistent.
 
 ## Besucherzählung
 

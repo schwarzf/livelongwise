@@ -1,0 +1,44 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { href, langs, type Lang } from '../../i18n';
+import { iq, iqPaths } from '../../i18n/iq';
+import { ages, minutes } from '../../iq/quiz.mjs';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
+const { lang } = Astro.props as { lang: Lang };
+const t = iq[lang];
+const study = (await getEntry('sources', 'hartshorne-2015'))!.data;
+const texts = { ...t, about: undefined, sleepUrl: href(t.sleepPath), studyUrl: `https://doi.org/${study.doi}`, minutes };
+const extras = [['sleep', t.sleep, t.sleepOptions], ['focus', t.focus, t.focusOptions], ['native', t.native, t.nativeOptions]] as const;
+---
+<Base lang={lang} title={t.link} heading={t.link} lead={t.lead} seoTitle={t.seoTitle} description={t.description} paths={iqPaths}>
+  <div class="wrap iq">
+    <noscript><p class="warn">{t.noscript}</p></noscript>
+    <div id="iq" hidden>
+      <section class="intro" aria-labelledby="iq-intro">
+        <h2 id="iq-intro">{t.before}</h2>
+        <p class="private"><strong>{t.privacy}</strong> {t.privacyText}</p>
+        <p>{t.tips}</p>
+        <p class="field"><label for="iq-age">{t.age} <span>({t.required})</span></label>
+          <select id="iq-age" required aria-describedby="iq-error"><option value="">{t.choose}</option>{ages.map((a) => <option value={a}>{t.ages[a as keyof typeof t.ages]}</option>)}</select></p>
+        <p id="iq-error" class="error" role="alert"></p>
+        <h3>{t.optional}</h3>
+        <p>{t.optionalText}</p>
+        <div class="fields">
+          {extras.map(([id, label, options]) => (
+            <p class="field"><label for={`iq-${id}`}>{label}</label>
+              <select id={`iq-${id}`}><option value="">{t.noAnswer}</option>{Object.entries(options).map(([v, text]) => <option value={v}>{text}</option>)}</select></p>
+          ))}
+        </div>
+        <button type="button" class="button" id="iq-start">{t.start}</button>
+      </section>
+      <section class="quiz" aria-labelledby="iq-count" hidden></section>
+      <section class="result" aria-labelledby="iq-result" hidden></section>
+      <p class="sr" aria-live="polite" id="iq-live"></p>
+    </div>
+    <section class="about"><h2>{t.aboutTitle}</h2>{t.about.map((p) => <p>{p}</p>)}</section>
+  </div>
+  <script type="application/json" id="iq-texts" set:html={JSON.stringify(texts).replace(/</g, '\\u003c')} />
+  <script>import '../../iq/app';</script>
+</Base>

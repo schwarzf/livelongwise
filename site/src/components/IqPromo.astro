@@ -1,0 +1,11 @@
+---
+import { href, type Lang } from '../i18n';
+import { iq, iqPaths } from '../i18n/iq';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = iq[lang];
+---
+<aside class="promo" aria-labelledby="promo">
+  <div><h2 id="promo">{t.promoTitle}</h2><p>{t.promoText}</p></div>
+  <a class="button" href={href(iqPaths[lang])}>{t.promoButton}</a>
+</aside>

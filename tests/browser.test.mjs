@@ -1,40 +1,17 @@
 // Prüft die gebaute Website in einem echten Browser: Darstellung, Umschalter, Weiterleitung, Datensparsamkeit.
 import assert from 'node:assert/strict';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { extname, join } from 'node:path';
+import { readdirSync } from 'node:fs';
 import { after, before, test } from 'node:test';
-import { fileURLToPath } from 'node:url';
-import { chromium } from 'playwright-core';
+import { dist, launch, origin, visitor } from './visitor.mjs';
 
-const origin = 'https://livelongwise.com';
-const dist = fileURLToPath(new URL('../site/dist/', import.meta.url));
-const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.png': 'image/png' };
 const paths = readdirSync(dist, { recursive: true }).filter((f) => f.endsWith('index.html')).map((f) => `/${f.replace(/index\.html$/, '')}`);
-const local = '/opt/pw-browsers/chromium';
 let browser;
-before(async () => { browser = await chromium.launch(existsSync(local) ? { executablePath: local } : { channel: 'chrome' }); });
+before(async () => { browser = await launch(); });
 after(() => browser?.close());
-
-/** Neuer Besucher. Liefert die Website aus site/dist und lässt keine Anfrage ins Internet. */
-async function visitor(options = {}) {
-  const context = await browser.newContext({ viewport: { width: 390, height: 800 }, locale: 'de-DE', ...options });
-  const external = [];
-  const errors = [];
-  await context.route('**/*', (route) => {
-    const url = new URL(route.request().url());
-    if (url.origin !== origin) { external.push(url); return route.fulfill({ status: 200, contentType: 'image/gif', body: '' }); }
-    const file = join(dist, url.pathname.endsWith('/') ? `${url.pathname}index.html` : url.pathname);
-    return existsSync(file) ? route.fulfill({ body: readFileSync(file), contentType: types[extname(file)] ?? 'text/plain' }) : route.fulfill({ status: 404, body: '' });
-  });
-  const page = await context.newPage();
-  page.on('pageerror', (e) => errors.push(e.message));
-  page.on('response', (r) => { if (r.status() >= 400) errors.push(`${r.status()} ${r.url()}`); });
-  return { context, page, external, errors };
-}
 const theme = (page) => page.evaluate(() => ({ dark: getComputedStyle(document.body).backgroundColor === 'rgb(12, 26, 41)', stored: localStorage.getItem('theme') }));
 
 test('Alle Seiten laden fehlerfrei, passen aufs Handy und speichern nichts', async () => {
-  const { context, page, external, errors } = await visitor();
+  const { context, page, external, errors } = await visitor(browser);
   for (const path of paths) {
     await page.goto(origin + path, { waitUntil: 'load' });
     if (path === '/') await page.waitForURL(`${origin}/de/`);
@@ -49,7 +26,7 @@ test('Alle Seiten laden fehlerfrei, passen aufs Handy und speichern nichts', asy
 });
 
 for (const system of ['light', 'dark']) test(`Umschalter folgt dem System (${system}) und merkt sich nur eine Abweichung`, async () => {
-  const { context, page } = await visitor({ colorScheme: system });
+  const { context, page } = await visitor(browser, { colorScheme: system });
   const dark = system === 'dark';
   await page.goto(`${origin}/de/schlaf/`);
   assert.deepEqual(await theme(page), { dark, stored: null });
@@ -65,7 +42,7 @@ for (const system of ['light', 'dark']) test(`Umschalter folgt dem System (${sys
 
 test('Startadresse leitet je nach Browsersprache weiter', async () => {
   for (const [locale, target] of [['de-AT', '/de/'], ['en-US', '/en/'], ['fr-FR', '/en/']]) {
-    const { context, page } = await visitor({ locale });
+    const { context, page } = await visitor(browser, { locale });
     await page.goto(`${origin}/`);
     await page.waitForURL(origin + target);
     await context.close();
@@ -73,7 +50,7 @@ test('Startadresse leitet je nach Browsersprache weiter', async () => {
 });
 
 test('Sprachumschalter bleibt auf derselben Seite', async () => {
-  const { context, page } = await visitor();
+  const { context, page } = await visitor(browser);
   await page.goto(`${origin}/de/schlaf/`);
   await page.click('nav a[lang=en]');
   assert.equal(page.url(), `${origin}/en/sleep/`);
@@ -81,7 +58,7 @@ test('Sprachumschalter bleibt auf derselben Seite', async () => {
 });
 
 test('Artikel sind ohne JavaScript lesbar', async () => {
-  const { context, page } = await visitor({ javaScriptEnabled: false });
+  const { context, page } = await visitor(browser, { javaScriptEnabled: false });
   await page.goto(`${origin}/de/bewegung/`);
   assert.ok(await page.isVisible('article h2'));
   assert.equal(await page.isVisible('.theme'), false);
