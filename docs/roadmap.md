@@ -8,7 +8,7 @@
 - [ ] Übrige Themen mit Priorität 1
 - [x] Impressum
 - [x] Datenschutzerklärung
-- [ ] medizinischer Hinweis, Lizenz
+- [x] medizinischer Hinweis, Lizenz
 - [x] Für Suchmaschinen freigegeben (2026-12-26, medizinische Prüfung noch offen)
 - [ ] Priorität 2 und 3, Suche
 - [ ] Rechner und Selbstchecks im Browser

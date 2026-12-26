@@ -15,7 +15,7 @@ export const articlePath = (id: string) => `${id}/`;
 
 export const ui: Record<Lang, {
   description: string; skip: string; home: string; language: string;
-  notice: string; intro: string; articles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string;
+  notice: string; intro: string; articles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string; copyright: string;
 }> = {
   de: {
     description: 'Wissen und praktische Tipps für ein langes, gesundes Leben.',
@@ -32,6 +32,7 @@ export const ui: Record<Lang, {
     method: 'So bewerten wir Studien',
     pilotNotice: 'Eine KI hat diesen Artikel recherchiert und geschrieben. Eine medizinische Fachperson hat ihn noch nicht geprüft.',
     footer: 'Allgemeine Informationen, kein Ersatz für ärztlichen Rat. Privates, nicht kommerzielles Projekt im Aufbau.',
+    copyright: '© 2026 Livelongwise. Alle Rechte vorbehalten. Links und kurze Zitate mit Quellenangabe sind willkommen.',
   },
   en: {
     description: 'Knowledge and practical tips for a long, healthy life.',
@@ -48,6 +49,7 @@ export const ui: Record<Lang, {
     method: 'How we rate studies',
     pilotNotice: 'An AI researched and wrote this article. It has not yet been reviewed by a medical professional.',
     footer: 'General information, not a substitute for medical advice. Private, non-commercial project under construction.',
+    copyright: '© 2026 Livelongwise. All rights reserved. Links and short quotations with attribution are welcome.',
   },
 };
 

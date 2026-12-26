@@ -29,3 +29,9 @@ npm run build  # Ausgabe in site/dist
 ```
 
 Jeder Push auf `main` veröffentlicht die Website über `.github/workflows/deploy.yml`. Dafür muss unter Settings → Pages als Source „GitHub Actions“ eingestellt sein.
+
+## Lizenz
+
+Alle Rechte vorbehalten. Links und kurze Zitate mit Quellenangabe sind willkommen, siehe [LICENSE](LICENSE).
+
+*All rights reserved. Links and short quotations with attribution are welcome, see [LICENSE](LICENSE).*
