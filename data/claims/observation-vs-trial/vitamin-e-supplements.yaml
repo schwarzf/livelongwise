@@ -1,0 +1,21 @@
+id: vitamin-e-supplements
+topic: observation-vs-trial
+short:
+  de: "Vitamin-E-Kapseln"
+  en: "Vitamin E capsules"
+  es: "Cápsulas de vitamina E"
+statement:
+  de: "Vitamin-E-Kapseln verlängern das Leben nicht und beugen Herzkrankheiten insgesamt nicht nachweisbar vor."
+  en: "Vitamin E capsules do not extend life and have not been shown to prevent heart disease overall."
+  es: "Las cápsulas de vitamina E no alargan la vida y no se ha demostrado que prevengan en conjunto las enfermedades del corazón."
+certainty: high
+direction: none
+basis: causal
+sources: [stampfer-1993, lee-2005, bjelakovic-2012]
+caveat:
+  de: "Das gilt für Kapseln, nicht für Nüsse, Öle und Gemüse. In einer großen Studie gab es etwas weniger Herz-Kreislauf-Todesfälle, aber nicht weniger Todesfälle insgesamt."
+  en: "This applies to capsules, not to nuts, oils and vegetables. One large trial found slightly fewer cardiovascular deaths, but no fewer deaths overall."
+  es: "Esto vale para las cápsulas, no para los frutos secos, los aceites y las verduras. Un gran ensayo encontró algo menos de muertes cardiovasculares, pero no menos muertes en total."
+rationale: "stampfer-1993: Kohorte RR 0,66 (0,50 bis 0,87). lee-2005: RCT RR 0,93 (0,82 bis 1,05), Herz-Kreislauf-Tod 0,76. bjelakovic-2012: Antioxidantien in Studien mit geringem Verzerrungsrisiko RR 1,04 (1,01 bis 1,07) für Todesfälle."
+status: reviewed
+updated: "2026-12-26"

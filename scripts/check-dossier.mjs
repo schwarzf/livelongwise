@@ -14,8 +14,15 @@ export const normalize = (text) => text
   .replace(/&(amp|lt|gt|quot|apos);/g, (_, n) => entities[n])
   .normalize('NFKC').toLowerCase().replace(/·/g, '.').replace(/[^\p{L}\p{N}.%<>=]+/gu, '').replace(/\.(?!\d)/g, '');
 
-/** Zitate eines Dossiers: `- Zitat 12345678: "..."`. */
-export const quotes = (markdown) => [...markdown.matchAll(/^- Zitat (?:PMID )?(\d+)[^:\n]*: *["„“](.+)["“”]\s*$/gm)].map(([, pmid, text]) => ({ pmid, text }));
+/** Zitate eines Dossiers: jedes gehört zur letzten PubMed-ID davor in derselben Zeile, etwa `- Zitat 12345678: "..."`. */
+export const quotes = (markdown) => markdown.split('\n').filter((line) => /Zitat|PMID/.test(line)).flatMap((line) => {
+  let pmid;
+  return [...line.matchAll(/"([^"]+)"|„([^“”]+)[“”]|\b(\d{7,8})\b/gu)].flatMap(([, straight, german, id]) => {
+    if (id) { pmid = id; return []; }
+    const text = straight ?? german;
+    return pmid && text.length >= 15 ? [{ pmid, text }] : [];
+  });
+});
 
 /** Auslassungen trennen ein Zitat in Teile, die alle vorkommen müssen. */
 export const contains = (source, quote) => quote.split(/\[?(?:…|\.\.\.)\]?/).map(normalize).filter(Boolean).every((part) => source.includes(part));

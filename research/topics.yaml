@@ -43,7 +43,7 @@
   title: { de: "Körpergewicht und Bauchfett", en: "Body weight and abdominal fat" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: synthesized
 - id: blood-pressure
   title: { de: "Blutdruck", en: "Blood pressure" }
   area: prevention
@@ -53,32 +53,32 @@
   title: { de: "Cholesterin, ApoB und Lp(a)", en: "Cholesterol, ApoB and Lp(a)" }
   area: prevention
   priority: 1
-  status: planned
+  status: synthesized
 - id: blood-glucose
   title: { de: "Blutzucker und Diabetesprävention", en: "Blood glucose and diabetes prevention" }
   area: prevention
   priority: 1
-  status: planned
+  status: synthesized
 - id: cancer-screening
   title: { de: "Krebsfrüherkennung", en: "Cancer screening" }
   area: prevention
   priority: 1
-  status: planned
+  status: synthesized
 - id: vaccination
   title: { de: "Impfungen im Erwachsenenalter", en: "Adult vaccination" }
   area: prevention
   priority: 1
-  status: planned
+  status: synthesized
 - id: social-connection
   title: { de: "Soziale Beziehungen", en: "Social connection" }
   area: mind-social
   priority: 1
-  status: planned
+  status: synthesized
 - id: stress-mental-health
   title: { de: "Stress und psychische Gesundheit", en: "Stress and mental health" }
   area: mind-social
   priority: 1
-  status: planned
+  status: synthesized
 - id: brain-health
   title: { de: "Demenzprävention und Gehirn", en: "Dementia prevention and brain health" }
   area: prevention
@@ -124,11 +124,11 @@
   area: environment
   priority: 2
   status: planned
-- id: air-pollution
-  title: { de: "Luftschadstoffe", en: "Air pollution" }
+- id: environment
+  title: { de: "Umwelt: Luft, Lärm, Hitze, Licht", en: "Environment: air, noise, heat, light" }
   area: environment
   priority: 2
-  status: planned
+  status: synthesized
 - id: vitamin-d-omega-3
   title: { de: "Vitamin D und Omega-3", en: "Vitamin D and omega-3" }
   area: lifestyle
@@ -158,7 +158,7 @@
   title: { de: "Biologie des Alterns", en: "Biology of aging" }
   area: biology
   priority: 2
-  status: planned
+  status: synthesized
 - id: blue-zones
   title: { de: "Hundertjährige und Blue Zones", en: "Centenarians and Blue Zones" }
   area: biology
@@ -208,4 +208,9 @@
   title: { de: "Biohacking im Überblick", en: "Biohacking overview" }
   area: experimental
   priority: 2
+  status: published
+- id: observation-vs-trial
+  title: { de: "Was dem Test standhält", en: "What survives testing" }
+  area: biology
+  priority: 1
   status: published

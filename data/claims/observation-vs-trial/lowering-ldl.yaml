@@ -1,0 +1,21 @@
+id: lowering-ldl
+topic: observation-vs-trial
+short:
+  de: "Hohes LDL-Cholesterin senken"
+  en: "Lowering high LDL cholesterol"
+  es: "Bajar el colesterol LDL alto"
+statement:
+  de: "Je 1 mmol/l weniger LDL-Cholesterin gab es in 26 Studien rund 22 % weniger schwere Herz-Kreislauf-Ereignisse und 10 % weniger Todesfälle."
+  en: "For each 1 mmol/l less LDL cholesterol, 26 trials found about 22% fewer major cardiovascular events and 10% fewer deaths."
+  es: "Por cada 1 mmol/l menos de colesterol LDL, 26 ensayos encontraron un 22 % menos de episodios cardiovasculares graves y un 10 % menos de muertes."
+certainty: high
+direction: benefit
+basis: causal
+sources: [baigent-2010, zoungas-2026]
+caveat:
+  de: "Geprüft wurden Statine, meist bei erhöhtem Risiko. In einer Studie ab 70 sanken die Herz-Kreislauf-Ereignisse deutlich. Die Zeit ohne Demenz und Behinderung wurde aber nicht nachweisbar länger."
+  en: "The trials tested statins, mostly in people at higher risk. In a trial from age 70, cardiovascular events fell clearly. But time without dementia and disability was not demonstrably longer."
+  es: "Se probaron estatinas, casi siempre en personas con más riesgo. En un ensayo desde los 70 años los episodios cardiovasculares bajaron claramente. Pero el tiempo sin demencia ni discapacidad no fue demostrablemente más largo."
+rationale: "baigent-2010: RR 0,78 (0,76 bis 0,80) und 0,90 (0,87 bis 0,93) je 1 mmol/l. zoungas-2026 (STAREE): 10,9 gegen 15,5 Ereignisse je 1.000 Personenjahre, behinderungsfreies Überleben HR 0,94 (0,84 bis 1,05)."
+status: reviewed
+updated: "2026-12-26"

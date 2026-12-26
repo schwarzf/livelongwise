@@ -20,12 +20,22 @@ pro:
       en: "In the same study, living conditions, habits, depressive symptoms and existing illness largely explained the link."
       es: "En el mismo estudio, las condiciones de vida, los hábitos, los síntomas depresivos y las enfermedades previas explicaban en gran parte la relación."
     sources: [liang-2024]
+  - text:
+      de: "Der größte Versuch dazu fand keinen Vorteil: 2.481 Menschen nach einem Herzinfarkt bekamen Hilfe gegen Depression und fehlende Unterstützung oder die übliche Behandlung. Neue Herzinfarkte und Todesfälle waren gleich häufig."
+      en: "The largest trial found no advantage: 2,481 people after a heart attack received help for depression and lack of support, or usual care. New heart attacks and deaths were equally common."
+      es: "El mayor ensayo no encontró ventaja: 2.481 personas tras un infarto recibieron ayuda contra la depresión y la falta de apoyo, o la atención habitual. Los nuevos infartos y las muertes fueron igual de frecuentes."
+    sources: [berkman-2003]
 contra:
   - text:
       de: "Über viele Studien hinweg liegt das Sterberisiko bei Einsamkeit rund 14 % höher, bei wenig Kontakten rund 35 %. Dass alles daran Verzerrung ist, wäre überraschend."
       en: "Across many studies, the risk of death is about 14% higher with loneliness and about 35% higher with few contacts. It would be surprising if all of that were bias."
       es: "En muchos estudios, el riesgo de muerte es cerca de un 14 % mayor con soledad y de un 35 % mayor con pocos contactos. Sería sorprendente que todo fuera un sesgo."
     sources: [nakou-2025]
+  - text:
+      de: "Je länger, desto schlechter: Bei 11.412 Australierinnen stieg das Sterberisiko mit der Zahl der Befragungen, in denen sie einsam waren. Auch ein kleiner finnischer Versuch passt nicht zu unserer These: Nach Gruppentreffen lebten nach zwei Jahren 97 statt 90 %."
+      en: "The longer, the worse: among 11,412 Australian women, the risk of death rose with the number of surveys in which they were lonely. A small Finnish trial does not fit our thesis either: after group meetings, 97% rather than 90% were alive after two years."
+      es: "Cuanto más tiempo, peor: en 11.412 australianas el riesgo de muerte aumentaba con el número de encuestas en las que se sentían solas. Tampoco encaja con nuestra tesis un pequeño ensayo finlandés: tras encuentros en grupo, a los dos años vivía el 97 % en lugar del 90 %."
+    sources: [hagani-2025, pitkala-2009]
   - text:
       de: "Die genetischen Tests betreffen das Gefühl der Einsamkeit, nicht fehlende Kontakte. Wer allein lebt, hat im Notfall niemanden, der Hilfe holt."
       en: "The genetic tests look at the feeling of loneliness, not at a lack of contacts. People who live alone have nobody to call for help in an emergency."
@@ -48,3 +58,9 @@ history:
       de: "Erste Einschätzung"
       en: "First assessment"
       es: "Primera valoración"
+  - date: "2026-12-26"
+    confidence: 60
+    reason:
+      de: "Drei weitere Studien ergänzt. Sie ziehen in beide Richtungen, die Zuversicht bleibt gleich."
+      en: "Three more studies added. They pull in both directions, so our confidence stays the same."
+      es: "Añadidos tres estudios más. Apuntan en ambas direcciones, así que nuestra confianza no cambia."

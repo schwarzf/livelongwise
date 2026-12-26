@@ -36,6 +36,6 @@ In Ontario wäre der Effekt größer als das gesamte Risiko, also unmöglich. Mi
 ## Hinweise und Lücken
 - Peters 2022 hat 2026 eine Korrektur bekommen, deren Inhalt nicht gelesen wurde. Die Aussage zum Blutdruck stützt sich deshalb vor allem auf He 2025 und Hughes 2020.
 - Xie 2025 meldet 29,5 Prozentpunkte weniger Demenz-Todesfälle bei schon Erkrankten (0,6 bis 62,9). So unsicher, dass es nicht im Artikel steht.
-- STIKO-Angabe im Original prüfen, sobald die Seite erreichbar ist.
+- Erledigt am 2026-12-26: STIKO-Angabe im Original gelesen (Epid Bull 4/2026, Tabelle „Herpes zoster für Erwachsene ≥ 60 Jahre“; ab 18 bei erhöhter gesundheitlicher Gefährdung).
 - Warnhinweise beruhen auf allgemeinem Fachwissen.
 - Tipp „Tempo im Alltag“ ist eine Übertragung vom Computertraining und so gekennzeichnet.

@@ -4,8 +4,13 @@ import { pathToFileURL } from 'node:url';
 
 const base = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
 const subject = '(longevity[ti] OR lifespan[ti] OR healthspan[ti] OR aging[ti] OR ageing[ti] OR "older adults"[ti] OR mortality[ti] OR dementia[ti] OR "physical activity"[ti] OR exercise[ti] OR diet*[ti] OR sleep[ti] OR "blood pressure"[ti])';
-const strong = '(meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt] OR cohort[ti])';
+// PubMed vergibt die Studienart [pt] oft erst Wochen später. Deshalb zusätzlich Wörter aus Titel und Zusammenfassung.
+const strong = '(meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt] OR cohort[ti] OR randomi*[tiab] OR trial[ti] OR meta-analysis[tiab])';
+const journals = (names) => `(${names.map((name) => `"${name}"[ta]`).join(' OR ')})`;
 export const searches = [
+  { name: 'Große Fachzeitschriften', term: `${journals(['N Engl J Med', 'Lancet', 'JAMA', 'BMJ', 'Nat Med', 'Ann Intern Med', 'JAMA Intern Med', 'Circulation', 'Eur Heart J', 'PLoS Med', 'JAMA Neurol', 'Lancet Neurol', 'Lancet Public Health', 'Br J Sports Med'])} AND (${subject} OR vaccin*[ti] OR cholesterol[ti] OR statin*[ti] OR obesity[ti] OR screening[ti]) AND (${strong} OR guideline[pt])` },
+  { name: 'Alternsforschung, Fachzeitschriften', term: `${journals(['Nat Aging', 'Lancet Healthy Longev', 'Geroscience', 'Aging Cell', 'Age Ageing'])} AND ${strong}` },
+  { name: 'Cochrane', term: `"Cochrane Database Syst Rev"[ta] AND (older[tiab] OR ageing[tiab] OR exercise[tiab] OR prevention[ti] OR mortality[tiab])` },
   { name: 'China', term: `${subject} AND ${strong} AND China[ad]` },
   { name: 'USA', term: `${subject} AND ${strong} AND (USA[ad] OR "United States"[ad])` },
   { name: 'Weltweit, Alternsforschung', term: `(longevity[ti] OR healthspan[ti] OR "biological age"[ti] OR centenarian*[ti]) AND humans[mh:noexp]` },
@@ -13,12 +18,47 @@ export const searches = [
 export const feeds = [
   { name: 'Google Trends Deutschland', url: 'https://trends.google.com/trending/rss?geo=DE' },
   { name: 'Google Trends USA', url: 'https://trends.google.com/trending/rss?geo=US' },
+  { name: 'Science Media Center Deutschland', url: 'https://www.sciencemediacenter.de/feed.rss' },
+  { name: 'Science Media Centre Großbritannien', url: 'https://www.sciencemediacentre.org/feed/' },
+  { name: 'Science Media Centre Spanien', url: 'https://sciencemediacentre.es/en/rss.xml' },
+  { name: 'Karolinska-Institut', url: 'https://news.ki.se/rss/ki-front-page-news' },
+  { name: 'Medizin transparent', url: 'https://medizin-transparent.at/feed/' },
+  { name: 'Deutsches Ärzteblatt', url: 'https://www.aerzteblatt.de/rss/news.asp' },
+  { name: 'RKI, Epidemiologisches Bulletin', url: 'https://www.rki.de/SiteGlobals/Functions/RSS/RSS-EpidBull.xml' },
+  { name: 'RKI, Journal of Health Monitoring', url: 'https://www.rki.de/SiteGlobals/Functions/RSS/RSS-JoHM.xml' },
+  { name: 'Europäische Arzneimittel-Agentur', url: 'https://www.ema.europa.eu/en/news.xml' },
+  { name: 'American Heart Association', url: 'https://newsroom.heart.org/cats/heart_news.xml' },
+  { name: 'American Heart Association, Leitlinien', url: 'https://newsroom.heart.org/cats/scientific_statements_guidelines.xml' },
+  { name: 'American Heart Association, Spanisch', url: 'https://newsroom.heart.org/cats/foreign_language_news_releases.xml' },
   { name: 'ScienceDaily, Healthy Aging', url: 'https://www.sciencedaily.com/rss/health_medicine/healthy_aging.xml' },
   { name: 'STAT News', url: 'https://www.statnews.com/feed/' },
   { name: 'Longevity.Technology (Branche)', url: 'https://longevity.technology/feed/' },
   { name: 'Lifespan.io (Szene)', url: 'https://lifespan.io/feed/' },
   { name: 'South China Morning Post, China', url: 'https://www.scmp.com/rss/4/feed' },
   { name: 'Retraction Watch', url: 'https://retractionwatch.com/feed/' },
+];
+
+/** Schnittstellen mit JSON-Antwort. `list` macht daraus Zeilen. */
+export const apis = [
+  {
+    name: 'Weltgesundheitsorganisation',
+    url: () => 'https://www.who.int/api/news/newsitems?%24top=10&%24orderby=PublicationDateAndTime%20desc&%24select=Title,PublicationDateAndTime',
+    list: (data) => data.value.map((item) => `${item.PublicationDateAndTime.slice(0, 10)} ${item.Title}`),
+  },
+  {
+    name: 'ClinicalTrials.gov: laufende Studien zu Langlebigkeit, zuletzt geändert',
+    url: () => 'https://clinicaltrials.gov/api/v2/studies?query.titles=healthspan+OR+longevity+OR+aging+OR+ageing&filter.overallStatus=RECRUITING,NOT_YET_RECRUITING,ACTIVE_NOT_RECRUITING&sort=LastUpdatePostDate:desc&pageSize=10&fields=NCTId,BriefTitle,OverallStatus',
+    list: (data) => data.studies.map(({ protocolSection: p }) => `${p.identificationModule.nctId} ${p.identificationModule.briefTitle} (${p.statusModule.overallStatus})`),
+  },
+  {
+    name: 'Preprints über Europe PMC (NICHT begutachtet)',
+    url: (days) => {
+      const day = (ago) => new Date(Date.now() - ago * 864e5).toISOString().slice(0, 10);
+      const query = `(SRC:PPR) AND (TITLE:healthspan OR TITLE:longevity OR TITLE:"biological age" OR TITLE:"healthy aging") AND (FIRST_PDATE:[${day(days)} TO ${day(0)}])`;
+      return `https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=10&sort=P_PDATE_D%20desc&query=${encodeURIComponent(query)}`;
+    },
+    list: (data) => data.resultList.result.map((item) => `${item.doi ?? item.id} ${item.title}`),
+  },
 ];
 
 const plain = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -51,9 +91,13 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       }
     } catch (error) { console.log(`Nicht erreichbar: ${error.message}`); }
   }
-  const news = await Promise.all(feeds.map(async (feed) => {
-    try { return { ...feed, list: titles(await (await get(feed.url)).text()) }; } catch (error) { return { ...feed, error: error.message }; }
-  }));
+  const attempt = async (name, load) => {
+    try { return { name, list: await load() }; } catch (error) { return { name, error: error.message }; }
+  };
+  const news = await Promise.all([
+    ...apis.map(({ name, url, list }) => attempt(name, async () => list(await (await get(url(days))).json()).map(plain))),
+    ...feeds.map(({ name, url }) => attempt(name, async () => titles(await (await get(url)).text()))),
+  ]);
   for (const { name, list, error } of news) {
     console.log(`\n## ${name}`);
     console.log(error ? `Nicht erreichbar: ${error}` : list.map((t) => `- ${t}`).join('\n') || 'Keine Einträge');

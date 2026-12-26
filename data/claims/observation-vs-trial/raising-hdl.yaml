@@ -1,0 +1,21 @@
+id: raising-hdl
+topic: observation-vs-trial
+short:
+  de: "„Gutes“ HDL-Cholesterin erhöhen"
+  en: "Raising “good” HDL cholesterol"
+  es: "Subir el colesterol HDL «bueno»"
+statement:
+  de: "Ein Mittel, das das HDL-Cholesterin mehr als verdoppelte, verhinderte keine Herz-Kreislauf-Ereignisse: 12,9 von 100 mit Mittel, 12,8 ohne."
+  en: "A drug that more than doubled HDL cholesterol did not prevent cardiovascular events: 12.9 in 100 with the drug, 12.8 without."
+  es: "Un fármaco que más que duplicó el colesterol HDL no evitó episodios cardiovasculares: 12,9 de cada 100 con el fármaco y 12,8 sin él."
+certainty: high
+direction: none
+basis: causal
+sources: [voight-2012, lincoff-2017]
+caveat:
+  de: "Ein niedriges HDL bleibt ein nützlicher Hinweis auf ein erhöhtes Risiko. Widerlegt ist nur, dass jeder Anstieg schützt."
+  en: "Low HDL remains a useful sign of higher risk. What has been refuted is only that any rise protects."
+  es: "Un HDL bajo sigue siendo una señal útil de mayor riesgo. Lo único refutado es que cualquier aumento proteja."
+rationale: "voight-2012: beobachtet OR 0,62 je Standardabweichung, genetisch 0,93 (0,68 bis 1,26). lincoff-2017: HDL +133 %, HR 1,01 (0,91 bis 1,11)."
+status: reviewed
+updated: "2026-12-26"

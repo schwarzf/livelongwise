@@ -1,0 +1,21 @@
+id: omega-3-mortality
+topic: observation-vs-trial
+short:
+  de: "Omega-3-Kapseln und Lebensdauer"
+  en: "Omega-3 capsules and lifespan"
+  es: "Cápsulas de omega-3 y duración de la vida"
+statement:
+  de: "Mehr Omega-3-Fette, meist als Kapseln, senkten in 45 Studien mit über 143.000 Menschen die Zahl der Todesfälle nicht nachweisbar."
+  en: "In 45 trials with more than 143,000 people, extra omega-3 fats, mostly as capsules, did not demonstrably reduce deaths."
+  es: "En 45 ensayos con más de 143.000 personas, más grasas omega-3, casi siempre en cápsulas, no redujeron de forma demostrable las muertes."
+certainty: high
+direction: none
+basis: causal
+sources: [abdelhamid-2020, harris-2021]
+caveat:
+  de: "Ein kleiner Nutzen für Menschen mit Herzkrankheit ist nicht ausgeschlossen. Ob Fisch als Lebensmittel hilft, ist damit nicht beantwortet."
+  en: "A small benefit for people with heart disease is not ruled out. This does not answer whether fish as a food helps."
+  es: "No se descarta un pequeño beneficio en personas con enfermedad del corazón. Esto no responde a si el pescado como alimento ayuda."
+rationale: "abdelhamid-2020 (Cochrane): RR 0,97 (0,93 bis 1,01), hohe Sicherheit laut Autoren. harris-2021: höchster gegen niedrigsten Blutspiegel 15 bis 18 % weniger Todesfälle in 17 Kohorten."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,21 @@
+id: beta-carotene-smokers
+topic: observation-vs-trial
+short:
+  de: "Betacarotin-Kapseln beim Rauchen"
+  en: "Beta-carotene capsules for smokers"
+  es: "Cápsulas de betacaroteno en fumadores"
+statement:
+  de: "Bei Menschen, die rauchen, führten Betacarotin-Kapseln zu mehr Lungenkrebs: 18 % mehr in einer Studie, 28 % mehr in einer zweiten."
+  en: "In people who smoke, beta-carotene capsules led to more lung cancer: 18% more in one trial, 28% more in a second."
+  es: "En personas que fuman, las cápsulas de betacaroteno provocaron más cáncer de pulmón: un 18 % más en un ensayo y un 28 % más en otro."
+certainty: high
+direction: harm
+basis: causal
+sources: [alpha-tocopherol-beta-carotene-cancer-prevention-study-group-1994, omenn-1996]
+caveat:
+  de: "Das gilt für hoch dosierte Kapseln, nicht für Karotten. An der zweiten Studie nahmen auch frühere Raucher und Menschen mit Asbestkontakt teil."
+  en: "This applies to high-dose capsules, not to carrots. The second trial also included former smokers and people exposed to asbestos."
+  es: "Esto vale para las cápsulas de dosis alta, no para las zanahorias. En el segundo ensayo también había exfumadores y personas expuestas al amianto."
+rationale: "ATBC 1994: +18 % (3 bis 36). CARET 1996: RR 1,28 (1,04 bis 1,57), Betacarotin zusammen mit Vitamin A."
+status: reviewed
+updated: "2026-12-26"

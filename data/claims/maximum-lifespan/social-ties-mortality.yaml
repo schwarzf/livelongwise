@@ -11,11 +11,11 @@ statement:
 certainty: moderate
 direction: benefit
 basis: association
-sources: [wang-2023]
+sources: [wang-2023, pitkala-2009, berkman-2003]
 caveat:
-  de: "Kranke Menschen ziehen sich oft zurück. Wir kennen kein Experiment, das zeigt, dass mehr Kontakte das Leben verlängern."
-  en: "People who are ill often withdraw. We know of no experiment showing that more contact extends life."
-  es: "Las personas enfermas suelen aislarse. No conocemos ningún experimento que muestre que tener más contactos alargue la vida."
-rationale: "wang-2023: 90 Kohorten, 2,2 Mio. Menschen, 1,32 (1,26 bis 1,39) und 1,14 (1,08 bis 1,20). Richtung als Nutzen von Kontakten formuliert."
+  de: "Kranke Menschen ziehen sich oft zurück. Experimente sind selten und uneinig: Ein kleiner finnischer Versuch mit Gruppentreffen fand mehr Überlebende, ein viel größerer nach Herzinfarkt nicht."
+  en: "People who are ill often withdraw. Experiments are rare and disagree: a small Finnish trial of group meetings found more survivors, a much larger one after heart attacks did not."
+  es: "Las personas enfermas suelen aislarse. Los experimentos son escasos y no coinciden: un pequeño ensayo finlandés con encuentros en grupo encontró más supervivientes, otro mucho mayor tras un infarto no."
+rationale: "wang-2023: 90 Kohorten, 2,2 Mio. Menschen, 1,32 (1,26 bis 1,39) und 1,14 (1,08 bis 1,20). Richtung als Nutzen von Kontakten formuliert. pitkala-2009: 235 einsame Menschen über 74, Überleben nach 2 Jahren 97 gegen 90 % (p = 0,047). berkman-2003: 2.481 Menschen nach Herzinfarkt mit Depression oder wenig Unterstützung, ereignisfrei 75,8 gegen 75,9 %."
 status: reviewed
 updated: "2026-12-26"

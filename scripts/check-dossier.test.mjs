@@ -15,7 +15,10 @@ test('Eine geänderte Zahl fällt auf', () => {
   assert.equal(contains(source, 'RR 0.85 ... 13 fell ill'), false);
 });
 
-test('Zitate werden aus dem Dossier gelesen', () => {
-  assert.deepEqual(quotes('- PMID: 1 (rct)\n- Zitat 12345678: "RR "x" 0.85"\n- Zitat PMID 23456789 (Volltext): „abc“\n'), [
-    { pmid: '12345678', text: 'RR "x" 0.85' }, { pmid: '23456789', text: 'abc' }]);
+test('Zitate werden in allen üblichen Schreibweisen gelesen und der richtigen Studie zugeordnet', () => {
+  const text = ['- PMID: 1234567 (rct)', '- Zitat 12345678: "hazard ratio 0.85 (0.76 to 0.95)"', '- PMID 23456789, Zitat: „twelve of the people fell ill“',
+    '- Zitat 34567890 (Volltext): "first quoted passage" ; Zitat 45678901: "second quoted passage"'].join('\n');
+  assert.deepEqual(quotes(text), [
+    { pmid: '12345678', text: 'hazard ratio 0.85 (0.76 to 0.95)' }, { pmid: '23456789', text: 'twelve of the people fell ill' },
+    { pmid: '34567890', text: 'first quoted passage' }, { pmid: '45678901', text: 'second quoted passage' }]);
 });

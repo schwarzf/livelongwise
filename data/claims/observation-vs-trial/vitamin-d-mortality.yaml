@@ -1,0 +1,21 @@
+id: vitamin-d-mortality
+topic: observation-vs-trial
+short:
+  de: "Vitamin D und Lebensdauer"
+  en: "Vitamin D and lifespan"
+  es: "Vitamina D y duración de la vida"
+statement:
+  de: "Vitamin-D-Tabletten verlängern das Leben kaum: In 56 Studien starben 12,5 statt 12,7 von 100 Menschen."
+  en: "Vitamin D tablets hardly extend life: in 56 trials, 12.5 instead of 12.7 in 100 people died."
+  es: "Los comprimidos de vitamina D apenas alargan la vida: en 56 ensayos murieron 12,5 en lugar de 12,7 de cada 100 personas."
+certainty: moderate
+direction: mixed
+basis: causal
+sources: [bjelakovic-2014, emerging-risk-factors-collaboration-epic-cvd-vitamin-d-studies-collaboration-2024]
+caveat:
+  de: "Bei der Form D3 war der Unterschied etwas größer: 11,0 statt 11,4 von 100. Gene, die für höhere Spiegel sorgen, verlängern das Leben nicht erkennbar. Einen ärztlich festgestellten Mangel zu behandeln bleibt sinnvoll."
+  en: "With the D3 form the difference was slightly larger: 11.0 instead of 11.4 in 100. Genes that lead to higher levels do not visibly extend life. Treating a deficiency found by a doctor still makes sense."
+  es: "Con la forma D3 la diferencia fue algo mayor: 11,0 en lugar de 11,4 de cada 100. Los genes que dan niveles más altos no alargan la vida de forma visible. Tratar un déficit diagnosticado sigue teniendo sentido."
+rationale: "bjelakovic-2014 (Cochrane): RR 0,97 (0,94 bis 0,99), D3 0,94 (0,91 bis 0,98); die Autoren weisen auf mögliche Verzerrung hin. Mendelsche Randomisierung 2024: 0,99 (0,95 bis 1,02). Eine Genstudie von 2021 mit gegenteiligem Ergebnis (PMID 34717822) wurde zurückgezogen."
+status: reviewed
+updated: "2026-12-26"
