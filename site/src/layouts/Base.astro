@@ -30,7 +30,7 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={new URL(href(paths[lang]), Astro.site)} />}
-    <title>{title ? `${title} | Longevity Compass` : 'Longevity Compass'}</title>
+    <title>{title ? `${title} | Livelongwise` : 'Livelongwise'}</title>
     <meta name="description" content={description} />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
     {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(paths[l]), Astro.site)} />)}
@@ -38,7 +38,7 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
   <body>
     <a class="skip" href="#main">{t.skip}</a>
     <header class="wrap top">
-      <a class="brand" href={href(`${lang}/`)}><img src={href('favicon.svg')} alt="" width="28" height="28" />Longevity Compass</a>
+      <a class="brand" href={href(`${lang}/`)}><img src={href('favicon.svg')} alt="" width="28" height="28" />Livelongwise</a>
       <nav aria-label={t.language}>
         {langs.map((l) => (
           <a href={href(paths[l])} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}>{languages[l]}</a>

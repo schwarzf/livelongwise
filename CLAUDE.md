@@ -1,4 +1,4 @@
-# Longevity Compass
+# Livelongwise
 
 Zweisprachige (de/en) Website zu Gesundheit und Langlebigkeit für weitgehend gesunde Erwachsene. Überblick: `docs/architecture.md`.
 

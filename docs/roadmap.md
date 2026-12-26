@@ -13,3 +13,9 @@
 - [ ] Priorität 2 und 3, Suche
 - [ ] Rechner und Selbstchecks im Browser
 - [ ] KI-Assistent mit eigenem Backend prüfen
+
+## Umbenennung in Livelongwise
+
+- [x] Name auf der Website geändert (2026-12-26)
+- [ ] Repo auf GitHub in `livelongwise` umbenennen (Betreiber)
+- [ ] Danach `base` in `site/astro.config.mjs`, Adresse in `README.md` und Paketname anpassen, veröffentlichen, Links prüfen

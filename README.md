@@ -1,10 +1,12 @@
-# Longevity Compass
+# Livelongwise
 
 Zweisprachige Website (Deutsch/Englisch) über Gesundheit und Langlebigkeit für weitgehend gesunde Erwachsene. Im Aufbau, bisher mit Artikeln über Bewegung und Schlaf.
 
 *Bilingual website (German/English) about health and longevity for generally healthy adults. Under construction, with articles on physical activity and sleep so far.*
 
 Website: https://schwarzf.github.io/longevity-compass/
+
+Das Projekt hieß bis Ende 2026 „Longevity Compass“. Repo und Webadresse tragen noch den alten Namen, bis das Repo umbenannt ist.
 
 ## Aufbau
 
