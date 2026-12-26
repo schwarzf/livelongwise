@@ -19,7 +19,8 @@ interface Props {
 const { lang, title, paths, notice, heading, lead, scene = 'walk' } = Astro.props;
 const t = ui[lang];
 const description = Astro.props.description ?? t.description;
-const [method] = await getCollection('articles', (a) => a.data.key === 'evidence' && a.id.startsWith(`${lang}/`));
+const footerPages = (await getCollection('articles', (a) => a.data.kind === 'page' && a.id.startsWith(`${lang}/`)))
+  .sort((a, b) => a.data.key.localeCompare(b.data.key));
 ---
 <!doctype html>
 <html lang={lang}>
@@ -50,6 +51,6 @@ const [method] = await getCollection('articles', (a) => a.data.key === 'evidence
       {notice && <div class="notice"><p class="wrap">{notice}</p></div>}
       <slot />
     </main>
-    <footer><div class="wrap"><p>{t.footer}</p><p><a href={href(articlePath(method.id))}>{t.method}</a></p></div></footer>
+    <footer><div class="wrap"><p>{t.footer}</p><ul>{footerPages.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul></div></footer>
   </body>
 </html>

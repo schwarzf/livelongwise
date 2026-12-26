@@ -5,8 +5,8 @@ Zweisprachige (de/en) Website zu Gesundheit und Langlebigkeit für weitgehend ge
 - Vor Recherche `docs/research-workflow.md` und `docs/evidence-grading.md` lesen, vor Artikeln `docs/editorial-guidelines.md`.
 - Quellen, DOIs, PMIDs und Zahlen nie aus dem Gedächtnis eintragen. `checked.level` gibt an, was wirklich gelesen wurde.
 - `research/` nie in die Website einbinden oder dort verlinken.
-- Das Repo ist öffentlich: keine persönlichen Daten, Schlüssel oder kopierten Volltexte.
+- Das Repo ist öffentlich: keine persönlichen Daten (Ausnahme: Impressum, vom Betreiber freigegeben), Schlüssel oder kopierten Volltexte.
 - Jeder Push auf `main` geht live. Vorher `npm run validate && npm test && npm run check && npm run build`.
 - Interne Links immer über `href()` aus `site/src/i18n`, wegen des Basispfads.
-- `noindex` bleibt, bis Impressum und Datenschutz vorhanden sind.
+- `noindex` bleibt, bis das Impressum einen E-Mail-Kontakt hat und die Datenschutzerklärung vorhanden ist.
 - Dokumentation auf Deutsch, Bezeichner in Code und Daten auf Englisch.
