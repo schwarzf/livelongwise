@@ -4,7 +4,7 @@ Zweisprachige Website (Deutsch/Englisch) über Gesundheit und Langlebigkeit für
 
 *Bilingual website (German/English) about health and longevity for generally healthy adults. Under construction, with articles on physical activity and sleep so far.*
 
-Website: https://schwarzf.github.io/livelongwise/
+Website: https://livelongwise.com/
 
 Das Projekt hieß bis Ende 2026 „Longevity Compass“.
 

@@ -19,3 +19,5 @@
 - [x] Name auf der Website geändert (2026-12-26)
 - [x] Repo auf GitHub in `livelongwise` umbenennen (Betreiber)
 - [x] Danach `base` in `site/astro.config.mjs`, Adresse in `README.md` und Paketname anpassen, veröffentlichen, Links prüfen
+
+- [x] Eigene Domain `livelongwise.com` (2026-12-26): bei GitHub unter Settings, Pages eingetragen, DNS bei der Domain-Offensive

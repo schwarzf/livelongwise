@@ -3,8 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://schwarzf.github.io',
-  base: '/livelongwise',
+  site: 'https://livelongwise.com',
   trailingSlash: 'always',
   // Seiten mit noindex gehören nicht in die Sitemap.
   integrations: [mdx(), sitemap({ filter: (url) => !/\/(impressum|legal-notice|datenschutz|privacy|ernaehrung|nutrition)\/$/.test(url) })],
