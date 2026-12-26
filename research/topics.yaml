@@ -8,7 +8,7 @@
   title: { de: "Krafttraining und Muskelerhalt", en: "Strength training and muscle" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: published
 - id: sleep
   title: { de: "Schlaf", en: "Sleep" }
   area: lifestyle
@@ -18,7 +18,7 @@
   title: { de: "Ernährungsmuster", en: "Dietary patterns" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: published
 - id: smoking-nicotine
   title: { de: "Rauchen und Nikotin", en: "Smoking and nicotine" }
   area: lifestyle
@@ -28,7 +28,7 @@
   title: { de: "Alkohol", en: "Alcohol" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: published
 - id: body-weight
   title: { de: "Körpergewicht und Bauchfett", en: "Body weight and abdominal fat" }
   area: lifestyle
@@ -38,7 +38,7 @@
   title: { de: "Blutdruck", en: "Blood pressure" }
   area: prevention
   priority: 1
-  status: planned
+  status: published
 - id: blood-lipids
   title: { de: "Cholesterin, ApoB und Lp(a)", en: "Cholesterol, ApoB and Lp(a)" }
   area: prevention

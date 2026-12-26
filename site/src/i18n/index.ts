@@ -63,9 +63,4 @@ export const ui: Record<Lang, {
 };
 
 /** Platzhalterseiten; `slug` ist je Sprache übersetzt. */
-export const planned: Record<Lang, { slug: string; title: string; text: string }>[] = [
-  {
-    de: { slug: 'ernaehrung', title: 'Ernährung', text: 'Platzhalter für den Artikel über Ernährungsmuster und Lebensmittel.' },
-    en: { slug: 'nutrition', title: 'Nutrition', text: 'Placeholder for the article on dietary patterns and foods.' },
-  },
-];
+export const planned: Record<Lang, { slug: string; title: string; text: string }>[] = [];

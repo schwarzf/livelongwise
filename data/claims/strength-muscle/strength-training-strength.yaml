@@ -1,0 +1,18 @@
+id: strength-training-strength
+topic: strength-muscle
+short:
+  de: "Kraft und Muskelmasse"
+  en: "Strength and muscle mass"
+statement:
+  de: "Krafttraining macht stärker und baut Muskeln auf, und zwar mit fast jedem Programm und auch im hohen Alter."
+  en: "Strength training builds strength and muscle with almost any programme, including at an advanced age."
+certainty: high
+direction: benefit
+basis: causal
+sources: [currier-2023, liu-2009]
+caveat:
+  de: "Schwere Gewichte bringen etwas mehr Kraft. Beim Muskelaufbau unterscheiden sich leichte und schwere Gewichte kaum."
+  en: "Heavy weights add somewhat more strength. For building muscle, light and heavy weights hardly differ."
+rationale: "currier-2023: Netzwerk-MA mit 178 Studien zu Kraft, 119 zu Hypertrophie. liu-2009 (Cochrane): 73 Studien bei Älteren, SMD 0,84."
+status: reviewed
+updated: "2026-12-26"

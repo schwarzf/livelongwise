@@ -5,6 +5,8 @@
 - [x] Pilotthema Bewegung recherchieren (offen: weitere Volltexte, medizinische Prüfung)
 - [x] Artikelseite mit Ampel und Quellen, am Pilotthema erprobt
 - [x] Schlaf
+- [x] Ernährung, Krafttraining, Blutdruck, Alkohol
+- [x] Umschalter hell/dunkel, Suchmaschinen-Angaben, Tests der gebauten Website
 - [ ] Übrige Themen mit Priorität 1
 - [x] Impressum
 - [x] Datenschutzerklärung

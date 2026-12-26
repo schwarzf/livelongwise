@@ -1,0 +1,18 @@
+id: abstinence-atrial-fibrillation
+topic: alcohol
+short:
+  de: "Verzicht bei Vorhofflimmern"
+  en: "Abstaining with atrial fibrillation"
+statement:
+  de: "Wer regelmäßig trinkt und Vorhofflimmern hat, bekommt mit weitgehendem Verzicht seltener Rückfälle: 53 statt 73 % in sechs Monaten."
+  en: "In regular drinkers with atrial fibrillation, largely giving up alcohol leads to fewer relapses: 53 instead of 73% within six months."
+certainty: low
+direction: benefit
+basis: causal
+sources: [voskoboinik-2020]
+caveat:
+  de: "Das zeigt bisher eine Studie mit 140 Menschen, vor allem Männern."
+  en: "So far this comes from one trial of 140 people, mostly men."
+rationale: "RCT, HR 0,55 (0,36 bis 0,84). Kleine Einzelstudie, nicht verblindbar, deshalb niedrig."
+status: reviewed
+updated: "2026-12-26"

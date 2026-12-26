@@ -1,0 +1,18 @@
+id: alcohol-stroke
+topic: alcohol
+short:
+  de: "Blutdruck und Schlaganfall"
+  en: "Blood pressure and stroke"
+statement:
+  de: "Alkohol erhöht den Blutdruck und das Schlaganfallrisiko, ohne erkennbare sichere Menge."
+  en: "Alcohol raises blood pressure and the risk of stroke, with no apparent safe amount."
+certainty: moderate
+direction: harm
+basis: causal
+sources: [millwood-2019, wood-2018, roerecke-2017]
+caveat:
+  de: "Der stärkste Beleg für die Ursache stammt aus genetischen Daten von Männern in China."
+  en: "The strongest evidence for cause comes from genetic data on men in China."
+rationale: "millwood-2019: Mendelsche Randomisierung, Hirnblutung RR 1,58, ischämischer Schlaganfall 1,27 je 280 g/Woche. wood-2018: HR 1,14 je 100 g/Woche. roerecke-2017: RCTs zum Blutdruck."
+status: reviewed
+updated: "2026-12-26"

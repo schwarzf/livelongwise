@@ -1,0 +1,18 @@
+id: dry-january
+topic: alcohol
+short:
+  de: "Ein Monat ohne Alkohol"
+  en: "A month without alcohol"
+statement:
+  de: "Wer einen Monat pausiert, trinkt im Schnitt auch ein halbes Jahr später weniger und fühlt sich wohler."
+  en: "People who take a month off drink less on average six months later too, and feel better."
+certainty: low
+direction: benefit
+basis: association
+sources: [de-visser-2016, de-visser-2020]
+caveat:
+  de: "Die Teilnehmenden hatten sich selbst dafür entschieden und waren vermutlich besonders motiviert."
+  en: "Participants chose to take part and were probably especially motivated."
+rationale: "Beobachtungsdaten zu Dry January, 2020 mit Vergleichsgruppe aus der Bevölkerung, aber ohne Zufallszuteilung."
+status: reviewed
+updated: "2026-12-26"

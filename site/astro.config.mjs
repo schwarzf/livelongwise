@@ -15,7 +15,7 @@ export default defineConfig({
   trailingSlash: 'always',
   // Seiten mit noindex gehören nicht in die Sitemap.
   integrations: [mdx(), sitemap({
-    filter: (url) => !/\/(impressum|legal-notice|datenschutz|privacy|ernaehrung|nutrition)\/$/.test(url),
+    filter: (url) => !/\/(impressum|legal-notice|datenschutz|privacy)\/$/.test(url),
     serialize: (item) => ({ ...item, lastmod: updated[new URL(item.url).pathname] }),
   })],
 });

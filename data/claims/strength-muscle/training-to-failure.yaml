@@ -1,0 +1,18 @@
+id: training-to-failure
+topic: strength-muscle
+short:
+  de: "Bis zur Erschöpfung trainieren"
+  en: "Training to exhaustion"
+statement:
+  de: "Für mehr Kraft musst du nicht bis zur völligen Erschöpfung trainieren. Für den Muskelaufbau kann es etwas bringen, nah heranzugehen."
+  en: "You do not need to train to complete exhaustion to get stronger. For building muscle, getting close to it may help somewhat."
+certainty: low
+direction: mixed
+basis: causal
+sources: [robinson-2024]
+caveat:
+  de: "Die Auswertung ist nur erkundend, und die Nähe zur Erschöpfung wurde geschätzt."
+  en: "The analysis is exploratory, and closeness to exhaustion was estimated."
+rationale: "Meta-Regressionen: Kraft ohne klaren Zusammenhang mit verbleibenden Wiederholungen, Hypertrophie nimmt nahe am Versagen zu."
+status: reviewed
+updated: "2026-12-26"

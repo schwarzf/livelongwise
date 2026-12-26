@@ -1,0 +1,18 @@
+id: weight-loss-blood-pressure
+topic: blood-pressure
+short:
+  de: "Abnehmen bei Übergewicht"
+  en: "Losing excess weight"
+statement:
+  de: "Mit jedem verlorenen Kilogramm sinkt der Blutdruck um rund 1 mmHg."
+  en: "With every kilogram lost, blood pressure falls by about 1 mmHg."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [neter-2003]
+caveat:
+  de: "Das ist ein Durchschnitt aus älteren Studien. Kommt das Gewicht zurück, kann auch der Blutdruck wieder steigen."
+  en: "This is an average from older studies. If the weight returns, blood pressure may rise again too."
+rationale: "25 RCTs bis 2002, 4.874 Personen, -1,05/-0,92 mmHg je kg. Satz zur Gewichtszunahme als vorsichtige Einordnung, nicht aus der Quelle."
+status: reviewed
+updated: "2026-12-26"

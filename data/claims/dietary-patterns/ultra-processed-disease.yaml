@@ -1,0 +1,18 @@
+id: ultra-processed-disease
+topic: dietary-patterns
+short:
+  de: "Hochverarbeitetes und Krankheiten"
+  en: "Ultra-processed food and disease"
+statement:
+  de: "Menschen, die viel Hochverarbeitetes essen, haben häufiger Herzkrankheiten, Typ-2-Diabetes und psychische Beschwerden und sterben früher."
+  en: "People who eat a lot of ultra-processed food more often have heart disease, type 2 diabetes and mental health problems, and die earlier."
+certainty: low
+direction: harm
+basis: association
+sources: [lane-2024]
+caveat:
+  de: "Die meisten Ergebnisse gelten als wenig sicher. Nicht alle Produkte schneiden schlecht ab: Bei Vollkornbrot und Joghurt zeigte sich für Diabetes sogar das Gegenteil."
+  en: "Most of the results are rated low certainty. Not all products do badly: wholegrain bread and yoghurt even showed the opposite for diabetes."
+rationale: "Umbrella-Review, 45 Analysen, 22 davon niedrige, 19 sehr niedrige Qualität (GRADE). Untergruppen aus dem Volltext."
+status: reviewed
+updated: "2026-12-26"

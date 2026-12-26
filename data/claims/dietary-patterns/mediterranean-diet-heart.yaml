@@ -1,0 +1,18 @@
+id: mediterranean-diet-heart
+topic: dietary-patterns
+short:
+  de: "Mittelmeerkost und Herz"
+  en: "Mediterranean diet and the heart"
+statement:
+  de: "Bei Menschen mit erhöhtem Herzrisiko beugen Programme mit Mittelmeerkost Schlaganfällen und Herzinfarkten vor. Bei mittlerem Risiko gab es in fünf Jahren rund 17 Todesfälle weniger je 1.000 Personen."
+  en: "In people at increased heart risk, Mediterranean diet programmes prevent strokes and heart attacks. At intermediate risk, there were about 17 fewer deaths per 1,000 people over five years."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [karam-2023, estruch-2018, rees-2019]
+caveat:
+  de: "Für gesunde Menschen mit niedrigem Risiko fehlen solche Studien. Manche Programme enthielten auch Bewegung oder Medikamente, und eine ältere Cochrane-Übersicht ist zurückhaltender."
+  en: "Such trials are missing for healthy people at low risk. Some programmes also included exercise or medication, and an older Cochrane review is more cautious."
+rationale: "karam-2023 (Netzwerk-MA, 40 RCTs, GRADE moderat): Mortalität OR 0,72, Schlaganfall 0,65, Infarkt 0,48. estruch-2018: HR 0,69 und 0,72, nach Rückzug neu ausgewertet. Gegenbeleg rees-2019: keine Wirkung auf Mortalität in PREDIMED (HR 1,0), geringe bis moderate Qualität."
+status: reviewed
+updated: "2026-12-26"

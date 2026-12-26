@@ -1,0 +1,18 @@
+id: strength-training-mood
+topic: strength-muscle
+short:
+  de: "Stimmung"
+  en: "Mood"
+statement:
+  de: "Bei älteren Menschen verringert Krafttraining depressive Beschwerden und Ängste."
+  en: "In older people, strength training reduces symptoms of depression and anxiety."
+certainty: low
+direction: benefit
+basis: causal
+sources: [cunha-2024]
+caveat:
+  de: "Die Studien kommen zu sehr unterschiedlichen Ergebnissen. Eine Behandlung ersetzt das Training nicht."
+  en: "Results differ widely between studies. Training does not replace treatment."
+rationale: "RCTs, depressive Symptome SMD -0,94, I2 93 %; ohne psychische Erkrankung -0,51."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,18 @@
+id: strength-training-mortality
+topic: strength-muscle
+short:
+  de: "Krafttraining und Lebensdauer"
+  en: "Strength training and lifespan"
+statement:
+  de: "Menschen, die Krafttraining machen, sterben in Beobachtungsstudien seltener früh, rund 10 bis 17 % weniger. Am günstigsten waren etwa 30 bis 60 Minuten pro Woche."
+  en: "In observational studies, people who do strength training are less likely to die early, by about 10 to 17%. Around 30 to 60 minutes a week looked best."
+certainty: low
+direction: benefit
+basis: association
+sources: [momma-2022, shailendra-2022]
+caveat:
+  de: "Gesündere Menschen trainieren eher. Ob mehr als eine Stunde zusätzlich nützt oder schadet, ist unklar."
+  en: "Healthier people are more likely to train. It is unclear whether more than an hour adds benefit or harm."
+rationale: "momma-2022: 16 Kohorten, 10 bis 17 %, J-förmig. shailendra-2022: RR 0,85."
+status: reviewed
+updated: "2026-12-26"

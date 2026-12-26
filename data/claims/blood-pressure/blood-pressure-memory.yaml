@@ -1,0 +1,18 @@
+id: blood-pressure-memory
+topic: blood-pressure
+short:
+  de: "Blutdruck und Gedächtnis"
+  en: "Blood pressure and memory"
+statement:
+  de: "Eine intensive Blutdruckbehandlung verringerte leichte Gedächtnis- und Denkstörungen. Ob sie auch Demenz verhindert, ist nicht bewiesen."
+  en: "Intensive blood pressure treatment reduced mild memory and thinking problems. Whether it also prevents dementia is not proven."
+certainty: low
+direction: benefit
+basis: causal
+sources: [williamson-2019]
+caveat:
+  de: "Die Studie endete vorzeitig und hatte weniger Demenzfälle als erwartet."
+  en: "The trial ended early and had fewer dementia cases than expected."
+rationale: "SPRINT MIND: MCI HR 0,81 (0,69 bis 0,95), Demenz HR 0,83 (0,67 bis 1,04). Hauptendpunkt nicht signifikant."
+status: reviewed
+updated: "2026-12-26"

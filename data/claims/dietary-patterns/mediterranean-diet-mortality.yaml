@@ -1,0 +1,18 @@
+id: mediterranean-diet-mortality
+topic: dietary-patterns
+short:
+  de: "Mittelmeerkost und Lebensdauer"
+  en: "Mediterranean diet and lifespan"
+statement:
+  de: "Wer sich näher an der Mittelmeerkost ernährt, stirbt in Beobachtungsstudien seltener früh: rund 10 % niedrigeres Sterberisiko je 2 Punkte mehr auf der Bewertungsskala."
+  en: "In observational studies, people who eat closer to a Mediterranean diet are less likely to die early: about 10% lower risk of death for every 2 extra points on the scoring scale."
+certainty: low
+direction: benefit
+basis: association
+sources: [soltani-2019]
+caveat:
+  de: "Wer so isst, lebt oft auch sonst gesünder. Der Zusammenhang war in Mittelmeerländern stärker als anderswo."
+  en: "People who eat this way often live more healthily in other respects too. The link was stronger in Mediterranean countries than elsewhere."
+rationale: "29 Kohorten, 1,68 Mio. Personen, HR 0,90 je 2 Punkte, I2 81 %. Autoren nennen die Evidenz selbst niedrig."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,18 @@
+id: high-blood-pressure-risk
+topic: blood-pressure
+short:
+  de: "Hohe Werte und Sterberisiko"
+  en: "High values and risk of death"
+statement:
+  de: "Zwischen 40 und 69 Jahren verdoppelt sich das Risiko, an Schlaganfall oder Herzkrankheit zu sterben, mit je 20 mmHg mehr im oberen Wert."
+  en: "Between ages 40 and 69, the risk of dying from stroke or heart disease doubles with every additional 20 mmHg in the upper value."
+certainty: high
+direction: harm
+basis: association
+sources: [lewington-2002]
+caveat:
+  de: "Der Zusammenhang beginnt schon bei etwa 115 mmHg. Das heißt aber nicht, dass jeder mit 125 mmHg behandelt werden muss."
+  en: "The link starts at about 115 mmHg. That does not mean everyone at 125 mmHg needs treatment."
+rationale: "Einzeldaten von einer Million Erwachsenen aus 61 Kohorten, keine Schwelle bis 115/75. Ursächlichkeit durch RCTs zur Senkung gestützt."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,18 @@
+id: alcohol-cancer
+topic: alcohol
+short:
+  de: "Krebs"
+  en: "Cancer"
+statement:
+  de: "Alkohol erhöht das Risiko für mehrere Krebsarten, darunter Mund, Speiseröhre, Leber, Darm und Brust. Bei Brust, Mund und Speiseröhre zeigt sich das schon bei kleinen Mengen."
+  en: "Alcohol raises the risk of several cancers, including mouth, oesophagus, liver, bowel and breast. For breast, mouth and oesophagus, this shows even at small amounts."
+certainty: high
+direction: harm
+basis: causal
+sources: [bagnardi-2015, bagnardi-2013]
+caveat:
+  de: "Bei geringem Konsum ist der Anstieg klein, bei Brustkrebs etwa 5 %."
+  en: "At low intake the increase is small, about 5% for breast cancer."
+rationale: "bagnardi-2015: 572 Studien, klare Dosis-Wirkung, RR bis 5,13. bagnardi-2013: Brust RR 1,05, Speiseröhre 1,30, Mund und Rachen 1,17. Kausal wegen Konsistenz und Dosis-Wirkung; Autoren formulieren ursächlich."
+status: reviewed
+updated: "2026-12-26"

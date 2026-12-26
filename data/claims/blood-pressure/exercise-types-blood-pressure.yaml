@@ -1,0 +1,18 @@
+id: exercise-types-blood-pressure
+topic: blood-pressure
+short:
+  de: "Bewegung, auch Halteübungen"
+  en: "Exercise, including static holds"
+statement:
+  de: "Ausdauer, Krafttraining und Halteübungen wie Wandsitzen senken den Blutdruck. Halteübungen schnitten mit rund 8 mmHg am besten ab, andere Formen lagen bei 4 bis 6 mmHg."
+  en: "Endurance training, strength training and static holds such as wall sits all lower blood pressure. Static holds did best at about 8 mmHg, with other types at 4 to 6 mmHg."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [edwards-2023]
+caveat:
+  de: "Die Rangfolge beruht zum Teil auf indirekten Vergleichen. Such dir vor allem etwas aus, das du dauerhaft machst."
+  en: "The ranking rests partly on indirect comparisons. Above all, choose something you will keep doing."
+rationale: "270 RCTs, 15.827 Personen. Isometrisch -8,24, kombiniert -6,04, Kraft -4,55, Ausdauer -4,49, HIIT -4,08 mmHg systolisch."
+status: reviewed
+updated: "2026-12-26"

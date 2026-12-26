@@ -1,0 +1,18 @@
+id: little-strength-training
+topic: strength-muscle
+short:
+  de: "Schon wenig hilft"
+  en: "A little already helps"
+statement:
+  de: "Auch eine Einheit pro Woche oder nur ein Satz je Übung kann die Kraft steigern."
+  en: "Even one session a week or just one set per exercise can increase strength."
+certainty: low
+direction: benefit
+basis: causal
+sources: [nuzzo-2024, currier-2023]
+caveat:
+  de: "Mit einem Satz an nur einem Tag pro Woche ist die Wirkung nicht sicher. Zwei Einheiten oder zwei Sätze sind verlässlicher."
+  en: "With one set on only one day a week, the effect is not certain. Two sessions or two sets are more reliable."
+rationale: "nuzzo-2024 ist eine narrative Übersicht. currier-2023 (Volltext): Bei einem Satz einmal pro Woche schließt das Intervall null ein, ab zwei Sätzen oder zwei Einheiten 95 % Wahrscheinlichkeit für Kraftzuwachs."
+status: reviewed
+updated: "2026-12-26"

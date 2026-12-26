@@ -1,0 +1,18 @@
+id: alcohol-dementia
+topic: alcohol
+short:
+  de: "Demenz"
+  en: "Dementia"
+statement:
+  de: "Genetische Auswertungen deuten darauf hin, dass das Demenzrisiko mit jeder Menge Alkohol steigt."
+  en: "Genetic analyses suggest that the risk of dementia rises with any amount of alcohol."
+certainty: low
+direction: harm
+basis: association
+sources: [topiwala-2026]
+caveat:
+  de: "In reinen Beobachtungen schnitten leichte Trinker besser ab. Das liegt wohl zum Teil daran, dass Menschen vor einer Demenz weniger trinken."
+  en: "In simple observations, light drinkers did better. That is probably partly because people drink less before dementia develops."
+rationale: "Mendelsche Randomisierung OR 1,15 je Standardabweichung. Hinweis auf umgekehrte Kausalität in den Kohorten."
+status: reviewed
+updated: "2026-12-26"

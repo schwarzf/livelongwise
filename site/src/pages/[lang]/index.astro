@@ -19,10 +19,12 @@ const articles = own.filter((a) => a.data.kind === 'topic');
         <div><p>{a.data.description}</p><p style="margin-top:1rem"><a class="button" href={href(articlePath(a.id))}>{t.read}: {a.data.title}</a></p></div>
       </div>
     ))}
-    <h2>{t.topics}</h2>
-    <ul class="planned">
-      {planned.map((page) => <li><a href={href(`${lang}/${page[lang].slug}/`)}>{page[lang].title}</a><p>{page[lang].text}</p></li>)}
-    </ul>
+    {planned.length > 0 && (<>
+      <h2>{t.topics}</h2>
+      <ul class="planned">
+        {planned.map((page) => <li><a href={href(`${lang}/${page[lang].slug}/`)}>{page[lang].title}</a><p>{page[lang].text}</p></li>)}
+      </ul>
+    </>)}
   </div>
   <div class="method"><div class="wrap"><h2>{t.method}</h2><p>{t.methodText}</p><Legend /></div></div>
 </Base>

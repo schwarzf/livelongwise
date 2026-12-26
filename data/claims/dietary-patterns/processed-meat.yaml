@@ -1,0 +1,18 @@
+id: processed-meat
+topic: dietary-patterns
+short:
+  de: "Viel Wurst und verarbeitetes Fleisch"
+  en: "Lots of processed meat"
+statement:
+  de: "Jede tägliche Portion verarbeitetes Fleisch geht mit einem rund 23 % höheren Sterberisiko einher, bei unverarbeitetem rotem Fleisch sind es rund 10 %."
+  en: "Each daily serving of processed meat goes along with a risk of death about 23% higher. For unprocessed red meat it is about 10%."
+certainty: low
+direction: harm
+basis: association
+sources: [schwingshackl-2017, johnston-2019]
+caveat:
+  de: "Fachleute streiten darüber. Ein internationales Gremium hielt die Belege für so unsicher, dass es Erwachsenen nicht zum Verzicht riet."
+  en: "Experts disagree. One international panel considered the evidence so uncertain that it did not advise adults to cut back."
+rationale: "schwingshackl-2017: RR 1,23 und 1,10 je Tagesportion. johnston-2019 (NutriRECS): schwache Empfehlung zum Weiteressen, niedrige Sicherheit. Beide genannt."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,18 @@
+id: saturated-fat
+topic: dietary-patterns
+short:
+  de: "Weniger gesättigtes Fett"
+  en: "Less saturated fat"
+statement:
+  de: "Wer gesättigtes Fett mindestens zwei Jahre lang verringert, hat seltener Herz-Kreislauf-Ereignisse, im Schnitt 17 % weniger. Ohne Vorerkrankung müssen das etwa 56 Menschen vier Jahre lang tun, damit einer davon profitiert."
+  en: "People who cut saturated fat for at least two years have fewer cardiovascular events, 17% fewer on average. Without existing disease, about 56 people need to do this for four years for one of them to benefit."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [hooper-2020]
+caveat:
+  de: "Auf die Sterblichkeit zeigte sich kaum eine Wirkung. Gezeigt ist der Nutzen vor allem beim Ersatz durch mehrfach ungesättigte Fette oder Kohlenhydrate."
+  en: "There was little or no effect on deaths. The benefit is mainly shown when saturated fat is replaced with polyunsaturated fat or carbohydrate."
+rationale: "Cochrane, 15 RCTs, RR 0,83 (0,70 bis 0,98), GRADE moderat; Mortalität RR 0,96, nicht signifikant."
+status: reviewed
+updated: "2026-12-26"

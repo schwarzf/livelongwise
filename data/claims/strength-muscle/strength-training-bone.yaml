@@ -1,0 +1,18 @@
+id: strength-training-bone
+topic: strength-muscle
+short:
+  de: "Knochendichte"
+  en: "Bone density"
+statement:
+  de: "Krafttraining kann die Knochendichte erhalten oder leicht erhöhen, vor allem an der Hüfte und mit schweren Gewichten."
+  en: "Strength training can maintain or slightly increase bone density, mainly at the hip and with heavy weights."
+certainty: low
+direction: benefit
+basis: causal
+sources: [o-bryan-2022, watson-2018]
+caveat:
+  de: "Ob dadurch weniger Knochen brechen, ist hier nicht gezeigt. Das schwere Training fand unter enger Anleitung statt."
+  en: "These studies do not show whether fewer bones break. The heavy training took place under close supervision."
+rationale: "o-bryan-2022: 14 Studien, Hüfte +2,77 %, Wirbelsäule nicht signifikant, I2 98,6 %. watson-2018: 101 Frauen, Wirbelsäule +2,9 gegen -1,2 %."
+status: reviewed
+updated: "2026-12-26"
