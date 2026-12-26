@@ -21,7 +21,6 @@ interface Props {
 const { lang, title, paths, notice, heading, lead, scene = 'walk', noindex = false } = Astro.props;
 const t = ui[lang];
 const description = Astro.props.description ?? t.description;
-const countUrl = `https://florianschwarz.goatcounter.com/count?${new URLSearchParams({ p: href(paths[lang]), t: title ?? 'Livelongwise' })}`;
 const footerPages = (await getCollection('articles', (a) => a.data.kind === 'page' && a.id.startsWith(`${lang}/`)))
   .sort((a, b) => a.data.key.localeCompare(b.data.key));
 ---
@@ -55,7 +54,5 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
       <slot />
     </main>
     <footer><div class="wrap"><p>{t.footer}</p><p>{t.copyright}</p><ul>{footerPages.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul></div></footer>
-    {/* Besucherzählung ohne Skript, siehe Datenschutzerklärung. Seiten mit noindex werden nicht gezählt. */}
-    {!noindex && <img class="count" src={countUrl} alt="" width="1" height="1" referrerpolicy="no-referrer" />}
   </body>
 </html>
