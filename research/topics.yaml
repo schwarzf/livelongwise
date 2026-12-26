@@ -539,3 +539,8 @@
   area: lifestyle
   priority: 2
   status: planned
+- id: risk-in-years
+  title: { de: "Risiko in Lebensjahren", en: "Risk in years of life" }
+  area: biology
+  priority: 1
+  status: synthesized

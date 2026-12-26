@@ -31,6 +31,7 @@ dates:
   - { from: "2027-11-08", until: "2027-11-21", topic: grief, title: "Kann man an gebrochenem Herzen sterben?", occasion: "Trauermonat November", checked: false }
   - { from: "2027-12-10", until: "2027-12-24", topic: social-connection, title: "Allein an den Feiertagen: Was hilft gegen Einsamkeit?", occasion: "Weihnachten", checked: true }
 queue:
+  - { topic: risk-in-years, title: "20 % weniger Risiko: Wie viele Jahre sind das wirklich?" }
   - { topic: common-cold, title: "Was hilft wirklich gegen Erkältungen?" }
   - { topic: liver-detox, title: "Leber entgiften im Januar: Was hilft der Leber wirklich?" }
   - { topic: health-checkup, title: "Großer Check-up: Welche Werte lohnen sich?" }
