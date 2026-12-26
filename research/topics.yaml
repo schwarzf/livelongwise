@@ -33,7 +33,7 @@
   title: { de: "Rauchen und Nikotin", en: "Smoking and nicotine" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: published
 - id: alcohol
   title: { de: "Alkohol", en: "Alcohol" }
   area: lifestyle
@@ -199,3 +199,13 @@
   area: experimental
   priority: 3
   status: planned
+- id: health-basics
+  title: { de: "Grundlagen der Langlebigkeit", en: "Longevity basics" }
+  area: lifestyle
+  priority: 1
+  status: published
+- id: biohacking
+  title: { de: "Biohacking im Überblick", en: "Biohacking overview" }
+  area: experimental
+  priority: 2
+  status: published

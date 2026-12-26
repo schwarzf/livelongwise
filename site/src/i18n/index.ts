@@ -14,7 +14,7 @@ export const contactEmail = 'crowtech1322@gmail.com';
 export const articlePath = (id: string) => `${id}/`;
 
 export const ui: Record<Lang, {
-  locale: string; homeTitle: string; darkMode: string; more: string;
+  locale: string; homeTitle: string; darkMode: string; more: string; tests: string;
   description: string; skip: string; home: string; language: string;
   notice: string; intro: string; articles: string; allArticles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string; copyright: string;
 }> = {
@@ -23,6 +23,7 @@ export const ui: Record<Lang, {
     homeTitle: 'Gesund lange leben: Was Studien wirklich zeigen',
     darkMode: 'Dunkle Darstellung',
     more: 'Weiterlesen',
+    tests: 'Tests',
     description: 'Praktische Tipps für ein langes, gesundes Leben. Jede wichtige Aussage mit Quelle und ehrlicher Einschätzung, wie gut sie belegt ist.',
     skip: 'Zum Inhalt springen',
     home: 'Startseite',
@@ -45,6 +46,7 @@ export const ui: Record<Lang, {
     homeTitle: 'Living long and healthy: what studies really show',
     darkMode: 'Dark mode',
     more: 'Read next',
+    tests: 'Tests',
     description: 'Practical tips for a long, healthy life. Every key statement comes with its sources and an honest rating of how well it is supported.',
     skip: 'Skip to content',
     home: 'Home',

@@ -1,0 +1,18 @@
+id: nicotine-replacement
+topic: smoking-nicotine
+short:
+  de: "Pflaster, Kaugummi und Spray"
+  en: "Patches, gum and spray"
+statement:
+  de: "Nikotinpflaster, -kaugummi und ähnliche Mittel erhöhen die Chance, rauchfrei zu werden, um rund die Hälfte."
+  en: "Nicotine patches, gum and similar products raise the chance of quitting by about half."
+certainty: high
+direction: benefit
+basis: causal
+sources: [hartmann-boyce-2018]
+caveat:
+  de: "Die Mittel nehmen Entzugsdruck, den Entschluss nicht ab. Bei Herzkrankheit oder in der Schwangerschaft vorher ärztlich fragen."
+  en: "They ease withdrawal, but the decision remains yours. Ask a doctor first if you have heart disease or are pregnant."
+rationale: "Cochrane, 133 Studien, 64.640 Menschen, RR 1,55 (1,49 bis 1,61)."
+status: reviewed
+updated: "2026-12-26"

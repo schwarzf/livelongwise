@@ -32,7 +32,8 @@ for (const lang of ['de', 'en']) test(`Biologisches Alter (${lang}): Durchlauf, 
   assert.match(text, lang === 'de' ? /12 Jahre älter[\s\S]*keine Diagnose/ : /12 years older[\s\S]*not a diagnosis/);
   assert.match(await page.innerText('.result .warn'), lang === 'de' ? /Blutdruck[\s\S]*ärztlich/ : /Blood pressure[\s\S]*doctor/);
   assert.match(await page.innerText('.levers'), lang === 'de' ? /Rauchen/ : /Smoking/);
-  assert.equal(await page.innerText('.share .link'), `${url[lang]}#d=12`);
+  assert.equal(await page.innerText('.share .link'), `${url[lang]}#a=50-211001121001`);
+  assert.match(await page.innerText('.share'), lang === 'de' ? /Angaben zu deiner Gesundheit/ : /details about your health/);
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 390);
 
   assert.equal(requests.length, before, 'Test sendet Anfragen');
@@ -46,7 +47,45 @@ for (const lang of ['de', 'en']) test(`Biologisches Alter (${lang}): Durchlauf, 
   await context.close();
 });
 
-test('Biologisches Alter: Geteilter Link verrät weder Alter noch Antworten, falsche Links zeigen den Start', async () => {
+test('Biologisches Alter: Geteilter Link zeigt das ganze Ergebnis und erreicht keinen Server', async () => {
+  const { context, page, requests, errors } = await visitor(browser);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto(url.de);
+  await solve(page, 42, [0, 1, 0, 3, 0, 1, 0, 1, 0, 0, 2, 1]);
+  const own = { score: await page.innerText('.iq-score'), chart: await page.locator('.shifts dl').innerText(), levers: await page.innerText('ol.levers') };
+  const clipboard = async (what) => { await page.click(`[data-do=${what}]`); await page.waitForFunction(() => document.querySelector('.done').textContent); return page.evaluate(() => navigator.clipboard.readText()); };
+  const link = await clipboard('copy');
+  const text = await clipboard('text');
+  assert.match(text, /Geschätztes biologisches Alter: 44\n2 Jahre älter als im Ausweis \(42\)[\s\S]*- Kontakte: 3,0 Jahre älter[\s\S]*1\. Kontakte[\s\S]*keine Diagnose/);
+  assert.ok(text.endsWith(link));
+  assert.equal(await clipboard('short'), `${url.de}#d=2`);
+  await page.goto('about:blank');
+  await page.goto(link);
+  assert.match(await page.innerText('.result'), /Geteiltes Ergebnis/);
+  assert.deepEqual({ score: await page.innerText('.iq-score'), chart: await page.locator('.shifts dl').innerText(), levers: await page.innerText('ol.levers') }, own);
+  assert.equal(await page.locator('.share').count(), 0);
+  assert.ok(requests.every((r) => !decodeURIComponent(r).includes('a=42')));
+  assert.deepEqual(errors, []);
+  await context.close();
+});
+
+test('Biologisches Alter: Beim Blutdruck geht „Keine Angabe“', async () => {
+  const { context, page } = await visitor(browser);
+  await page.goto(url.de);
+  await page.selectOption('#bio-age', '50');
+  await page.click('#bio-start');
+  await page.click('[data-jump="7"]');
+  await page.click('[data-option="2"]');
+  await page.click('[data-option="none"]');
+  assert.equal(await page.locator('[data-option][aria-pressed=true]').innerText(), 'Keine Angabe oder weiß ich nicht');
+  assert.equal(await page.innerText('[data-go=next]'), 'Weiter');
+  await page.click('[data-jump="11"]');
+  await page.click('[data-go=next]');
+  assert.doesNotMatch(await page.innerText('.result'), /Blutdruck/);
+  await context.close();
+});
+
+test('Biologisches Alter: Kurzer Link verrät weder Alter noch Antworten, falsche Links zeigen den Start', async () => {
   const { context, page, requests, errors } = await visitor(browser);
   await page.goto(`${url.de}#d=-4`);
   assert.match(await page.innerText('.result'), /Geteiltes Ergebnis[\s\S]*4 Jahre jünger/);

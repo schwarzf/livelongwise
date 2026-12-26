@@ -1,0 +1,18 @@
+id: cold-water-wellbeing
+topic: biohacking
+short:
+  de: "Eisbad und Wohlbefinden"
+  en: "Ice baths and wellbeing"
+statement:
+  de: "Ob kaltes Wasser Stimmung, Stress oder Abwehr dauerhaft verbessert, ist nicht geklärt."
+  en: "Whether cold water improves mood, stress or immunity in the long run is not settled."
+certainty: low
+direction: mixed
+basis: causal
+sources: [cain-2025, ngandeu-schepanski-2026]
+caveat:
+  de: "Die Studien sind klein und oft fehleranfällig. Bis auf eine große Studie zu kalten Duschen nahmen in einer Übersicht nur Männer teil."
+  en: "The trials are small and often prone to bias. In one review, all studies except a large one on cold showers included only men."
+rationale: "cain-2025: 11 Studien, 3.177 Menschen, Stress nur nach 12 Stunden geringer; Duschstudie: 29 % weniger Fehltage bei gleich vielen Krankheitstagen. ngandeu-schepanski-2026: meist hohes Verzerrungsrisiko, kein gesicherter Nutzen."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,18 @@
+id: sauna-mortality
+topic: biohacking
+short:
+  de: "Sauna und Lebenserwartung"
+  en: "Sauna and life expectancy"
+statement:
+  de: "Finnische Männer, die 4- bis 7-mal pro Woche in die Sauna gingen, starben seltener als Männer mit einem Saunagang pro Woche."
+  en: "Finnish men who used a sauna 4 to 7 times a week died less often than men who went once a week."
+certainty: low
+direction: benefit
+basis: association
+sources: [laukkanen-2015]
+caveat:
+  de: "Eine einzige Region, nur Männer mittleren Alters. Wer krank ist, geht seltener in die Sauna, das verzerrt den Vergleich."
+  en: "A single region and only middle-aged men. People who are ill use the sauna less, which skews the comparison."
+rationale: "KIHD-Kohorte, 20,7 Jahre, 929 Todesfälle. Roh 49,1 % gegen 30,8 % Todesfälle; angepasster Trend P ≤ 0,005; nur 201 Männer in der häufigsten Gruppe."
+status: reviewed
+updated: "2026-12-26"

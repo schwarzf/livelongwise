@@ -65,11 +65,25 @@ export const parts = (answers) => questions
   .flatMap((q, i) => (answers[i] === null || answers[i] === undefined ? [] : [{ id: q.id, change: !!q.change, years: q.years[/** @type {number} */ (answers[i])] }]))
   .sort((a, b) => Math.abs(b.years) - Math.abs(a.years));
 
-/** Der Link enthält nur den Unterschied in Jahren, hinter dem #. Diesen Teil schickt ein Browser nie an einen Server. @param {number} d */
-export const encode = (d) => `#d=${d}`;
-/** @param {string} hash */
+/**
+ * Links zum Teilen, alles hinter dem #. Diesen Teil schickt ein Browser nie an einen Server.
+ * Ganzes Ergebnis: Alter und Antworten, x für keine Angabe. Kurz: nur der Unterschied in Jahren.
+ * @param {number} age @param {(number | null)[]} answers
+ */
+export const encode = (age, answers) => `#a=${age}-${answers.map((a) => a ?? 'x').join('')}`;
+/** @param {number} d */
+export const encodeShort = (d) => `#d=${d}`;
+/** @param {string} hash @returns {{ d: number, age?: number, answers?: (number | null)[] } | null} */
 export const decode = (hash) => {
-  const m = hash.match(/^#d=(-?\d{1,2})$/);
-  const d = m ? Number(m[1]) || 0 : null;
-  return d !== null && d >= limits[0] && d <= limits[1] ? d : null;
+  const short = hash.match(/^#d=(-?\d{1,2})$/);
+  if (short) {
+    const d = Number(short[1]) || 0;
+    return d >= limits[0] && d <= limits[1] ? { d } : null;
+  }
+  const full = hash.match(/^#a=(\d\d)-([0-3x]+)$/);
+  if (!full || full[2].length !== questions.length) return null;
+  const age = Number(full[1]);
+  const answers = [...full[2]].map((c) => (c === 'x' ? null : Number(c)));
+  if (age < minAge || age > maxAge || answers.some((a, i) => a !== null && a >= questions[i].years.length)) return null;
+  return { d: difference(answers), age, answers };
 };

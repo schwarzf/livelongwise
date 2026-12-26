@@ -53,7 +53,7 @@ Texte und Adressen stehen in `site/src/i18n/knowledge.ts`, die Auswahl in `site/
 
 - Umrechnung nach Spiegelhalter 2016: Jahre ≈ 10 · ln(Risikoverhältnis). Jeder Wert nennt seine Quelle und steht in deren Zusammenfassung. Eigene Annahmen sind im Code und auf der Seite benannt: mittlere Antworten halbiert, je Richtung zählt der stärkste Faktor ganz und jeder weitere halb, Grenzen −10 und +20.
 - Plausibilität: Gesündester gegenüber ungesündestem Lebensstil ergibt in Zhang 2021 ein Verhältnis von 0,45, also rund 8 Jahre. Der Test kommt am Rand auf mehr, weil er auch Fitness, Blutdruck und Befinden abfragt. An Menschen geprüft ist er nicht.
-- Es sind Gesundheitsangaben: kein Speicher, keine Anfragen. Der geteilte Link enthält nur den Unterschied in Jahren. `tests/bio*.test.mjs` und die Datenschutzerklärung hängen daran.
+- Es sind Gesundheitsangaben: kein Speicher, keine Anfragen. Der geteilte Link zeigt das ganze Ergebnis und enthält dafür Alter und Antworten hinter dem `#` (`#a=`), der kurze Link nur den Unterschied in Jahren (`#d=`). Beide Formen müssen lesbar bleiben. Der Hinweis auf die Gesundheitsangaben steht direkt über dem Link. `tests/bio*.test.mjs` und die Datenschutzerklärung hängen daran.
 - Hinweise zur Abklärung (hoher Blutdruck, schneller Puls, viel Alkohol, kein Gleichgewicht, schlechtes Befinden) erscheinen immer, auch bei gutem Gesamtergebnis.
 
 ## Quiz und Bilder in Artikeln

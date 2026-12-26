@@ -1,0 +1,18 @@
+id: omega-3-atrial-fibrillation
+topic: biohacking
+short:
+  de: "Omega-3-Kapseln und Herzrhythmus"
+  en: "Omega-3 capsules and heart rhythm"
+statement:
+  de: "Omega-3-Kapseln erhöhen das Risiko für Vorhofflimmern, bei mehr als 1 Gramm am Tag stärker als bei weniger."
+  en: "Omega-3 capsules raise the risk of atrial fibrillation, more so above 1 gram a day than below."
+certainty: moderate
+direction: harm
+basis: causal
+sources: [gencer-2021]
+caveat:
+  de: "Das betrifft Kapseln, nicht Fisch auf dem Teller. Hat dir eine Praxis Omega-3 verordnet, setz es nicht selbst ab."
+  en: "This is about capsules, not fish on your plate. If a doctor prescribed omega-3, do not stop it on your own."
+rationale: "7 RCTs, 81.210 Menschen, HR 1,25 (1,07 bis 1,46); über 1 g/Tag 1,49, bis 1 g/Tag 1,12. Meist Menschen mit Herzrisiko, 65 Jahre im Mittel."
+status: reviewed
+updated: "2026-12-26"

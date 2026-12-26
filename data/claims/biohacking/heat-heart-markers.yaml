@@ -1,0 +1,18 @@
+id: heat-heart-markers
+topic: biohacking
+short:
+  de: "Wärme und Herzwerte"
+  en: "Heat and heart markers"
+statement:
+  de: "In Studien mit Zufallsgruppen besserten Sauna, heiße Bäder und Ähnliches die meisten Herz- und Stoffwechselwerte nicht. Beim Blutdruck gibt es Hinweise auf eine kleine Senkung."
+  en: "In randomised trials, saunas, hot baths and similar did not improve most heart and metabolic markers. There are hints of a small drop in blood pressure."
+certainty: low
+direction: mixed
+basis: causal
+sources: [hamaya-2025]
+caveat:
+  de: "Die Studien liefen nur 2 bis 15 Wochen und unterschieden sich stark."
+  en: "The trials lasted only 2 to 15 weeks and differed a lot."
+rationale: "20 RCTs; systolisch -2,46 mmHg (-5,02 bis 0,10), Ganzkörper -4,11. Gefäßfunktion, Blutzucker, Blutfette, CRP ohne Wirkung."
+status: reviewed
+updated: "2026-12-26"

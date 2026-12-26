@@ -1,0 +1,18 @@
+id: general-health-checks
+topic: health-basics
+short:
+  de: "Rundum-Check ohne Anlass"
+  en: "General check-ups without a reason"
+statement:
+  de: "Allgemeine Gesundheits-Checks senken die Sterblichkeit nicht."
+  en: "General health check-ups do not lower mortality."
+certainty: high
+direction: none
+basis: causal
+sources: [krogsboell-2019]
+caveat:
+  de: "Gemeint sind breite Checks für alle. Den Blutdruck zu kennen, Krebsfrüherkennung und das Abklären von Beschwerden sind etwas anderes und bleiben sinnvoll."
+  en: "This is about broad checks for everyone. Knowing your blood pressure, cancer screening and getting symptoms checked are different and remain sensible."
+rationale: "Cochrane, 11 Studien mit 233.298 Menschen, RR 1,00 (0,97 bis 1,03). Viele Studien sind alt, Behandlungen waren damals schlechter."
+status: reviewed
+updated: "2026-12-26"

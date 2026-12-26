@@ -2,7 +2,11 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { decode, difference, encode, limits, parts, questions } from '../site/src/bio/model.mjs';
+import { decode, difference, encode, encodeShort, limits, maxAge, minAge, parts, questions } from '../site/src/bio/model.mjs';
+
+// Fester Zufall, damit jeder Lauf dasselbe prüft.
+let seed = 7;
+const random = (n) => { seed = (seed * 48271) % 2147483647; return seed % n; };
 
 const answer = (values) => questions.map((q) => values[q.id] ?? null);
 const best = answer(Object.fromEntries(questions.map((q) => [q.id, q.years.indexOf(Math.min(...q.years))])));
@@ -34,8 +38,6 @@ test('Ohne Antworten bleibt das Alter gleich, Grenzen gelten', () => {
 
 test('Eine gesündere Antwort macht nie älter', () => {
   // Zufällige Ausgangslagen mit festem Startwert, damit der Test immer gleich läuft.
-  let seed = 7;
-  const random = (n) => { seed = (seed * 48271) % 2147483647; return seed % n; };
   for (let k = 0; k < 400; k++) {
     const base = questions.map((q) => (random(4) ? random(q.years.length) : null));
     questions.forEach((q, i) => {
@@ -49,7 +51,13 @@ test('Stärkster Einfluss steht zuerst, offene Fragen fehlen', () => {
   assert.deepEqual(parts(answer({ smoking: 1, balance: 1, plants: 0 })).map((p) => p.id), ['balance', 'smoking', 'plants']);
 });
 
-test('Link enthält nur den Unterschied und lehnt alles andere ab', () => {
-  for (let d = limits[0]; d <= limits[1]; d++) assert.equal(decode(encode(d)), d);
-  for (const bad of ['', '#d=', '#d=21', '#d=-11', '#d=3x', '#d=1.5', '#d=<b>', '#e=40-6.6.6.6']) assert.equal(decode(bad), null, bad);
+test('Kurzer Link enthält nur den Unterschied, der ganze Alter und Antworten', () => {
+  for (let d = limits[0]; d <= limits[1]; d++) assert.deepEqual(decode(encodeShort(d)), { d: d || 0 });
+  for (let round = 0; round < 200; round++) {
+    const answers = questions.map((q) => (random(4) ? random(q.years.length) : null));
+    const age = minAge + random(maxAge - minAge + 1);
+    assert.deepEqual(decode(encode(age, answers)), { d: difference(answers), age, answers });
+  }
+  const none = 'x'.repeat(questions.length);
+  for (const bad of ['', '#d=', '#d=21', '#d=-11', '#d=3x', '#d=1.5', '#d=<b>', '#e=40-6.6.6.6', `#a=17-${none}`, `#a=99-${none}`, `#a=40-${none}x`, `#a=40-3${none.slice(1)}`, `#a=40-<${none.slice(1)}`]) assert.equal(decode(bad), null, bad);
 });

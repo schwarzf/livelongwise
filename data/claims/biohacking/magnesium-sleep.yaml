@@ -1,0 +1,18 @@
+id: magnesium-sleep
+topic: biohacking
+short:
+  de: "Magnesium für den Schlaf"
+  en: "Magnesium for sleep"
+statement:
+  de: "Ob Magnesium den Schlaf verbessert, ist unklar. Die Studien widersprechen sich."
+  en: "Whether magnesium improves sleep is unclear. The trials contradict each other."
+certainty: low
+direction: mixed
+basis: causal
+sources: [lopresti-2026]
+caveat:
+  de: "Bei Nierenkrankheit kann zusätzliches Magnesium gefährlich werden. Frag vorher nach."
+  en: "With kidney disease, extra magnesium can be dangerous. Ask first."
+rationale: "12 RCTs, Sicherheit niedrig bis sehr niedrig, kein routinemäßiger Einsatz gestützt. Nierenhinweis: allgemeines Fachwissen."
+status: reviewed
+updated: "2026-12-26"

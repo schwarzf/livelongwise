@@ -106,10 +106,13 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
     <header class="wrap top">
       <a class="brand" href={href(`${lang}/`)}><img src={href('favicon.svg')} alt="" width="28" height="28" />Livelongwise</a>
       <nav class="sections" aria-label={k.knowledge}>
-        {[[findingsPaths, k.findings], [thesesPaths, k.theses], [bioPaths, bio[lang].link]].map(([p, name]) => { const path = (p as Record<Lang, string>)[lang]; return <a href={href(path)} aria-current={paths[lang] === path ? 'page' : undefined}>{name as string}</a>; })}
+        {[[findingsPaths, k.findings], [thesesPaths, k.theses]].map(([p, name]) => { const path = (p as Record<Lang, string>)[lang]; return <a href={href(path)} aria-current={paths[lang] === path ? 'page' : undefined}>{name as string}</a>; })}
       </nav>
       <div class="tools">
-        <a class="iq-link" href={href(iqPaths[lang])} aria-current={paths[lang] === iqPaths[lang] ? 'page' : undefined}>{iq[lang].link}</a>
+        <nav class="tests-nav" aria-label={t.tests}>
+          <a class="test-link" href={href(bioPaths[lang])} aria-current={paths[lang] === bioPaths[lang] ? 'page' : undefined}>{bio[lang].link}</a>
+          <a class="test-link" href={href(iqPaths[lang])} aria-current={paths[lang] === iqPaths[lang] ? 'page' : undefined}>{iq[lang].link}</a>
+        </nav>
         <nav aria-label={t.language}>
           {langs.map((l) => (
             <a href={href(paths[l])} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}><span class="lang-long">{languages[l]}</span><span class="lang-short" aria-label={languages[l]}>{l.toUpperCase()}</span></a>

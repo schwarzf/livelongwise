@@ -1,0 +1,18 @@
+id: cutting-down-first
+topic: smoking-nicotine
+short:
+  de: "Erst reduzieren statt sofort aufhören"
+  en: "Cutting down first instead of stopping at once"
+statement:
+  de: "Schrittweises Reduzieren führt nicht häufiger zum Rauchstopp als ein fester Tag, an dem Schluss ist. Schlechter ist es aber auch nicht."
+  en: "Cutting down step by step does not lead to quitting more often than a fixed quit day. But it is no worse either."
+certainty: moderate
+direction: none
+basis: causal
+sources: [lindson-2019]
+caveat:
+  de: "Wichtig ist das Ziel null. Nur weniger zu rauchen, ohne aufzuhören, lässt viel Risiko übrig."
+  en: "What matters is the goal of zero. Smoking less without quitting leaves much of the risk."
+rationale: "Cochrane, 22 Studien, 9.219 Menschen, RR 1,01 (0,87 bis 1,17)."
+status: reviewed
+updated: "2026-12-26"

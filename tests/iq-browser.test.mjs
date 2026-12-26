@@ -26,9 +26,12 @@ test('IQ-Test ist überall in der Kopfzeile und auf Startseite und Artikeln gro�
   const { context, page } = await visitor(browser);
   for (const [path, target] of [['/de/', url.de], ['/en/', url.en], ['/de/schlaf/', url.de], ['/de/impressum/', url.de]]) {
     await page.goto(origin + path);
-    assert.ok(await page.isVisible('header .iq-link'), path);
+    assert.equal(await page.locator('header .test-link:visible').count(), 2, path);
+    // Beide Tests sehen im Kopf gleich aus.
+    const looks = await page.locator('header .test-link').evaluateAll((links) => links.map((a) => { const c = getComputedStyle(a); return [c.backgroundColor, c.color, c.fontSize, c.fontWeight, c.padding, a.offsetHeight].join(); }));
+    assert.equal(new Set(looks).size, 1, path);
     if (!path.includes('impressum')) assert.ok(await page.isVisible(`.promo .button[href="${new URL(target).pathname}"]`), path);
-    await page.click('header .iq-link');
+    await page.click('header .test-link >> nth=1');
     assert.equal(page.url(), target);
   }
   await context.close();
@@ -81,7 +84,12 @@ test('Geteilter Link zeigt das Ergebnis, verrät es aber keinem Server', async (
   const { context, page, requests } = await visitor(browser);
   await page.goto(`${url.en}#e=60-6.6.6.6`);
   assert.equal(await iq(page), '135');
-  assert.match(await page.innerText('.result'), /Shared result[\s\S]*60 to 69/);
+  assert.match(await page.innerText('.result'), /Shared result[\s\S]*60 to 69[\s\S]*not been calibrated[\s\S]*Correct answers per area[\s\S]*same in all four areas/);
+  await page.goto('about:blank');
+  await page.goto(`${url.de}#e=40-6.3.3.0`);
+  assert.match(await page.innerText('.result'), /Stärken[\s\S]*Du erkennst Regeln[\s\S]*Schwächen[\s\S]*Merk dir/);
+  await page.goto('about:blank');
+  await page.goto(`${url.en}#e=60-6.6.6.6`);
   assert.ok(requests.every((r) => !decodeURIComponent(r).includes('6.6.6.6')), 'Ergebnis steckt in einer Anfrage');
   await page.click('[data-do=again]');
   assert.equal(page.url(), url.en);

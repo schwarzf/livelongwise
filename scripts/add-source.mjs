@@ -1,6 +1,6 @@
 // Legt eine Quelle anhand ihrer PubMed-ID an, damit Titel, Autoren und DOI nie abgetippt werden.
 // npm run source:add -- 35228201 meta-analysis
-import { existsSync, writeFileSync } from 'node:fs';
+import { existsSync, writeFileSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { stringify } from 'yaml';
 import { sourceSchema } from '../data/schema.mjs';
@@ -34,8 +34,14 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const res = await fetch(`https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=${pmid}`);
   if (!res.ok) throw new Error(`PubMed antwortet mit ${res.status}`);
   const source = toSource((await res.json()).result?.[pmid], type, new Date().toISOString().slice(0, 10));
-  const file = new URL(`../data/sources/${source.id}.yaml`, import.meta.url);
-  if (existsSync(file)) throw new Error(`${source.id}.yaml existiert schon`);
+  const path = (id) => new URL(`../data/sources/${id}.yaml`, import.meta.url);
+  // Gleicher Name und gleiches Jahr: b, c, ... anhängen. Dieselbe Arbeit nie doppelt anlegen.
+  const base = source.id;
+  for (let n = 0; existsSync(path(source.id)); n++) {
+    if (readFileSync(path(source.id), 'utf8').includes(`"${pmid}"`)) throw new Error(`${source.id}.yaml ist schon diese Arbeit`);
+    source.id = base + 'bcdefgh'[n];
+  }
+  const file = path(source.id);
   writeFileSync(file, stringify(source, { version: '1.1' }));
   console.log(`data/sources/${source.id}.yaml angelegt. Nach dem Lesen checked.level anpassen.`);
 }

@@ -114,9 +114,10 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
   const value = estimate(scores);
   const { strengths, weaknesses } = profile(scores);
   const link = `${location.origin}${location.pathname}${encode(d.age, scores)}`;
-  const list = (title: string, keys: readonly (typeof areas)[number][], texts: Record<string, string>) => `<div><h3>${title}</h3><ul>${keys.map((k) => `<li><strong>${t.areas[k]}</strong>${own ? `<br>${texts[k]}` : ''}</li>`).join('')}</ul></div>`;
+  const list = (title: string, keys: readonly (typeof areas)[number][], texts: Record<string, string>) => `<div><h3>${title}</h3><ul>${keys.map((k) => `<li><strong>${t.areas[k]}</strong><br>${texts[k]}</li>`).join('')}</ul></div>`;
+  const ageHint = `${t.ageHint} <a href="${t.studyUrl}">${t.ageHintLink}</a>`;
   const hints = [
-    `${t.ageHint} <a href="${t.studyUrl}">${t.ageHintLink}</a>`,
+    ageHint,
     d.sleep === 'low' && `${t.sleepHint} <a href="${t.sleepUrl}">${t.sleepLink}</a>`,
     d.focus === 'noisy' && t.focusHint,
     d.native === 'no' && t.nativeHint,
@@ -127,18 +128,26 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
       <p class="small">${t.inaccurate}</p></div>
     ${few ? `<p class="warn">${t.few}</p>` : ''}
     <figure class="bars"><figcaption>${t.areaTitle}</figcaption><dl>${areas.map((a, i) => `<div><dt>${t.areas[a]}</dt><dd><span class="bar strong" style="--p:${scores[i] / 6}"></span><span class="val">${fill(t.ofSix, { n: scores[i] })}</span></dd></div>`).join('')}</dl></figure>
-    ${weaknesses.length ? `<div class="profile">${strengths.length ? list(t.strengths, strengths, t.strong) : ''}${list(t.weaknesses, weaknesses, t.weak)}</div>` : `<p>${t.balanced}</p>`}
+    ${weaknesses.length ? `<div class="profile">${strengths.length ? list(t.strengths, strengths, t.strong) : ''}${list(t.weaknesses, weaknesses, t.weak)}</div>` : `<p>${own ? t.balanced : t.sharedBalanced}</p>`}
     ${own ? `<h3>${t.hints}</h3><ul>${hints.map((h) => `<li>${h}</li>`).join('')}</ul>
       <div class="share"><h3>${t.share}</h3><p>${t.linkText}</p><p class="link" aria-label="${t.linkLabel}">${link}</p>
-        <button type="button" class="button" data-do="copy">${t.copy}</button>${'share' in navigator ? ` <button type="button" class="quiet" data-do="share">${t.share}</button>` : ''}<p class="done" role="status"></p></div>` : ''}
+        <button type="button" class="button" data-do="copy">${t.copy}</button> <button type="button" class="quiet" data-do="text">${t.copyText}</button>${'share' in navigator ? ` <button type="button" class="quiet" data-do="share">${t.share}</button>` : ''}<p class="done" role="status"></p></div>` : `<p>${ageHint}</p>`}
     <button type="button" class="${own ? 'quiet' : 'button'}" data-do="again">${own ? t.again : t.own}</button>`;
+  /** Dasselbe Ergebnis als Text für Nachrichten. */
+  const summary = () => [`${t.iq}: ${value}`, `${fill(t.points, { n: scores.reduce((a, b) => a + b, 0) })}. ${t.ageGroup}: ${t.ages[d.age as keyof Texts['ages']]}.`,
+    '', `${t.areaTitle}:`, ...areas.map((a, i) => `- ${t.areas[a]}: ${fill(t.ofSix, { n: scores[i] })}`),
+    ...(strengths.length ? ['', `${t.strengths}: ${strengths.map((k) => t.areas[k]).join(', ')}`] : []),
+    ...(weaknesses.length ? [`${t.weaknesses}: ${weaknesses.map((k) => t.areas[k]).join(', ')}`] : []),
+    '', t.inaccurate, '', t.shareText].join('\n');
   show(result);
   if (own) { $('#iq-result').focus({ preventScroll: true }); result.scrollIntoView({ block: 'start' }); }
   result.onclick = async (e) => {
     const action = (e.target as HTMLElement).closest<HTMLElement>('[data-do]')?.dataset.do;
     const status = result.querySelector<HTMLElement>('.done');
-    if (action === 'copy') await navigator.clipboard.writeText(link).then(() => { status!.textContent = t.copied; }, () => { status!.textContent = t.copyFailed; });
-    if (action === 'share') await navigator.share({ text: fill(t.shareText, { iq: value }), url: link }).catch(() => {});
+    const copy = (text: string, done: string) => navigator.clipboard.writeText(text).then(() => { status!.textContent = done; }, () => { status!.textContent = t.copyFailed; });
+    if (action === 'copy') await copy(link, t.copied);
+    if (action === 'text') await copy(`${summary()}\n\n${link}`, t.copiedText);
+    if (action === 'share') await navigator.share({ text: summary(), url: link }).catch(() => {});
     if (action === 'again') reset();
   };
 }

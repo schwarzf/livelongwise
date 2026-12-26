@@ -1,0 +1,18 @@
+id: heart-health-score
+topic: health-basics
+short:
+  de: "Acht Bausteine für das Herz"
+  en: "Eight building blocks for the heart"
+statement:
+  de: "Menschen in den USA mit guten Werten bei acht Bausteinen der Herzgesundheit hatten mit 50 rechnerisch noch 36 Jahre vor sich, mit schlechten 27."
+  en: "People in the US with good scores on eight building blocks of heart health had an estimated 36 years ahead of them at 50, compared with 27 for poor scores."
+certainty: low
+direction: benefit
+basis: association
+sources: [ma-2023]
+caveat:
+  de: "Eine Beobachtung. Wer gute Werte hat, hat oft auch mehr Geld und bessere Versorgung."
+  en: "An observation. People with good scores often also have more money and better care."
+rationale: "Life's Essential 8, NHANES, 7,8 Jahre, 1.359 Todesfälle; 27,3 / 32,9 / 36,2 Jahre; Differenz 8,9 (6,2 bis 11,5)."
+status: reviewed
+updated: "2026-12-26"

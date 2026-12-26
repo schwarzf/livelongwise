@@ -1,0 +1,18 @@
+id: weight-gain-after-quitting
+topic: smoking-nicotine
+short:
+  de: "Zunehmen nach dem Rauchstopp"
+  en: "Weight gain after quitting"
+statement:
+  de: "Wer aufhört, nimmt im Schnitt rund 3 Kilo mehr zu als Menschen, die weiterrauchen. Das Sterberisiko war trotzdem deutlich niedriger."
+  en: "People who quit gain about 3 kilos more on average than people who keep smoking. Their risk of death was still clearly lower."
+certainty: low
+direction: benefit
+basis: association
+sources: [sahle-2021]
+caveat:
+  de: "Eine australische Beobachtungsstudie. Die genauen Risikozahlen je Gewichtsgruppe sind unsicher."
+  en: "One Australian observational study. The exact risk figures by weight group are uncertain."
+rationale: "16.663 Menschen; +3,14 kg (1,39 bis 4,87); HR Tod bei über 10 kg Zunahme 0,36 (0,16 bis 0,82)."
+status: reviewed
+updated: "2026-12-26"

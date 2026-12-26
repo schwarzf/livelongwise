@@ -1,0 +1,18 @@
+id: glucose-sensor-healthy
+topic: biohacking
+short:
+  de: "Blutzuckersensor ohne Diabetes"
+  en: "Glucose sensor without diabetes"
+statement:
+  de: "Ob ein Blutzuckersensor Menschen ohne Diabetes gesünder macht, ist nicht gezeigt."
+  en: "It has not been shown that a glucose sensor makes people without diabetes healthier."
+certainty: very-low
+direction: mixed
+basis: causal
+sources: [richardson-2024, avner-2025]
+caveat:
+  de: "Der Nutzen stammt fast nur aus Studien mit Menschen mit Diabetes. Kurze Anstiege nach dem Essen sind normal."
+  en: "The benefit comes almost entirely from trials in people with diabetes. Short rises after meals are normal."
+rationale: "richardson-2024: 25 Studien, HbA1c -0,28 Prozentpunkte, überwiegend Diabetes, 44 % mit Herstellerbezug; Gewicht ohne Unterschied. avner-2025: harte Endpunkte bei Gesunden offen, viele Behauptungen nur in grauer Literatur."
+status: reviewed
+updated: "2026-12-26"

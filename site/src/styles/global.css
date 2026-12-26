@@ -157,12 +157,15 @@ main:has(> .method) + footer { margin-top: 0; }
 
 .count { position: absolute; bottom: 0; opacity: 0; pointer-events: none; }
 
-.iq-link { background: var(--accent); color: light-dark(#2b0612, #2b0612); font-weight: 700; text-decoration: none; border-radius: .5rem; padding: .35rem .8rem !important; white-space: nowrap; }
+.top .test-link { background: var(--accent); color: #2b0612; font-weight: 700; text-decoration: none; border-radius: .5rem; padding: .35rem .8rem; white-space: nowrap; }
+.top .test-link[aria-current] { color: #2b0612; font-weight: 700; box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--accent); }
+.top .tests-nav { gap: .5rem; }
 .lang-short { display: none; }
 @media (max-width: 32rem) {
   .top { gap: .25rem .5rem; }
   .top nav, .tools { gap: .6rem; }
   .lang-long { display: none; }
+  .top .test-link { padding-inline: .6rem; font-size: .95rem; }
   .lang-short { display: inline; }
 }
 .promo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 2.5rem; padding: 1.5rem clamp(1.1rem, 4vw, 2rem); border: 2px solid var(--accent); border-radius: .75rem; }
@@ -322,3 +325,4 @@ h2 > .verdict { font-size: 1.35rem; }
 .promo.tests > div { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
 .promo.tests .button { margin-top: auto; }
 .result > .warn { margin-top: 1.25rem; }
+.share button { margin-block: .25rem; }

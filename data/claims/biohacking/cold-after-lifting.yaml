@@ -1,0 +1,18 @@
+id: cold-after-lifting
+topic: biohacking
+short:
+  de: "Eisbad direkt nach dem Krafttraining"
+  en: "Ice bath right after strength training"
+statement:
+  de: "Kaltes Wasser direkt nach dem Krafttraining bremst den Kraftzuwachs etwas."
+  en: "Cold water right after strength training slightly slows strength gains."
+certainty: low
+direction: harm
+basis: causal
+sources: [grgic-2023]
+caveat:
+  de: "Zehn kleine Studien, fast nur Männer. Beim Eintauchen des ganzen Körpers war der Unterschied nicht sicher."
+  en: "Ten small trials, almost only men. With whole-body immersion, the difference was not certain."
+rationale: "10 Studien, 170 Menschen, ES -0,23 (-0,45 bis -0,01); Ganzkörper -0,08 (-0,53 bis 0,38)."
+status: reviewed
+updated: "2026-12-26"
