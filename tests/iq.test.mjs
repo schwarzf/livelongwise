@@ -1,6 +1,7 @@
 // Rechnet alle Lösungen des IQ-Tests unabhängig nach und prüft Auswertung und Ergebnis-Link.
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { solutions } from '../site/src/i18n/iq-solutions.ts';
 import { ages, areas, decode, encode, estimate, items, mirror, optionCount, perArea, profile, rules, score, turn } from '../site/src/iq/quiz.mjs';
 
 const of = (kind) => items.filter((q) => q.item.kind === kind).map((q) => q.item);
@@ -94,4 +95,24 @@ test('Auswertung', () => {
 test('Ergebnis-Link: hin und zurück, Unsinn wird abgelehnt', () => {
   for (const age of ages) assert.deepEqual(decode(encode(age, [6, 0, 3, 5])), { age, scores: [6, 0, 3, 5] });
   for (const bad of ['', '#', '#e=99-1.1.1.1', '#e=40-7.1.1.1', '#e=40-1.1.1', '#e=40-1.1.1.1<script>', '#e=40-1.1.1.1.1']) assert.equal(decode(bad), null, bad);
+});
+
+test('Erklärungen: je Aufgabe eine, und sie nennen die richtige Lösung', () => {
+  const quarter = { de: ['Vierteldrehung nach rechts', 'halben Drehung', 'Vierteldrehung nach links'], en: ['quarter turn to the right', 'half turn', 'quarter turn to the left'], es: ['cuarto de vuelta a la derecha', 'media vuelta', 'cuarto de vuelta a la izquierda'] };
+  for (const lang of ['de', 'en', 'es']) for (const area of areas) {
+    const texts = solutions[lang][area];
+    assert.equal(texts.length, perArea);
+    items.filter((q) => q.area === area).forEach(({ item }, i) => {
+      const text = texts[i];
+      if (item.kind === 'numbers') assert.match(text, new RegExp(`\\b${item.options[0]}\\.$`), text);
+      // Der Kern der richtigen Antwort steht in der Erklärung, z. B. „Anna“ oder „schwer“.
+      if (item.kind === 'logic') assert.ok(text.toLowerCase().includes(item.options[lang][0].replace(/\.$/, '').toLowerCase().split(' ').at(-1)), text);
+      if (item.kind === 'net') assert.ok(new RegExp(`\\b${item.ask}\\b`).test(text) && new RegExp(`\\b${item.options[0]}\\b`).test(text), text);
+      if (item.kind === 'shape') {
+        // Rechts herum gedreht heißt am Bildschirm: rechts wird unten, also (x, y) zu (-y, x).
+        const turns = [1, 2, 3].find((n) => key(turn(item.base, n)) === key(item.options[0]));
+        assert.ok(text.includes(quarter[lang][turns - 1]), `${text} (${turns})`);
+      }
+    });
+  }
 });

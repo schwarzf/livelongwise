@@ -66,6 +66,12 @@ for (const lang of ['de', 'en', 'es']) test(`Ganzer Durchlauf (${lang}): Ergebni
   assert.match(strong, { de: /Muster/, en: /Patterns/, es: /Patrones/ }[lang]);
   assert.match(weak, { de: /Räumliches Denken/, en: /Spatial thinking/, es: /Pensamiento espacial/ }[lang]);
   assert.equal(await page.innerText('.share .link'), `${url[lang]}#e=40-6.3.3.0`);
+  // Auflösung: genau die 12 falschen Aufgaben, jede mit eigener Antwort, Lösung und Erklärung.
+  await page.click('[data-do=solutions]');
+  assert.equal(await page.locator('.solutions li').count(), 12);
+  assert.equal(await page.locator('.solutions .right dd').count(), 12);
+  const task = await page.locator('.solutions li').filter({ hasText: '14' }).filter({ hasText: '4, 9, 6, 11, 8' }).innerText();
+  assert.match(task, { de: /Deine Antwort\s+5\s+Richtig\s+13\s+[\s\S]*8 \+ 5 = 13/, en: /Your answer\s+5\s+Correct\s+13\s+[\s\S]*8 \+ 5 = 13/, es: /Tu respuesta\s+5\s+Correcto\s+13\s+[\s\S]*8 \+ 5 = 13/ }[lang]);
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 390);
 
   assert.equal(requests.length, before, 'Test sendet Anfragen');
@@ -88,6 +94,7 @@ test('Geteilter Link zeigt das Ergebnis, verrät es aber keinem Server', async (
   await page.goto('about:blank');
   await page.goto(`${url.de}#e=40-6.3.3.0`);
   assert.match(await page.innerText('.result'), /Stärken[\s\S]*Du erkennst Regeln[\s\S]*Schwächen[\s\S]*Merk dir/);
+  assert.equal(await page.locator('.solutions').count(), 0, 'Geteiltes Ergebnis verrät Lösungen');
   await page.goto('about:blank');
   await page.goto(`${url.en}#e=60-6.6.6.6`);
   assert.ok(requests.every((r) => !decodeURIComponent(r).includes('6.6.6.6')), 'Ergebnis steckt in einer Anfrage');
@@ -116,7 +123,7 @@ test('Nach 10 Minuten wird automatisch ausgewertet', async () => {
   assert.ok(await page.isVisible('.quiz'));
   assert.match(await page.innerText('[role=timer]'), /^0:0/);
   await page.clock.runFor(3_000);
-  assert.match(await page.innerText('.result'), /Die Zeit ist um[\s\S]*1 von 24 richtig[\s\S]*weniger als die Hälfte/);
+  assert.match(await page.innerText('.result'), /Die Zeit ist um[\s\S]*1 von 24 richtig[\s\S]*weniger als die Hälfte[\s\S]*Auflösung[\s\S]*23 von 24[\s\S]*nicht beantwortet/);
   await context.close();
 });
 
@@ -143,6 +150,7 @@ for (const [age, name] of [['00', 'Unter 14'], ['14', '14 bis 17']]) test(`${nam
   await begin(page, age);
   await solve(page, () => 0);
   const own = await page.innerText('.result');
+  assert.match(own, /alle 24 Aufgaben richtig/);
   assert.match(own, /Du bist unter 18[\s\S]*Frag deine Eltern/);
   assert.doesNotMatch(own, /Erwachsenenalter/);
   assert.equal(await page.innerText('.share .link'), `${url.de}#e=${age}-6.6.6.6`);

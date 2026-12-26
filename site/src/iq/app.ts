@@ -4,7 +4,7 @@ import { $, clearError, clearHash, fill, focusOn, markSteps, required, resultAct
 import { cell, net, shape } from './draw.mjs';
 import { areas, decode, encode, estimate, items, optionCount, profile, score, youth } from './quiz.mjs';
 
-type Texts = (typeof iq)['de'] & { sleepUrl: string; studyUrl: string; minutes: number };
+type Texts = (typeof iq)['de'] & { why: Record<(typeof areas)[number], string[]>; sleepUrl: string; studyUrl: string; minutes: number };
 type Details = { age: string; sleep?: string; focus?: string; native?: string };
 const t = JSON.parse($('#iq-texts').textContent!) as Texts;
 const lang = document.documentElement.lang as 'de' | 'en' | 'es';
@@ -55,32 +55,18 @@ function tick() {
   if (left === 0) finish(true);
 }
 
+/** Frage, Bild und Antworten einer Aufgabe. `gap` füllt das leere Feld eines Musters. */
+function view(item: (typeof items)[number]['item'], gap = '<span class="gap">?</span>') {
+  if (item.kind === 'patterns') return { visual: true, prompt: t.prompts.patterns, picture: `<div class="matrix">${item.cells.map((c) => `<span>${cell(c)}</span>`).join('')}${gap}</div>`, option: (i: number) => cell(item.options[i]) };
+  if (item.kind === 'numbers') return { visual: false, prompt: t.prompts.numbers, picture: `<p class="series">${item.series.join(', ')}, ?</p>`, option: (i: number) => String(item.options[i]) };
+  if (item.kind === 'logic') return { visual: false, prompt: item.text[lang], picture: '', option: (i: number) => item.options[lang][i] };
+  if (item.kind === 'shape') return { visual: true, prompt: t.prompts.shape, picture: `<div class="figure">${shape(item.base)}</div>`, option: (i: number) => shape(item.options[i]) };
+  return { visual: false, prompt: fill(t.prompts.net, { x: item.ask }), picture: `<div class="figure wide">${net(item.net)}</div>`, option: (i: number) => item.options[i] };
+}
+
 function draw() {
   const { area, item } = items[current];
-  let prompt: string;
-  let picture = '';
-  let option: (i: number) => string;
-  if (item.kind === 'patterns') {
-    prompt = t.prompts.patterns;
-    picture = `<div class="matrix">${item.cells.map((c) => `<span>${cell(c)}</span>`).join('')}<span class="gap">?</span></div>`;
-    option = (i) => cell(item.options[i]);
-  } else if (item.kind === 'numbers') {
-    prompt = t.prompts.numbers;
-    picture = `<p class="series">${item.series.join(', ')}, ?</p>`;
-    option = (i) => String(item.options[i]);
-  } else if (item.kind === 'logic') {
-    prompt = item.text[lang];
-    option = (i) => item.options[lang][i];
-  } else if (item.kind === 'shape') {
-    prompt = t.prompts.shape;
-    picture = `<div class="figure">${shape(item.base)}</div>`;
-    option = (i) => shape(item.options[i]);
-  } else {
-    prompt = fill(t.prompts.net, { x: item.ask });
-    picture = `<div class="figure wide">${net(item.net)}</div>`;
-    option = (i) => item.options[i];
-  }
-  const visual = item.kind === 'patterns' || item.kind === 'shape';
+  const { visual, prompt, picture, option } = view(item);
   $('#iq-count').textContent = fill(t.question, { n: current + 1 });
   $('.task', quiz).innerHTML = `<p class="area">${t.areas[area]}</p><p class="prompt" id="iq-prompt">${prompt}</p>${picture}
     <div class="options ${item.kind === 'logic' ? 'text' : ''}" role="group" aria-labelledby="iq-prompt">${orders[current].map((i, k) => `<button type="button" data-option="${i}" aria-pressed="${answers[current] === i}"${visual ? ` aria-label="${t.answer} ${'ABCDE'[k]}"` : ''}>${option(i)}</button>`).join('')}</div>`;
@@ -96,6 +82,21 @@ function update() {
 function finish(timeUp = false) {
   clearInterval(timer);
   render(details, score(answers), { own: true, timeUp, few: answers.filter((a) => a !== null).length < items.length / 2 });
+}
+
+/** Falsche und offene Aufgaben mit eigener Antwort, Lösung und Erklärung. Steht nur im eigenen Ergebnis, nie im geteilten. */
+function solutions() {
+  const missed = items.map((q, i) => ({ ...q, i })).filter(({ i }) => answers[i] !== 0);
+  if (!missed.length) return `<section class="solutions"><h2 tabindex="-1">${t.solutions}</h2><p>${t.allRight}</p></section>`;
+  const list = missed.map(({ area, item, i }) => {
+    const { visual, prompt, picture, option } = view(item, item.kind === 'patterns' ? `<span class="found">${cell(item.options[0])}</span>` : undefined);
+    const show = (k: number) => (visual ? `<span class="pick" role="img" aria-label="${t.answer} ${'ABCDE'[orders[i].indexOf(k)]}">${option(k)}</span>` : option(k));
+    const given = answers[i];
+    return `<li><h3>${fill(t.question, { n: i + 1 })}</h3><p class="area">${t.areas[area]}</p><p class="prompt">${prompt}</p>${picture}
+      <dl class="${visual ? 'visual' : ''}"><div><dt>${t.yours}</dt><dd>${given === null ? t.open : show(given)}</dd></div><div class="right"><dt>${t.right}</dt><dd>${show(0)}</dd></div></dl>
+      <p>${t.why[area][Math.floor(i / areas.length)]}</p></li>`;
+  });
+  return `<section class="solutions"><h2 tabindex="-1">${t.solutions}</h2><p>${fill(t.solutionsText, { n: missed.length })}</p><ol>${list.join('')}</ol></section>`;
 }
 
 function render(d: Details, scores: number[], { own = false, timeUp = false, few = false } = {}) {
@@ -117,13 +118,14 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
     <div class="iq-score"><p><span>${t.iq}</span><strong>${value}</strong></p>
       <p>${fill(t.points, { n: scores.reduce((a, b) => a + b, 0) })}. ${t.ageGroup}: ${t.ages[d.age as keyof Texts['ages']]}.</p>
       <p class="small">${t.inaccurate}</p></div>
+    ${own ? `<button type="button" class="quiet" data-do="solutions">${t.solutionsJump}</button>` : ''}
     ${young ? `<p class="warn">${youngText}</p>` : ''}
     ${few ? `<p class="warn">${t.few}</p>` : ''}
     <figure class="bars"><figcaption>${t.areaTitle}</figcaption><dl>${areas.map((a, i) => `<div><dt>${t.areas[a]}</dt><dd><span class="bar strong" style="--p:${scores[i] / 6}"></span><span class="val">${fill(t.ofSix, { n: scores[i] })}</span></dd></div>`).join('')}</dl></figure>
     ${weaknesses.length ? `<div class="profile">${strengths.length ? list(t.strengths, strengths, t.strong) : ''}${list(t.weaknesses, weaknesses, t.weak)}</div>` : `<p>${own ? t.balanced : t.sharedBalanced}</p>`}
     ${own ? `${hints.length ? `<h3>${t.hints}</h3><ul>${hints.map((h) => `<li>${h}</li>`).join('')}</ul>` : ''}
       ${shareBox(t, link)}` : young ? '' : `<p>${ageHint}</p>`}
-    <button type="button" class="${own ? 'quiet' : 'button'}" data-do="again">${own ? t.again : t.own}</button>`;
+    <button type="button" class="${own ? 'quiet' : 'button'}" data-do="again">${own ? t.again : t.own}</button>${own ? solutions() : ''}`;
   /** Dasselbe Ergebnis als Text für Nachrichten. */
   const summary = () => [`${t.iq}: ${value}`, `${fill(t.points, { n: scores.reduce((a, b) => a + b, 0) })}. ${t.ageGroup}: ${t.ages[d.age as keyof Texts['ages']]}.`,
     '', `${t.areaTitle}:`, ...areas.map((a, i) => `- ${t.areas[a]}: ${fill(t.ofSix, { n: scores[i] })}`),
@@ -133,6 +135,8 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
   show(result);
   if (own) focusOn(result, $('#iq-result'));
   resultActions(result, t, { link, summary, again: reset });
+  const jump = result.querySelector<HTMLElement>('[data-do=solutions]');
+  jump?.addEventListener('click', () => focusOn($('.solutions', result), $('.solutions h2', result)));
 }
 
 function reset() {
