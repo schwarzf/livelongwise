@@ -9,7 +9,7 @@
 - [x] Impressum
 - [x] Datenschutzerklärung
 - [ ] medizinischer Hinweis, Lizenz
-- [ ] `noindex` entfernen und offiziell veröffentlichen
+- [x] Für Suchmaschinen freigegeben (2026-12-26, medizinische Prüfung noch offen)
 - [ ] Priorität 2 und 3, Suche
 - [ ] Rechner und Selbstchecks im Browser
 - [ ] KI-Assistent mit eigenem Backend prüfen

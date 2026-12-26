@@ -13,10 +13,12 @@ interface Props {
   heading: string;
   lead?: string;
   scene?: 'walk' | 'night';
+  /** Nicht in Suchmaschinen: Platzhalter, Fehlerseite, Impressum und Datenschutz. */
+  noindex?: boolean;
   /** Pfad derselben Seite in jeder Sprache, z. B. { de: 'de/schlaf/', en: 'en/sleep/' } */
   paths: Record<Lang, string>;
 }
-const { lang, title, paths, notice, heading, lead, scene = 'walk' } = Astro.props;
+const { lang, title, paths, notice, heading, lead, scene = 'walk', noindex = false } = Astro.props;
 const t = ui[lang];
 const description = Astro.props.description ?? t.description;
 const footerPages = (await getCollection('articles', (a) => a.data.kind === 'page' && a.id.startsWith(`${lang}/`)))
@@ -27,7 +29,7 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex" />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={new URL(href(paths[lang]), Astro.site)} />}
     <title>{title ? `${title} | Longevity Compass` : 'Longevity Compass'}</title>
     <meta name="description" content={description} />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />

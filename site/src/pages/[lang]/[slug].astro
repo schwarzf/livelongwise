@@ -34,7 +34,7 @@ const { Content, headings = [] } = article ? await render(article) : {};
 const toc = headings.filter((h) => h.depth === 2);
 const heading = article?.data.title ?? page!.title;
 ---
-<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} description={article?.data.description} paths={paths} scene={article?.data.scene} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
+<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} description={article?.data.description} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
   {article && Content && (
     <div class="wrap layout">
       <nav class="toc" aria-label={evidence[lang].toc}>
