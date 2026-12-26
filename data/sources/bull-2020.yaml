@@ -1,9 +1,12 @@
 id: bull-2020
-title: World Health Organization 2020 guidelines on physical activity and sedentary behaviour
-authors: Bull FC, et al.
+title: World Health Organization 2020 guidelines on physical activity and
+  sedentary behaviour
+authors: Bull FC, Al-Ansari SS, Biddle S, et al.
 year: 2020
-journal: British Journal of Sports Medicine
+journal: British journal of sports medicine
 type: guideline
 doi: 10.1136/bjsports-2020-102955
-url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/
-checked: { level: search-result, date: "2026-12-26" }
+pmid: "33239350"
+checked:
+  level: abstract
+  date: 2026-12-26

@@ -8,7 +8,7 @@ direction: benefit
 basis: association
 sources: [ding-2025]
 rationale: >-
-  HR 0,53 (95 % KI 0,46-0,60) aus 14 Studien. Die Einstufung ist vorläufig, weil die GRADE-Bewertung im Volltext
-  noch nicht gelesen wurde. Umgekehrte Kausalität ist möglich, da kranke Menschen weniger gehen.
+  HR 0,53 (95 % KI 0,46-0,60) aus 14 Studien, laut Abstract moderate Sicherheit nach GRADE. Restverzerrung und
+  umgekehrte Kausalität sind möglich, da kranke Menschen weniger gehen. Vor "reviewed" noch die Korrektur der Arbeit prüfen.
 status: draft
 updated: "2026-12-26"

@@ -14,7 +14,7 @@
     "build": "npm run build -w site",
     "validate": "node scripts/validate.mjs",
     "test": "node --test scripts/*.test.mjs",
-    "source:add": "node scripts/add-source.mjs"
+    "source:add": "node --use-env-proxy scripts/add-source.mjs"
   },
   "devDependencies": {
     "yaml": "^2.9.1",

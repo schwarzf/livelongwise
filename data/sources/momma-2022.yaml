@@ -1,9 +1,13 @@
 id: momma-2022
-title: "Muscle-strengthening activities and lower risk of mortality and major non-communicable diseases: systematic review and meta-analysis of cohort studies"
-authors: Momma H, et al.
+title: "Muscle-strengthening activities are associated with lower risk and
+  mortality in major non-communicable diseases: a systematic review and
+  meta-analysis of cohort studies"
+authors: Momma H, Kawakami R, Honda T, et al.
 year: 2022
-journal: British Journal of Sports Medicine
+journal: British journal of sports medicine
 type: meta-analysis
+doi: 10.1136/bjsports-2021-105061
 pmid: "35228201"
-checked: { level: search-result, date: "2026-12-26" }
-note: Titel ist noch nicht am Original geprüft.
+checked:
+  level: abstract
+  date: 2026-12-26

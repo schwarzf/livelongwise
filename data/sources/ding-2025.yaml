@@ -1,8 +1,13 @@
 id: ding-2025
-title: "Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis"
-authors: Ding D, et al.
+title: "Daily steps and health outcomes in adults: a systematic review and
+  dose-response meta-analysis"
+authors: Ding D, Nguyen B, Nau T, et al.
 year: 2025
-journal: The Lancet Public Health
+journal: The Lancet. Public health
 type: meta-analysis
+doi: 10.1016/S2468-2667(25)00164-1
 pmid: "40713949"
-checked: { level: search-result, date: "2026-12-26" }
+checked:
+  level: abstract
+  date: 2026-12-26
+note: Korrektur erschienen (10.1016/S2468-2667(25)00199-9), Inhalt noch nicht geprüft.
