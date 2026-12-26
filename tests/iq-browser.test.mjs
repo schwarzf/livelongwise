@@ -66,6 +66,7 @@ for (const lang of ['de', 'en', 'es']) test(`Ganzer Durchlauf (${lang}): Ergebni
   assert.match(strong, { de: /Muster/, en: /Patterns/, es: /Patrones/ }[lang]);
   assert.match(weak, { de: /Räumliches Denken/, en: /Spatial thinking/, es: /Pensamiento espacial/ }[lang]);
   assert.equal(await page.innerText('.share .link'), `${url[lang]}#e=40-6.3.3.0`);
+  assert.deepEqual(await page.locator('.result a[href^="https://doi.org"]').evaluateAll((all) => all.map((a) => a.target)), ['_blank']);
   // Auflösung: genau die 12 falschen Aufgaben, jede mit eigener Antwort, Lösung und Erklärung.
   await page.click('[data-do=solutions]');
   assert.equal(await page.locator('.solutions li').count(), 12);

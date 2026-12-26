@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { after, before, test } from 'node:test';
 import { parse } from 'node-html-parser';
-import { bind } from '../site/keep-units.mjs';
+import { bind } from '../site/after-build.mjs';
 import { launch, origin, visitor } from './visitor.mjs';
 
 let browser;

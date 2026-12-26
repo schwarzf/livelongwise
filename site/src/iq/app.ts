@@ -104,7 +104,7 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
   const { strengths, weaknesses } = profile(scores);
   const link = `${location.origin}${location.pathname}${encode(d.age, scores)}`;
   const list = (title: string, keys: readonly (typeof areas)[number][], texts: Record<string, string>) => `<div><h3>${title}</h3><ul>${keys.map((k) => `<li><strong>${t.areas[k]}</strong><br>${texts[k]}</li>`).join('')}</ul></div>`;
-  const ageHint = `${t.ageHint} <a href="${t.studyUrl}">${t.ageHintLink}</a>`;
+  const ageHint = `${t.ageHint} <a href="${t.studyUrl}" target="_blank" rel="noopener">${t.ageHintLink}</a>`;
   // Unter 18 passt weder die Umrechnung noch der Hinweis zum Altern.
   const young = youth.includes(d.age);
   const youngText = young ? (own ? t.youthHint : t.sharedYouth) : '';

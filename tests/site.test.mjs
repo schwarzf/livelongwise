@@ -25,6 +25,14 @@ const operator = ['Florian Matthias Schwarz', 'Altvaterring 3', '86415 Mering', 
 /** Sammelt Fehler, damit ein Lauf alle Probleme auf einmal zeigt. */
 const check = (name, find) => test(name, () => assert.deepEqual([...find()], []));
 
+check('Links auf andere Websites öffnen einen neuen Tab, eigene nicht', function* () {
+  for (const p of inner) for (const a of p.root.querySelectorAll('a[href]')) {
+    const outside = /^https?:/.test(a.getAttribute('href')) && !a.getAttribute('href').startsWith(origin);
+    const tab = a.getAttribute('target') === '_blank';
+    if (outside !== tab || (outside && !a.getAttribute('rel')?.includes('noopener'))) yield `${p.path}: ${a.getAttribute('href')}`;
+  }
+});
+
 test('Seiten wurden gebaut', () => assert.ok(pages.length >= 14));
 
 check('Interne Links, Sprungmarken und Dateien existieren', function* () {
