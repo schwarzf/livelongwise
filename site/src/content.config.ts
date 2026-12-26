@@ -16,10 +16,12 @@ export const collections = {
       // Aussagekräftiger Titel für Suchergebnisse, höchstens 60 Zeichen.
       seoTitle: z.string().max(60).optional(),
       description: z.string().max(170),
+      // Erste Veröffentlichung (UTC), bestimmt die Reihenfolge: neueste zuerst. Bei späteren Änderungen gleich lassen.
+      published: z.string().regex(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/).optional(),
       updated: z.string(),
       // Titelbild: Spaziergang am Tag, Hütte bei Nacht oder Spaziergang im Schnee.
       scene: z.enum(['walk', 'night', 'winter']).default('walk'),
-    }),
+    }).refine((a) => a.kind === 'page' || a.published, 'published fehlt'),
   }),
   sources: defineCollection({ loader: glob({ pattern: '*.yaml', base: '../data/sources', generateId: byFileName }), schema: sourceSchema }),
   claims: defineCollection({ loader: glob({ pattern: '**/*.yaml', base: '../data/claims', generateId: byFileName }), schema: claimSchema }),

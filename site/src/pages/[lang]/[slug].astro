@@ -13,6 +13,7 @@ import TypeTest from '../../components/TypeTest.astro';
 import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
 import { articlePath, contactEmail, href, langs, planned, ui, type Lang } from '../../i18n';
+import { topics } from '../../i18n/topics';
 import { evidence } from '../../i18n/evidence';
 
 export const getStaticPaths = async () => {
@@ -37,7 +38,7 @@ const t = ui[lang];
 const { Content, headings = [] } = article ? await render(article) : {};
 const toc = headings.filter((h) => h.depth === 2);
 const heading = article?.data.title ?? page!.title;
-const more = article?.data.kind === 'topic' ? await getCollection('articles', (a) => a.data.kind === 'topic' && a.id.startsWith(`${lang}/`) && a.id !== article.id) : [];
+const more = article?.data.kind === 'topic' ? (await topics(lang)).filter((a) => a.id !== article.id) : [];
 const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[lang].reportSubject}: ${heading}`)}`;
 ---
 <Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} seoTitle={article?.data.seoTitle} updated={article?.data.kind === 'topic' || article?.data.key === 'evidence' ? article.data.updated : undefined} description={article?.data.description} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>

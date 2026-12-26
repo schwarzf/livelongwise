@@ -1,15 +1,14 @@
 ---
-import { getCollection } from 'astro:content';
 import IqPromo from '../../components/IqPromo.astro';
 import Legend from '../../components/Legend.astro';
 import Base from '../../layouts/Base.astro';
 import { articlePath, planned, href, langs, ui } from '../../i18n';
+import { topics } from '../../i18n/topics';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
 const { lang } = Astro.props;
 const t = ui[lang];
-const own = await getCollection('articles', (a) => a.id.startsWith(`${lang}/`));
-const articles = own.filter((a) => a.data.kind === 'topic');
+const articles = await topics(lang);
 ---
 <Base lang={lang} heading={t.heading} lead={t.intro} paths={{ de: 'de/', en: 'en/' }}>
   <div class="wrap">
