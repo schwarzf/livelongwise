@@ -31,3 +31,5 @@ Noch nicht umgesetzt: Suche, Rechner, KI-Assistent.
 ## Besucherzählung
 
 GoatCounter, Konto `florianschwarz`. Ein Zählbild ohne JavaScript in `Base.astro` überträgt nur Pfad und Titel, `referrerpolicy="no-referrer"` unterdrückt die Herkunft. So wird auf dem Gerät nichts ausgelesen. Seiten mit `noindex` werden nicht gezählt. Offen: Vertrag zur Auftragsverarbeitung mit GoatCounter. Änderungen immer zuerst in der Datenschutzerklärung nachziehen.
+
+Einstellungen in GoatCounter (Stand 2026-12-26), auf denen die Datenschutzerklärung beruht: Sessions, User-Agent, Land und Region (nur US, RU, CN) an; Einzelaufrufe und Sprache aus; keine Löschfrist. Referrer und Bildschirmgröße sind dort an, werden von der Website aber nicht gesendet.
