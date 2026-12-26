@@ -3,23 +3,33 @@ import IqPromo from '../../components/IqPromo.astro';
 import Legend from '../../components/Legend.astro';
 import Base from '../../layouts/Base.astro';
 import { articlePath, planned, href, langs, ui } from '../../i18n';
-import { topics } from '../../i18n/topics';
+import { categories, newest, topics } from '../../i18n/topics';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
 const { lang } = Astro.props;
 const t = ui[lang];
 const articles = await topics(lang);
+const groups = Object.entries(categories[lang]).map(([key, name]) => ({ key, name, items: articles.filter((a) => a.data.category === key) })).filter((g) => g.items.length);
 ---
 <Base lang={lang} heading={t.heading} lead={t.intro} paths={{ de: 'de/', en: 'en/' }}>
   <div class="wrap">
     <IqPromo lang={lang} />
     <h2>{t.articles}</h2>
-    {articles.map((a) => (
+    {articles.slice(0, newest).map((a) => (
       <div class="feature">
         <h3>{a.data.title}</h3>
         <div><p>{a.data.description}</p><p style="margin-top:1rem"><a class="button" href={href(articlePath(a.id))}>{t.read}: {a.data.title}</a></p></div>
       </div>
     ))}
+    <h2>{t.allArticles}</h2>
+    <div class="topics">
+      {groups.map((g) => (
+        <section aria-labelledby={`topic-${g.key}`}>
+          <h3 id={`topic-${g.key}`}>{g.name}</h3>
+          <ul>{g.items.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul>
+        </section>
+      ))}
+    </div>
     {planned.length > 0 && (<>
       <h2>{t.topics}</h2>
       <ul class="planned">

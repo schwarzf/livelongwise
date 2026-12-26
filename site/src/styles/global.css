@@ -254,3 +254,9 @@ main:has(> .method) + footer { margin-top: 0; }
 .outcome .alert { background: none; border: 2px solid var(--accent); }
 .outcome h4 { margin: 0; font-size: 1.15rem; }
 .outcome p { margin: .4rem 0 0; }
+
+.topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.5rem 2.5rem; }
+.topics section { border-top: 2px solid var(--ink); padding-top: 1rem; }
+.topics h3 { margin: 0; }
+.topics ul { list-style: none; margin: .5rem 0 0; padding: 0; }
+.topics a { display: inline-block; padding-block: .4rem; }

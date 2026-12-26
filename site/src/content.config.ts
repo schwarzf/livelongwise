@@ -12,6 +12,8 @@ export const collections = {
     schema: z.object({
       key: z.string(),
       kind: z.enum(['topic', 'page']),
+      // Bereich auf der Startseite, Namen in i18n/topics.ts.
+      category: z.enum(['food', 'movement', 'mind', 'prevention', 'science']).optional(),
       title: z.string(),
       // Aussagekräftiger Titel für Suchergebnisse, höchstens 60 Zeichen.
       seoTitle: z.string().max(60).optional(),
@@ -21,7 +23,7 @@ export const collections = {
       updated: z.string(),
       // Titelbild: Spaziergang am Tag, Hütte bei Nacht oder Spaziergang im Schnee.
       scene: z.enum(['walk', 'night', 'winter']).default('walk'),
-    }).refine((a) => a.kind === 'page' || a.published, 'published fehlt'),
+    }).refine((a) => a.kind === 'page' || (a.published && a.category), 'published oder category fehlt'),
   }),
   sources: defineCollection({ loader: glob({ pattern: '*.yaml', base: '../data/sources', generateId: byFileName }), schema: sourceSchema }),
   claims: defineCollection({ loader: glob({ pattern: '**/*.yaml', base: '../data/claims', generateId: byFileName }), schema: claimSchema }),

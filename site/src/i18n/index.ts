@@ -16,7 +16,7 @@ export const articlePath = (id: string) => `${id}/`;
 export const ui: Record<Lang, {
   locale: string; homeTitle: string; darkMode: string; more: string;
   description: string; skip: string; home: string; language: string;
-  notice: string; intro: string; articles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string; copyright: string;
+  notice: string; intro: string; articles: string; allArticles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string; copyright: string;
 }> = {
   de: {
     locale: 'de_DE',
@@ -29,7 +29,8 @@ export const ui: Record<Lang, {
     language: 'Sprache',
     notice: 'Platzhalter: Dieser Artikel ist noch nicht geschrieben.',
     intro: 'Was Studien wirklich zeigen und was du daraus machen kannst.',
-    articles: 'Artikel',
+    articles: 'Neue Artikel',
+    allArticles: 'Alle Artikel nach Thema',
     topics: 'Geplante Themen',
     heading: 'Lange leben, klug entscheiden',
     read: 'Zum Artikel',
@@ -50,7 +51,8 @@ export const ui: Record<Lang, {
     language: 'Language',
     notice: 'Placeholder: this article has not been written yet.',
     intro: 'What studies really show and what you can do with it.',
-    articles: 'Articles',
+    articles: 'New articles',
+    allArticles: 'All articles by topic',
     topics: 'Planned topics',
     heading: 'Live long, choose wisely',
     read: 'Read the article',
