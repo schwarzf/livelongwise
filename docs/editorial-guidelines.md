@@ -18,3 +18,9 @@
 - Keine Dosierungen für verschreibungspflichtige oder experimentelle Mittel.
 - Keine Werbung, keine Affiliate-Links, keine Produktempfehlungen.
 - Offenlegen, dass Inhalte mit KI-Unterstützung entstehen.
+
+## Offenlegung
+
+- Jeder Artikel sagt oben, dass eine KI ihn recherchiert und geschrieben hat und ob eine Fachperson ihn geprüft hat. Den Hinweis (`pilotNotice`) erst ändern, wenn die Prüfung stattgefunden hat.
+- Angaben, die nur aus Suchergebnissen stammen, werden direkt im Artikel gekennzeichnet, nicht nur in `data/sources/`.
+- Unter jedem Artikel steht „Fehler melden“ per E-Mail. Gemeldete Fehler zuerst in `data/` prüfen, dann in beiden Sprachen korrigieren.

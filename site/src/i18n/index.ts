@@ -7,6 +7,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 /** Interner Link inklusive Basispfad von GitHub Pages. */
 export const href = (path: string) => `${base}/${path}`;
 
+/** Öffentliche Kontaktadresse, dieselbe wie im Impressum. */
+export const contactEmail = 'crowtech1322@gmail.com';
+
 /** Pfad eines Artikels aus seiner Collection-ID (`de/bewegung`). */
 export const articlePath = (id: string) => `${id}/`;
 
@@ -27,7 +30,7 @@ export const ui: Record<Lang, {
     read: 'Zum Artikel',
     methodText: 'Jede zentrale Aussage bekommt ein Urteil. So siehst du auf einen Blick, worauf du dich verlassen kannst und was noch offen ist.',
     method: 'So bewerten wir Studien',
-    pilotNotice: 'Pilotversion: mit KI-Unterstützung erstellt und noch nicht medizinisch geprüft.',
+    pilotNotice: 'Eine KI hat diesen Artikel recherchiert und geschrieben. Eine medizinische Fachperson hat ihn noch nicht geprüft.',
     footer: 'Allgemeine Informationen, kein Ersatz für ärztlichen Rat. Privates, nicht kommerzielles Projekt im Aufbau.',
   },
   en: {
@@ -43,7 +46,7 @@ export const ui: Record<Lang, {
     read: 'Read the article',
     methodText: 'Every key statement gets a verdict, so you can see at a glance what you can rely on and what is still open.',
     method: 'How we rate studies',
-    pilotNotice: 'Pilot version: created with AI support and not yet medically reviewed.',
+    pilotNotice: 'An AI researched and wrote this article. It has not yet been reviewed by a medical professional.',
     footer: 'General information, not a substitute for medical advice. Private, non-commercial project under construction.',
   },
 };
