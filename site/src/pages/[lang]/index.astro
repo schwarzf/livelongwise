@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { dummyPages, href, langs, ui } from '../../i18n';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } , props: { lang } }));
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+<Base lang={lang} paths={{ de: 'de/', en: 'en/' }}>
+  <h1>{t.description}</h1>
+  <p>{t.intro}</p>
+  <h2>{t.topics}</h2>
+  <ul class="topics">
+    {dummyPages.map((page) => (
+      <li><a href={href(`${lang}/${page[lang].slug}/`)}>{page[lang].title}</a><p>{page[lang].text}</p></li>
+    ))}
+  </ul>
+</Base>

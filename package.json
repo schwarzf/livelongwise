@@ -1,0 +1,16 @@
+{
+  "name": "longevity-compass",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "workspaces": [
+    "site"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w site",
+    "check": "npm run check -w site",
+    "build": "npm run build -w site"
+  }
+}

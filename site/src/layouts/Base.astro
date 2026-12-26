@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+import { href, langs, languages, ui, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  /** Pfad derselben Seite in jeder Sprache, z. B. { de: 'de/schlaf/', en: 'en/sleep/' } */
+  paths: Record<Lang, string>;
+}
+const { lang, title, paths } = Astro.props;
+const t = ui[lang];
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>{title ? `${title} | Longevity Compass` : 'Longevity Compass'}</title>
+    <meta name="description" content={t.description} />
+    <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
+    {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(paths[l]), Astro.site)} />)}
+  </head>
+  <body>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header>
+      <a class="brand" href={href(`${lang}/`)}>Longevity Compass</a>
+      <nav aria-label={t.language}>
+        {langs.map((l) => (
+          <a href={href(paths[l])} lang={l} hreflang={l} aria-current={l === lang ? 'true' : undefined}>{languages[l]}</a>
+        ))}
+      </nav>
+    </header>
+    <main id="main">
+      <p class="notice">{t.notice}</p>
+      <slot />
+    </main>
+    <footer>{t.footer}</footer>
+  </body>
+</html>
