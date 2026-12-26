@@ -8,7 +8,7 @@ summary:
   en: "Ultra-processed food is now treated almost like a toxin. We suspect that most of the harm arises because it is easy to eat too much of it and leave out better food. Additives play a smaller part."
   es: "Los alimentos ultraprocesados se tratan ya casi como una toxina. Sospechamos que la mayor parte del daño se debe a que es fácil comer demasiado y dejar de lado alimentos mejores. Los aditivos tienen un papel menor."
 article: dietary-patterns
-confidence: 65
+confidence: 70
 pro:
   - text:
       de: "Im Versuch aßen Menschen mit Hochverarbeitetem rund 500 Kilokalorien am Tag mehr und nahmen zu. Wer mehr aß, nahm mehr zu."
@@ -20,6 +20,11 @@ pro:
       en: "When the ultra-processed food followed dietary guidelines, people even lost a little weight over eight weeks."
       es: "Cuando los ultraprocesados seguían las recomendaciones de alimentación, las personas incluso perdieron algo de peso en ocho semanas."
     sources: [dicken-2025]
+  - text:
+      de: "Bei über 203.000 Menschen in den USA zählte die Qualität der Kost. Eine gute pflanzenbetonte Ernährung schnitt mit viel und mit wenig Hochverarbeitetem gleich gut ab."
+      en: "Among more than 203,000 people in the US, the quality of the diet was what counted. A good plant-focused diet did equally well with a lot or a little ultra-processed food."
+      es: "Entre más de 203.000 personas de Estados Unidos contaba la calidad de la dieta. Una buena alimentación con muchas plantas salía igual de bien con muchos o con pocos ultraprocesados."
+    sources: [wang-2026c]
 contra:
   - text:
       de: "In derselben Studie nahmen sie mit wenig Verarbeitetem doppelt so viel ab. Die Verarbeitung macht also auch bei guter Auswahl einen Unterschied."
@@ -48,3 +53,9 @@ history:
       de: "Erste Einschätzung"
       en: "First assessment"
       es: "Primera valoración"
+  - date: "2026-12-26"
+    confidence: 70
+    reason:
+      de: "Neue US-Studie: Die Qualität der Kost zählte, der Grad der Verarbeitung kaum. Wir werden etwas sicherer."
+      en: "New US study: the quality of the diet counted, the degree of processing hardly at all. We are a little more confident."
+      es: "Nuevo estudio de Estados Unidos: contaba la calidad de la dieta, el grado de procesado apenas. Estamos algo más seguros."

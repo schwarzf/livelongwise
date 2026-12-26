@@ -2,6 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
+import { keepUnits } from './keep-units.mjs';
 
 // Datum der letzten Änderung je Artikel, für die Sitemap.
 const root = new URL('./src/content/articles/', import.meta.url);
@@ -17,7 +18,7 @@ export default defineConfig({
   site: 'https://livelongwise.com',
   trailingSlash: 'always',
   // Seiten mit noindex gehören nicht in die Sitemap.
-  integrations: [mdx(), sitemap({
+  integrations: [mdx(), keepUnits(), sitemap({
     filter: (url) => !/\/(impressum|legal-notice|datenschutz|privacy|aviso-legal|privacidad)\/$/.test(url),
     serialize: (item) => ({ ...item, lastmod: lastChange(new URL(item.url).pathname) }),
   })],

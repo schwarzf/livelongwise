@@ -1,0 +1,21 @@
+id: strength-endurance-fractures
+topic: strength-muscle
+short:
+  de: "Kraft, Ausdauer und Knochenbrüche"
+  en: "Strength, endurance and fractures"
+  es: "Fuerza, resistencia y fracturas"
+statement:
+  de: "Menschen ab 50, die Kraft und Ausdauer trainieren, brechen sich seltener die Hüfte. In einer Studie aus Südkorea mit zwei Millionen Menschen war das Risiko rund 40 % niedriger als bei Inaktiven."
+  en: "People from age 50 who train both strength and endurance break a hip less often. In a South Korean study of two million people, the risk was about 40% lower than in inactive people."
+  es: "Las personas desde los 50 años que entrenan fuerza y resistencia se rompen la cadera con menos frecuencia. En un estudio de Corea del Sur con dos millones de personas, el riesgo era alrededor de un 40 % menor que en las inactivas."
+certainty: low
+direction: benefit
+basis: association
+sources: [jeong-2026]
+caveat:
+  de: "Das Training wurde nur erfragt, und die Beobachtung dauerte gut drei Jahre. Wer trainieren kann, ist oft ohnehin gesünder und stürzt seltener. Ob das Ergebnis überall gilt, ist offen."
+  en: "Training was only self-reported, and follow-up lasted just over three years. People who are able to train are often healthier anyway and fall less. Whether the result applies everywhere is open."
+  es: "El entrenamiento solo se preguntó, y el seguimiento duró algo más de tres años. Quien puede entrenar suele estar más sano de todos modos y se cae menos. No se sabe si el resultado vale en todas partes."
+rationale: "jeong-2026: 2.080.254 Personen, 64.419 Brüche. Kraft und Ausdauer: Hüfte HR 0,59 (0,53 bis 0,65), Wirbel 0,67. Nur Kraft: alle Brüche 0,88 (0,85 bis 0,93), nur Ausdauer 0,98. Beobachtung, ein Land."
+status: reviewed
+updated: "2026-12-26"

@@ -11,11 +11,11 @@ statement:
 certainty: high
 direction: benefit
 basis: causal
-sources: [ettehad-2016, bplttc-2021]
+sources: [ettehad-2016, bplttc-2021, bidel-2026]
 caveat:
-  de: "Die Zahlen stammen überwiegend aus Studien mit Medikamenten und Menschen mit erhöhtem Risiko. Bei normalen Werten ist der Nutzen von Medikamenten umstritten."
-  en: "The figures come mostly from studies of medicines and people at increased risk. The benefit of medicines at normal values is disputed."
-  es: "Las cifras proceden sobre todo de estudios con medicamentos y con personas de mayor riesgo. Con valores normales, el beneficio de los medicamentos es discutido."
-rationale: "ettehad-2016: 123 RCTs, 613.815 Personen, RR 0,73, 0,80, 0,87. bplttc-2021: Einzeldaten aus 48 RCTs, 5 mmHg etwa 10 %. Gegenposition kreutz-2022 im Text genannt."
+  de: "Die Zahlen stammen überwiegend aus Studien mit Medikamenten und Menschen mit erhöhtem Risiko. Bei niedrigem Risiko ist der Gewinn für die einzelne Person kleiner. Bei normalen Werten ist der Nutzen von Medikamenten umstritten."
+  en: "The figures come mostly from studies of medicines and people at increased risk. At low risk, the gain for each person is smaller. The benefit of medicines at normal values is disputed."
+  es: "Las cifras proceden sobre todo de estudios con medicamentos y con personas de mayor riesgo. Con riesgo bajo, la ganancia para cada persona es menor. Con valores normales, el beneficio de los medicamentos es discutido."
+rationale: "ettehad-2016: 123 RCTs, 613.815 Personen, RR 0,73, 0,80, 0,87. bplttc-2021: Einzeldaten aus 48 RCTs, 5 mmHg etwa 10 %. bidel-2026: 51 RCTs, je 5 mmHg HR 0,90, absolut 2,6 gegen 0,4 Prozentpunkte in fünf Jahren. Gegenposition kreutz-2022 im Text genannt."
 status: reviewed
 updated: "2026-12-26"

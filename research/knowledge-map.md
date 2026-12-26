@@ -28,6 +28,17 @@ Stand 2026-12-26. Überblick für alle, die hier Artikel schreiben. Belege mit P
 
 Höchstens eine neue These pro Woche veröffentlichen, Regeln in `docs/editorial-guidelines.md`.
 
+## Neue Studien Ende 2026, die bestehende Artikel geändert haben
+
+| Studie | Ergebnis | Eingearbeitet in |
+|---|---|---|
+| bidel-2026, 51 RCTs | Blutdrucksenkung hilft auch bei niedrigem Risiko, absolut aber wenig (0,4 gegen 2,6 Prozentpunkte in fünf Jahren) | Blutdruck |
+| wang-2026b (BPROAD), China | strenges Blutdruckziel ohne gesicherten Vorteil bei Demenz (HR 0,96) | Blutdruck, Demenz |
+| larsson-2026, Schweden | 25 bis 100 g Alkohol pro Woche mit niedrigerer Sterblichkeit als fast nichts, nie Trinkende aber ebenfalls | Alkohol, Aussage vorsichtiger formuliert |
+| wang-2026c, USA | Qualität der Kost zählt mehr als der Verarbeitungsgrad | Ernährung, These upf-overeating 65 auf 70 |
+| jeong-2026, Südkorea | Kraft plus Ausdauer mit 41 % weniger Hüftbrüchen verbunden | Krafttraining |
+| nes-2026 (NEXAF), Norwegen | Training halbiert etwa die Zeit im Vorhofflimmern, Lebensqualität gleich | Bewegung |
+
 ## Fallen: diese Arbeiten nicht oder nur mit Hinweis verwenden
 
 | PMID | Grund |

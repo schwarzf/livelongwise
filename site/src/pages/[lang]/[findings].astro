@@ -24,13 +24,46 @@ const groups = verdicts.map((v) => ({ v, items: all.filter((f) => f.verdict === 
     <div class="content">
       <div class="summary"><h2>{t.findingsHow}</h2><p>{t.findingsHowText}</p></div>
       <Bars title={t.findingsChart} rows={groups.map((g) => ({ label: evidence[lang].verdict[g.v], value: g.items.length, text: String(g.items.length), strong: g.v === 'supported' }))} />
+      <div class="filter" role="group" aria-labelledby="filter" data-count={t.filterCount} hidden>
+        <strong id="filter">{t.filter}</strong>
+        <div class="chips">
+          <button type="button" data-show="" aria-pressed="true">{t.filterAll}</button>
+          {Object.entries(categories[lang]).map(([key, name]) => <button type="button" data-show={key} aria-pressed="false">{name}</button>)}
+        </div>
+        <p class="small" role="status">{n(t.filterCount)}</p>
+      </div>
       {groups.map((g) => (
-        <section aria-labelledby={g.v}>
+        <section class="group" aria-labelledby={g.v}>
           <h2 id={g.v}><Verdict value={g.v} lang={lang} /></h2>
-          {Object.entries(categories[lang]).map(([key, name]) => ({ name, items: g.items.filter((f) => f.category === key) })).filter((c) => c.items.length)
-            .map((c) => <Fragment><h3>{c.name}</h3><Findings items={c.items} lang={lang} /></Fragment>)}
+          {Object.entries(categories[lang]).map(([key, name]) => ({ key, name, items: g.items.filter((f) => f.category === key) })).filter((c) => c.items.length)
+            .map((c) => <div data-category={c.key}><h3>{c.name}</h3><Findings items={c.items} lang={lang} /></div>)}
         </section>
       ))}
     </div>
   </div>
 </Base>
+<script>
+  // Themenfilter. Ohne JavaScript bleiben alle Aussagen sichtbar.
+  const filter = document.querySelector<HTMLElement>('.filter');
+  if (filter) {
+    filter.hidden = false;
+    filter.addEventListener('click', (e) => {
+      const chosen = (e.target as HTMLElement).closest<HTMLElement>('[data-show]');
+      if (!chosen) return;
+      const show = chosen.dataset.show;
+      filter.querySelectorAll('[data-show]').forEach((b) => b.setAttribute('aria-pressed', String(b === chosen)));
+      let count = 0;
+      document.querySelectorAll<HTMLElement>('.group').forEach((group) => {
+        let any = false;
+        group.querySelectorAll<HTMLElement>('[data-category]').forEach((part) => {
+          part.hidden = Boolean(show) && part.dataset.category !== show;
+          if (!part.hidden) { any = true; count += part.querySelectorAll('li').length; }
+        });
+        group.hidden = !any;
+        const jump = document.querySelector<HTMLElement>(`.toc a[href="#${group.getAttribute('aria-labelledby')}"]`);
+        if (jump) jump.parentElement!.hidden = !any;
+      });
+      filter.querySelector('[role=status]')!.textContent = filter.dataset.count!.replace('{n}', String(count));
+    });
+  }
+</script>

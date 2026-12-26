@@ -26,12 +26,14 @@ interface Props {
   /** Erste Veröffentlichung, steht auch sichtbar auf der Seite. */
   published?: string;
   category?: Category;
+  /** Geschätzte Lesezeit in Minuten. */
+  minutes?: number;
   /** IDs der verwendeten Quellen, für die strukturierten Daten. */
   citations?: string[];
   /** Pfad derselben Seite in jeder Sprache, z. B. { de: 'de/schlaf/', en: 'en/sleep/' } */
   paths: Record<Lang, string>;
 }
-const { lang, title, seoTitle, paths, notice, heading, lead, scene = 'walk', noindex = false, updated, published, category, citations = [] } = Astro.props;
+const { lang, title, seoTitle, paths, notice, heading, lead, scene = 'walk', noindex = false, updated, published, category, minutes, citations = [] } = Astro.props;
 const t = ui[lang];
 const description = Astro.props.description ?? t.description;
 const countUrl = `https://hit.trackboxx.info/visit-handler?${new URLSearchParams({ p: href(paths[lang]), h: Astro.site!.origin, sid: 'TB-61828899' })}`;
@@ -61,7 +63,7 @@ const crumbs = title ? [
       {crumbs.length > 0 && !noindex && (
         <div class="wrap meta">
           <nav aria-label={k.breadcrumb}><ol>{crumbs.map((c, i) => <li>{i < crumbs.length - 1 ? <a href={href(c.path)}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>)}</ol></nav>
-          {published && <p>{k.published}: <time datetime={published.slice(0, 10)}>{longDate(published, lang)}</time></p>}
+          {published && <p>{k.published}: <time datetime={published.slice(0, 10)}>{longDate(published, lang)}</time>{minutes && ` · ${t.reading.replace('{n}', String(minutes))}`}</p>}
         </div>
       )}
       <slot />

@@ -5,17 +5,17 @@ short:
   en: "A daily drink for your health"
   es: "Una copa al día por la salud"
 statement:
-  de: "Kleine Mengen Alkohol verlängern das Leben nicht. Ältere Studien überschätzten den Nutzen, weil sie frühere Trinker zu den Nichttrinkern zählten."
-  en: "Small amounts of alcohol do not make people live longer. Older studies overestimated the benefit because they counted former drinkers as non-drinkers."
-  es: "Las pequeñas cantidades de alcohol no alargan la vida. Los estudios antiguos exageraron el beneficio porque contaban a los exbebedores como abstemios."
+  de: "Dass kleine Mengen Alkohol das Leben verlängern, ist nicht belegt. Ältere Studien überschätzten den Nutzen, weil sie frühere Trinker zu den Nichttrinkern zählten."
+  en: "It has not been shown that small amounts of alcohol make people live longer. Older studies overestimated the benefit because they counted former drinkers as non-drinkers."
+  es: "No está demostrado que las pequeñas cantidades de alcohol alarguen la vida. Los estudios antiguos exageraron el beneficio porque contaban a los exbebedores como abstemios."
 certainty: moderate
 direction: none
 basis: association
-sources: [zhao-2023, sarich-2024, kassaw-2024]
+sources: [zhao-2023, sarich-2024, kassaw-2024, larsson-2026]
 caveat:
-  de: "Wie groß das Risiko kleiner Mengen ist, bleibt umstritten. Bei bis zu 24 Gramm am Tag war das Sterberisiko weder klar niedriger noch klar höher."
-  en: "How large the risk of small amounts is remains disputed. At up to 24 grams a day, the risk of death was neither clearly lower nor clearly higher."
-  es: "Sigue en discusión cuánto riesgo suponen las pequeñas cantidades. Con hasta 24 gramos al día, el riesgo de muerte no era claramente menor ni mayor."
-rationale: "zhao-2023: 107 Kohorten, RR 0,93 (p = 0,07) bei 1,3 bis 24 g/Tag. sarich-2024: Sick-Quitter-Verzerrung in über 70 % der Übersichten. kassaw-2024: Mendelsche Randomisierung linear."
+  de: "Die Frage bleibt umstritten, eine große schwedische Studie von 2026 deutet in die andere Richtung. In einer Auswertung von 107 Studien galt: Bei bis zu 24 Gramm am Tag war das Sterberisiko weder klar niedriger noch klar höher."
+  en: "The question remains disputed, and a large Swedish study from 2026 points the other way. In an analysis of 107 studies, at up to 24 grams a day, the risk of death was neither clearly lower nor clearly higher."
+  es: "La cuestión sigue en discusión, y un gran estudio sueco de 2026 apunta en la otra dirección. En un análisis de 107 estudios, con hasta 24 gramos al día, el riesgo de muerte no era claramente menor ni mayor."
+rationale: "zhao-2023: 107 Kohorten, RR 0,93 (p = 0,07) bei 1,3 bis 24 g/Tag. sarich-2024: Sick-Quitter-Verzerrung in über 70 % der Übersichten. kassaw-2024: Mendelsche Randomisierung linear. Gegenbeleg larsson-2026: 25 bis 100 g/Woche HR 0,79 und nie Trinkende 0,90, jeweils gegen 1 bis 25 g/Woche. Sicherheit bleibt moderat, weil Genetik und die korrigierte Metaanalyse keinen Nutzen zeigen."
 status: reviewed
 updated: "2026-12-26"

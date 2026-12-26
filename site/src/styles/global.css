@@ -65,10 +65,13 @@ h3 { font-size: 1.25rem; margin: 2.25rem 0 .75rem; }
 .notice { background: var(--deep); color: #fff; margin: 0; font-size: .95rem; }
 .notice p { margin-block: 0; padding-block: .55rem; }
 
-.feature { display: grid; gap: 1rem; padding: 1.5rem 0; border-top: 2px solid var(--ink); }
-.feature h3 { font-size: 1.6rem; margin: 0; }
-.feature p { margin: 0; }
-@media (min-width: 45rem) { .feature { grid-template-columns: 1fr 1.6fr; } }
+.features { display: grid; gap: 0 2.5rem; }
+@media (min-width: 45rem) { .features { grid-template-columns: 1fr 1fr; } }
+.feature { position: relative; padding: 1.25rem 0 1.5rem; border-top: 2px solid var(--ink); }
+.feature h3 { font-size: 1.45rem; margin: 0; }
+.feature p { margin: .4rem 0 0; }
+/* Die ganze Karte ist antippbar, vorgelesen wird nur der Titel. */
+.feature a::after { content: ''; position: absolute; inset: 0; }
 .planned { list-style: none; padding: 0; margin: 0; }
 .planned li { border-top: 1px solid var(--line); padding: 1rem 0; display: grid; gap: .1rem 1rem; }
 @media (min-width: 45rem) { .planned li { grid-template-columns: 1fr 1.6fr; } }
@@ -297,7 +300,13 @@ main:has(> .method) + footer { margin-top: 0; }
 .meta p { margin: 0; padding-block: .3rem; }
 .meta ol { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
 .meta li + li::before { content: '›'; margin-inline: .6rem; }
+.meta li { display: flex; }
+.meta li::before { padding-block: .3rem; }
 .meta li > * { display: inline-block; padding-block: .3rem; }
+.filter { margin-block: 2rem 0; }
+.filter .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+.filter button { padding: .4rem .8rem; font-size: .95rem; border: 2px solid var(--link); border-radius: 2rem; background: none; color: var(--link); font-family: inherit; font-weight: 650; cursor: pointer; }
+.filter button[aria-pressed='true'] { background: var(--link); color: var(--bg); }
 .findings { list-style: none; margin: 0; padding: 0; }
 .findings li { border-top: 1px solid var(--line); padding-block: .9rem; }
 .findings a { font-weight: 650; }

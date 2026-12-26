@@ -11,11 +11,11 @@ statement:
 certainty: moderate
 direction: benefit
 basis: causal
-sources: [he-2025, hughes-2020, peters-2022]
+sources: [he-2025, hughes-2020, peters-2022, wang-2026b]
 caveat:
   de: "In absoluten Zahlen ist der Effekt klein: In zwölf Studien traf eine Demenz oder Denkstörung in vier Jahren 7,0 statt 7,5 von 100. Er gilt für Menschen mit Bluthochdruck, nicht für normale Werte."
   en: "In absolute numbers the effect is small: across twelve trials, 7.0 instead of 7.5 in 100 developed dementia or cognitive impairment in four years. It applies to people with high blood pressure, not to normal values."
   es: "En cifras absolutas el efecto es pequeño: en doce ensayos, 7,0 en lugar de 7,5 de cada 100 desarrollaron demencia o deterioro cognitivo en cuatro años. Vale para personas con hipertensión, no para valores normales."
-rationale: "Cluster-RCT RR 0,85 (0,76 bis 0,95); Metaanalysen OR 0,93 (0,88 bis 0,98, mit leichter Denkstörung) und OR 0,87 (0,75 bis 0,99). Abgewertet: teils kombinierte Endpunkte, offene Studie."
+rationale: "Cluster-RCT RR 0,85 (0,76 bis 0,95); Metaanalysen OR 0,93 (0,88 bis 0,98, mit leichter Denkstörung) und OR 0,87 (0,75 bis 0,99). BPROAD (wang-2026b) prüfte nur strenge gegen übliche Einstellung bei Typ-2-Diabetes: HR 0,96 (0,86 bis 1,06). Abgewertet: teils kombinierte Endpunkte, offene Studie."
 status: reviewed
 updated: "2026-12-26"

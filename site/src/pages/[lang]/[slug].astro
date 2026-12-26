@@ -17,7 +17,7 @@ import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
 import { articlePath, contactEmail, href, langs, planned, ui, type Lang, longDate } from '../../i18n';
 import { knowledge, thesesPaths } from '../../i18n/knowledge';
-import { readNext, theses } from '../../i18n/topics';
+import { readingTime, readNext, theses } from '../../i18n/topics';
 import { evidence } from '../../i18n/evidence';
 
 export const getStaticPaths = async () => {
@@ -49,7 +49,7 @@ const claimIds = ids('Claim');
 const citations = [...new Set([...ids('Cite'), ...(await getCollection('claims', (c) => claimIds.includes(c.id))).flatMap((c) => c.data.sources)])];
 const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[lang].reportSubject}: ${heading}`)}`;
 ---
-<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} seoTitle={article?.data.seoTitle} updated={article?.data.kind === 'topic' || article?.data.key === 'evidence' ? article.data.updated : undefined} description={article?.data.description} published={article?.data.published} category={article?.data.category} citations={citations} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
+<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} seoTitle={article?.data.seoTitle} updated={article?.data.kind === 'topic' || article?.data.key === 'evidence' ? article.data.updated : undefined} description={article?.data.description} published={article?.data.published} category={article?.data.category} minutes={article && await readingTime(article, lang)} citations={citations} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
   {article && Content && (
     <div class="wrap layout">
       <nav class="toc" aria-label={evidence[lang].toc}>

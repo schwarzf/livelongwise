@@ -7,7 +7,7 @@ import Base from '../../layouts/Base.astro';
 import { articlePath, planned, homePaths, href, langs, ui } from '../../i18n';
 import Confidence from '../../components/Confidence.astro';
 import { findingsPaths, hubPath, knowledge, newsPaths, thesesPaths } from '../../i18n/knowledge';
-import { categories, findings, hubs, newest, theses, topics, type Category } from '../../i18n/topics';
+import { categories, findings, hubs, newest, readingTime, theses, topics, type Category } from '../../i18n/topics';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
 const { lang } = Astro.props;
@@ -17,6 +17,7 @@ const k = knowledge[lang];
 const withHub = await hubs(lang);
 const claims = await findings(lang);
 const latest = (await theses()).slice(0, 3);
+const fresh = await Promise.all(articles.slice(0, newest).map(async (a) => ({ ...a, minutes: await readingTime(a, lang) })));
 const groups = Object.entries(categories[lang]).map(([key, name]) => ({ key, name, items: articles.filter((a) => a.data.category === key) })).filter((g) => g.items.length);
 ---
 <Base lang={lang} heading={t.heading} lead={t.intro} paths={homePaths}>
@@ -24,12 +25,15 @@ const groups = Object.entries(categories[lang]).map(([key, name]) => ({ key, nam
     <Goals lang={lang} />
     <TestPromo lang={lang} />
     <h2>{t.articles}</h2>
-    {articles.slice(0, newest).map((a) => (
-      <div class="feature">
-        <h3>{a.data.title}</h3>
-        <div><p>{a.data.description}</p><p style="margin-top:1rem"><a class="button" href={href(articlePath(a.id))}>{t.read}: {a.data.title}</a></p></div>
-      </div>
-    ))}
+    <div class="features">
+      {fresh.map((a) => (
+        <section class="feature">
+          <h3><a href={href(articlePath(a.id))}>{a.data.title}</a></h3>
+          <p class="small">{categories[lang][a.data.category!]} · {t.reading.replace('{n}', String(a.minutes))}</p>
+          <p>{a.data.description}</p>
+        </section>
+      ))}
+    </div>
     <p><a href={href(newsPaths[lang])}>{k.newsAll}</a></p>
     <Daily lang={lang} />
     <h2>{k.knowledge}</h2>

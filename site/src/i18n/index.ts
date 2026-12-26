@@ -23,7 +23,7 @@ export const articlePath = (id: string) => `${id}/`;
 export const ui: Record<Lang, {
   locale: string; homeTitle: string; darkMode: string; more: string; firstStep: string; minute: string; minutes: string; tests: string;
   description: string; skip: string; home: string; language: string;
-  notice: string; intro: string; articles: string; allArticles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string; copyright: string;
+  notice: string; intro: string; articles: string; allArticles: string; topics: string; method: string; methodText: string; heading: string; reading: string; pilotNotice: string; footer: string; copyright: string;
 }> = {
   de: {
     locale: 'de_DE',
@@ -44,7 +44,7 @@ export const ui: Record<Lang, {
     allArticles: 'Alle Artikel nach Thema',
     topics: 'Geplante Themen',
     heading: 'Lange leben, klug entscheiden',
-    read: 'Zum Artikel',
+    reading: '{n} Min. Lesezeit',
     methodText: 'Jede zentrale Aussage bekommt ein Urteil. So siehst du auf einen Blick, worauf du dich verlassen kannst und was noch offen ist.',
     method: 'So bewerten wir Studien',
     pilotNotice: 'Eine KI hat diesen Artikel recherchiert und geschrieben. Eine medizinische Fachperson hat ihn noch nicht geprüft.',
@@ -70,7 +70,7 @@ export const ui: Record<Lang, {
     allArticles: 'All articles by topic',
     topics: 'Planned topics',
     heading: 'Live long, choose wisely',
-    read: 'Read the article',
+    reading: '{n} min read',
     methodText: 'Every key statement gets a verdict, so you can see at a glance what you can rely on and what is still open.',
     method: 'How we rate studies',
     pilotNotice: 'An AI researched and wrote this article. It has not yet been reviewed by a medical professional.',
@@ -96,7 +96,7 @@ export const ui: Record<Lang, {
     allArticles: 'Todos los artículos por tema',
     topics: 'Temas previstos',
     heading: 'Vivir mucho, decidir bien',
-    read: 'Leer el artículo',
+    reading: '{n} min de lectura',
     methodText: 'Cada afirmación importante recibe un veredicto. Así ves de un vistazo de qué te puedes fiar y qué sigue abierto.',
     method: 'Cómo valoramos los estudios',
     pilotNotice: 'Una IA ha investigado, escrito y traducido este artículo. Ningún profesional sanitario lo ha revisado todavía.',
