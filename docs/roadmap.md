@@ -6,7 +6,7 @@
 - [x] Artikelseite mit Ampel und Quellen, am Pilotthema erprobt
 - [x] Schlaf
 - [ ] Übrige Themen mit Priorität 1
-- [x] Impressum mit Anschrift (offen: E-Mail-Kontakt)
+- [x] Impressum
 - [ ] Datenschutz, medizinischer Hinweis, Lizenz
 - [ ] `noindex` entfernen und offiziell veröffentlichen
 - [ ] Priorität 2 und 3, Suche
