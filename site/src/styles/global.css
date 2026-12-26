@@ -127,7 +127,7 @@ figcaption { font-weight: 650; line-height: 1.35; }
 .linked { --c: #f0b429; --on: #2a1e00; }
 .uncertain { --c: #b9d25a; --on: #1f2a00; }
 .risk { --c: #bb3127; }
-.no-benefit { --c: #3f72af; }
+.no-benefit { --c: #35588a; }
 .unknown { --c: #5d6b78; }
 .overview > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.5rem 2rem; }
 .overview ul { list-style: none; margin: .5rem 0 0; padding: 0; }
