@@ -5,6 +5,7 @@ import { getCollection } from 'astro:content';
 import Landscape from '../components/Landscape.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import { articlePath, href, langs, languages, ui, type Lang } from '../i18n';
+import { bio, bioPaths } from '../i18n/bio';
 import { iq, iqPaths } from '../i18n/iq';
 import { findingsPaths, hubPath, knowledge, thesesPaths } from '../i18n/knowledge';
 import { categories, hubs, type Category } from '../i18n/topics';
@@ -105,7 +106,7 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
     <header class="wrap top">
       <a class="brand" href={href(`${lang}/`)}><img src={href('favicon.svg')} alt="" width="28" height="28" />Livelongwise</a>
       <nav class="sections" aria-label={k.knowledge}>
-        {[[findingsPaths, k.findings], [thesesPaths, k.theses]].map(([p, name]) => { const path = (p as Record<Lang, string>)[lang]; return <a href={href(path)} aria-current={paths[lang] === path ? 'page' : undefined}>{name as string}</a>; })}
+        {[[findingsPaths, k.findings], [thesesPaths, k.theses], [bioPaths, bio[lang].link]].map(([p, name]) => { const path = (p as Record<Lang, string>)[lang]; return <a href={href(path)} aria-current={paths[lang] === path ? 'page' : undefined}>{name as string}</a>; })}
       </nav>
       <div class="tools">
         <a class="iq-link" href={href(iqPaths[lang])} aria-current={paths[lang] === iqPaths[lang] ? 'page' : undefined}>{iq[lang].link}</a>
@@ -131,7 +132,7 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
       )}
       <slot />
     </main>
-    <footer><div class="wrap"><p>{t.footer}</p><p>{t.copyright}</p><ul><li><a href={href(findingsPaths[lang])}>{k.findings}</a></li><li><a href={href(thesesPaths[lang])}>{k.theses}</a></li><li><a href={href(iqPaths[lang])}>{iq[lang].link}</a></li><li><a href={href(`${lang}/feed.xml`)}>{k.feed}</a></li>{footerPages.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul></div></footer>
+    <footer><div class="wrap"><p>{t.footer}</p><p>{t.copyright}</p><ul><li><a href={href(findingsPaths[lang])}>{k.findings}</a></li><li><a href={href(thesesPaths[lang])}>{k.theses}</a></li><li><a href={href(bioPaths[lang])}>{bio[lang].title}</a></li><li><a href={href(iqPaths[lang])}>{iq[lang].link}</a></li><li><a href={href(`${lang}/feed.xml`)}>{k.feed}</a></li>{footerPages.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul></div></footer>
     {/* Besucherzählung ohne Skript, siehe Datenschutzerklärung. Seiten mit noindex werden nicht gezählt. */}
     {!noindex && <img class="count" src={countUrl} alt="" width="1" height="1" referrerpolicy="no-referrer" />}
   </body>

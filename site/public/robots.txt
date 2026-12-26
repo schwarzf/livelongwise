@@ -1,3 +1,5 @@
+# Livelongwise: Alle Suchmaschinen und Assistenten sind willkommen.
+# Impressum und Datenschutzerklärung sind über noindex auf der Seite ausgenommen.
 User-agent: *
 Allow: /
 

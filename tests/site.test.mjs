@@ -160,3 +160,11 @@ check('Keine Heilversprechen, Werbung oder entfernten Dienste', function* () {
   const banned = /garantiert (gesund|länger|wirksam)|wundermittel|100 ?% (sicher|wirksam)|miracle cure|guaranteed to|amzn\.to|[?&](tag|aff|ref)=|goatcounter|google-analytics|googletagmanager/i;
   for (const p of pages) { const m = p.html.match(banned); if (m) yield `${p.path}: „${m[0]}“`; }
 });
+
+test('robots.txt lässt alle Suchmaschinen zu und nennt die Sitemap', () => {
+  const robots = readFileSync(join(dist, 'robots.txt'), 'utf8');
+  assert.match(robots, /^User-agent: \*\nAllow: \/$/m);
+  assert.doesNotMatch(robots, /^Disallow: \/\s*$/m);
+  const map = robots.match(/^Sitemap: (.+)$/m)[1];
+  assert.ok(map.startsWith(origin) && existsSync(join(dist, new URL(map).pathname)));
+});

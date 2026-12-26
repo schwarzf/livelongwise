@@ -27,7 +27,7 @@ test('IQ-Test ist √ºberall in der Kopfzeile und auf Startseite und Artikeln gro√
   for (const [path, target] of [['/de/', url.de], ['/en/', url.en], ['/de/schlaf/', url.de], ['/de/impressum/', url.de]]) {
     await page.goto(origin + path);
     assert.ok(await page.isVisible('header .iq-link'), path);
-    if (!path.includes('impressum')) assert.ok(await page.isVisible('.promo .button'), path);
+    if (!path.includes('impressum')) assert.ok(await page.isVisible(`.promo .button[href="${new URL(target).pathname}"]`), path);
     await page.click('header .iq-link');
     assert.equal(page.url(), target);
   }

@@ -1,0 +1,12 @@
+---
+// Hinweis auf beide Tests, auf Startseite und Artikeln.
+import { href, type Lang } from '../i18n';
+import { bio, bioPaths } from '../i18n/bio';
+import { iq, iqPaths } from '../i18n/iq';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const tests = [{ id: 'promo-bio', t: bio[lang], path: bioPaths[lang] }, { id: 'promo-iq', t: iq[lang], path: iqPaths[lang] }];
+---
+<aside class="promo tests" aria-labelledby={tests.map((x) => x.id).join(' ')}>
+  {tests.map(({ id, t, path }) => <div><div><h2 id={id}>{t.promoTitle}</h2><p>{t.promoText}</p></div><a class="button" href={href(path)}>{t.promoButton}</a></div>)}
+</aside>

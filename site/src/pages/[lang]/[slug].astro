@@ -3,7 +3,7 @@ import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Cite from '../../components/Cite.astro';
 import Confidence from '../../components/Confidence.astro';
 import Claim from '../../components/Claim.astro';
-import IqPromo from '../../components/IqPromo.astro';
+import TestPromo from '../../components/TestPromo.astro';
 import Legend from '../../components/Legend.astro';
 import Bars from '../../components/Bars.astro';
 import Overview from '../../components/Overview.astro';
@@ -64,7 +64,7 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
           </section>
         )}
         {article.data.kind === 'topic' && <p>{evidence[lang].reportText} <a href={report}>{evidence[lang].report}</a></p>}
-        {article.data.kind === 'topic' && <IqPromo lang={lang} />}
+        {article.data.kind === 'topic' && <TestPromo lang={lang} />}
         {more.length > 0 && <section class="more"><h2>{t.more}</h2><ul>{more.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.seoTitle ?? a.data.title}</a></li>)}</ul></section>}
         <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{new Date(article.data.updated).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>
       </div>

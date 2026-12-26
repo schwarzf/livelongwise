@@ -47,6 +47,15 @@ Texte und Adressen stehen in `site/src/i18n/knowledge.ts`, die Auswahl in `site/
 - Der IQ-Wert ist nicht geeicht: angenommen sind im Schnitt 13 von 24 Punkten. Der Hinweis dazu bleibt direkt beim Ergebnis stehen.
 - `options[0]` ist immer richtig. Neue Aufgaben brauchen eine nachgerechnete Lösung in `tests/iq.test.mjs`. Wer Anzahl, Reihenfolge oder Formel ändert, verändert auch alte geteilte Links.
 
+## Test „Biologisches Alter“
+
+`site/src/bio/model.mjs` enthält Fragen, Werte und Rechnung, `app.ts` die Bedienung, `site/src/i18n/bio.ts` alle Texte.
+
+- Umrechnung nach Spiegelhalter 2016: Jahre ≈ 10 · ln(Risikoverhältnis). Jeder Wert nennt seine Quelle und steht in deren Zusammenfassung. Eigene Annahmen sind im Code und auf der Seite benannt: mittlere Antworten halbiert, je Richtung zählt der stärkste Faktor ganz und jeder weitere halb, Grenzen −10 und +20.
+- Plausibilität: Gesündester gegenüber ungesündestem Lebensstil ergibt in Zhang 2021 ein Verhältnis von 0,45, also rund 8 Jahre. Der Test kommt am Rand auf mehr, weil er auch Fitness, Blutdruck und Befinden abfragt. An Menschen geprüft ist er nicht.
+- Es sind Gesundheitsangaben: kein Speicher, keine Anfragen. Der geteilte Link enthält nur den Unterschied in Jahren. `tests/bio*.test.mjs` und die Datenschutzerklärung hängen daran.
+- Hinweise zur Abklärung (hoher Blutdruck, schneller Puls, viel Alkohol, kein Gleichgewicht, schlechtes Befinden) erscheinen immer, auch bei gutem Gesamtergebnis.
+
 ## Quiz und Bilder in Artikeln
 
 - `<MythQuiz>` (Mythos oder wahr) und `<TypeTest>` (Selbsttest mit Ergebnis je Typ) laufen nur im Browser, speichern und senden nichts. Ohne JavaScript stehen alle Auflösungen offen da. Bei Gesundheitsthemen braucht ein Selbsttest einen Ausgang für Warnzeichen (`alert`).

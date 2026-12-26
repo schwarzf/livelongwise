@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import References from '../../components/References.astro';
+import { maxAge, minAge, questions } from '../../bio/model.mjs';
+import { href, langs, type Lang } from '../../i18n';
+import { bio, bioPaths } from '../../i18n/bio';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang, bio: bioPaths[lang].split('/')[1] }, props: { lang } }));
+const { lang } = Astro.props as { lang: Lang };
+const t = bio[lang];
+const texts = { ...t, about: undefined, questions: Object.fromEntries(Object.entries(t.questions).map(([id, q]) => [id, { ...q, path: q.path && href(q.path) }])) };
+const sources = ['spiegelhalter-2016', ...questions.map((q) => q.source)];
+---
+<Base lang={lang} title={t.title} heading={t.title} lead={t.lead} seoTitle={t.seoTitle} description={t.description} notice={t.notice} paths={bioPaths}>
+  <div class="wrap iq">
+    <noscript><p class="warn">{t.noscript}</p></noscript>
+    <div id="bio" hidden>
+      <section class="intro" aria-labelledby="bio-intro">
+        <h2 id="bio-intro">{t.before}</h2>
+        <p class="private"><strong>{t.privacy}</strong> {t.privacyText}</p>
+        <p>{t.tips}</p>
+        <p>{t.notFor}</p>
+        <p class="field"><label for="bio-age">{t.age} <span>({t.required})</span></label>
+          <select id="bio-age" required aria-describedby="bio-error"><option value="">{t.choose}</option>{Array.from({ length: maxAge - minAge + 1 }, (_, i) => <option value={minAge + i}>{minAge + i}</option>)}</select></p>
+        <p id="bio-error" class="error" role="alert"></p>
+        <button type="button" class="button start" id="bio-start">{t.start}</button>
+      </section>
+      <section class="quiz" aria-labelledby="bio-count" hidden></section>
+      <section class="result" aria-labelledby="bio-result" hidden></section>
+      <p class="sr" aria-live="polite" id="bio-live"></p>
+    </div>
+    <section class="about"><h2>{t.aboutTitle}</h2>{t.about.map((p) => <p>{p}</p>)}</section>
+    <References sources={sources} lang={lang} />
+  </div>
+  <script type="application/json" id="bio-texts" set:html={JSON.stringify(texts).replace(/</g, '\\u003c')} />
+  <script>import '../../bio/app';</script>
+</Base>

@@ -300,3 +300,25 @@ main:has(> .method) + footer { margin-top: 0; }
 .knowledge ul { list-style: none; margin: 0; padding: 0; }
 .knowledge li { padding-block: .5rem; }
 h2 > .verdict { font-size: 1.35rem; }
+
+/* Test „Biologisches Alter“ und Kasten mit beiden Tests */
+.start { margin-top: 1.75rem; }
+.tool { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
+.tool .quiet { font: inherit; font-weight: 650; color: var(--ink); background: var(--bg); border: 1px solid var(--muted); border-radius: .5rem; cursor: pointer; }
+.tool [role='timer'] { font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+.iq-score .shared { font-size: 1.6rem; font-weight: 700; line-height: 1.25; }
+.shifts { margin: 2rem 0; }
+.shifts figcaption { font-weight: 650; margin-bottom: .75rem; }
+.shifts dl { margin: 0; }
+.shifts dl > div { padding-block: .45rem; }
+.shifts dd { margin: 0; display: grid; grid-template-columns: 1fr 9.5rem; align-items: center; gap: 1rem; }
+.track { position: relative; height: 1rem; background: linear-gradient(var(--muted), var(--muted)) center / 1px 100% no-repeat; }
+.track > span { position: absolute; inset-block: 0; width: calc(var(--p) * 50%); }
+.track .plus { left: 50%; background: light-dark(#c2571b, #f0905a); border-radius: 0 .25rem .25rem 0; }
+.track .minus { right: 50%; background: var(--bar); border-radius: .25rem 0 0 .25rem; }
+.levers li { margin-block: .75rem; }
+.warn h3 { margin-top: 0; }
+.promo.tests { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); align-items: stretch; gap: 1.75rem 2.5rem; }
+.promo.tests > div { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.promo.tests .button { margin-top: auto; }
+.result > .warn { margin-top: 1.25rem; }
