@@ -1,0 +1,15 @@
+id: falls
+topic: physical-activity
+statement:
+  de: "Bei Menschen ab 60 senken Übungsprogramme die Zahl der Stürze um etwa 23 %. Auf 1.000 Personen gerechnet sind das rund 195 Stürze weniger pro Jahr."
+  en: "In people aged 60 and over, exercise programmes reduce the number of falls by about 23%. That is around 195 fewer falls a year per 1,000 people."
+certainty: high
+direction: benefit
+basis: causal
+sources: [sherrington-2019]
+caveat:
+  de: "Belegt ist das vor allem für Gleichgewichts- und Funktionsübungen. Für reines Gehen ist die Wirkung unklar."
+  en: "This is shown mainly for balance and functional exercises. For walking alone the effect is unclear."
+rationale: "Cochrane, 59 Studien, 12.981 Teilnehmende, RaR 0,77 (0,71-0,83), hohe Sicherheit. Ausgangsrisiko 850 Stürze je 1.000 Personen und Jahr."
+status: reviewed
+updated: "2026-12-26"

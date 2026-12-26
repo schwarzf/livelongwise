@@ -1,0 +1,15 @@
+id: depressive-symptoms
+topic: physical-activity
+statement:
+  de: "Bewegung kann depressive Beschwerden bei Menschen mit einer Depression lindern."
+  en: "Exercise may ease depressive symptoms in people with depression."
+certainty: low
+direction: benefit
+basis: causal
+sources: [clegg-2026]
+caveat:
+  de: "Viele Studien sind klein und fehleranfällig, in den besseren war der Effekt kleiner. Bewegung ersetzt keine Behandlung."
+  en: "Many trials are small and prone to bias, and the effect was smaller in the better ones. Exercise does not replace treatment."
+rationale: "Cochrane 2026: SMD -0,67 (57 Studien), niedrige Sicherheit; nur methodisch gute Studien SMD -0,46."
+status: reviewed
+updated: "2026-12-26"

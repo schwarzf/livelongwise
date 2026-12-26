@@ -29,6 +29,9 @@ export const claimSchema = z.strictObject({
   direction: z.enum(['benefit', 'none', 'harm', 'mixed']),
   basis: z.enum(['causal', 'association']),
   sources: z.array(id).min(1),
+  // Einschränkung, die auf der Website direkt bei der Aussage steht.
+  caveat: translated,
+  // Interne Begründung der Einstufung.
   rationale: z.string().min(1),
   status: z.enum(['draft', 'reviewed']),
   updated: date,
@@ -43,10 +46,11 @@ export const topicSchema = z.strictObject({
 });
 
 /** Ampelfarbe. Wird immer berechnet und nie von Hand gesetzt. */
-export function light({ certainty, direction }) {
+export function light({ certainty, direction, basis }) {
   const solid = certainty === 'high' || certainty === 'moderate';
   if (certainty === 'very-low') return 'grey';
   if (direction === 'harm') return 'red';
   if (direction === 'none') return solid ? 'red' : 'grey';
-  return direction === 'benefit' && solid ? 'green' : 'yellow';
+  // Reine Zusammenhänge aus Beobachtungsstudien werden nie grün.
+  return direction === 'benefit' && solid && basis === 'causal' ? 'green' : 'yellow';
 }

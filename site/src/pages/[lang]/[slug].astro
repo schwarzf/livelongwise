@@ -1,13 +1,41 @@
 ---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Cite from '../../components/Cite.astro';
+import Claim from '../../components/Claim.astro';
+import Legend from '../../components/Legend.astro';
+import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
-import { dummyPages, href, langs, ui } from '../../i18n';
+import { articlePath, href, langs, planned, ui, type Lang } from '../../i18n';
+import { evidence } from '../../i18n/evidence';
 
-export const getStaticPaths = () =>
-  dummyPages.flatMap((page) => langs.map((lang) => ({ params: { lang, slug: page[lang].slug }, props: { lang, page } })));
-const { lang, page } = Astro.props;
+export const getStaticPaths = async () => {
+  const articles = await getCollection('articles');
+  type Props = { lang: Lang; paths: Record<Lang, string>; article?: CollectionEntry<'articles'>; page?: { title: string; text: string } };
+  const routes: { params: { lang: Lang; slug: string }; props: Props }[] = [];
+  for (const article of articles) {
+    const [lang, slug] = article.id.split('/') as [Lang, string];
+    const paths = Object.fromEntries(articles.filter((a) => a.data.key === article.data.key)
+      .map((a) => [a.id.split('/')[0], articlePath(a.id)])) as Record<Lang, string>;
+    routes.push({ params: { lang, slug }, props: { lang, paths, article } });
+  }
+  for (const page of planned) for (const lang of langs) {
+    const paths = Object.fromEntries(langs.map((l) => [l, articlePath(`${l}/${page[l].slug}`)])) as Record<Lang, string>;
+    routes.push({ params: { lang, slug: page[lang].slug }, props: { lang, paths, page: page[lang] } });
+  }
+  return routes;
+};
+
+const { lang, paths, article, page } = Astro.props;
+const t = ui[lang];
+const Content = article && (await render(article)).Content;
 ---
-<Base lang={lang} title={page[lang].title} paths={{ de: `de/${page.de.slug}/`, en: `en/${page.en.slug}/` }}>
-  <p><a href={href(`${lang}/`)}>{ui[lang].home}</a></p>
-  <h1>{page[lang].title}</h1>
-  <p>{page[lang].text}</p>
+<Base lang={lang} title={article?.data.title ?? page!.title} description={article?.data.description} paths={paths} notice={article ? t.pilotNotice : t.notice}>
+  <p><a href={href(`${lang}/`)}>{t.home}</a></p>
+  <h1>{article?.data.title ?? page!.title}</h1>
+  {article && Content ? (
+    <p class="lead">{article.data.description}</p>
+    <article><Content components={{ Claim, Cite, Legend }} /></article>
+    <References body={article.body ?? ''} lang={lang} />
+    <p class="small">{evidence[lang].updated}: <time datetime={article.data.updated}>{new Date(article.data.updated).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' })}</time></p>
+  ) : <p>{page!.text}</p>}
 </Base>

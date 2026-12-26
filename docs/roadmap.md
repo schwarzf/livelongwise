@@ -2,8 +2,8 @@
 
 - [x] Repo-Struktur, Datenmodell, Prüfungen
 - [x] Platzhalterseiten und GitHub Pages
-- [ ] Pilotthema Bewegung vollständig recherchieren
-- [ ] Artikelseite mit Ampel und Quellen, am Pilotthema erprobt
+- [x] Pilotthema Bewegung recherchieren (offen: weitere Volltexte, medizinische Prüfung)
+- [x] Artikelseite mit Ampel und Quellen, am Pilotthema erprobt
 - [ ] Übrige Themen mit Priorität 1
 - [ ] Impressum, Datenschutz, medizinischer Hinweis, Lizenz
 - [ ] `noindex` entfernen und offiziell veröffentlichen

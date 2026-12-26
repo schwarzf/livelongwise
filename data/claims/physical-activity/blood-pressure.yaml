@@ -1,0 +1,15 @@
+id: blood-pressure
+topic: physical-activity
+statement:
+  de: "Regelmäßiges Ausdauertraining senkt den Ruheblutdruck im Schnitt um etwa 4,5 mmHg (oberer Wert) und 2,5 mmHg (unterer Wert)."
+  en: "Regular aerobic training lowers resting blood pressure by about 4.5 mmHg (upper value) and 2.5 mmHg (lower value) on average."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [edwards-2023]
+caveat:
+  de: "Das ist ein Durchschnitt. Training ersetzt keine verordneten Medikamente."
+  en: "This is an average. Training does not replace prescribed medication."
+rationale: "270 RCTs, 15.827 Teilnehmende. Moderat statt hoch, weil viele kleine Studien; formale GRADE-Bewertung im Abstract nicht genannt."
+status: reviewed
+updated: "2026-12-26"

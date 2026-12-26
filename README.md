@@ -1,8 +1,8 @@
 # Longevity Compass
 
-Zweisprachige Website (Deutsch/Englisch) über Gesundheit und Langlebigkeit für weitgehend gesunde Erwachsene. Im Aufbau, derzeit nur Platzhalterseiten.
+Zweisprachige Website (Deutsch/Englisch) über Gesundheit und Langlebigkeit für weitgehend gesunde Erwachsene. Im Aufbau, bisher mit einem Pilotartikel über Bewegung.
 
-*Bilingual website (German/English) about health and longevity for generally healthy adults. Under construction, placeholder pages only.*
+*Bilingual website (German/English) about health and longevity for generally healthy adults. Under construction, with a pilot article on physical activity so far.*
 
 Website: https://schwarzf.github.io/longevity-compass/
 

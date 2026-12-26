@@ -15,15 +15,15 @@ site/      Astro-Website → GitHub Pages
 | `data/sources/` | Eine YAML-Datei je Quelle |
 | `data/claims/<thema>/` | Eine YAML-Datei je Aussage |
 | `scripts/` | Prüfung der Daten, Import aus PubMed |
-| `site/` | Website |
+| `site/` | Website, Artikel in `site/src/content/articles/<sprache>/` |
 | `docs/` | Regeln und Entscheidungen |
 
 ## Grundsätze
-- **Eine Aussage, eine Stelle.** Artikel in allen Sprachen sollen dieselbe Aussage aus `data/claims/` anzeigen, statt Zahlen zu wiederholen.
+- **Eine Aussage, eine Stelle.** Artikel in allen Sprachen zeigen dieselbe Aussage aus `data/claims/` mit `<Claim id="…" />`. Einzelne Quellen im Text: `<Cite id="…" />`.
 - **Sprachen sind erweiterbar.** Jede Sprache hat eigene URLs (`/de/…`, `/en/…`). Neue Sprache: `site/src/i18n/index.ts` und `languages`/`translated` in `data/schema.mjs` ergänzen.
 - **Statisch zuerst.** Rechner und Selbstchecks laufen nur im Browser und übertragen keine Eingaben.
 - **KI später.** Ein Assistent braucht ein eigenes Backend, weil ein API-Schlüssel nie in die statische Website gehört. Er soll nur auf geprüfte Aussagen aus `data/` zurückgreifen und Quellen nennen.
 
 ## Stand
-Umgesetzt: Datenmodell, Prüfung, Platzhalterseiten, Deployment.
-Noch nicht umgesetzt: Artikelseiten mit Evidenz-Ampel, Suche, Rechner, KI-Assistent.
+Umgesetzt: Datenmodell, Prüfung, Artikelseiten mit Evidenz-Ampel, Deployment.
+Noch nicht umgesetzt: Suche, Rechner, KI-Assistent.

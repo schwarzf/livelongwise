@@ -1,0 +1,23 @@
+---
+import { lights } from '../i18n/evidence';
+import type { Lang } from '../i18n';
+import Light from './Light.astro';
+const lang = Astro.params.lang as Lang;
+const text: Record<Lang, Record<(typeof lights)[number], string>> = {
+  de: {
+    green: 'Studien zur Wirkung, meist randomisiert, zeigen einen Nutzen mit hoher oder moderater Sicherheit.',
+    yellow: 'Es gibt Hinweise auf einen Nutzen, aber die Studien sind schwach, widersprüchlich oder zeigen nur einen Zusammenhang.',
+    red: 'Studien zeigen keinen Nutzen oder deuten auf ein Risiko hin.',
+    grey: 'Es gibt kaum Daten vom Menschen, oder sie erlauben kein Urteil.',
+  },
+  en: {
+    green: 'Studies of effects, usually randomised, show a benefit with high or moderate certainty.',
+    yellow: 'There are signs of a benefit, but the studies are weak, conflicting or only show an association.',
+    red: 'Studies show no benefit or point to a risk.',
+    grey: 'There is hardly any human data, or it does not allow a judgement.',
+  },
+};
+---
+<dl class="legend">
+  {lights.map((l) => <div><dt><Light light={l} lang={lang} /></dt><dd>{text[lang][l]}</dd></div>)}
+</dl>

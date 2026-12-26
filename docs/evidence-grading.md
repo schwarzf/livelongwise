@@ -10,10 +10,14 @@ Die Ampel wird daraus berechnet:
 
 | Ampel | Bedeutung | Regel |
 |---|---|---|
-| Grün | Nutzen gut belegt | Nutzen, hohe oder moderate Sicherheit |
-| Gelb | Hinweise, aber unsicher | Nutzen mit niedriger Sicherheit oder gemischte Ergebnisse |
-| Rot | Kein Nutzen oder Schaden | Schaden ab niedriger Sicherheit; kein Nutzen ab moderater Sicherheit |
+| Grün | Nutzen gut belegt | Nutzen, hohe oder moderate Sicherheit **und** kausale Grundlage |
+| Gelb | Hinweise, aber unsicher | Nutzen mit niedriger Sicherheit, gemischte Ergebnisse oder nur Beobachtungsdaten |
+| Rot | Kein Nutzen oder Risiko | Schaden ab niedriger Sicherheit; kein Nutzen ab moderater Sicherheit |
 | Grau | Zu wenig Daten | Sehr niedrige Sicherheit; kein Nutzen bei niedriger Sicherheit |
+
+Warum Beobachtungsdaten nie grün werden: Beim Pilotthema Bewegung zeigen Kohorten einen großen Zusammenhang mit der Sterblichkeit, den randomisierte Studien nicht bestätigen.
+
+Jede Aussage braucht außerdem eine Einschränkung (`caveat`), die auf der Website direkt daneben steht.
 
 Farbe steht auf der Website nie allein, sondern immer mit Text.
 

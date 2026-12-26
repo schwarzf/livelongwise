@@ -5,11 +5,14 @@ import { href, langs, languages, ui, type Lang } from '../i18n';
 interface Props {
   lang: Lang;
   title?: string;
+  description?: string;
+  notice?: string;
   /** Pfad derselben Seite in jeder Sprache, z. B. { de: 'de/schlaf/', en: 'en/sleep/' } */
   paths: Record<Lang, string>;
 }
-const { lang, title, paths } = Astro.props;
+const { lang, title, paths, notice } = Astro.props;
 const t = ui[lang];
+const description = Astro.props.description ?? t.description;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -18,7 +21,7 @@ const t = ui[lang];
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>{title ? `${title} | Longevity Compass` : 'Longevity Compass'}</title>
-    <meta name="description" content={t.description} />
+    <meta name="description" content={description} />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
     {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(href(paths[l]), Astro.site)} />)}
   </head>
@@ -33,7 +36,7 @@ const t = ui[lang];
       </nav>
     </header>
     <main id="main">
-      <p class="notice">{t.notice}</p>
+      {notice && <p class="notice">{notice}</p>}
       <slot />
     </main>
     <footer>{t.footer}</footer>

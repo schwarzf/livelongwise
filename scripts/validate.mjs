@@ -2,13 +2,13 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parse } from 'yaml';
-import { claimSchema, sourceSchema, topicSchema } from '../data/schema.mjs';
+import { claimSchema, languages, sourceSchema, topicSchema } from '../data/schema.mjs';
 
 const strongTypes = ['guideline', 'meta-analysis', 'systematic-review', 'rct'];
 const nonHuman = ['animal', 'in-vitro'];
 
 /** Prüft geladene Daten und gibt eine Liste von Fehlern zurück. */
-export function validate({ topics, sources, claims }) {
+export function validate({ topics, sources, claims, articles = [] }) {
   const errors = [];
   const load = (schema, items) => {
     const valid = new Map();
@@ -49,6 +49,22 @@ export function validate({ topics, sources, claims }) {
     if (claim.status === 'reviewed' && used.some((x) => x.checked.level === 'search-result'))
       fail('"reviewed" ist erst möglich, wenn alle Quellen mindestens als Abstract gelesen wurden');
   }
+
+  // Artikel: jede Sprache vorhanden, gleiche Belege, nur geprüfte Aussagen und gelesene Quellen.
+  const byKey = new Map();
+  for (const { file, lang, key, body } of articles) {
+    const refs = (tag) => [...new Set([...body.matchAll(new RegExp(`<${tag}\\s+id="([^"]+)"`, 'g'))].map((m) => m[1]))].sort();
+    const used = { claims: refs('Claim'), cites: refs('Cite') };
+    if (!key) errors.push(`${file}: key fehlt`);
+    for (const ref of used.claims) if (c.get(ref)?.status !== 'reviewed') errors.push(`${file}: Aussage "${ref}" fehlt oder ist nicht "reviewed"`);
+    for (const ref of used.cites) if (!s.has(ref) || s.get(ref).checked.level === 'search-result') errors.push(`${file}: Quelle "${ref}" fehlt oder ist nicht gelesen`);
+    if (/research\//.test(body)) errors.push(`${file}: verweist auf research/`);
+    byKey.set(key, { ...byKey.get(key), [lang]: JSON.stringify(used) });
+  }
+  for (const [key, versions] of byKey) {
+    for (const lang of languages) if (!versions[lang]) errors.push(`Artikel "${key}": Sprache ${lang} fehlt`);
+    if (new Set(Object.values(versions)).size > 1) errors.push(`Artikel "${key}": Sprachfassungen nutzen verschiedene Aussagen oder Quellen`);
+  }
   return errors;
 }
 
@@ -60,6 +76,13 @@ export function loadAll(root) {
     topics: parse(readFileSync(join(root, 'research/topics.yaml'), 'utf8')).map((data) => ({ file: 'research/topics.yaml', data })),
     sources: yaml('data/sources'),
     claims: yaml('data/claims'),
+    articles: languages.flatMap((lang) => {
+      const dir = join('site/src/content/articles', lang);
+      return readdirSync(join(root, dir)).filter((f) => f.endsWith('.mdx')).map((f) => {
+        const [, front, body] = readFileSync(join(root, dir, f), 'utf8').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+        return { file: join(dir, f), lang, key: parse(front).key, body };
+      });
+    }),
   };
 }
 
@@ -70,5 +93,5 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     console.error(errors.join('\n'));
     process.exit(1);
   }
-  console.log(`OK: ${data.topics.length} Themen, ${data.sources.length} Quellen, ${data.claims.length} Aussagen`);
+  console.log(`OK: ${data.topics.length} Themen, ${data.sources.length} Quellen, ${data.claims.length} Aussagen, ${data.articles.length} Artikelfassungen`);
 }

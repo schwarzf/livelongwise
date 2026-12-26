@@ -1,0 +1,10 @@
+---
+import { getEntry } from 'astro:content';
+interface Props { id: string; plain?: boolean }
+const { id, plain } = Astro.props;
+const source = await getEntry('sources', id);
+if (!source) throw new Error(`Quelle "${id}" fehlt`);
+const { authors, year } = source.data;
+const name = authors.includes(',') ? authors.split(',')[0].replace(/ [A-Z]+$/, '') : authors;
+---
+<Fragment>{!plain && '('}<a class="cite" href={`#ref-${id}`}>{name} {year}</a>{!plain && ')'}</Fragment>

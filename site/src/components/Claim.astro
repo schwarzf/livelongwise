@@ -1,0 +1,21 @@
+---
+import { getEntry } from 'astro:content';
+import { light as getLight } from '../../../data/schema.mjs';
+import { evidence, type Light as LightName } from '../i18n/evidence';
+import type { Lang } from '../i18n';
+import Cite from './Cite.astro';
+import Light from './Light.astro';
+interface Props { id: string }
+const { id } = Astro.props;
+const lang = Astro.params.lang as Lang;
+const claim = await getEntry('claims', id);
+if (!claim) throw new Error(`Aussage "${id}" fehlt`);
+const { statement, certainty, basis, caveat, sources } = claim.data;
+const t = evidence[lang];
+---
+<aside class="claim" id={id}>
+  <p class="meta"><Light light={getLight(claim.data) as LightName} lang={lang} /> <span>{t.certainty[certainty]}, {t.basis[basis]}</span></p>
+  <p class="statement">{statement[lang]}</p>
+  <p class="small"><strong>{t.caveat}:</strong> {caveat[lang]}</p>
+  <p class="small"><strong>{t.sources}:</strong> {sources.map((s, i) => <Fragment>{i > 0 && ', '}<Cite id={s} plain /></Fragment>)}</p>
+</aside>

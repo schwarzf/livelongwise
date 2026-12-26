@@ -36,6 +36,6 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const source = toSource((await res.json()).result?.[pmid], type, new Date().toISOString().slice(0, 10));
   const file = new URL(`../data/sources/${source.id}.yaml`, import.meta.url);
   if (existsSync(file)) throw new Error(`${source.id}.yaml existiert schon`);
-  writeFileSync(file, stringify(source));
+  writeFileSync(file, stringify(source, { version: '1.1' }));
   console.log(`data/sources/${source.id}.yaml angelegt. Nach dem Lesen checked.level anpassen.`);
 }

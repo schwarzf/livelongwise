@@ -1,0 +1,22 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+import { claimSchema, sourceSchema } from '../../data/schema.mjs';
+
+const byFileName = ({ entry }: { entry: string }) => entry.split('/').pop()!.replace(/\.yaml$/, '');
+
+export const collections = {
+  articles: defineCollection({
+    // Pfad: <Sprache>/<Slug>.mdx. `key` verbindet die Sprachfassungen.
+    loader: glob({ pattern: '*/*.mdx', base: './src/content/articles' }),
+    schema: z.object({
+      key: z.string(),
+      kind: z.enum(['topic', 'page']),
+      title: z.string(),
+      description: z.string(),
+      updated: z.string(),
+    }),
+  }),
+  sources: defineCollection({ loader: glob({ pattern: '*.yaml', base: '../data/sources', generateId: byFileName }), schema: sourceSchema }),
+  claims: defineCollection({ loader: glob({ pattern: '**/*.yaml', base: '../data/claims', generateId: byFileName }), schema: claimSchema }),
+};

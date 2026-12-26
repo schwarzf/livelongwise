@@ -1,17 +1,26 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { dummyPages, href, langs, ui } from '../../i18n';
+import { articlePath, planned, href, langs, ui } from '../../i18n';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang } , props: { lang } }));
 const { lang } = Astro.props;
 const t = ui[lang];
+const own = await getCollection('articles', (a) => a.id.startsWith(`${lang}/`));
+const articles = own.filter((a) => a.data.kind === 'topic');
+const method = own.find((a) => a.data.key === 'evidence')!;
 ---
 <Base lang={lang} paths={{ de: 'de/', en: 'en/' }}>
   <h1>{t.description}</h1>
   <p>{t.intro}</p>
+  <p><a href={href(articlePath(method.id))}>{t.method}</a></p>
+  <h2>{t.articles}</h2>
+  <ul class="topics">
+    {articles.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a><p>{a.data.description}</p></li>)}
+  </ul>
   <h2>{t.topics}</h2>
   <ul class="topics">
-    {dummyPages.map((page) => (
+    {planned.map((page) => (
       <li><a href={href(`${lang}/${page[lang].slug}/`)}>{page[lang].title}</a><p>{page[lang].text}</p></li>
     ))}
   </ul>
