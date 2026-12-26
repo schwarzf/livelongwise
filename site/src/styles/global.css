@@ -265,3 +265,36 @@ main:has(> .method) + footer { margin-top: 0; }
 .coin .coin-text { min-height: 3.4em; margin: .5rem 0; }
 .coin [data-best]:empty { display: none; }
 .coin [data-flip] { margin-bottom: 1.25rem; }
+
+/* Wissen: Navigation, Brotkrumen, Aussagen, Thesen */
+.sections { display: none !important; }
+@media (min-width: 60rem) { .top .sections { display: flex !important; margin-right: auto; } .sections a[aria-current] { font-weight: 650; } }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; padding-top: 1rem; font-size: .95rem; color: var(--muted); }
+.meta p { margin: 0; padding-block: .3rem; }
+.meta ol { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+.meta li + li::before { content: '›'; margin-inline: .6rem; }
+.meta li > * { display: inline-block; padding-block: .3rem; }
+.findings { list-style: none; margin: 0; padding: 0; }
+.findings li { border-top: 1px solid var(--line); padding-block: .9rem; }
+.findings a { font-weight: 650; }
+.findings p { margin: .25rem 0 0; max-width: 44rem; }
+.confidence { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1rem; margin: .5rem 0; font-size: .95rem; }
+.meter { flex: 1 1 8rem; max-width: 16rem; height: .6rem; border-radius: .3rem; background: var(--line); overflow: hidden; }
+.meter > span { display: block; height: 100%; background: var(--bar); }
+.thesis { border-top: 2px solid var(--ink); margin-top: 3.5rem; }
+.thesis > h2 { margin-top: 1.5rem; }
+.thesis h3 { margin-top: 1.75rem; font-size: 1.15rem; }
+.thesis .lead { font-size: 1.15rem; }
+.sides { display: grid; gap: 0 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.sides ul { margin: 0; padding-left: 1.2rem; }
+.sides li { margin-bottom: .75rem; }
+.thesis details { margin-top: 1.5rem; }
+.own { border-top: 2px solid var(--ink); }
+.own > h2 { margin-top: 1.5rem; }
+.own h3 { margin: 1.25rem 0 0; }
+.knowledge { display: grid; gap: 1.5rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+.knowledge section { border-top: 2px solid var(--ink); padding-top: 1rem; }
+.knowledge h3 { margin: 0; font-size: 1.6rem; }
+.knowledge ul { list-style: none; margin: 0; padding: 0; }
+.knowledge li { padding-block: .5rem; }
+h2 > .verdict { font-size: 1.35rem; }

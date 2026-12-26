@@ -28,6 +28,22 @@ test('Suchtreffer reicht nicht für reviewed', () => {
   assert.equal(run({ s, c: { status: 'draft' } }), '');
 });
 test('doppelte PMID', () => assert.match(run({ extra: [{ file: 's2', name: 'b', data: { ...source, id: 'b' } }] }), /pmid steht schon/));
+test('Thesen', () => {
+  const x = { de: 'x', en: 'x' };
+  const arg = { text: x, sources: ['a-2020'] };
+  const thesis = { id: 't', title: x, summary: x, article: 'k', confidence: 60, pro: [arg, { text: x }], contra: [arg], refute: x, action: x, status: 'open', published: '2026-01-01', history: [{ date: '2026-01-01', confidence: 60, reason: x }] };
+  const check = (change) => validate({
+    topics: [{ file: 't', data: topic }], sources: [{ file: 's', name: 'a-2020', data: source }], claims: [],
+    articles: ['de', 'en'].map((lang) => ({ file: lang, lang, key: 'k', body: '' })), theses: [{ file: 'th', name: 't', data: { ...thesis, ...change } }],
+  }).join('\n');
+  assert.equal(check({}), '');
+  assert.match(check({ contra: [] }), /contra/);
+  assert.match(check({ contra: [{ text: x }] }), /contra braucht mindestens eine Quelle/);
+  assert.match(check({ confidence: 100 }), /confidence/);
+  assert.match(check({ confidence: 70 }), /letzten Eintrag/);
+  assert.match(check({ refute: undefined }), /refute/);
+  assert.match(check({ article: 'weg' }), /Artikel "weg"/);
+});
 test('Artikel', () => {
   const a = (lang, body) => ({ file: lang, lang, key: 'k', body });
   const ok = '<Claim id="c" /> <Cite id="a-2020" />';

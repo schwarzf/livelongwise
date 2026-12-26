@@ -2,12 +2,13 @@
 import { getCollection } from 'astro:content';
 import { evidence } from '../i18n/evidence';
 import type { Lang } from '../i18n';
-interface Props { body: string; lang: Lang }
-const { body, lang } = Astro.props;
+interface Props { body?: string; sources?: string[]; lang: Lang }
+const { body = '', sources: direct = [], lang } = Astro.props;
 const t = evidence[lang];
 const ids = (tag: string) => [...body.matchAll(new RegExp(`<${tag}\\s+id="([^"]+)"`, 'g'))].map((m) => m[1]);
 const claimIds = ids('Claim');
 const used = new Set([
+  ...direct,
   ...ids('Cite'),
   ...(await getCollection('claims', (c) => claimIds.includes(c.id))).flatMap((c) => c.data.sources),
 ]);

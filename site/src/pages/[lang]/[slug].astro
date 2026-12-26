@@ -1,6 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Cite from '../../components/Cite.astro';
+import Confidence from '../../components/Confidence.astro';
 import Claim from '../../components/Claim.astro';
 import IqPromo from '../../components/IqPromo.astro';
 import Legend from '../../components/Legend.astro';
@@ -14,7 +15,8 @@ import TypeTest from '../../components/TypeTest.astro';
 import References from '../../components/References.astro';
 import Base from '../../layouts/Base.astro';
 import { articlePath, contactEmail, href, langs, planned, ui, type Lang } from '../../i18n';
-import { readNext } from '../../i18n/topics';
+import { knowledge, thesesPaths } from '../../i18n/knowledge';
+import { readNext, theses } from '../../i18n/topics';
 import { evidence } from '../../i18n/evidence';
 
 export const getStaticPaths = async () => {
@@ -40,9 +42,13 @@ const { Content, headings = [] } = article ? await render(article) : {};
 const toc = headings.filter((h) => h.depth === 2);
 const heading = article?.data.title ?? page!.title;
 const more = article?.data.kind === 'topic' ? await readNext(lang, article) : [];
+const own = article?.data.kind === 'topic' ? (await theses()).filter((x) => x.article === article.data.key) : [];
+const ids = (tag: string) => [...(article?.body ?? '').matchAll(new RegExp(`<${tag}\\s+id="([^"]+)"`, 'g'))].map((m) => m[1]);
+const claimIds = ids('Claim');
+const citations = [...new Set([...ids('Cite'), ...(await getCollection('claims', (c) => claimIds.includes(c.id))).flatMap((c) => c.data.sources)])];
 const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[lang].reportSubject}: ${heading}`)}`;
 ---
-<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} seoTitle={article?.data.seoTitle} updated={article?.data.kind === 'topic' || article?.data.key === 'evidence' ? article.data.updated : undefined} description={article?.data.description} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
+<Base lang={lang} title={heading} heading={heading} lead={article?.data.description ?? page!.text} seoTitle={article?.data.seoTitle} updated={article?.data.kind === 'topic' || article?.data.key === 'evidence' ? article.data.updated : undefined} description={article?.data.description} published={article?.data.published} category={article?.data.category} citations={citations} paths={paths} scene={article?.data.scene} noindex={!article || ['imprint', 'privacy'].includes(article.data.key)} notice={article ? (article.data.kind === 'topic' ? t.pilotNotice : undefined) : t.notice}>
   {article && Content && (
     <div class="wrap layout">
       <nav class="toc" aria-label={evidence[lang].toc}>
@@ -52,6 +58,11 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
       <div class="content">
         <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, CoinFlip, Drawing, MythQuiz, TypeTest }} /></article>
         <References body={article.body ?? ''} lang={lang} />
+        {own.length > 0 && (
+          <section class="own"><h2>{knowledge[lang].articleTheses}</h2>
+            {own.map((x) => <div><h3><a href={`${href(thesesPaths[lang])}#${x.id}`}>{x.title[lang]}</a></h3><Confidence value={x.confidence} lang={lang} /></div>)}
+          </section>
+        )}
         {article.data.kind === 'topic' && <p>{evidence[lang].reportText} <a href={report}>{evidence[lang].report}</a></p>}
         {article.data.kind === 'topic' && <IqPromo lang={lang} />}
         {more.length > 0 && <section class="more"><h2>{t.more}</h2><ul>{more.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.seoTitle ?? a.data.title}</a></li>)}</ul></section>}

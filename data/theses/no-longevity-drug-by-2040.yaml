@@ -1,0 +1,48 @@
+id: no-longevity-drug-by-2040
+title:
+  de: "Bis 2040 verlängert keine Pille nachweislich das Leben Gesunder"
+  en: "By 2040, no pill will be proven to extend healthy lives"
+summary:
+  de: "Alle paar Monate wird ein Durchbruch gegen das Altern verkündet. Wir wetten dagegen: Bis Ende 2040 wird kein Mittel in einem Versuch mit gesunden Menschen gezeigt haben, dass sie damit länger leben."
+  en: "Every few months, a breakthrough against ageing is announced. We bet against it: by the end of 2040, no drug will have shown in a trial that healthy people live longer with it."
+article: maximum-lifespan
+confidence: 80
+pro:
+  - text:
+      de: "Selbst zu Rapamycin, dem bekanntesten Kandidaten, fand eine Übersicht 19 Studien am Menschen. Sie maßen Körperwerte und Krankheitszeichen, nicht die Lebensdauer."
+      en: "Even for rapamycin, the best-known candidate, a review found 19 human studies. They measured body functions and signs of disease, not lifespan."
+    sources: [lee-2024]
+  - text:
+      de: "Bei Multivitaminen brauchte es viele Versuche mit Zehntausenden Menschen, um zu zeigen, dass sie nichts bringen."
+      en: "For multivitamins, it took many trials with tens of thousands of people to show that they do nothing."
+    sources: [macpherson-2013]
+  - text:
+      de: "Gesunde sterben selten. Ein Nachweis braucht deshalb sehr viele Menschen, sehr viele Jahre und sehr viel Geld."
+      en: "Healthy people rarely die. Proof therefore needs very many people, very many years and a great deal of money."
+    sources: []
+contra:
+  - text:
+      de: "Rapamycin verbesserte auch bei Gesunden einzelne Werte, etwa beim Immunsystem. Das könnte ein erstes Zeichen sein."
+      en: "Rapamycin improved some measures in healthy people too, for example in the immune system. That could be an early sign."
+    sources: [lee-2024]
+  - text:
+      de: "Vielleicht zeigt ein bekanntes Mittel, etwa gegen Diabetes oder Übergewicht, den Nutzen nebenbei."
+      en: "Perhaps a familiar drug, for example against diabetes or obesity, will show the benefit along the way."
+    sources: []
+refute:
+  de: "Ein Versuch mit Zufallsgruppen bis Ende 2040, in dem gesunde Menschen mit einem Mittel nachweislich seltener sterben."
+  en: "A randomised trial by the end of 2040 in which healthy people taking a drug demonstrably die less often."
+action:
+  de: "Warte nicht auf die Pille. Nicht rauchen, Blutdruck kennen und stark bleiben kannst du heute."
+  en: "Do not wait for the pill. Not smoking, knowing your blood pressure and staying strong are things you can do today."
+warning:
+  de: "Nimm keine Mittel gegen das Altern auf eigene Faust."
+  en: "Do not take drugs against ageing on your own."
+status: open
+published: "2026-12-26"
+history:
+  - date: "2026-12-26"
+    confidence: 80
+    reason:
+      de: "Erste Einschätzung"
+      en: "First assessment"

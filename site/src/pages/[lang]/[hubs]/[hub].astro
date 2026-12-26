@@ -1,0 +1,28 @@
+---
+// Themenseite: alle Artikel eines Bereichs und die am besten belegten Aussagen daraus.
+import Base from '../../../layouts/Base.astro';
+import Findings from '../../../components/Findings.astro';
+import { articlePath, href, langs, type Lang } from '../../../i18n';
+import { findingsPaths, hubPath, hubTexts, knowledge } from '../../../i18n/knowledge';
+import { categories, findings, hubs, topics } from '../../../i18n/topics';
+
+export const getStaticPaths = async () => (await Promise.all(langs.map(async (lang) => (await hubs(lang)).map((category) => {
+  const [, group, hub] = hubPath(lang, category).split('/');
+  return { params: { lang, hubs: group, hub }, props: { lang, category } };
+})))).flat();
+const { lang, category } = Astro.props;
+const t = knowledge[lang];
+const text = hubTexts[lang][category];
+const name = categories[lang][category];
+const articles = (await topics(lang)).filter((a) => a.data.category === category);
+const best = (await findings(lang)).filter((f) => f.category === category && f.verdict === 'supported');
+const paths = Object.fromEntries(langs.map((l) => [l, hubPath(l, category)])) as Record<Lang, string>;
+---
+<Base lang={lang} title={name} heading={name} seoTitle={text.seo} lead={text.text} description={text.text} notice={t.findingsNotice} paths={paths}>
+  <div class="wrap">
+    <h2>{t.hubArticles}</h2>
+    <ul class="planned">{articles.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a><p>{a.data.description}</p></li>)}</ul>
+    {best.length > 0 && <Fragment><h2>{t.hubFindings}</h2><Findings items={best} lang={lang} /></Fragment>}
+    <p><a href={href(findingsPaths[lang])}>{t.hubMore}</a></p>
+  </div>
+</Base>

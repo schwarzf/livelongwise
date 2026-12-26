@@ -1,0 +1,10 @@
+---
+// Aussagen mit Urteil. Jede Überschrift führt zur vollständigen Aussage im Artikel.
+import { href, type Lang } from '../i18n';
+import type { findings } from '../i18n/topics';
+interface Props { items: Awaited<ReturnType<typeof findings>>; lang: Lang }
+const { items, lang } = Astro.props;
+---
+<ul class="findings">
+  {items.map(({ claim, path }) => <li><a href={href(path)}>{claim.short[lang]}</a><p>{claim.statement[lang]}</p></li>)}
+</ul>

@@ -3,12 +3,18 @@ import IqPromo from '../../components/IqPromo.astro';
 import Legend from '../../components/Legend.astro';
 import Base from '../../layouts/Base.astro';
 import { articlePath, planned, href, langs, ui } from '../../i18n';
-import { categories, newest, topics } from '../../i18n/topics';
+import Confidence from '../../components/Confidence.astro';
+import { findingsPaths, hubPath, knowledge, thesesPaths } from '../../i18n/knowledge';
+import { categories, findings, hubs, newest, theses, topics, type Category } from '../../i18n/topics';
 
 export const getStaticPaths = () => langs.map((lang) => ({ params: { lang }, props: { lang } }));
 const { lang } = Astro.props;
 const t = ui[lang];
 const articles = await topics(lang);
+const k = knowledge[lang];
+const withHub = await hubs(lang);
+const claims = await findings(lang);
+const latest = (await theses()).slice(0, 3);
 const groups = Object.entries(categories[lang]).map(([key, name]) => ({ key, name, items: articles.filter((a) => a.data.category === key) })).filter((g) => g.items.length);
 ---
 <Base lang={lang} heading={t.heading} lead={t.intro} paths={{ de: 'de/', en: 'en/' }}>
@@ -21,11 +27,18 @@ const groups = Object.entries(categories[lang]).map(([key, name]) => ({ key, nam
         <div><p>{a.data.description}</p><p style="margin-top:1rem"><a class="button" href={href(articlePath(a.id))}>{t.read}: {a.data.title}</a></p></div>
       </div>
     ))}
+    <h2>{k.knowledge}</h2>
+    <div class="knowledge">
+      <section><h3>{k.findings}</h3><p>{k.findingsLead.replace('{n}', String(claims.length))}</p><p><a class="button" href={href(findingsPaths[lang])}>{k.findings}</a></p></section>
+      <section><h3>{k.theses}</h3><p>{k.thesesLead}</p>
+        <ul>{latest.map((x) => <li><a href={`${href(thesesPaths[lang])}#${x.id}`}>{x.title[lang]}</a><Confidence value={x.confidence} lang={lang} /></li>)}</ul>
+        <p><a href={href(thesesPaths[lang])}>{k.allTheses}</a></p></section>
+    </div>
     <h2>{t.allArticles}</h2>
     <div class="topics">
       {groups.map((g) => (
         <section aria-labelledby={`topic-${g.key}`}>
-          <h3 id={`topic-${g.key}`}>{g.name}</h3>
+          <h3 id={`topic-${g.key}`}>{withHub.includes(g.key as Category) ? <a class="hub" href={href(hubPath(lang, g.key as Category))}>{g.name}</a> : g.name}</h3>
           <ul>{g.items.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul>
         </section>
       ))}

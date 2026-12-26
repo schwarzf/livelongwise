@@ -1,0 +1,37 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { articlePath, href, type Lang } from '../i18n';
+import { knowledge } from '../i18n/knowledge';
+import { topics } from '../i18n/topics';
+import Cite from './Cite.astro';
+import Confidence from './Confidence.astro';
+interface Props { thesis: CollectionEntry<'theses'>['data']; lang: Lang }
+const { thesis, lang } = Astro.props;
+const t = knowledge[lang];
+const article = (await topics(lang)).find((a) => a.data.key === thesis.article)!;
+const day = (d: string) => new Date(d).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' });
+---
+<section class="thesis" aria-labelledby={thesis.id}>
+  <h2 id={thesis.id}>{thesis.title[lang]}</h2>
+  <Confidence value={thesis.confidence} lang={lang} />
+  {thesis.status !== 'open' && <p><strong>{t.status[thesis.status]}</strong></p>}
+  <p class="lead">{thesis.summary[lang]}</p>
+  <div class="sides">
+    {(['pro', 'contra'] as const).map((side) => (
+      <div class={side}>
+        <h3>{t[side]}</h3>
+        <ul>{thesis[side].map((a) => <li>{a.text[lang]} {a.sources.length ? a.sources.map((s) => <Fragment><Cite id={s} />{' '}</Fragment>) : <span class="small">({t.own})</span>}</li>)}</ul>
+      </div>
+    ))}
+  </div>
+  <h3>{t.refute}</h3>
+  <p>{thesis.refute[lang]}</p>
+  <h3>{t.action}</h3>
+  <p>{thesis.action[lang]}</p>
+  {thesis.warning && <div class="warn"><p>{thesis.warning[lang]}</p></div>}
+  <details>
+    <summary>{t.history}</summary>
+    <ul>{thesis.history.map((h) => <li><time datetime={h.date}>{day(h.date)}</time>: {t.of.replace('{n}', String(h.confidence))}. {h.reason[lang]}.</li>)}</ul>
+  </details>
+  <p>{t.background}: <a href={href(articlePath(article.id))}>{article.data.title}</a></p>
+</section>

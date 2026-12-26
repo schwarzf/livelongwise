@@ -14,6 +14,7 @@ site/      Astro-Website → GitHub Pages
 | `data/schema.mjs` | Datenmodell und Berechnung der Ampel |
 | `data/sources/` | Eine YAML-Datei je Quelle |
 | `data/claims/<thema>/` | Eine YAML-Datei je Aussage |
+| `data/theses/` | Eine YAML-Datei je These: Argumente, Gegenargumente, Zuversicht, Verlauf |
 | `scripts/` | Prüfung der Daten, Import aus PubMed |
 | `site/` | Website, Artikel in `site/src/content/articles/<sprache>/` |
 | `docs/` | Regeln und Entscheidungen |
@@ -26,6 +27,18 @@ site/      Astro-Website → GitHub Pages
 
 ## Stand
 Umgesetzt: Datenmodell, Prüfung, Artikelseiten mit Evidenz-Ampel, Deployment.
+
+## Wissen über Artikel hinaus
+
+| Seite | Entsteht aus |
+|---|---|
+| `/de/was-wirkt/` | allen Aussagen, die in Artikeln stehen, sortiert nach Urteil |
+| `/de/thesen/` | `data/theses/`, Regeln in `docs/editorial-guidelines.md` |
+| `/de/themen/…/` | allen Artikeln eines Bereichs, automatisch ab drei Artikeln (`hubMinimum`) |
+| `/de/feed.xml` | den 30 neuesten Artikeln |
+
+Texte und Adressen stehen in `site/src/i18n/knowledge.ts`, die Auswahl in `site/src/i18n/topics.ts`. Neue Artikel und Aussagen erscheinen dort von selbst. `tests/knowledge.test.mjs` prüft Inhalt, Verlinkung, strukturierte Daten und Seitengröße. Werden die Thesen zahlreich (etwa ab 15), je These eine eigene Seite anlegen und die Sprungmarken weiterleiten.
+
 ## IQ-Test
 
 `site/src/iq/quiz.mjs` enthält Aufgaben und Auswertung, `draw.mjs` die Zeichnungen, `app.ts` die Bedienung, `site/src/i18n/iq.ts` alle Texte.

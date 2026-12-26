@@ -1,0 +1,8 @@
+---
+import type { Lang } from '../i18n';
+import { knowledge } from '../i18n/knowledge';
+interface Props { value: number; lang: Lang }
+const { value, lang } = Astro.props;
+const t = knowledge[lang];
+---
+<p class="confidence"><span>{t.confidence}: <strong>{t.of.replace('{n}', String(value))}</strong></span><span class="meter" aria-hidden="true"><span style={`width:${value}%`}></span></span></p>

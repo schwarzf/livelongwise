@@ -1,0 +1,41 @@
+id: upf-overeating
+title:
+  de: "Fertigessen ist vor allem eine Kalorienfalle, kein Gift"
+  en: "Ultra-processed food is mainly a calorie trap, not a poison"
+summary:
+  de: "Hochverarbeitetes gilt inzwischen fast als Giftstoff. Wir vermuten: Der größte Schaden entsteht, weil man davon leicht zu viel isst und dafür Besseres weglässt. Zusatzstoffe spielen eine kleinere Rolle."
+  en: "Ultra-processed food is now treated almost like a toxin. We suspect that most of the harm arises because it is easy to eat too much of it and leave out better food. Additives play a smaller part."
+article: dietary-patterns
+confidence: 65
+pro:
+  - text:
+      de: "Im Versuch aßen Menschen mit Hochverarbeitetem rund 500 Kilokalorien am Tag mehr und nahmen zu. Wer mehr aß, nahm mehr zu."
+      en: "In a trial, people ate about 500 more kilocalories a day on ultra-processed food and gained weight. Those who ate more gained more."
+    sources: [hall-2019]
+  - text:
+      de: "Folgte das Hochverarbeitete den Ernährungsempfehlungen, nahmen die Menschen in acht Wochen sogar etwas ab."
+      en: "When the ultra-processed food followed dietary guidelines, people even lost a little weight over eight weeks."
+    sources: [dicken-2025]
+contra:
+  - text:
+      de: "In derselben Studie nahmen sie mit wenig Verarbeitetem doppelt so viel ab. Die Verarbeitung macht also auch bei guter Auswahl einen Unterschied."
+      en: "In the same trial they lost twice as much on minimally processed food. So processing matters even when the food is well chosen."
+    sources: [dicken-2025]
+  - text:
+      de: "Hoher Konsum hängt mit vielen Krankheiten zusammen, auch mit psychischen. Ob das allein am Zuvielessen liegt, ist offen. Die meisten dieser Daten sind schwach."
+      en: "High intake is linked to many diseases, including mental ones. Whether overeating alone explains this is open. Most of these data are weak."
+    sources: [lane-2024]
+refute:
+  de: "Versuche mit genau gleicher Kalorienmenge und gleichen Nährstoffen, in denen Hochverarbeitetes trotzdem deutlich schadet."
+  en: "Trials with exactly the same calories and nutrients in which ultra-processed food still does clear harm."
+action:
+  de: "Hab keine Angst vor einzelnen Produkten. Achte auf die, von denen du nicht aufhören kannst: Kauf sie seltener und in kleinen Packungen."
+  en: "Do not fear single products. Watch out for the ones you cannot stop eating: buy them less often and in small packs."
+status: open
+published: "2026-12-26"
+history:
+  - date: "2026-12-26"
+    confidence: 65
+    reason:
+      de: "Erste Einschätzung"
+      en: "First assessment"

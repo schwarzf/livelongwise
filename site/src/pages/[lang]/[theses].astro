@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import References from '../../components/References.astro';
+import Thesis from '../../components/Thesis.astro';
+import { contactEmail, langs } from '../../i18n';
+import { evidence } from '../../i18n/evidence';
+import { knowledge, thesesPaths } from '../../i18n/knowledge';
+import { theses } from '../../i18n/topics';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang, theses: thesesPaths[lang].split('/')[1] }, props: { lang } }));
+const { lang } = Astro.props;
+const t = knowledge[lang];
+const list = await theses();
+const sources = list.flatMap((x) => [...x.pro, ...x.contra].flatMap((a) => a.sources));
+const updated = list.flatMap((x) => x.history.map((h) => h.date)).sort().at(-1)!;
+const published = list.map((x) => x.published).sort()[0];
+---
+<Base lang={lang} title={t.theses} heading={t.theses} seoTitle={t.thesesSeo} lead={t.thesesLead} description={t.thesesLead} notice={t.thesesNotice} paths={thesesPaths} published={published} updated={updated} citations={sources}>
+  <div class="wrap layout">
+    <nav class="toc" aria-label={evidence[lang].toc}>
+      <strong>{evidence[lang].toc}</strong>
+      <ul>{list.map((x) => <li><a href={`#${x.id}`}>{x.title[lang]}</a></li>)}</ul>
+    </nav>
+    <div class="content">
+      <article>
+        <div class="summary"><h2>{t.thesesHow}</h2>{t.thesesHowText.map((p) => <p>{p}</p>)}</div>
+        {list.map((thesis) => <Thesis thesis={thesis} lang={lang} />)}
+        <h2 id="doctor">{t.doctorTitle}</h2>
+        <p>{t.doctor}</p>
+      </article>
+      <References sources={sources} lang={lang} />
+      <p>{evidence[lang].reportText} <a href={`mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[lang].reportSubject}: ${t.theses}`)}`}>{evidence[lang].report}</a></p>
+    </div>
+  </div>
+</Base>

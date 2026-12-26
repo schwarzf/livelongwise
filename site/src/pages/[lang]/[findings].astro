@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import Bars from '../../components/Bars.astro';
+import Findings from '../../components/Findings.astro';
+import Verdict from '../../components/Verdict.astro';
+import { langs } from '../../i18n';
+import { evidence, verdicts } from '../../i18n/evidence';
+import { findingsPaths, knowledge } from '../../i18n/knowledge';
+import { categories, findings } from '../../i18n/topics';
+
+export const getStaticPaths = () => langs.map((lang) => ({ params: { lang, findings: findingsPaths[lang].split('/')[1] }, props: { lang } }));
+const { lang } = Astro.props;
+const t = knowledge[lang];
+const all = await findings(lang);
+const n = (text: string) => text.replace('{n}', String(all.length));
+const groups = verdicts.map((v) => ({ v, items: all.filter((f) => f.verdict === v) })).filter((g) => g.items.length);
+---
+<Base lang={lang} title={t.findings} heading={t.findings} seoTitle={n(t.findingsSeo)} lead={n(t.findingsLead)} description={n(t.findingsDescription)} notice={t.findingsNotice} paths={findingsPaths}>
+  <div class="wrap layout">
+    <nav class="toc" aria-label={evidence[lang].toc}>
+      <strong>{evidence[lang].toc}</strong>
+      <ul>{groups.map((g) => <li><a href={`#${g.v}`}>{evidence[lang].verdict[g.v]}</a></li>)}</ul>
+    </nav>
+    <div class="content">
+      <div class="summary"><h2>{t.findingsHow}</h2><p>{t.findingsHowText}</p></div>
+      <Bars title={t.findingsChart} rows={groups.map((g) => ({ label: evidence[lang].verdict[g.v], value: g.items.length, text: String(g.items.length), strong: g.v === 'supported' }))} />
+      {groups.map((g) => (
+        <section aria-labelledby={g.v}>
+          <h2 id={g.v}><Verdict value={g.v} lang={lang} /></h2>
+          {Object.entries(categories[lang]).map(([key, name]) => ({ name, items: g.items.filter((f) => f.category === key) })).filter((c) => c.items.length)
+            .map((c) => <Fragment><h3>{c.name}</h3><Findings items={c.items} lang={lang} /></Fragment>)}
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,41 @@
+id: loneliness-is-a-signal
+title:
+  de: "Einsamkeit macht weniger krank, als überall steht"
+  en: "Loneliness makes us less ill than everyone says"
+summary:
+  de: "Einsame Menschen sterben früher, das ist gut dokumentiert. Wir vermuten aber: Ein großer Teil davon ist nicht die Einsamkeit selbst. Armut, Depression und schon vorhandene Krankheiten machen einsam und zugleich krank."
+  en: "Lonely people die earlier, that is well documented. But we suspect that much of this is not due to loneliness itself. Poverty, depression and existing illness make people both lonely and ill."
+article: maximum-lifespan
+confidence: 60
+pro:
+  - text:
+      de: "Britische Daten zeigen den Widerspruch: Einsamkeit hing mit 30 Krankheiten zusammen. Bei 20 von 26 genetisch prüfbaren fand sich kein Hinweis auf eine Ursache, auch nicht bei Herzkrankheiten und Typ-2-Diabetes."
+      en: "UK data show the contradiction: loneliness was linked to 30 diseases. For 20 of the 26 that could be tested genetically, there was no sign that it was a cause, including heart disease and type 2 diabetes."
+    sources: [liang-2024]
+  - text:
+      de: "In derselben Studie erklärten Lebensumstände, Gewohnheiten, depressive Beschwerden und Vorerkrankungen den Zusammenhang weitgehend."
+      en: "In the same study, living conditions, habits, depressive symptoms and existing illness largely explained the link."
+    sources: [liang-2024]
+contra:
+  - text:
+      de: "Über viele Studien hinweg liegt das Sterberisiko bei Einsamkeit rund 14 % höher, bei wenig Kontakten rund 35 %. Dass alles daran Verzerrung ist, wäre überraschend."
+      en: "Across many studies, the risk of death is about 14% higher with loneliness and about 35% higher with few contacts. It would be surprising if all of that were bias."
+    sources: [nakou-2025]
+  - text:
+      de: "Die genetischen Tests betreffen das Gefühl der Einsamkeit, nicht fehlende Kontakte. Wer allein lebt, hat im Notfall niemanden, der Hilfe holt."
+      en: "The genetic tests look at the feeling of loneliness, not at a lack of contacts. People who live alone have nobody to call for help in an emergency."
+    sources: []
+refute:
+  de: "Ein großer Versuch mit Zufallsgruppen, in dem Hilfe gegen Einsamkeit Krankheiten oder Todesfälle verringert."
+  en: "A large randomised trial in which help against loneliness reduces disease or deaths."
+action:
+  de: "Pflege Freundschaften, weil sie das Leben schöner machen. Das reicht als Grund. Und wenn du dich lange einsam fühlst, lass auch Stimmung, Schlaf und körperliche Beschwerden abklären."
+  en: "Look after your friendships because they make life better. That is reason enough. And if you feel lonely for a long time, have your mood, sleep and physical symptoms checked too."
+status: open
+published: "2026-12-26"
+history:
+  - date: "2026-12-26"
+    confidence: 60
+    reason:
+      de: "Erste Einschätzung"
+      en: "First assessment"

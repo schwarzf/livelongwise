@@ -1,0 +1,48 @@
+id: potassium-salt-beats-pills
+title:
+  de: "Das beste Anti-Aging-Mittel könnte ein Salzstreuer sein"
+  en: "The best anti-ageing product could be a salt shaker"
+summary:
+  de: "Salz, das zum Teil aus Kalium besteht, kostet wenig und senkt den Blutdruck. Wir wetten: Als Standard in Küche und Fertigessen würde es mehr Leben retten als alle Longevity-Pillen zusammen."
+  en: "Salt that is partly made of potassium costs little and lowers blood pressure. Our bet: as the standard in kitchens and ready-made food, it would save more lives than all longevity pills combined."
+article: blood-pressure
+confidence: 60
+pro:
+  - text:
+      de: "In einer Studie mit 20.995 Menschen in China gab es mit Salzersatz 14 % weniger Schlaganfälle und 12 % weniger Todesfälle."
+      en: "In a study of 20,995 people in China, salt substitutes led to 14% fewer strokes and 12% fewer deaths."
+    sources: [neal-2021]
+  - text:
+      de: "Bei älteren Menschen mit normalem Blutdruck entstand mit Salzersatz seltener Bluthochdruck: 12 statt 24 Fälle je 100 Personen und Jahr."
+      en: "Older people with normal blood pressure developed high blood pressure less often with a salt substitute: 12 instead of 24 cases per 100 people a year."
+    sources: [zhang-2024]
+  - text:
+      de: "Multivitamine verlängern das Leben laut Studien dagegen nicht, und für Rapamycin fehlt jeder Nachweis."
+      en: "In studies, by contrast, multivitamins do not extend life, and for rapamycin there is no proof at all."
+    sources: [macpherson-2013, lee-2024]
+contra:
+  - text:
+      de: "Der Nutzen bei Todesfällen hängt fast ganz an dieser einen chinesischen Studie. Ohne sie ist er statistisch nicht mehr belegt."
+      en: "The benefit on deaths rests almost entirely on this one Chinese study. Without it, the effect is no longer statistically supported."
+    sources: [lai-2026]
+  - text:
+      de: "Dort wird viel Salz selbst zugegeben. Für westliche Länder ist die Sicherheit der Belege geringer."
+      en: "People there add much of their salt themselves. For Western countries, the evidence is less certain."
+    sources: [greenwood-2024]
+refute:
+  de: "Eine große Studie in Europa oder den USA, in der Salzersatz Schlaganfälle nicht verringert oder häufiger gefährlich hohe Kaliumwerte auslöst."
+  en: "A large trial in Europe or the USA in which salt substitutes do not reduce strokes or more often cause dangerously high potassium."
+action:
+  de: "Der sichere erste Schritt für alle: weniger Salz und mehr Kräuter, Gemüse und Hülsenfrüchte. Kaliumsalz ist ein möglicher zweiter Schritt, wenn deine Nieren gesund sind."
+  en: "The safe first step for everyone: less salt and more herbs, vegetables and pulses. Potassium salt is a possible second step if your kidneys are healthy."
+warning:
+  de: "Frag vorher ärztlich nach, wenn du nierenkrank bist, Diabetes oder Herzschwäche hast oder Medikamente für Blutdruck, Herz oder Nieren nimmst. Zu viel Kalium kann dann lebensgefährliche Herzrhythmusstörungen auslösen."
+  en: "Ask your doctor first if you have kidney disease, diabetes or heart failure, or take medicines for blood pressure, heart or kidneys. Too much potassium can then cause life-threatening heart rhythm problems."
+status: open
+published: "2026-12-26"
+history:
+  - date: "2026-12-26"
+    confidence: 60
+    reason:
+      de: "Erste Einschätzung"
+      en: "First assessment"

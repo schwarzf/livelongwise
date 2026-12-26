@@ -2,13 +2,13 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parse } from 'yaml';
-import { claimSchema, languages, sourceSchema, topicSchema } from '../data/schema.mjs';
+import { claimSchema, languages, sourceSchema, thesisSchema, topicSchema } from '../data/schema.mjs';
 
 const strongTypes = ['guideline', 'meta-analysis', 'systematic-review', 'rct'];
 const nonHuman = ['animal', 'in-vitro'];
 
 /** Prüft geladene Daten und gibt eine Liste von Fehlern zurück. */
-export function validate({ topics, sources, claims, articles = [] }) {
+export function validate({ topics, sources, claims, articles = [], theses = [] }) {
   const errors = [];
   const load = (schema, items) => {
     const valid = new Map();
@@ -53,6 +53,21 @@ export function validate({ topics, sources, claims, articles = [] }) {
       fail('"reviewed" ist erst möglich, wenn alle Quellen mindestens als Abstract gelesen wurden');
   }
 
+  // Thesen: Belege auf beiden Seiten, nachvollziehbarer Verlauf.
+  for (const thesis of load(thesisSchema, theses).values()) {
+    const fail = (message) => errors.push(`${thesis.file}: ${message}`);
+    if (!articles.some((a) => a.key === thesis.article)) fail(`Artikel "${thesis.article}" fehlt`);
+    for (const side of ['pro', 'contra']) {
+      const refs = thesis[side].flatMap((a) => a.sources);
+      if (!refs.length) fail(`${side} braucht mindestens eine Quelle`);
+      for (const ref of refs) if (!s.has(ref) || s.get(ref).checked.level === 'search-result') fail(`Quelle "${ref}" fehlt oder ist nicht gelesen`);
+    }
+    const dates = thesis.history.map((h) => h.date);
+    if (dates.join() !== [...dates].sort().join()) fail('history ist nicht nach Datum sortiert');
+    if (dates[0] !== thesis.published) fail('history beginnt nicht mit der Veröffentlichung');
+    if (thesis.history.at(-1).confidence !== thesis.confidence) fail('confidence passt nicht zum letzten Eintrag in history');
+  }
+
   // Artikel: jede Sprache vorhanden, gleiche Belege, nur geprüfte Aussagen und gelesene Quellen.
   const byKey = new Map();
   for (const { file, lang, key, body } of articles) {
@@ -79,6 +94,7 @@ export function loadAll(root) {
     topics: parse(readFileSync(join(root, 'research/topics.yaml'), 'utf8')).map((data) => ({ file: 'research/topics.yaml', data })),
     sources: yaml('data/sources'),
     claims: yaml('data/claims'),
+    theses: yaml('data/theses'),
     articles: languages.flatMap((lang) => {
       const dir = join('site/src/content/articles', lang);
       return readdirSync(join(root, dir)).filter((f) => f.endsWith('.mdx')).map((f) => {
@@ -96,5 +112,5 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
     console.error(errors.join('\n'));
     process.exit(1);
   }
-  console.log(`OK: ${data.topics.length} Themen, ${data.sources.length} Quellen, ${data.claims.length} Aussagen, ${data.articles.length} Artikelfassungen`);
+  console.log(`OK: ${data.topics.length} Themen, ${data.sources.length} Quellen, ${data.claims.length} Aussagen, ${data.theses.length} Thesen, ${data.articles.length} Artikelfassungen`);
 }

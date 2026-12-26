@@ -7,6 +7,7 @@
 - [x] Schlaf
 - [x] Ernährung, Krafttraining, Blutdruck, Alkohol
 - [x] Umschalter hell/dunkel, Suchmaschinen-Angaben, Tests der gebauten Website
+- [x] Thesen, Gesamtübersicht der Aussagen, Themenseiten, Feed (2026-12-26)
 - [ ] Übrige Themen mit Priorität 1
 - [x] Impressum
 - [x] Datenschutzerklärung

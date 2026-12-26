@@ -39,6 +39,32 @@ export const claimSchema = z.strictObject({
   updated: date,
 });
 
+/** Ein Argument für oder gegen eine These. Ohne Quelle ist es eine eigene Überlegung und wird so gekennzeichnet. */
+const argument = z.strictObject({ text: translated, sources: z.array(id).default([]) });
+
+/** These: gewagter als eine Aussage, dafür mit Gegenargumenten, Zuversicht und Bedingung, unter der sie fällt. */
+export const thesisSchema = z.strictObject({
+  id,
+  title: translated,
+  // Warum das überrascht und was genau behauptet wird.
+  summary: translated,
+  // Artikel, zu dem die These gehört (`key`).
+  article: id,
+  // Eigene Einschätzung in Prozent. Sicherheit (0 oder 100) gibt es nicht.
+  confidence: z.number().int().min(5).max(95),
+  pro: z.array(argument).min(2),
+  contra: z.array(argument).min(1),
+  // Was müsste passieren, damit wir die These aufgeben?
+  refute: translated,
+  action: translated,
+  // Warnhinweis, falls jemand aus der These etwas Riskantes ableiten könnte.
+  warning: translated.optional(),
+  status: z.enum(['open', 'confirmed', 'refuted']),
+  published: date,
+  // Jede Änderung der Zuversicht bleibt sichtbar, älteste zuerst.
+  history: z.array(z.strictObject({ date, confidence: z.number().int().min(5).max(95), reason: translated })).min(1),
+});
+
 export const topicSchema = z.strictObject({
   id,
   title: translated,

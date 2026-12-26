@@ -1,7 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { claimSchema, sourceSchema } from '../../data/schema.mjs';
+import { claimSchema, sourceSchema, thesisSchema } from '../../data/schema.mjs';
 
 const byFileName = ({ entry }: { entry: string }) => entry.split('/').pop()!.replace(/\.yaml$/, '');
 
@@ -27,4 +27,5 @@ export const collections = {
   }),
   sources: defineCollection({ loader: glob({ pattern: '*.yaml', base: '../data/sources', generateId: byFileName }), schema: sourceSchema }),
   claims: defineCollection({ loader: glob({ pattern: '**/*.yaml', base: '../data/claims', generateId: byFileName }), schema: claimSchema }),
+  theses: defineCollection({ loader: glob({ pattern: '*.yaml', base: '../data/theses', generateId: byFileName }), schema: thesisSchema }),
 };

@@ -19,9 +19,9 @@ for (const lang of ['de', 'en']) test(`Startseite und Weiterlesen (${lang}): neu
   const home = parse(read(`dist/${lang}/index.html`));
   const top = links(home, '.feature a');
   assert.deepEqual(top.map((l) => info[l].date), all.map((l) => info[l].date).sort().reverse().slice(0, 4));
-  assert.deepEqual(links(home, '.topics a').sort(), [...all].sort());
+  assert.deepEqual(links(home, '.topics li a').sort(), [...all].sort());
   for (const group of home.querySelectorAll('.topics section')) {
-    const list = links(group, 'a');
+    const list = links(group, 'li a');
     newestFirst(list, group.querySelector('h3').text);
     assert.equal(new Set(list.map((l) => info[l].category)).size, 1);
   }

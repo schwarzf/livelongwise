@@ -25,6 +25,21 @@
 - Angaben, die nur aus Suchergebnissen stammen, werden direkt im Artikel gekennzeichnet, nicht nur in `data/sources/`.
 - Unter jedem Artikel steht „Fehler melden“ per E-Mail. Gemeldete Fehler zuerst in `data/` prüfen, dann in beiden Sprachen korrigieren.
 
+## Thesen
+
+Eine Aussage gibt wieder, was Studien zeigen. Eine These (`data/theses/`) sagt, was wir daraus schließen, und darf gewagt sein. Ziel ist Wissensgewinn, nicht Aufmerksamkeit.
+
+- **Streitbar und prüfbar:** Vernünftige Fachleute könnten widersprechen, und es gibt eine Beobachtung, die uns umstimmen würde (`refute`). Möglichst mit Jahreszahl oder messbarem Ergebnis.
+- **Beide Seiten:** mindestens zwei Argumente dafür und eines dagegen, beide Seiten mit gelesenen Quellen. Zuerst gezielt nach dem stärksten Gegenbeleg suchen. Argumente ohne Quelle erscheinen automatisch als „eigene Überlegung“.
+- **Zuversicht** (`confidence`) ist eine eigene Schätzung. Richtwerte: 55 leichte Tendenz, 65 klare Tendenz, 80 würde uns sehr überraschen, wenn nicht. Ändert sie sich, neuer Eintrag in `history`, alte Einträge bleiben. Widerlegte Thesen werden als `refuted` gezeigt und nicht gelöscht.
+- **Nie riskant:** keine These, die von Behandlung, Impfung, Vorsorge oder Medikamenten abrät oder zu Medikamenten, Mitteln oder extremem Verhalten rät. Könnte jemand etwas Riskantes ableiten, gehört eine Warnung dazu (`warning`).
+- **Getrennt halten:** In Artikeln stehen Thesen nie als Tatsache. Der Verweis darauf entsteht automatisch über `article`.
+- Höchstens eine neue These pro Woche. Eine vorhandene zu überprüfen ist wertvoller als eine neue.
+
+## Tiefe
+
+Ein guter Artikel beantwortet eine Frage, die andere Seiten offen lassen: Was sagen verschiedene Studienarten dazu, und warum widersprechen sie sich? Mindestens eine zentrale Studie im frei zugänglichen Volltext lesen, absolute Zahlen nennen und zwei bis vier passende Artikel im Text verlinken.
+
 ## Saisonale und aktuelle Themen
 
 - Anlass ist die Jahreszeit oder ein Thema, über das viele gerade sprechen. Der Inhalt bleibt dauerhaft nützlich: Der Artikel erklärt die Belege, nicht die Nachricht.

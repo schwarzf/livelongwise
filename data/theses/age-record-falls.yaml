@@ -1,0 +1,45 @@
+id: age-record-falls
+title:
+  de: "Der Altersrekord von 122 Jahren fällt noch in diesem Jahrhundert"
+  en: "The age record of 122 will fall this century"
+summary:
+  de: "Seit 1997 ist niemand Jeanne Calment nahe genug gekommen. Wir glauben trotzdem, dass bis 2100 jemand nachweislich älter wird. Nicht, weil wir langsamer altern, sondern weil es mehr Versuche gibt."
+  en: "Since 1997, nobody has come close enough to Jeanne Calment. We still believe that someone will provably live longer by 2100. Not because we age more slowly, but because there are more attempts."
+article: maximum-lifespan
+confidence: 75
+pro:
+  - text:
+      de: "Eine Prognose kommt auf über 99 %, weil weltweit viel mehr Menschen 110 werden."
+      en: "One forecast puts the chance above 99%, because many more people worldwide will reach 110."
+    sources: [pearce-2021]
+  - text:
+      de: "Die Jahrgänge 1910 bis 1950 sterben später als alle vor ihnen und sind für Rekorde noch zu jung."
+      en: "People born between 1910 and 1950 are dying later than everyone before them and are still too young for records."
+    sources: [mccarthy-2023]
+contra:
+  - text:
+      de: "Das höchste Alter ist seit den 1990er-Jahren nicht gestiegen, obwohl es immer mehr Hochbetagte gibt."
+      en: "The highest age has not risen since the 1990s, although there are more and more very old people."
+    sources: [dong-2016]
+  - text:
+      de: "Die Prognose setzt voraus, dass das Sterberisiko ab 110 nicht weiter steigt. Andere Daten sprechen dagegen."
+      en: "The forecast assumes that the risk of death stops rising from 110. Other data contradict this."
+    sources: [gavrilova-2017]
+  - text:
+      de: "Bessere Geburtsregister sortieren falsche Rekorde aus. Das macht echte seltener, als es früher schien."
+      en: "Better birth registers weed out false records. That makes real ones rarer than they used to seem."
+    sources: [gavrilov-2019]
+refute:
+  de: "Bis 2100 wird niemand mit geprüften Papieren älter als 122 Jahre und 164 Tage."
+  en: "By 2100, nobody with verified papers has lived longer than 122 years and 164 days."
+action:
+  de: "Hier gibt es nichts zu tun. Aber heb deine Geburtsurkunde gut auf."
+  en: "There is nothing to do here. But keep your birth certificate safe."
+status: open
+published: "2026-12-26"
+history:
+  - date: "2026-12-26"
+    confidence: 75
+    reason:
+      de: "Erste Einschätzung"
+      en: "First assessment"
