@@ -17,5 +17,5 @@
 ## Umbenennung in Livelongwise
 
 - [x] Name auf der Website geändert (2026-12-26)
-- [ ] Repo auf GitHub in `livelongwise` umbenennen (Betreiber)
-- [ ] Danach `base` in `site/astro.config.mjs`, Adresse in `README.md` und Paketname anpassen, veröffentlichen, Links prüfen
+- [x] Repo auf GitHub in `livelongwise` umbenennen (Betreiber)
+- [x] Danach `base` in `site/astro.config.mjs`, Adresse in `README.md` und Paketname anpassen, veröffentlichen, Links prüfen
