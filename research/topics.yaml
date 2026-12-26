@@ -19,6 +19,11 @@
   area: lifestyle
   priority: 1
   status: published
+- id: festive-eating
+  title: { de: "Völlegefühl und Festessen", en: "Festive eating and feeling too full" }
+  area: lifestyle
+  priority: 2
+  status: published
 - id: smoking-nicotine
   title: { de: "Rauchen und Nikotin", en: "Smoking and nicotine" }
   area: lifestyle

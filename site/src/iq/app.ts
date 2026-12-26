@@ -64,7 +64,7 @@ function tick() {
 
 function draw(focus = true) {
   const { area, item } = items[current];
-  let prompt = '';
+  let prompt: string;
   let picture = '';
   let option: (i: number) => string;
   if (item.kind === 'patterns') {

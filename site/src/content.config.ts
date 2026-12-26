@@ -17,8 +17,8 @@ export const collections = {
       seoTitle: z.string().max(60).optional(),
       description: z.string().max(170),
       updated: z.string(),
-      // Titelbild: Spaziergang am Tag oder Hütte bei Nacht.
-      scene: z.enum(['walk', 'night']).default('walk'),
+      // Titelbild: Spaziergang am Tag, Hütte bei Nacht oder Spaziergang im Schnee.
+      scene: z.enum(['walk', 'night', 'winter']).default('walk'),
     }),
   }),
   sources: defineCollection({ loader: glob({ pattern: '*.yaml', base: '../data/sources', generateId: byFileName }), schema: sourceSchema }),

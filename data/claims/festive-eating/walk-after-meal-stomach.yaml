@@ -1,0 +1,18 @@
+id: walk-after-meal-stomach
+topic: festive-eating
+short:
+  de: "Spaziergang für den Magen"
+  en: "A walk for the stomach"
+statement:
+  de: "Nach einem langsamen Spaziergang war der Magen etwas schneller halb leer: nach 107 statt 123 Minuten."
+  en: "After a slow walk, the stomach was half empty a little sooner: after 107 instead of 123 minutes."
+certainty: low
+direction: benefit
+basis: causal
+sources: [franke-2008]
+caveat:
+  de: "Nur 10 gesunde Männer. Voll und aufgebläht fühlten sie sich nach dem Spaziergang genauso wie ohne."
+  en: "Only 10 healthy men. They felt just as full and bloated after the walk as without it."
+rationale: "Randomisierte Reihenfolge der Getränke, Spaziergang an eigenem Termin, n = 10, p = 0,02. Symptome unverändert. Sehr klein, deshalb niedrig."
+status: reviewed
+updated: "2026-12-26"

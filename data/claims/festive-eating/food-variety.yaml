@@ -1,0 +1,18 @@
+id: food-variety
+topic: festive-eating
+short:
+  de: "Vielfalt auf dem Buffet"
+  en: "Variety at the buffet"
+statement:
+  de: "Je mehr Verschiedenes auf dem Tisch steht, desto mehr essen Menschen im Schnitt."
+  en: "The more different foods are on the table, the more people eat on average."
+certainty: low
+direction: harm
+basis: causal
+sources: [embling-2021]
+caveat:
+  de: "Die Ergebnisse schwanken stark, und viele Studien haben Schwächen. Vielfalt bei Gemüse ist kein Problem."
+  en: "Results vary widely and many of the studies have weaknesses. Variety in vegetables is not a problem."
+rationale: "30 Studien, g = 0,405 (0,259 bis 0,552), I2 = 84 %, hohes Verzerrungsrisiko, deshalb niedrig. Bezug: Mehressen beim Festmahl, nicht Krankheit."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,25 @@
+---
+// Mythos-Quiz. Ohne JavaScript stehen alle Auflösungen offen da.
+import { quizTexts } from '../i18n/quiz';
+import type { Lang } from '../i18n';
+interface Props { title: string; items: { text: string; fact: boolean; why: string }[] }
+const { title, items } = Astro.props;
+const t = quizTexts[Astro.params.lang as Lang];
+---
+<section class="play" data-myths data-texts={JSON.stringify(t)}>
+  <h3>{title}</h3>
+  <p class="small">{t.private}</p>
+  {items.map((q, i) => (
+    <div class="ask" data-fact={String(q.fact)}>
+      <p><strong>{i + 1}. {q.text}</strong></p>
+      <div class="picks" hidden>
+        <button type="button" data-pick="true">{t.fact}</button>
+        <button type="button" data-pick="false">{t.myth}</button>
+      </div>
+      <p class="why" role="status"><strong>{q.fact ? t.factAnswer : t.mythAnswer}</strong> <span>{q.why}</span></p>
+    </div>
+  ))}
+  <p class="total" role="status"></p>
+  <button type="button" class="quiet" data-again hidden>{t.again}</button>
+</section>
+<script>import '../quiz/play';</script>

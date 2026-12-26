@@ -1,6 +1,6 @@
 ---
 // Titelbild: Weg durch eine Seenlandschaft. Farben kommen aus global.css und wechseln im Dunkelmodus zur Nacht.
-interface Props { scene: 'walk' | 'night' }
+interface Props { scene: 'walk' | 'night' | 'winter' }
 const { scene } = Astro.props;
 ---
 <svg class="landscape" viewBox="0 0 1440 420" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
@@ -17,7 +17,14 @@ const { scene } = Astro.props;
     <path d="M560 326 582 262 604 326Z" /><path d="M520 324 536 280 552 324Z" />
   </g>
   <g fill="var(--tree-shade)"><path d="M1322 236 1354 345H1326Z" /><path d="M1386 212 1427 352H1391Z" /><path d="M582 262 604 326H585Z" /></g>
-  {scene === 'walk' ? (<g>
+  {scene === 'winter' && (
+    <g fill="#fff" opacity=".9">
+      <path d="M1000 60 960 104 985 98 1003 112 1022 98 1036 106Z" /><path d="M690 150 650 178 680 172 706 184 728 170Z" /><path d="M1300 90 1262 104 1290 106 1312 116 1336 110Z" />
+      <path d="M1322 236 1308 281 1322 276 1337 281Z" /><path d="M1386 212 1369 268 1386 262 1403 268Z" /><path d="M582 262 572 291 582 287 592 291Z" />
+      {[[640, 200], [760, 90], [840, 30], [900, 200], [1060, 30], [1150, 230], [1210, 60], [1390, 60], [1420, 170], [780, 260], [420, 220], [1010, 270], [130, 230]].map(([x, y], i) => <circle cx={x} cy={y} r={i % 3 ? 4 : 6} />)}
+    </g>
+  )}
+  {scene !== 'night' ? (<g>
   <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="9">
     <g stroke="var(--ink)">
       <path d="M868 352 858 376 848 396M868 352 882 372 888 396" /><path d="M930 350 922 372 912 390M930 350 942 370 950 388" />

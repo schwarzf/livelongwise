@@ -16,7 +16,7 @@ interface Props {
   notice?: string;
   heading: string;
   lead?: string;
-  scene?: 'walk' | 'night';
+  scene?: 'walk' | 'night' | 'winter';
   /** Nicht in Suchmaschinen: Platzhalter, Fehlerseite, Impressum und Datenschutz. */
   noindex?: boolean;
   /** Datum der letzten Änderung. Kennzeichnet die Seite als Artikel. */
@@ -90,7 +90,7 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
       </div>
     </header>
     <main id="main">
-      <div class:list={['hero', { night: scene === 'night' }]}>
+      <div class:list={['hero', { night: scene === 'night', winter: scene === 'winter' }]}>
         <Landscape scene={scene} />
         <div class="wrap"><div class="text"><h1>{heading}</h1>{lead && <p>{lead}</p>}</div></div>
       </div>

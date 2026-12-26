@@ -40,7 +40,10 @@ export function validate({ topics, sources, claims, articles = [] }) {
     const fail = (message) => errors.push(`${claim.file}: ${message}`);
     if (!t.has(claim.topic)) fail(`Thema "${claim.topic}" fehlt in research/topics.yaml`);
     const used = [];
-    for (const ref of claim.sources) s.has(ref) ? used.push(s.get(ref)) : fail(`Quelle "${ref}" fehlt oder ist ungültig`);
+    for (const ref of claim.sources) {
+      if (s.has(ref)) used.push(s.get(ref));
+      else fail(`Quelle "${ref}" fehlt oder ist ungültig`);
+    }
     if (!used.length) continue;
     if (['high', 'moderate'].includes(claim.certainty) && !used.some((x) => strongTypes.includes(x.type)))
       fail('hohe/moderate Sicherheit braucht Leitlinie, systematische Übersicht, Meta-Analyse oder RCT');

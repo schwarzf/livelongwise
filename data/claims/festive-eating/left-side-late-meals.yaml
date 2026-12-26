@@ -1,0 +1,18 @@
+id: left-side-late-meals
+topic: festive-eating
+short:
+  de: "Links schlafen, früher essen"
+  en: "Left side and earlier dinners"
+statement:
+  de: "Bei Sodbrennen gelangt nachts weniger Säure in die Speiseröhre, wenn man früher isst, das Kopfende erhöht oder auf der linken Seite schläft."
+  en: "With heartburn, less acid reaches the gullet at night if you eat earlier, raise the head of the bed or sleep on your left side."
+certainty: low
+direction: benefit
+basis: causal
+sources: [ness-jensen-2016, simadibrata-2023]
+caveat:
+  de: "Untersucht an Menschen mit Refluxkrankheit, nicht nach einem einzelnen üppigen Essen. Zur Seitenlage gibt es nur wenige Studien."
+  en: "Studied in people with reflux disease, not after a single big meal. There are only a few studies on sleeping position."
+rationale: "ness-jensen-2016: RCTs, spätes Essen +5,2 Prozentpunkte Säurezeit im Liegen, erhöhtes Kopfende 15 statt 21 %. simadibrata-2023: zwei nicht randomisierte Studien und ein RCT. Indirekt und klein, deshalb niedrig."
+status: reviewed
+updated: "2026-12-26"

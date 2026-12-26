@@ -3,8 +3,10 @@
 interface Props { title: string; rows: { label: string; value: number; text: string; strong?: boolean }[] }
 const { title, rows } = Astro.props;
 const max = Math.max(...rows.map((r) => r.value));
+// Platz für die längste Beschriftung, damit sie auf dem Handy nicht übersteht.
+const room = Math.max(5, Math.max(...rows.map((r) => r.text.length)) * 0.56 + 0.9);
 ---
-<figure class="bars">
+<figure class="bars" style={`--room:${room}rem`}>
   <figcaption>{title}</figcaption>
   <dl>
     {rows.map((r) => (

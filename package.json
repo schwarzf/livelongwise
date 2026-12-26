@@ -16,11 +16,17 @@
     "test": "node --test scripts/*.test.mjs",
     "source:add": "node --use-env-proxy scripts/add-source.mjs",
     "test:site": "node --test tests/*.test.mjs",
-    "check:sources": "node --use-env-proxy scripts/check-sources.mjs"
+    "check:sources": "node --use-env-proxy scripts/check-sources.mjs",
+    "lint": "eslint . --max-warnings 0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "globals": "^17.15.1",
     "node-html-parser": "^9.0.23",
     "playwright-core": "^1.56.1",
+    "typescript-eslint": "^8.77.0",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },

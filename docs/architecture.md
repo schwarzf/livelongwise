@@ -34,6 +34,15 @@ Umgesetzt: Datenmodell, Prüfung, Artikelseiten mit Evidenz-Ampel, Deployment.
 - Der IQ-Wert ist nicht geeicht: angenommen sind im Schnitt 13 von 24 Punkten. Der Hinweis dazu bleibt direkt beim Ergebnis stehen.
 - `options[0]` ist immer richtig. Neue Aufgaben brauchen eine nachgerechnete Lösung in `tests/iq.test.mjs`. Wer Anzahl, Reihenfolge oder Formel ändert, verändert auch alte geteilte Links.
 
+## Quiz und Bilder in Artikeln
+
+- `<MythQuiz>` (Mythos oder wahr) und `<TypeTest>` (Selbsttest mit Ergebnis je Typ) laufen nur im Browser, speichern und senden nichts. Ohne JavaScript stehen alle Auflösungen offen da. Bei Gesundheitsthemen braucht ein Selbsttest einen Ausgang für Warnzeichen (`alert`).
+- `<Drawing>` enthält eigens gezeichnete Bilder. Regeln für fremde Bilder und das Verzeichnis stehen in `docs/image-licenses.md`.
+
+## ESLint
+
+`npm run lint` prüft JavaScript, TypeScript und Astro (`eslint.config.mjs`). In `site/src` sind Speicher- und Netzwerkzugriffe verboten, weil die Datenschutzerklärung sie ausschließt. Ausgenommen ist nur die gemerkte Darstellung.
+
 Noch nicht umgesetzt: Suche, weitere Rechner, KI-Assistent.
 
 ## Besucherzählung

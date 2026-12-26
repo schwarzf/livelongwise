@@ -1,0 +1,18 @@
+id: walk-after-meal-glucose
+topic: festive-eating
+short:
+  de: "Spaziergang für den Blutzucker"
+  en: "A walk for blood sugar"
+statement:
+  de: "Bewegung direkt nach dem Essen dämpft den Anstieg des Blutzuckers. Schon rund 20 Minuten Gehen helfen, kurze Gehpausen beim Sitzen auch."
+  en: "Moving right after eating dampens the rise in blood sugar. Around 20 minutes of walking already help, and so do short walking breaks while sitting."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [engeroff-2023, gale-2026]
+caveat:
+  de: "Gemessen wurden die Stunden danach. Ob das langfristig gesünder macht, zeigen diese Studien nicht."
+  en: "The studies measured the hours afterwards. They do not show whether this makes you healthier in the long run."
+rationale: "engeroff-2023: 8 RCTs, n = 116, SMD 0,55 gegen Sitzen, hohes Verzerrungsrisiko. gale-2026: 39 Studien, SMD -0,30. Konsistent, akuter Endpunkt, deshalb moderat."
+status: reviewed
+updated: "2026-12-26"

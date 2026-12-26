@@ -1,0 +1,31 @@
+---
+// Selbsttest: Jede Antwort zählt für ein Ergebnis, das häufigste gewinnt. Ohne JavaScript sind alle Ergebnisse sichtbar.
+import { quizTexts } from '../i18n/quiz';
+import type { Lang } from '../i18n';
+interface Props {
+  title: string;
+  intro?: string;
+  questions: { text: string; options: { text: string; type: string }[] }[];
+  results: { type: string; title: string; text: string; alert?: boolean }[];
+}
+const { title, intro, questions, results } = Astro.props;
+for (const q of questions) for (const o of q.options) if (!results.some((r) => r.type === o.type)) throw new Error(`Ergebnis "${o.type}" fehlt`);
+const t = quizTexts[Astro.params.lang as Lang];
+---
+<section class="play" data-types>
+  <h3>{title}</h3>
+  {intro && <p>{intro}</p>}
+  <p class="small">{t.private}</p>
+  {questions.map((q) => (
+    <div class="ask">
+      <p><strong>{q.text}</strong></p>
+      <div class="picks stack" hidden>{q.options.map((o) => <button type="button" data-type={o.type} aria-pressed="false">{o.text}</button>)}</div>
+    </div>
+  ))}
+  <div class="outcome" role="status">
+    <p class="open" hidden>{t.open}</p>
+    {results.map((r) => <div data-result={r.type} class:list={{ alert: r.alert }}><h4>{r.title}</h4><p>{r.text}</p></div>)}
+  </div>
+  <button type="button" class="quiet" data-again hidden>{t.again}</button>
+</section>
+<script>import '../quiz/play';</script>

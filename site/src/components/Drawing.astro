@@ -1,0 +1,44 @@
+---
+// Eigens für Livelongwise gezeichnete Bilder, keine fremden Vorlagen. Farben passen sich hell und dunkel an.
+interface Props { name: 'fondue' | 'cookies'; alt: string; caption?: string }
+const { name, alt, caption } = Astro.props;
+---
+<figure class="drawing">
+  {name === 'fondue' ? (
+    <svg viewBox="0 0 720 300" role="img" aria-label={alt}>
+      <rect width="720" height="300" rx="14" fill="var(--sky-2)" />
+      <rect x="40" y="26" width="150" height="120" rx="6" fill="var(--wood)" /><rect x="50" y="36" width="130" height="100" fill="var(--far-shade)" />
+      <path d="M50 136V112Q80 96 115 110T180 106V136Z" fill="var(--jacket)" /><path d="M115 36V136M50 84H180" stroke="var(--wood)" stroke-width="6" />
+      <g fill="var(--jacket)"><circle cx="72" cy="58" r="3" /><circle cx="98" cy="72" r="2.5" /><circle cx="136" cy="52" r="3" /><circle cx="162" cy="74" r="2.5" /><circle cx="150" cy="96" r="2.5" /></g>
+      <path d="M0 232H720V286Q720 300 706 300H14Q0 300 0 286Z" fill="var(--wood)" /><path d="M0 232H720V244H0Z" fill="var(--roof)" opacity=".45" />
+      <path d="M318 222 330 190H430L442 222M300 228H460" stroke="var(--ink)" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M380 220Q364 206 380 190 396 206 380 220Z" fill="var(--lamp)" />
+      <path d="M280 112H480Q478 190 420 190H340Q282 190 280 112Z" fill="#b5383f" /><path d="M478 130H532" stroke="#8e2a31" stroke-width="15" stroke-linecap="round" />
+      <ellipse cx="380" cy="112" rx="100" ry="20" fill="#8e2a31" /><ellipse cx="380" cy="113" rx="88" ry="14" fill="#f6cf62" />
+      <path d="M306 119Q300 152 314 152 326 152 322 121Z" fill="#f6cf62" />
+      <path d="M404 106 474 24" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" /><path d="M456 45 474 24" stroke="#2f7d62" stroke-width="11" stroke-linecap="round" />
+      <rect x="386" y="88" width="30" height="26" rx="5" fill="#d99a4e" transform="rotate(12 401 101)" /><path d="M384 112Q400 122 416 112L412 120Q400 126 388 119Z" fill="#f6cf62" />
+      <g stroke="var(--muted)" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"><path d="M330 82Q320 66 332 52T330 24" /><path d="M364 76Q354 60 366 46" /></g>
+      <path d="M582 132H638Q640 178 610 180 580 178 582 132Z" fill="var(--jacket)" opacity=".75" /><path d="M583 150H637Q635 178 610 178 585 178 583 150Z" fill="#e9d27c" /><path d="M610 180V228M590 230H630" stroke="var(--jacket)" stroke-width="6" stroke-linecap="round" />
+      <path d="M664 196H692L687 230H669Z" fill="var(--jacket)" opacity=".85" />
+      <path d="M88 184H168Q166 230 128 230 90 230 88 184Z" fill="var(--accent)" /><path d="M166 194Q192 194 184 212 178 222 160 218" stroke="var(--accent)" stroke-width="8" fill="none" /><ellipse cx="128" cy="185" rx="38" ry="7" fill="#7a3f22" />
+      <path d="M116 168Q108 156 118 146M138 168Q130 156 140 146" stroke="var(--muted)" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6" />
+      <g fill="#d99a4e" stroke="#a96b2c" stroke-width="3"><rect x="212" y="206" width="26" height="24" rx="5" /><rect x="236" y="212" width="24" height="20" rx="5" /><rect x="224" y="188" width="24" height="22" rx="5" transform="rotate(-10 236 199)" /></g>
+    </svg>
+  ) : (
+    <svg viewBox="0 0 720 300" role="img" aria-label={alt}>
+      <rect width="720" height="300" rx="14" fill="var(--mid)" />
+      <g fill="var(--tree)"><path d="M0 40 150 0H0Z" /><path d="M720 250 560 300H720Z" /></g>
+      <g stroke="var(--tree)" stroke-width="7" stroke-linecap="round" fill="none"><path d="M20 20Q100 40 170 110M60 34 54 74M94 52 86 96M124 76 114 112M70 36 104 22M104 58 140 48M136 86 170 78" /><path d="M700 282Q620 262 556 196M660 268 668 228M626 246 636 206M596 226 604 190M650 266 614 278M616 244 580 254" /></g>
+      <g fill="var(--accent)"><circle cx="172" cy="116" r="10" /><circle cx="190" cy="102" r="10" /><circle cx="552" cy="190" r="10" /><circle cx="536" cy="206" r="10" /></g>
+      <ellipse cx="360" cy="160" rx="214" ry="122" fill="var(--far-shade)" /><ellipse cx="360" cy="152" rx="214" ry="122" fill="var(--jacket)" /><ellipse cx="360" cy="152" rx="172" ry="94" fill="none" stroke="var(--accent)" stroke-width="4" />
+      <path d="M268 84 279 111 308 113 286 132 293 160 268 145 243 160 250 132 228 113 257 111Z" fill="#dda35a" stroke="#a96b2c" stroke-width="4" stroke-linejoin="round" /><path d="M268 104 274 119 290 120 278 131 281 146 268 138 255 146 258 131 246 120 262 119Z" fill="#fff" />
+      <path d="M350 74Q400 60 418 104 394 92 370 106 356 114 350 128 330 96 350 74Z" fill="#ecd2a2" stroke="#b98d4f" stroke-width="4" stroke-linejoin="round" /><g fill="#fff"><circle cx="362" cy="88" r="3" /><circle cx="378" cy="84" r="3" /><circle cx="394" cy="90" r="3" /><circle cx="356" cy="104" r="3" /></g>
+      <path d="M344 216Q304 188 312 164 322 146 344 162 366 146 376 164 384 188 344 216Z" fill="#7a3f22" stroke="#4e2512" stroke-width="4" /><path d="M326 172Q332 164 342 172" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" />
+      <circle cx="462" cy="150" r="46" fill="#ef8a2b" /><path d="M462 108V120M448 114 456 122M476 114 468 122" stroke="#3f7f3a" stroke-width="6" stroke-linecap="round" /><g fill="#d06f14"><circle cx="440" cy="150" r="2.5" /><circle cx="454" cy="168" r="2.5" /><circle cx="476" cy="160" r="2.5" /><circle cx="486" cy="142" r="2.5" /><circle cx="462" cy="184" r="2.5" /></g>
+      <ellipse cx="256" cy="192" rx="30" ry="24" fill="#b98255" stroke="#7d5230" stroke-width="4" /><path d="M256 168Q248 192 256 216M242 178Q236 192 244 206M270 178Q276 192 268 206" stroke="#7d5230" stroke-width="3" fill="none" />
+      <g stroke="#a96b2c" stroke-width="4"><circle cx="418" cy="214" r="21" fill="#dda35a" /></g><circle cx="418" cy="214" r="8" fill="#b5383f" />
+    </svg>
+  )}
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
