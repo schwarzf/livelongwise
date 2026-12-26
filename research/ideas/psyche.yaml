@@ -1,0 +1,163 @@
+# Schwerpunkt Psyche, Schlaf, Gehirn, Soziales. Stand 2026-12-26.
+# Alle PMIDs mit `lit.py abs` gelesen, sofern nicht anders vermerkt nur Zusammenfassung. Umfragezahlen mit dem Zusatz
+# "Suchauszug" stammen aus Suchergebnissen, die Originalseite war gesperrt. Vor Veröffentlichung am Original prüfen.
+- id: sleep-apnea
+  title_de: "Schnarchen und Atemaussetzer: Was bringt die Behandlung wirklich?"
+  angle: "Das beste Lehrstück für Selbstauswahl: Nach Los verteilt verhindert die Atemmaske keine Herzinfarkte und Schlaganfälle. Wer sie fleißig trägt, hat aber deutlich weniger. Ist das die Maske oder der Mensch, der sie trägt? Dazu die ehrliche Antwort zum Trend Mundpflaster. Fast jeder zweite Erwachsene hat messbare Aussetzer, aber nur etwa 6 von 100 sind zugleich auffällig müde."
+  practical: "Warnzeichen erkennen und gezielt abklären lassen, Nutzen der Maske richtig einordnen (Müdigkeit und Lebensqualität statt Versprechen fürs Herz), Mundpflaster bei Verdacht auf Apnoe oder verstopfter Nase lassen, Alternativen wie Muskelübungen im Mund und Rachen kennen."
+  demand: "AOK, Barmer und SRF erklären den Trend Mundpflaster in eigenen Beiträgen, z. B. https://www.aok.de/pk/magazin/wohlbefinden/schlaf/mouth-taping-erholsamer-schlaf-durch-mundpflaster-oder-social-media-hype/ (Suchauszug). Deutsche Suchzahlen nicht gefunden. Häufigkeit: PMID 30272383."
+  evidence: "Nordostdeutschland, 1.208 Menschen im Schlaflabor-Test: 46 % mit mindestens 5 Aussetzern pro Stunde, 21 % mit mindestens 15, aber nur 6 % zusätzlich mit starker Tagesmüdigkeit. Drei RCTs mit 4.186 Herz- und Gefäßkranken: mit und ohne Maske gleich viele Ereignisse (HR 1,01; 0,87 bis 1,17), bei mindestens 4 Stunden pro Nacht 0,69, dieser zweite Vergleich ist nicht mehr zufällig. Eine Metaanalyse mit 37 % weniger Todesfällen (HR 0,63) wurde vom Maskenhersteller ResMed bezahlt; nur in den RCTs war es nicht gesichert (0,87; 0,65 bis 1,16; Volltext geprüft). Mundpflaster: 10 Studien mit zusammen 213 Personen, nur 2 mit Verbesserung. Mund- und Rachenübungen senken die Müdigkeit wahrscheinlich, belegt aber nur an kleinen Gruppen."
+  pmids: [37787793, 40118084, 30272383, 40397877, 33141943]
+  certainty: gemischt
+  season: ""
+  tool: "Kurzer Fragenbogen ohne Punktwert: Welche Zeichen gehören in die Praxis (beobachtete Aussetzer, Einschlafen am Tag, Sekundenschlaf)? Bekannte Fragebögen wie STOP-Bang wegen Rechten vorher prüfen."
+  risk: "Niemand darf die Maske wegen des Artikels absetzen, deutlich hinschreiben. Die RCTs schlossen sehr schläfrige Menschen oft aus, für sie gilt das Ergebnis nicht ohne Weiteres. Sekundenschlaf am Steuer: nicht fahren, ärztlich klären. Medikamentenlastig: nein (Abnehmspritze höchstens ein Satz). Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 5, uniqueness: 5}
+
+- id: retirement
+  title_de: "Macht der Ruhestand krank oder gesund?"
+  angle: "Der Satz 'Wer früh in Rente geht, stirbt früher' stimmt in der Statistik und täuscht trotzdem: Viele gehen, weil sie krank sind. Sobald nicht die Gesundheit, sondern ein Gesetz oder Stichtag entscheidet, verschwindet der Nachteil oder dreht sich um. Das erklärt umgekehrte Ursache so greifbar wie kaum ein anderes Thema."
+  practical: "Übergang planen: Bewegung ersetzen, die die Arbeit mitbrachte (vor allem nach körperlicher Arbeit, sonst droht Gewicht), feste Termine behalten, in den ersten zwei Jahren Warnzeichen des Herzens ernst nehmen. Keine Angst vor frühem Ausstieg, aber auch kein Versprechen."
+  demand: "Großes öffentliches Thema: 47,7 % von 2.500 Befragten wollen spätestens mit 60 aufhören, Umfrage August 2026 einer Versicherung: https://www.versicherungsbote.de/id/4953551/Rente-mit-60-Fast-jeder-Zweite-will-frueher-aufhoeren-zu-arbeiten/ (Suchauszug, Auftraggeber mit Eigeninteresse)."
+  evidence: "Beobachtung: In Taiwan hatten Frührentner ein um 69 % höheres Sterberisiko als Berufstätige (angepasst berechnet, unerkannte Krankheit als Ausstiegsgrund bleibt aber möglich). Natürliche Experimente: In den Niederlanden senkte ein überraschendes Angebot zum frühen Ausstieg die Sterblichkeit von Männern in fünf Jahren um 2,6 Prozentpunkte. In Frankreich änderte ein Jahr späterer Rentenbeginn nichts messbar. In 35 Ländern (106.927 Menschen) lag das Risiko für Herzkrankheiten nach Renteneintritt 2,2 Prozentpunkte niedriger. Gegenbeleg: Eine europäische Auswertung von 2026 findet in den ersten zwei Jahren mehr Herzinfarkte, danach keinen Unterschied. Auch beim Gedächtnis widersprechen sich die Studien (19 Länder: Ruheständler besser; Irland: etwas schlechter)."
+  pmids: [28233361, 33711207, 38768983, 37155837, 41520148]
+  certainty: gemischt
+  season: "Jahreswechsel oder Rentendebatte"
+  tool: "Kleine Simulation: 1.000 Menschen, Kranke gehen früher. Regler 'Anteil Kranker unter Frührentnern' zeigt, wie ein Unterschied entsteht, obwohl die Rente selbst nichts bewirkt."
+  risk: "Keine Renten- oder Finanzberatung. Nicht politisch werden (Rentenalter). Einsamkeit und Niedergeschlagenheit nach dem Ausstieg ansprechen, mit Hilfsangebot. Medikamentenlastig/experimentell: nein. Weitere gelesene Arbeiten: 22350223 (Deutschland), 36088807 (Dänemark), 31091304 (Übersicht), 41283783 und 29881982 (Gedächtnis)."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 5}
+
+- id: daylight-saving-time
+  title_de: "Zeitumstellung: Wie gefährlich ist die eine Stunde wirklich?"
+  angle: "Jedes Jahr dieselben Schlagzeilen vom Herzinfarkt am Montag. Die Prüfung zeigt: im Frühjahr vielleicht 4 % mehr, im Herbst nichts. Eine große europäische Sterblichkeitsstudie wurde im Mai 2026 zurückgezogen. Und Unfallstudien ohne Vergleichsort verwechseln Uhr und Jahreszeit."
+  practical: "Gelassen bleiben. Ein paar Tage vorher etwas früher ins Bett, morgens Tageslicht, in der Woche nach der Umstellung im Frühjahr morgens besonders aufmerksam fahren. Das sind Vorsichtsregeln, kein in Versuchen belegter Schutz."
+  demand: "DAK/Forsa, 28. bis 30. September 2026, 1.009 Befragte: 71 % wollen sie abschaffen, 29 % hatten schon Beschwerden: https://www.dak.de/presse/bundesthemen/umfragen-studien/dak-umfrage-widerstand-gegen-zeitumstellung-nimmt-ab_231980 (Suchauszug). Zweimal im Jahr Meldungswelle."
+  evidence: "Metaanalyse aus Deutschland, 12 Studien, 10 Länder: Herzinfarkte im Frühjahr RR 1,04 (1,01 bis 1,06), im Herbst 1,00 (0,99 bis 1,02), Studien uneinheitlich. Das sind auf 100 Infarkte rund 4 zusätzliche, für den Einzelnen winzig. Wien 1970 bis 2018: etwa 3 % mehr Todesfälle pro Tag in der Woche nach der Umstellung. USA: tödliche Unfälle insgesamt unverändert (+0,2 %), morgens aber +26 %. Großbritannien: eher etwas weniger Verkehrsopfer."
+  pmids: [38888468, 32131514, 42673743, 35470186, 42209496]
+  certainty: gemischt
+  season: "Ende März 2027 (28. März, zugleich Ostersonntag), Wiedervorlage Ende Oktober"
+  tool: "Umrechner: 'Was heißt 4 % mehr?' Aus einem eigenen Ausgangswert wird die Zahl zusätzlicher Fälle pro 100.000 Menschen."
+  risk: "Falle: PMID 36372798 ist zurückgezogen (Notiz 42209496, Volltext gelesen: Ergebnis bei engeren Zeitfenstern nicht wiederholbar, Autoren widersprechen). Gehört in die Fallen-Liste der Wissenskarte. Brustschmerz nie mit der Zeitumstellung erklären: 112. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 3, evidence: 4, uniqueness: 5}
+
+- id: habit-building
+  title_de: "Wie lange dauert es, bis eine Gewohnheit sitzt?"
+  angle: "21 Tage reichen meist nicht: Gemessen sind es im Mittel zwei bis fünf Monate, mit einer Spanne von 4 bis 335 Tagen. Und der größte Feldversuch mit 61.293 Mitgliedern einer Fitnesskette zeigt: Fast die Hälfte der Tricks half, solange sie liefen, aber nur 8 % wirkten danach messbar weiter. Am besten schnitt ab, wer fürs Wiederkommen nach einem Aussetzer belohnt wurde."
+  practical: "Eine selbst gewählte, kleine Handlung an einen festen Auslöser hängen, möglichst morgens. Einen Wenn-dann-Plan aufschreiben und auffrischen. Vorher festlegen, was nach einem verpassten Tag passiert."
+  demand: "DAK/Forsa Ende 2025: 41 % hatten gute Vorsätze für 2026, 57 % wollen mehr Bewegung: https://www.dak.de/presse/bundesthemen/umfragen-studien/gute-vorsaetze-bei-jungen-menschen-im-trend_154232 (Suchauszug)."
+  evidence: "Metaanalyse mit 20 Studien und 2.601 Personen, Dauer aber nur in 4 Studien: Median 59 bis 66, Mittelwert 106 bis 154 Tage; mehr als die Hälfte der Studien mit hohem Verzerrungsrisiko, und verglichen wurde meist nur vorher und nachher. Fitness-Großversuch: 45 % von 54 Programmen brachten 9 bis 27 % mehr Besuche. Wenn-dann-Pläne: kleiner Effekt auf Bewegung (0,25; 13 RCTs), nur gesichert, wenn sie aufgefrischt wurden. Gewicht: kleiner RCT mit 75 Personen, nach 12 Wochen rund 3 kg weniger statt 0,4 kg, danach ohne Vergleichsgruppe."
+  pmids: [39685110, 34880497, 30427874, 29686382]
+  certainty: mittel
+  season: "Januar 2027, besonders um den 20. Januar, wenn Vorsätze wackeln"
+  tool: "Wenn-dann-Baukasten: Auslöser, Handlung und Plan für den Aussetzer wählen, Karte zum Ausdrucken. Alles bleibt im Browser."
+  risk: "Keine Schuldgefühle erzeugen, Scheitern als normal zeigen. Bei zwanghaftem Verhalten oder Essstörung ist strenges Verfolgen ungeeignet, Hinweis mit Hilfsangebot. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 3, uniqueness: 4}
+
+- id: napping
+  title_de: "Mittagsschlaf: Jungbrunnen oder Warnzeichen?"
+  angle: "In Beobachtungen haben lange Mittagsschläfer mehr Herzkrankheiten und Todesfälle. Kurz danach sind Menschen im Versuch aber wacher. Genstudien zeigen in beide Richtungen: höherer Blutdruck, größeres Gehirn, aber kein besseres Gedächtnis. Der entscheidende Satz: Ein neues, langes Schlafbedürfnis am Tag kann Folge einer Krankheit sein."
+  practical: "Kurz halten (unter 30 Minuten), früh am Nachmittag, bei schlechtem Nachtschlaf eher weglassen. Wer plötzlich viel mehr Tagschlaf braucht, sollte das abklären lassen statt sich das Nickerchen zu verbieten."
+  demand: "RKI-Befragung mit rund 8.000 Erwachsenen: etwa 45 % halten mindestens einmal pro Woche Mittagsschlaf, ein Viertel davon 60 Minuten oder länger: https://www.ihre-vorsorge.de/gesundheit/nachrichten/fast-jeder-zweite-erwachsene-haelt-mittagsschlaf (Suchauszug)."
+  evidence: "44 Kohorten mit 1,86 Millionen Menschen: ab 30 Minuten mehr Todesfälle und Herzkrankheiten, unter 30 Minuten kein gesicherter Zusammenhang. Absolute Zahlen fehlen in der Zusammenfassung. Labor: 11 Studien, nur 381 Personen, kleiner Gewinn an Leistung (0,18) für etwa zwei Stunden. Genanalysen: Hinweis auf höheren Blutdruck und größeren Taillenumfang, außerdem 16 cm³ mehr Hirnvolumen bei unverändertem Gedächtnis und Reaktionstempo. Langzeitversuche zu Krankheiten haben wir nicht gefunden."
+  pmids: [39153335, 34639511, 33568662, 37344293]
+  certainty: niedrig
+  season: "Hitzewellen oder Sommerferien"
+  tool: "Nickerchen-Rechner: Aufstehzeit eingeben, Vorschlag für Uhrzeit und Wecker, mit Hinweis bei Schlafstörung."
+  risk: "Die Autoren raten zu höchstens 30 Minuten, das ist aus Beobachtung abgeleitet. Kranken und sehr alten Menschen kein schlechtes Gewissen machen. Verweis auf Schlafapnoe. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 3, uniqueness: 4}
+
+- id: smartphone-breaks
+  title_de: "Weniger Handy: Was passiert nach zwei Wochen?"
+  angle: "Endlich Versuche statt Vermutungen: Zwei Wochen ohne mobiles Internet verbesserten Stimmung und Aufmerksamkeit. Das Überraschende: Nur jeder Vierte hielt durch, und es half im Schnitt trotzdem. Bei Älteren ist die Lage umgekehrt: Wer digitale Technik nutzt, baut geistig seltener ab, vermutlich auch, weil Fitte sie eher nutzen. Blaulichtfilter kann man sich dagegen wohl sparen."
+  practical: "Mobiles Internet zeitweise sperren statt das Handy zu verbannen, Anrufe und Nachrichten behalten, vorher festlegen, was man in der Zeit tut (Leute treffen, rausgehen). Kein Geld für Blaulichtbrillen gegen müde Augen."
+  demand: "DAK/Forsa Ende 2025: 50 % der 14- bis 29-Jährigen und 48 % der 30- bis 44-Jährigen nahmen sich weniger Handy und Computer vor: https://www.dak.de/presse/bundesthemen/umfragen-studien/gute-vorsaetze-bei-jungen-menschen-im-trend_154232 (Suchauszug)."
+  evidence: "RCT mit 467 Personen: Verbesserung von Wohlbefinden, Psyche und gemessener Aufmerksamkeit, obwohl nur 119 (25,5 %) die Sperre an mindestens 10 von 14 Tagen aktiv hatten; nur 70 % machten die zweite Befragung (Volltextteile gelesen). RCT mit 111 Studierenden, drei Wochen höchstens 2 Stunden: 2,1 Punkte weniger auf der Depressionsskala PHQ-9, danach stieg die Nutzung rasch wieder. Beide ohne Verblindung und mit Freiwilligen. Ältere: 57 Studien, 411.430 Menschen, weniger geistiger Abbau bei Techniknutzung (HR 0,74), nur Beobachtung. Blaulichtbrillen, Cochrane: wohl kein Nutzen für müde Augen, beim Schlaf unklar."
+  pmids: [39967678, 39985031, 40229575, 37593770, 34176370]
+  certainty: mittel
+  season: "Januar (Vorsätze) oder Fastenzeit ab 10. Februar 2027"
+  tool: "Zeitbudget: tägliche Handyzeit eingeben und sehen, was eine Stunde weniger pro Woche an Treffen, Schlaf oder Gehen ergibt. Keine Hochrechnung auf Lebensjahre."
+  risk: "Versuchspersonen waren überwiegend gesund; nicht als Behandlung einer Depression darstellen, Hilfsangebot nennen. Notfall-Erreichbarkeit und Gesundheits-Apps nicht sperren. Für Einsame kann das Handy die wichtigste Verbindung sein. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: caregiver-health
+  title_de: "Angehörige pflegen: Was macht das mit der eigenen Gesundheit?"
+  angle: "Fast alle Ratgeber sagen, Pflege mache krank. Große Studien zeigen ein Paradox: Pflegende sind häufiger niedergeschlagen, sterben aber nicht früher, oft sogar seltener. Wahrscheinlich übernimmt Pflege eher, wer noch fit ist. Entscheidend ist, wer die Ausnahme ist: Frauen mit wenig Geld. Und es gibt ein Kurzprogramm, das nachweislich hilft."
+  practical: "Früh Entlastung holen, Warnzeichen für Depression bei sich selbst kennen, nach angeleiteten Bewältigungskursen fragen, eigene Arzttermine nicht streichen. Liste mit Anlaufstellen in Deutschland, für en/es eigene Angebote."
+  demand: "Destatis, Dezember 2025: gut 6,4 Millionen Pflegebedürftige, 87 % zu Hause versorgt, 3,7 Millionen überwiegend durch Angehörige: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html (Seite abgerufen)."
+  evidence: "Metaanalyse mit 12 Studien: Sterblichkeit Pflegender 16 % niedriger, aber kein Vorteil, wo Pflege genau erfasst wurde. USA, 158.987 Frauen: 9 % niedriger. USA, je 3.580 passende Paare: 16,5 % niedriger, zugleich mehr Stress und depressive Beschwerden. Japan, 8.084 Menschen: insgesamt kein Unterschied, bei Frauen mit dem geringsten Einkommen 75 % mehr. RCT mit 260 Angehörigen von Demenzkranken: Acht Termine senkten Angst und Niedergeschlagenheit um rund 2 Punkte, eine Depression war deutlich seltener (OR 0,24; 0,07 bis 0,76; sehr ungenau)."
+  pmids: [31838944, 37936486, 29723004, 30703696, 24162942]
+  certainty: mittel
+  season: ""
+  tool: "Wochenplan-Vorlage: Wer übernimmt wann? Freie Zeitfenster markieren und ausdrucken, ohne Speicherung."
+  risk: "Größte Gefahr: Belastete lesen 'Pflege ist gesund' und fühlen sich nicht ernst genommen. Zuerst die Belastung, dann die Statistik. Pflicht: Pflegetelefon 030 20179131 (Familienministerium) und TelefonSeelsorge 0800 1110111, 0800 1110222, 116 123, Notruf 112; Nummern nur aus Suchauszügen, vor Veröffentlichung am Original prüfen. Gewalt in der Pflege behutsam ansprechen. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: grief
+  title_de: "Kann man an gebrochenem Herzen sterben?"
+  angle: "Ja, das Risiko steigt, vor allem im ersten halben Jahr und offenbar stärker bei Männern. Wer die absolute Größe sieht, kann die Angst aber einordnen. Wenig bekannt: Trauer braucht meist keine Behandlung (ungeprüft, noch belegen), aber wenn sie nach Monaten nicht nachlässt, gibt es eine Therapie, die in Versuchen besser wirkt als Achtsamkeit."
+  practical: "Für Angehörige: in den ersten sechs Monaten konkret helfen (Essen, Arzttermine, gemeinsam gehen) statt 'melde dich'. Für Betroffene: Medikamente und Termine nicht schleifen lassen, wissen, wann aus Trauer etwas wird, das Hilfe braucht."
+  demand: "Eigene Einschätzung. Trifft fast alle Paare irgendwann, wird auf Portalen oft ohne Zahlen behandelt."
+  evidence: "Metaanalyse mit 15 Kohorten und 2,26 Millionen Menschen: in den ersten sechs Monaten 41 % höheres Sterberisiko, danach 14 %; bei Männern 23 %, bei Frauen 4 % und nicht gesichert. Dänemark, 82.130 Menschen ab 65: 25 % höher, ab 90 bis 95 kein Unterschied. Ein Teil dürfte gemeinsame Lebensweise sein und nicht Trauer. Behandlung anhaltender Trauer: 22 RCTs mit 2.602 Menschen, mittlerer Effekt (0,65), Studien sehr uneinheitlich. RCT mit 100 Personen: trauerbezogene Verhaltenstherapie nach sechs Monaten besser als Achtsamkeit."
+  pmids: [21858130, 32744212, 38573714, 38656428]
+  certainty: mittel
+  season: "November (Allerseelen, Totensonntag), nicht zu Weihnachten"
+  tool: ""
+  risk: "Heikel. Überschrift eventuell sanfter, Zahlen erst nach dem Trost. Keine Fristen, wie lange Trauer dauern darf. Pflicht oben und unten: TelefonSeelsorge 0800 1110111, 0800 1110222, 116 123 (kostenlos, rund um die Uhr laut Suchauszug, am Original prüfen), bei Suizidgedanken 112; eigene Nummern für en/es. Keine Einzelheiten zu Suizid. Brustschmerz nach einem Verlust ist ein Notfall. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 4, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: dog-ownership
+  title_de: "Leben Menschen mit Hund länger?"
+  angle: "Eine Metaanalyse meldete: Hundehalter sterben 24 % seltener. Was fehlte: Diese Zahl rechnet andere Unterschiede nicht heraus, und große Studien aus Norwegen und England finden mit solcher Korrektur gar nichts. Ein Paradebeispiel für die Frage, wer sich einen Hund überhaupt zutraut."
+  practical: "Hund aus Freude halten, nicht als Medizin. Wer den Nutzen ohne Hund will: täglich fester Gehtermin mit jemandem. Wer einen hat: selbst gehen, nicht nur in den Garten lassen."
+  demand: "Rund 10 Millionen Hunde in Deutschland, Hunde in etwa jedem fünften Haushalt, Branchenerhebung 2025: https://www.zzf.de/fileadmin/ZZF/Pressemeldungen/2026/2026_04_27_Marktdaten_der_Heimtierbranche/IVH_ZZF_PM_Der_Deutsche_Heimtiermarkt_2025.pdf (Suchauszug)."
+  evidence: "Metaanalyse mit 10 Studien und 3,8 Millionen Menschen: RR 0,76, nach eigener Angabe ohne Korrektur für Störfaktoren. Norwegen, 18,5 Jahre: HR 1,00 (0,91 bis 1,09), Hundehalter bewegten sich dort nicht mehr. England, 59.352 Erwachsene: 1,03 (0,98 bis 1,09). Schweden, 3,4 Millionen: Alleinlebende mit Hund 33 % niedriger, in der Zwillingsgruppe mit genaueren Angaben aber nicht bestätigt. Zufallsversuche zum eigenen Hund haben wir nicht gefunden."
+  pmids: [31592726, 28662069, 29241716, 29150678, 30850401]
+  certainty: niedrig
+  season: "Welthundetag 10. Oktober"
+  tool: "Schieberegler 'Vergleich fairer machen': roh, dann mit Korrektur, dann andere Länder. Der Vorsprung schrumpft sichtbar."
+  risk: "Keine Anschaffung als Therapie empfehlen: Kosten, Tierwohl, Bisse, Stürze an der Leine, Allergie (diese Risiken noch nicht recherchiert). Trauer um ein Tier ernst nehmen. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 3, evidence: 4, uniqueness: 4}
+
+- id: age-beliefs
+  title_de: "Lebt länger, wer gut übers Altern denkt?"
+  angle: "Die berühmten '7,5 Jahre mehr' stammen aus einer einzigen Befragung von 660 Menschen in Ohio. Wer sich älter fühlt, stirbt tatsächlich früher, aber das erklärt sich weitgehend durch Krankheiten, die er schon hat. Was trotzdem bleibt: Bessere Altersbilder bringen Menschen im Versuch etwas mehr in Bewegung."
+  practical: "Den Satz 'das ist halt das Alter' ersetzen durch 'was davon lässt sich behandeln?'. Beschwerden nicht aufs Alter schieben, sondern abklären. Ziele nach Können statt nach Geburtsjahr setzen."
+  demand: "Antidiskriminierungsstelle, 2.004 Befragte im März 2025: fast die Hälfte hat schon Altersdiskriminierung erlebt: https://www.ihre-vorsorge.de/soziales/nachrichten/studie-fast-jeder-zweite-erlebt-altersdiskriminierung (Suchauszug). Interesse am Thema Altersbild selbst: eigene Einschätzung."
+  evidence: "Ohio: 7,5 Jahre längeres Leben bei positivem Bild, Beobachtung, 660 Personen. Drei US-Studien mit über 17.000 Menschen: wer sich 8 bis 13 Jahre älter fühlte, hatte 24 % höheres Sterberisiko; Krankheiten, wenig Bewegung und Einschränkungen erklärten den Zusammenhang. RCT AgingPLUS: Auswertung von 278 der 335 Teilnehmenden nach acht Wochen, kleine, aber gesicherte Zunahme gemessener Schritte. RCT mit 349 Besuchern von Seniorenzentren: kurze Botschaften erhöhten nur die Absicht, und nur ab 72. Kein Versuch hat Lebensdauer geprüft."
+  pmids: [12150226, 29864106, 40208719, 33000985, 34254707]
+  certainty: niedrig
+  season: "Internationaler Tag der älteren Menschen, 1. Oktober"
+  tool: "Vorurteil oder Tatsache? Kleines Quiz zu Aussagen über das Älterwerden mit Quellen."
+  risk: "Kein 'positiv denken heilt': Kranken nicht die Schuld geben. Bei anhaltender Niedergeschlagenheit Hilfsangebot. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 4, usefulness: 3, evidence: 3, uniqueness: 5}
+
+- id: night-shift
+  title_de: "Nachtschicht: Was du tun kannst, wenn du sie nicht vermeiden kannst"
+  angle: "Portale warnen, helfen aber wenig. Hier umgekehrt: erst die Maßnahmen mit Versuchen (Licht am Abend, Schlaf in der Schicht), dann das Risiko in ehrlicher Größe. Überraschend: In Großbritannien war das Sterberisiko auch bei Schichtarbeitern ohne oder mit seltenen Nachtschichten erhöht. Nicht alles liegt also an der Nacht, Einkommen und Arbeitsbedingungen spielen vermutlich mit."
+  practical: "Vor der Nachtschicht am frühen Abend helles Licht, morgens auf dem Heimweg wenig Licht (nicht mit dunkler Brille am Steuer, eigene Vorsicht), früh in der Nacht ein geplantes Nickerchen, wenn erlaubt, danach etwa 30 Minuten warten, bevor es heikel wird. Blutdruck regelmäßig messen."
+  demand: "Destatis: Knapp 4,0 Millionen Erwerbstätige (9,3 %) arbeiteten 2024 zumindest gelegentlich nachts: https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_13_p002.html (Suchauszug)."
+  evidence: "23 Kohorten: 13 % mehr Herz-Kreislauf-Erkrankungen bei Nachtschicht, je fünf Jahre 7 % mehr, nur Beobachtung. UK Biobank, 283.579 Menschen, 14 Jahre: Schichtarbeit insgesamt 12 % höheres Sterberisiko, ohne oder mit seltenen Nächten 16 %, nach 20 bis 30 Jahren Nachtarbeit 52 %. RCT mit 57 Pflegekräften: Licht vor der Schicht senkte selbst gemeldete Fehler um 67 % gegenüber vorher, in der Vergleichsgruppe 5 %. Nickerchen: 18 Studien, 494 Personen, kleiner Gewinn (0,25), meist im Labor. Schlafmaßnahmen bei Wechselschicht: mittlerer Effekt (0,59), Mischung sehr verschiedener Verfahren."
+  pmids: [41069800, 39254778, 37080863, 32492169, 37427284]
+  certainty: mittel
+  season: ""
+  tool: "Schichtplaner: Beginn und Ende eingeben, Vorschlag für Licht, Nickerchen, Koffein-Schluss und Schlaffenster."
+  risk: "Müdigkeit am Steuer ist die akute Gefahr, zuerst nennen. Keine Schlafmittel oder Wachmacher empfehlen. Helles Licht nicht ohne Rücksprache bei bipolarer Störung oder Augenkrankheit (ungeprüft, belegen). Keine Kündigungsangst schüren. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: late-life-learning
+  title_de: "Sprache, Klavier oder Gehirntraining: Was hält den Kopf fit?"
+  angle: "Der Lerneffekt ist da, aber anders als versprochen: Nach 18 Monaten Englischkurs oder Meditation sah das Gehirn auf den Bildern nicht anders aus. Neu und wichtig: Eine Nachrechnung von 2026 stellt infrage, dass nur Tempo-Training vor Demenz schützt. Das betrifft auch unseren eigenen Artikel und wäre ein gutes Beispiel für offene Korrektur."
+  practical: "Etwas wählen, das Spaß macht und Kontakt bringt, denn drangeblieben wird nur so. Kein teures Abo wegen Demenzversprechen. Eine Lern-App ist ein ordentlicher Anfang."
+  demand: "Eigene Einschätzung, gestützt auf das bereits aufgenommene Thema Demenz vorbeugen."
+  evidence: "ACTIVE, 2.021 Menschen, 20 Jahre: Tempo-Training mit Auffrischung HR 0,75 (0,59 bis 0,95), ohne 1,01. Nachrechnung: Nach Korrektur für viele Vergleiche ist kein Einzelergebnis mehr gesichert; alle drei Trainings könnten ähnlich und vor allem bei den Jüngeren wirken. Das ist ein Leserbrief eines einzelnen Autors mit eigenen Annahmen, kein neuer Versuch. RCT mit 76 Menschen von 65 bis 75: 16 Wochen Sprach-App verbesserte zwei von mehreren Tests ähnlich wie Gehirntraining, beim Tempo nicht. RCT Age-Well mit 137 Personen: kein Unterschied im Hirnvolumen. Musik im Pflegeheim, 1.021 Menschen mit Demenz: nach sechs Monaten nicht weniger depressive Beschwerden."
+  pmids: [41669119, 42339399, 34694201, 36215061, 41380710]
+  certainty: niedrig
+  season: "Semesterstart der Volkshochschulen, Februar oder September"
+  tool: "Entscheidungshilfe: Zeit, Kosten, allein oder in Gruppe, daraus drei Vorschläge."
+  risk: "Kein Demenzschutz versprechen. Bei neuen Gedächtnisproblemen ärztlich abklären statt trainieren. Musik nicht abwerten: Für den Moment kann sie guttun (Cochrane 40049590: Niedergeschlagenheit wahrscheinlich leicht besser). Medikamentenlastig/experimentell: nein."
+  scores: {interest: 4, usefulness: 4, evidence: 3, uniqueness: 5}
+
+# Geprüft und bewusst nicht vorgeschlagen:
+# - Langsames Atmen gegen Bluthochdruck: 43237762 (2026) verliert bei strenger Rechnung die Sicherheit; besser als Absatz im Stressartikel.
+# - Natur auf Rezept: 37019572, 34646931 positiv, aber überwiegend schwache, nicht verblindbare Studien; gut als Abschnitt bei Bewegung.
+# - Ehrenamt, Lebenssinn, Optimismus: stehen schon im Dossier social-connection.

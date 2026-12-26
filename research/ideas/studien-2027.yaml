@@ -1,0 +1,141 @@
+# Erwartete Studienergebnisse 2027, sortiert nach Registerdatum (Nachzügler am Ende).
+# verified: true = Registereintrag am 2026-12-26 über clinicaltrials.gov gelesen. Termine sind Schätzungen der Studienleitungen
+# und meinen die letzte Hauptmessung, nicht die Veröffentlichung. Diese folgt oft Monate später.
+- name: "ARTEMIS (Ziltivekimab nach Herzinfarkt)"
+  registry_id: NCT06118281
+  question: "Verhindert ein Entzündungshemmer nach einem Herzinfarkt weitere Ereignisse? 8.350 Menschen, randomisiert. Wichtig, weil die Schwesterstudie ZEUS neutral ausging (PMID 43001751) und HERMES vorzeitig beendet wurde."
+  expected: "Hauptmessung laut Register 2027-01-29 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT06118281
+  verified: true
+- name: "CALERIE Legacy"
+  registry_id: NCT05651620
+  question: "Was bleibt gut zehn Jahre nach zwei Jahren mit weniger Kalorien? 216 Menschen, Nachbeobachtung, biologisches Alter und gesunde Jahre."
+  expected: "Hauptmessung laut Register 2027-01-31 (geschätzt), Studienende 2028-01"
+  source_url: https://clinicaltrials.gov/study/NCT05651620
+  verified: true
+- name: "DPPOS-4 (Diabetes-Vorbeugung und Demenz)"
+  registry_id: NCT05704309
+  question: "Haben Menschen, die vor über 20 Jahren Lebensstil- oder Metformin-Gruppe waren, heute seltener Denkstörungen? 1.976 Menschen, Nachbeobachtung."
+  expected: "Hauptmessung laut Register 2027-01-31 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT05704309
+  verified: true
+- name: "COSMOS, Teilstudie Stürze"
+  registry_id: NCT05232669
+  question: "Verringern Multivitamin oder Kakaoextrakt Stürze mit Verletzung? 21.442 ältere Menschen, randomisiert."
+  expected: "Hauptmessung laut Register 2027-02 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT05232669
+  verified: true
+- name: "PREVENTABLE (Atorvastatin ab 75)"
+  registry_id: NCT04262206
+  question: "Verhindert ein Statin ab 75 Jahren Demenz und dauerhafte Behinderung? 20.000 Menschen geplant, randomisiert."
+  expected: "Laut Register 2026-12-31 (geschätzt), dort aber noch als rekrutierend geführt. Ergebnis 2027 möglich, Verzögerung wahrscheinlich (eigene Einschätzung)"
+  source_url: https://clinicaltrials.gov/study/NCT04262206
+  verified: true
+- name: "TOSYMA (3D-Mammographie, Deutschland)"
+  registry_id: NCT03377036
+  question: "Senkt Tomosynthese die Zahl der Krebsfälle zwischen zwei Untersuchungen? 99.689 Frauen, randomisiert. Hauptergebnis liegt seit 2026 vor (PMID 42854706), Nachbeobachtung läuft."
+  expected: "Registerdatum 2027-03-31 (geschätzt), nur noch ergänzende Auswertungen zu erwarten"
+  source_url: https://clinicaltrials.gov/study/NCT03377036
+  verified: true
+- name: "SHARP (Longevity-Zentrum Sheba, Israel)"
+  registry_id: NCT07596576
+  question: "Senkt ein persönliches Programm aus einem Longevity-Zentrum das biologische Alter? 1.500 Menschen ab 50 geplant, randomisiert. Gemessen werden Uhren, keine Krankheiten."
+  expected: "Hauptmessung laut Register 2027-03-01 (geschätzt), rekrutiert noch"
+  source_url: https://clinicaltrials.gov/study/NCT07596576
+  verified: true
+- name: "Semaglutid und Tirzepatid, biologisches Alter (China)"
+  registry_id: NCT07293325
+  question: "Ändern Abnehmspritzen bei Adipositas eine Alterungsuhr? 66 Menschen, randomisiert, sehr klein."
+  expected: "Hauptmessung laut Register 2027-04-02 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT07293325
+  verified: true
+- name: "ER-100 (Zellverjüngung am Auge)"
+  registry_id: NCT07290244
+  question: "Ist teilweise Reprogrammierung beim Menschen sicher? 18 Menschen mit Glaukom oder Sehnervinfarkt, ohne Zufallsteilung, Phase 1. EXPERIMENTELL."
+  expected: "Hauptmessung laut Register 2027-05 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT07290244
+  verified: true
+- name: "VICTORION-2 PREVENT (Inclisiran)"
+  registry_id: NCT05030428
+  question: "Verhindert Inclisiran bei Menschen mit Gefäßkrankheit Herztod, Infarkt und Schlaganfall? 17.004 Menschen, randomisiert."
+  expected: "Hauptmessung laut Register 2027-05-10 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT05030428
+  verified: true
+- name: "Compass (HPV-Test, Australien)"
+  registry_id: NCT02328872
+  question: "Schützt der HPV-Test als erste Untersuchung besser vor Krebsvorstufen als der Abstrich? 76.181 Frauen, randomisiert."
+  expected: "Hauptmessung laut Register 2027-06 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT02328872
+  verified: true
+- name: "CTX310 (Genschere gegen Blutfette)"
+  registry_id: NCT07491172
+  question: "Ist die einmalige Genveränderung sicher? 90 Menschen mit schwer behandelbaren Blutfetten, ohne Vergleichsgruppe. EXPERIMENTELL."
+  expected: "Hauptmessung laut Register 2027-06 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT07491172
+  verified: true
+- name: "REBOUND-TTE"
+  registry_id: NCT07994675
+  question: "Steigt das Herzrisiko nach dem Absetzen von GLP-1-Mitteln? Auswertung von Versorgungsdaten, rund 3 Millionen Menschen, keine Zufallsteilung."
+  expected: "Hauptmessung laut Register 2027-06-30 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT07994675
+  verified: true
+- name: "MyPeBS (Mammographie nach Risiko)"
+  registry_id: NCT03672331
+  question: "Ist Brustkrebsfrüherkennung nach persönlichem Risiko mindestens so gut wie das Standardprogramm? 53.142 Frauen in Belgien, Frankreich, Israel, Italien, Spanien und Großbritannien, randomisiert. Besonders passend für die spanische Ausgabe."
+  expected: "Hauptmessung laut Register 2027-08-31 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT03672331
+  verified: true
+- name: "REDEFINE 3 (CagriSema)"
+  registry_id: NCT05669755
+  question: "Ist das Kombinationsmittel bei Herzkranken sicher und verhindert es Herzereignisse? 7.101 Menschen, randomisiert."
+  expected: "Hauptmessung laut Register 2027-09-01 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT05669755
+  verified: true
+- name: "SURMOUNT-MMO (Tirzepatid)"
+  registry_id: NCT05556512
+  question: "Verhindert Tirzepatid bei Adipositas Todesfälle, Infarkte, Schlaganfälle und Herzschwäche? 15.374 Menschen, randomisiert."
+  expected: "Hauptmessung laut Register 2027-10 (geschätzt), Veröffentlichung eventuell erst 2028"
+  source_url: https://clinicaltrials.gov/study/NCT05556512
+  verified: true
+- name: "VITAL Rhythm"
+  registry_id: NCT02178410
+  question: "Wirken Vitamin D und Omega-3 langfristig auf Vorhofflimmern? 25.119 Menschen, randomisiert. Das Hauptergebnis der Behandlungsphase könnte schon veröffentlicht sein, das wurde nicht geprüft."
+  expected: "Registerdatum 2027-10 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT02178410
+  verified: true
+- name: "TRAILBLAZER-ALZ 3 (Donanemab vor den ersten Symptomen)"
+  registry_id: NCT05026866
+  question: "Verzögert ein Alzheimer-Antikörper bei Gesunden mit auffälligem Befund den Beginn der Krankheit? 2.996 Menschen, randomisiert. Entscheidend für den Sinn von Bluttests."
+  expected: "Hauptmessung laut Register 2027-11 (geschätzt), Ergebnis Ende 2027 oder 2028"
+  source_url: https://clinicaltrials.gov/study/NCT05026866
+  verified: true
+- name: "Tirzepatid und biologisches Alter (USA)"
+  registry_id: NCT07220473
+  question: "Bremst eine niedrige Dosis über 24 Wochen Alterungsuhren bei 55- bis 70-Jährigen? 90 Menschen, Pilotstudie, Vergleich ohne Medikament."
+  expected: "Hauptmessung laut Register 2027-11 (geschätzt), rekrutiert noch"
+  source_url: https://clinicaltrials.gov/study/NCT07220473
+  verified: true
+- name: "IN-TeMPO (Italien)"
+  registry_id: NCT06248723
+  question: "Bremsen angepasste Programme aus Bewegung, Ernährung und Denktraining den geistigen Abbau? 1.340 ältere Menschen, randomisiert."
+  expected: "Hauptmessung laut Register 2027-12 (geschätzt)"
+  source_url: https://clinicaltrials.gov/study/NCT06248723
+  verified: true
+- name: "MetMemory (Metformin, Australien)"
+  registry_id: NCT04511416
+  question: "Bewahrt Metformin über drei Jahre das Gedächtnis? 242 Menschen, randomisiert."
+  expected: "Hauptmessung laut Register 2027-12 (geschätzt), Eintrag seit Oktober 2024 nicht aktualisiert"
+  source_url: https://clinicaltrials.gov/study/NCT04511416
+  verified: true
+- name: "NMNAGING (NMN, China)"
+  registry_id: NCT06592859
+  question: "Senkt NMN bei Menschen mittleren und höheren Alters das biologische Alter? 240 Menschen geplant, randomisiert. Kein Krankheitsendpunkt."
+  expected: "Registerdaten 2026-05 und 2026-12 (geschätzt), Veröffentlichung 2027 möglich"
+  source_url: https://clinicaltrials.gov/study/NCT06592859
+  verified: true
+- name: "ORION-4 (Inclisiran)"
+  registry_id: NCT03705234
+  question: "Verhindert eine Cholesterinspritze zweimal im Jahr Infarkte und Schlaganfälle bei Gefäßkranken? 16.124 Menschen, randomisiert."
+  expected: "Hauptmessung laut Register 2026-10. Laut Fachpresse meldete der Hersteller am 2026-11-23 ein positives Hauptergebnis ohne Zahlen, vollständige Daten im ersten Halbjahr 2027 (nur im Suchergebnis gelesen: https://www.ajmc.com/view/twice-yearly-inclisiran-cuts-mace-risk-in-first-sirna-outcomes-trial)"
+  source_url: https://clinicaltrials.gov/study/NCT03705234
+  verified: true

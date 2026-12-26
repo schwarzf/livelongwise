@@ -1,6 +1,6 @@
 # Ablauf eines Themas
 
-1. Thema in `research/topics.yaml` wählen, Status auf `researching`.
+1. `npm run plan` zeigt das nächste Thema aus `research/plan.yaml` mit den Vorarbeiten aus `research/ideas/`. In `research/topics.yaml` den Status auf `researching` setzen, nach der Veröffentlichung `done` im Plan eintragen.
 2. Vorlagen nach `research/topics/<id>/` kopieren und das Protokoll vor der Suche ausfüllen.
 3. Zuerst `research/knowledge-map.md` und ein vorhandenes `dossier.md` lesen: Zitate mit `npm run dossier:check` prüfen, Lücken gezielt nachlesen.
    Dann suchen: Leitlinien, Übersichten, RCTs, neue Studien, Gegenbelege und Schäden. Jede Suche protokollieren.

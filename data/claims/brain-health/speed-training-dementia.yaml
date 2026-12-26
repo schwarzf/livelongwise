@@ -15,11 +15,11 @@ statement:
 certainty: low
 direction: benefit
 basis: causal
-sources: [coe-2026]
+sources: [coe-2026, dickens-2026]
 caveat:
-  de: "Ohne Auffrischung gab es keinen Unterschied, und die ganze Tempo-Gruppe lag nur im Bereich des Zufalls besser. Gedächtnis- und Logiktraining halfen nicht nachweisbar."
-  en: "Without refreshers there was no difference, and the speed group as a whole did better only within the range of chance. Memory and reasoning training showed no proven effect."
-  es: "Sin repaso no hubo diferencia, y el grupo de velocidad en conjunto solo salió mejor dentro del margen del azar. Entrenar la memoria o la lógica no mostró un efecto demostrado."
-rationale: "ACTIVE: Tempo mit Auffrischung HR 0,75 (0,59 bis 0,95), gesamt HR 0,87 (0,72 bis 1,05), ohne 1,01. Nachträgliche Verknüpfung mit Abrechnungsdaten, mehrere Vergleiche."
+  de: "Ohne Auffrischung gab es keinen Unterschied, und die ganze Tempo-Gruppe lag nur im Bereich des Zufalls besser. Eine spätere Nachrechnung hält keines der drei geprüften Trainings für gesichert wirksam. Unterschiede zwischen ihnen seien nicht belegt."
+  en: "Without refreshers there was no difference, and the speed group as a whole did better only within the range of chance. A later reanalysis considers none of the three programmes tested proven to work. It found no proof that they differ from each other."
+  es: "Sin repaso no hubo diferencia, y el grupo de velocidad en conjunto solo salió mejor dentro del margen del azar. Un nuevo análisis posterior no considera demostrado el efecto de ninguno de los tres programas. Tampoco ve probado que haya diferencias entre ellos."
+rationale: "ACTIVE: Tempo mit Auffrischung HR 0,75 (0,59 bis 0,95), gesamt HR 0,87 (0,72 bis 1,05), ohne 1,01. Nachträgliche Verknüpfung mit Abrechnungsdaten, mehrere Vergleiche. Reanalyse Dickens 2026: Nach Korrektur für viele Vergleiche schließen alle Intervalle 1 ein."
 status: reviewed
 updated: "2026-12-26"

@@ -1,0 +1,161 @@
+# Schwerpunkt Nachfrage. Stand 2026-12-26.
+# Hinweis zu den Nachfragebelegen: "Auszug" = Zahl aus dem Suchergebnis-Auszug, Originalseite in dieser Umgebung nicht abrufbar.
+# Vor Veröffentlichung am Original prüfen. "Original gelesen" = Seite oder PDF selbst gelesen.
+# Google Trends war nicht nutzbar (Fehler 429), die Google-Jahresrückblicke messen Anstiege statt Mengen und enthalten laut Auszügen kaum Gesundheit.
+# Alle PMIDs: Abstract gelesen, Rückzugs- und Korrekturvermerke in PubMed beachtet. Volltexte nur dort, wo erwähnt.
+
+- id: ai-health-advice
+  title_de: "Kann ich eine KI nach meinen Beschwerden fragen?"
+  angle: "Die Modelle kennen die Antwort, aber Menschen bekommen sie nicht heraus. Im Versuch lag die KI allein bei 95 von 100 Fällen richtig, Menschen mit KI nur bei etwa einem Drittel. Eine Website, die selbst von einer KI geschrieben wird, kann das offen auf sich anwenden."
+  practical: "Bessere Fragen stellen: alle Beschwerden, Beginn, Alter, Medikamente nennen, nach Gegenargumenten und Warnzeichen fragen, Quellen öffnen. Wissen, bei welchen Zeichen man nicht fragt, sondern anruft."
+  demand: "Deutschland: 80 % suchen Gesundheitsthemen zuerst im Netz, 70 % davon nutzen auch einen Chatbot, ein Fünftel folgte danach ärztlichem Rat nicht (Bitkom, 1.132 Befragte, November 2026, Auszug; Medien nennen teils abweichende Nutzerzahlen): https://www.bitkom.org/Presse/Presseinformation/8-von-10-suchen-Krankheit-Beschwerden-Rat-im-Netz . USA: 34 % nutzen Chatbots für mindestens einen von acht Gesundheitszwecken (Pew, 3.488 Befragte, Juni 2026, Auszug): https://www.pewresearch.org/science/2026/08/25/from-diagnoses-to-treatments-why-americans-use-ai-chatbots-for-health/ . Spanien: 59 % nutzen KI für Gesundheitsthemen (STADA Health Report 2026, Auszug, Auftraggeber ist ein Pharmaunternehmen): https://www.democrata.es/sanidad/el-86-de-espanoles-ve-con-buenos-ojos-que-la-ia-intervenga-en-su-atencion-sanitaria/"
+  evidence: "Ein vorab registrierter Losversuch mit 1.298 Menschen und zehn erfundenen Fällen. Die KI allein nannte in 94,9 % eine passende Krankheit, Menschen mit derselben KI in weniger als 34,5 %. Beim richtigen nächsten Schritt waren es 56,3 % gegen weniger als 44,2 %. Beides war nicht besser als in der Gruppe ohne KI-Vorgabe. Grenzen: ältere Modelle (GPT-4o, Llama 3, Command R+), erfundene Fälle, nur eine Studie gefunden. Zur Arbeit gibt es eine Korrektur (Nat Med, Mai 2026), deren Inhalt ich nicht prüfen konnte."
+  pmids: [41663592]
+  certainty: mittel
+  season: ""
+  tool: "Fragen-Baukasten: Felder ausfüllen (Beschwerde, seit wann, Alter, Medikamente, Vorerkrankungen), daraus entsteht im Browser ein kopierbarer Text. Nichts wird gespeichert oder gesendet. Warnzeichen führen zu 112."
+  risk: "Notfälle dürfen nicht verzögert werden, 112 und 116117 früh nennen (für en und es die örtlichen Nummern). Datenschutz beim Eintippen von Diagnosen. Eigener Interessenkonflikt gehört in den Text. Medikamentenlastig nein, experimentell nein."
+  scores: {interest: 5, usefulness: 5, evidence: 3, uniqueness: 5}
+
+- id: constant-tiredness
+  title_de: "Warum bin ich ständig müde, und welche Untersuchung lohnt sich?"
+  angle: "Große Blutbilder finden selten den Grund. Schwere körperliche Krankheiten waren bei Müden nicht häufiger als bei Menschen ohne Müdigkeit, Depressionen schon. Die eine Ausnahme, die viele nicht kennen: niedriges Ferritin ohne Blutarmut."
+  practical: "Eine Reihenfolge statt eines Laborpakets: Schlafdauer, Schnarchen, Alkohol, Medikamente, Stimmung. Dann gezielt prüfen lassen. Eisen nur nach Messung nehmen."
+  demand: "61 % berichten von Müdigkeit oder Schlafstörungen, 57 % fühlen sich erschöpft oder ausgebrannt (KKH, 1.000 Erwachsene, September 2026, Auszug): https://www.kkh.de/presse/pressemeldungen/mhw2026 . 69 % schlafen weniger als sieben Stunden (AOK/Forsa, Oktober 2026, Auszug): https://www.aok.de/pp/bv/pm/forsa-umfrage-zum-schlafmangel/"
+  evidence: "Übersicht über 26 Studien aus Hausarztpraxen: Blutarmut 2,8 %, Krebs 0,6 %, schwere körperliche Krankheit 4,3 %, Depression 18,5 %. Eisen im Losversuch mit 144 Frauen ohne Blutarmut: Müdigkeit sank um 1,82 statt 0,85 Punkte auf einer Skala bis 10, Nutzen nur bei Ferritin bis 50 µg/l. Ein kleiner Versuch von 2026 mit 164 Frauen geht in dieselbe Richtung, sein Abstract nennt aber keine Effektgröße und hat Unstimmigkeiten. Für Männer und ältere Menschen fehlen mir Versuche."
+  pmids: [27765009, 12763985, 41736325]
+  certainty: mittel
+  season: "Januar bis März (Frühjahrsmüdigkeit)"
+  tool: "Zwei-Wochen-Müdigkeitsprotokoll zum Ausdrucken oder ein kurzer Pfad mit Warnzeichen. Keine Diagnose."
+  risk: "Warnzeichen nennen: ungewollter Gewichtsverlust, Nachtschweiß, Fieber, Luftnot, Blut im Stuhl, Gedanken an Selbsttötung. Eisen ohne Messung kann schaden (Eisenspeicherkrankheit), bei Männern und nach den Wechseljahren muss die Ursache eines Mangels gesucht werden (Fachwissen, vor dem Schreiben belegen). ME/CFS nicht verharmlosen: Die Übersicht konnte dazu keine Zahl bilden. Depression ohne Wertung ansprechen."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: common-cold
+  title_de: "Was hilft wirklich gegen Erkältungen?"
+  angle: "Die Immunbooster aus dem Drogeriemarkt schneiden schwach ab, ein einfaches Salzwasser-Nasenspray überraschend gut. Und Vitamin C wirkt anders als gedacht: Es verhindert keine Erkältung, sondern verkürzt sie etwas, wenn man es vorher dauerhaft nimmt."
+  practical: "Bei ersten Zeichen oder nach engem Kontakt Kochsalz-Nasenspray verwenden, Hände waschen. Geld für Zink und Vitamin D als Erkältungsschutz sparen."
+  demand: "47 % der Befragten zu Nahrungsergänzung nennen stärkere Abwehrkräfte als Grund (BfR, Befragung mit 1.071 Menschen, Bericht vom 17. April 2026, Original gelesen): https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Wissenschaftsberichte_deutsch/wissenschaftsbericht-sozialforschung-wahrnehmung-von-mikronaehrstoffen-in-nahrungsergaenzungsmitteln.pdf . USA: Die 15 häufigsten Google-Fragen zu Atemwegsinfekten kommen auf über 731.000 Suchen im Monat (Soliant Health mit Ahrefs-Daten, September 2026, Auszug): https://www.beckershospitalreview.com/quality/public-health/15-most-googled-health-questions-ahead-of-virus-season/"
+  evidence: "Großer Losversuch in britischen Praxen (rund 13.800 Menschen mit Vorerkrankungen oder häufigen Infekten): mit Salzspray 17,7 statt 21,8 Krankheitstage im Jahr, weniger Antibiotika. Offen geführt, also ohne Scheinspray, und selbst berichtet. Vitamin C dauerhaft: kaum weniger Erkältungen (RR 0,97), bei Erwachsenen 8 % kürzer. Erst bei Beginn genommen ohne einheitlichen Nutzen. Zink zur Vorbeugung wohl kaum wirksam, als Behandlung vielleicht gut zwei Tage kürzer, aber sehr unsicher. Dieser Schluss ist umstritten. Vitamin D: OR 0,94 (0,88 bis 1,00), nicht gesichert. Händewaschen senkt Atemwegsinfekte wahrscheinlich etwas."
+  pmids: [41136239, 38719213, 23440782, 39993397, 36715243]
+  certainty: gemischt
+  season: "Januar und Februar, sofort"
+  tool: "Rechner: eigene Erkältungstage pro Winter eingeben und sehen, was die Studienwerte in Tagen bedeuten würden."
+  risk: "Nicht mit abschwellenden Sprays verwechseln, die nur wenige Tage genommen werden sollen (Fachwissen, vor dem Schreiben belegen). Die Versuchsteilnehmer hatten ein erhöhtes Risiko, Übertragung auf Gesunde offen. Vicks First Defence ist ein Markenprodukt, neutral bleiben. Kein Ersatz für Impfungen, die Vitamin-D-Arbeit hat eine Korrektur (2025). Medikamentenlastig nein."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: leg-cramps
+  title_de: "Magnesium: gut für Schlaf und Waden?"
+  angle: "Das meistgenutzte Einzelmittel hilft ausgerechnet beim bekanntesten Anlass, dem nächtlichen Wadenkrampf, kaum besser als ein Scheinmittel. Im selben Versuch halfen Kompressionsstrümpfe. Der Artikel Biohacking streift bisher nur den Schlaf."
+  practical: "Bei Wadenkrämpfen Kompressionsstrümpfe probieren. Magnesium für den Schlaf allenfalls vier Wochen testen und dann ehrlich bilanzieren."
+  demand: "77 % nehmen Nahrungsergänzung, Magnesium liegt mit 54 % vor Vitamin D mit 40 % (BfR, 1.071 Befragte, Original gelesen; aus dem Bericht geht nicht klar hervor, ob sich 54 % auf alle oder nur auf die Nutzer bezieht): https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Wissenschaftsberichte_deutsch/wissenschaftsbericht-sozialforschung-wahrnehmung-von-mikronaehrstoffen-in-nahrungsergaenzungsmitteln.pdf . USA: Platz 2 unter Nutzern von Nahrungsergänzung (ConsumerLab, Auszug): https://www.consumerlab.com/news/2026-supplement-popularity-press-release/02-26-2026/"
+  evidence: "Cochrane-Übersicht mit 11 Versuchen: bei meist älteren Menschen 0,18 Krämpfe weniger pro Woche (−0,84 bis 0,49), also kein gesicherter Unterschied. Finnischer Versuch 2026 mit 121 Menschen: Magnesium wie Scheinmittel, Kompressionsstrümpfe 1,43 Krämpfe pro Woche weniger. Schlaf: Versuch mit 155 Erwachsenen, Schlafproblem-Skala minus 3,9 gegen minus 2,3 Punkte, kleiner Effekt und knapp gesichert (p = 0,049), Schlaf nicht gemessen. In der Schwangerschaft widersprüchlich, bei Krämpfen nach Sport fehlen Versuche."
+  pmids: [32956536, 41680812, 40918053]
+  certainty: mittel
+  season: ""
+  tool: "Krampf-Tagebuch oder Selbsttest-Plan: zwei Wochen ohne, vier Wochen mit, mit einfacher Auswertung im Browser."
+  risk: "Bei Nierenschwäche nur nach Rücksprache, Durchfall und Wechselwirkungen mit einigen Medikamenten möglich (Fachwissen, vor dem Schreiben belegen). Kompressionsstrümpfe nicht bei schweren Durchblutungsstörungen der Beine. Der Strumpfversuch war klein und nur teilweise verblindet."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: smartphone-breaks
+  title_de: "Weniger Handy: Macht das wirklich zufriedener?"
+  angle: "Hier gibt es endlich Losversuche statt nur Zusammenhänge. Zwei Wochen ohne Internet auf dem Handy taten der Stimmung und der Aufmerksamkeit gut. Aber nur ein Viertel hielt durch, und nach drei Wochen Verzicht kam die alte Nutzung schnell zurück."
+  practical: "Nicht das ganze Handy weglegen, sondern das mobile Internet zu festen Zeiten sperren. Vorher planen, was die freie Zeit füllt: Treffen, Bewegung, draußen sein."
+  demand: "36 % derer mit Vorsätzen wollen weniger Handy, Computer und Internet, bei 14- bis 29-Jährigen jeder Zweite. Stress abbauen 61 %, mehr Bewegung 57 % (DAK/Forsa, 1.002 Befragte, November 2025, Auszug. Die Ausgabe für 2027 habe ich nicht gefunden): https://www.dak.de/presse/bundesthemen/umfragen-studien/gute-vorsaetze-bei-jungen-menschen-im-trend_154232"
+  evidence: "Losversuch mit 467 Menschen: zwei Wochen ohne mobiles Internet besserten Wohlbefinden, psychische Gesundheit und gemessene Daueraufmerksamkeit, 91 % verbesserten sich in mindestens einem Punkt. Nur 119 (25,5 %) hielten die Sperre an mindestens 10 von 14 Tagen durch. Zweiter Versuch mit 111 Studierenden: höchstens zwei Stunden täglich, nach drei Wochen kleine bis mittlere Besserung bei Stimmung, Stress und Schlaf, danach stieg die Nutzung rasch wieder. Beide ohne Verblindung und kurz. Ob es über Monate wirkt, ist offen."
+  pmids: [39967678, 39985031]
+  certainty: mittel
+  season: "Januar (Vorsätze)"
+  tool: "Zeitrechner: tägliche Bildschirmzeit eingeben, Ergebnis in Tagen pro Jahr, dazu ein Wochenplan mit handyfreien Zeiten."
+  risk: "Keine Heilsversprechen bei Depression, Hilfe nennen. Erreichbarkeit für Notfälle erhalten (Anrufe und SMS blieben im Versuch möglich). Den Vergleich mit Antidepressiva aus der Studie nicht übernehmen."
+  scores: {interest: 5, usefulness: 5, evidence: 3, uniqueness: 4}
+
+- id: back-pain
+  title_de: "Rückenschmerzen: Was hilft, und was kann ich mir sparen?"
+  angle: "Von 56 geprüften Behandlungen war nur etwa jede zehnte nachweislich besser als ein Scheinmittel, und auch die nur wenig. Der stärkste einfache Befund betrifft nicht die Behandlung, sondern die Zeit danach: Gehen verzögert den nächsten Schub."
+  practical: "Nach einem Schub ein Gehprogramm langsam steigern. Teure Einzelbehandlungen kritisch prüfen. Warnzeichen kennen."
+  demand: "Rund 61 % hatten in zwölf Monaten Rückenschmerzen (RKI, Auszug), 81 % laut AOK/Forsa von 2024 (Auszug): https://www.aok.de/pp/bv/pm/praeventionsangebote-ruecken/ . Schmerzen im unteren Rücken kosten in Deutschland die meisten gesunden Lebensjahre (AOK zur RKI-Auswertung, September 2026, Auszug): https://www.aok.de/pp/gg/update/krankheitslast-in-deutschland/"
+  evidence: "WalkBack, 701 Menschen nach überstandenem Schub: Bis zum nächsten einschränkenden Schub vergingen im Median 208 statt 112 Tage (HR 0,72). Dafür mehr Beschwerden an den Beinen (100 gegen 54 Ereignisse). Die Vergleichsgruppe bekam keine Behandlung, 81 % waren Frauen. Übersicht über 301 Versuche: bei akuten Schmerzen halfen nur entzündungshemmende Schmerzmittel, Paracetamol nicht. Bei chronischen Schmerzen halfen fünf, darunter Bewegung, alle mit kleiner Wirkung."
+  pmids: [38908392, 40101974]
+  certainty: hoch
+  season: "15. März (Tag der Rückengesundheit)"
+  tool: "Gehplan-Generator: Startwert eingeben, Steigerung über mehrere Wochen, zum Ausdrucken."
+  risk: "Warnzeichen zuerst: Taubheit im Schritt, Blasen- oder Darmstörung, Lähmung, Fieber, Unfall, Krebs in der Vorgeschichte. Bei Schmerzmitteln Magen, Niere und Herz ansprechen (Belege noch suchen). Medikamente nur am Rand."
+  scores: {interest: 5, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: water-intake
+  title_de: "Muss ich wirklich zwei Liter Wasser am Tag trinken?"
+  angle: "Für die beliebteste Trinkregel gibt es erstaunlich wenige Versuche. 2026 scheiterte selbst das Trinkprogramm gegen Nierensteine in einem großen Losversuch. Klar geholfen hat mehr Wasser Frauen, die wenig trinken und oft Blasenentzündungen haben."
+  practical: "Durst und Urinfarbe statt Litervorgabe. Gezielt mehr trinken bei wiederkehrender Blasenentzündung, Hitze und Sport."
+  demand: "Platz 4 der meistgestellten Gesundheitsfragen bei Google in den USA 2024 (Soliant Health, Auszug, für 2026 und für Deutschland oder Spanien kein Beleg): https://www.beckershospitalreview.com/digital-marketing/the-most-googled-health-questions-of-2024/"
+  evidence: "Übersicht: nur 18 Versuche zu allen Gesundheitsfragen, 8 davon ohne Nutzen. Blasenentzündung, 140 Frauen mit wenig Trinkmenge: mit 1,5 Litern mehr 1,7 statt 3,2 Entzündungen im Jahr. Nierensteine, 1.658 Menschen: 19 gegen 20 % mit neuem Steinereignis, kein gesicherter Unterschied, allerdings trank die Gruppe nur mäßig mehr. Ein älterer Befund in der Übersicht sprach noch dafür (15 weniger pro 100 in fünf Jahren). Bei Nierenschwäche, 631 Menschen: kein Nutzen nach einem Jahr, obwohl Beobachtungen ihn nahelegten."
+  pmids: [39585691, 41864748, 30285042, 29801012]
+  certainty: gemischt
+  season: "Vor der ersten Hitze, Mai oder Juni"
+  tool: "Kleiner Entscheidungshelfer: Situation wählen (Alltag, Hitze, Sport, Blasenentzündung, Nierensteine, Herzschwäche), kurze Antwort mit Beleg."
+  risk: "Bei Herz- oder Nierenschwäche und Entwässerungstabletten gilt die ärztlich vereinbarte Menge. Ältere spüren weniger Durst, Hitze ist die Ausnahme. Zu viel Wasser kann den Salzspiegel senken: im Steinversuch 12 gegen 2 Menschen, ohne Klinikaufenthalt. Menschen mit Nierensteinen nicht vom Trinken abbringen. Die Arbeit von 2026 hat eine Korrektur, Inhalt nicht geprüft."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 5}
+
+- id: health-checkup
+  title_de: "Check-up und Ganzkörper-MRT: Lebt man damit länger?"
+  angle: "Der allgemeine Check-up gehört zu den am besten geprüften Ideen der Vorsorge und senkte die Sterblichkeit in Losversuchen nicht. Das teure MRT für Gesunde ist dagegen kaum geprüft. Der Artikel trennt den Rundum-Check von gezielten Untersuchungen, die nützen."
+  practical: "Statt Rundumpaket eine kurze Liste: Blutdruck, LDL-Cholesterin, empfohlene Krebsfrüherkennung. Vor einem MRT klären, was bei einem Zufallsfund geschieht."
+  demand: "Longevity-Programme mit Ganzkörper-MRT kosten in Deutschland 860 bis 16.900 Euro (November 2026, Auszug): https://www.drweb.de/longevity-klinik/ . Steigende Nachfrage nach jährlichen Check-ups und Blutanalysen in der Schweiz (SRF, Auszug, ohne Zahl): https://www.srf.ch/news/dialog/gesundheit-als-geschaeft-zweifel-am-nutzen-vieler-vorsorgeuntersuchungen . Stärke des Interesses: eigene Einschätzung."
+  evidence: "Cochrane 2019: 11 Versuche mit 233.298 Menschen und 21.535 Todesfällen, Sterberisiko mit Check-up gleich (RR 1,00, 0,97 bis 1,03), hohe Sicherheit. Viele dieser Versuche sind alt, ein Teil der Behandlungen heute besser. Ganzkörper-MRT: 10 Studien mit 9.024 beschwerdefreien Menschen, bei 1,57 % wurde Krebs bestätigt, ohne Vergleichsgruppe und ohne Daten zur Lebenszeit. Zufallsbefunde sind häufig: etwa 22 % bei MRT von Gehirn oder Wirbelsäule."
+  pmids: [30699470, 40884613, 29914908]
+  certainty: hoch
+  season: "Januar"
+  tool: "1.000 Punkte: Was passiert, wenn 1.000 Gesunde ins MRT gehen? Funde und bestätigte Krebsfälle als Punktebild (Zahlen zu Zufallsfunden vorher aus dem Volltext holen)."
+  risk: "Niemand soll empfohlene Früherkennung, Kontrollen bei Vorerkrankungen oder Arztbesuche bei Beschwerden auslassen. Bei erblichem Krebsrisiko gelten andere Regeln. Überschneidung mit dem geplanten Artikel cancer-screening beachten."
+  scores: {interest: 4, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: coffee
+  title_de: "Ist Kaffee schlecht für das Herz?"
+  angle: "Viele Menschen mit Herzstolpern meiden Kaffee. Ein Losversuch bei Vorhofflimmern fand das Gegenteil des Erwarteten: Mit Kaffee kam es seltener zurück. Ein zweiter Versuch zeigt den Preis: gut eine halbe Stunde weniger Schlaf."
+  practical: "Kaffee muss man wegen Vorhofflimmern meist nicht streichen, wenn man ihn verträgt. Den letzten Kaffee nach dem Schlaf richten, nicht nach der Angst ums Herz."
+  demand: "Im Schnitt 3,2 Tassen am Tag in Deutschland (Tchibo Kaffeereport 2026, Auszug, Herstellerangabe): https://lebensmittelpraxis.de/handel-aktuell/48844-tchibo-kaffeereport-fast-jeder-zweite-deutsche-haelt-kaffee-fuer-ein-luxusgut.html . Dass die Herzfrage viele bewegt, ist eigene Einschätzung."
+  evidence: "DECAF, 200 Kaffeetrinker nach Elektroschock-Behandlung: Rückfall in sechs Monaten bei 47 % mit etwa einer Tasse täglich, bei 64 % ohne Koffein (HR 0,61). Offen geführt und klein. CRAVE, 100 meist jüngere Erwachsene: keine gesicherte Zunahme von Extraschlägen der Vorhöfe, aber mehr aus den Herzkammern (154 gegen 102 am Tag), rund 1.000 Schritte mehr und 36 Minuten weniger Schlaf. In einer US-Beobachtung mit 40.725 Menschen hatten Morgentrinker eine niedrigere Sterblichkeit, Ursache nicht bewiesen."
+  pmids: [41206802, 36947466, 39776171]
+  certainty: mittel
+  season: "1. Oktober (Tag des Kaffees)"
+  tool: "Koffein-Uhr: Uhrzeit und Tassen eingeben, geschätztes Restkoffein zur Schlafenszeit, mit Hinweis auf große persönliche Unterschiede."
+  risk: "Nicht zum Kaffeetrinken auffordern, geprüft wurden gewohnte Kaffeetrinker. Schwangerschaft, Angststörung, Unruhe und Schlafstörung als Ausnahmen. Neues Herzstolpern abklären. Energydrinks sind etwas anderes."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: sweeteners
+  title_de: "Sind Süßstoffe besser oder schlechter als Zucker?"
+  angle: "Ein Lehrstück für den Kern der Website: Im Versuch nehmen Menschen mit Süßstoff statt Zucker leicht ab, in Beobachtungen haben Süßstofftrinker mehr Diabetes und Herzkrankheiten. Wahrscheinlich greifen Menschen mit hohem Risiko eher zu Light, bewiesen ist das aber nicht."
+  practical: "Light statt Zuckerlimonade ist ein brauchbarer Zwischenschritt. Wer Wasser mag, hat keinen Grund zum Süßstoff."
+  demand: "USA 2026: Je etwa vier von zehn halten Süßstoffe für hilfreich gegen Zucker oder finden, man solle sie meiden. Negative Sicht sank von 41 auf 32 % (IFIC, Auszug, von der Lebensmittelwirtschaft mitfinanziert, ungeprüft): https://www.bevindustry.com/articles/98908-consumers-assessing-added-sugar-inclusion-in-diets . Für Deutschland und Spanien eigene Einschätzung."
+  evidence: "14 Losversuche über 3 bis 76 Wochen: Light statt Zuckergetränk ergab 0,73 kg weniger Gewicht. Eine zweite Auswertung von 20 Versuchen mit 2.158 Menschen fand 1,02 kg weniger, aber keinen gesicherten Unterschied bei BMI und Bauchumfang. In Abnehmprogrammen insgesamt etwa gleich gut wie die Vergleichsgruppen. Beobachtungen über bis zu 34 Jahre: höheres Risiko für Diabetes, Herzkrankheiten und Tod, ähnlich wie bei Zuckergetränken. Langzeitversuche zu Krankheiten habe ich nicht gefunden."
+  pmids: [41531289, 37440689, 40668953]
+  certainty: gemischt
+  season: ""
+  tool: "Tauschrechner: Zuckergetränke pro Woche eingeben, Zuckermenge im Jahr sehen, Vergleich mit Light und Wasser."
+  risk: "Bei der Stoffwechselkrankheit Phenylketonurie ist Aspartam tabu. Nicht als gesund bewerben. Krebsfrage (Aspartam) nur nach eigener Prüfung behandeln, hier ungeprüft. Kinder gesondert."
+  scores: {interest: 4, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: collagen
+  title_de: "Hilft Kollagen gegen Falten?"
+  angle: "Selten zeigt sich so klar, wie Geldgeber und Ergebnis zusammenhängen: Alle Studien zusammen sprechen für Kollagen, die ohne Geld der Hersteller für sich allein nicht. Leser lernen eine Prüffrage, die für jedes Mittel taugt."
+  practical: "Geld sparen oder in Sonnenschutz stecken. Bei jeder Studie zuerst fragen: Wer hat bezahlt?"
+  demand: "Großbritannien: 10 % der Erwachsenen nahmen seit Januar 2025 Kollagen, Platz 1 der abgefragten Wellness-Mittel (YouGov, Auszug): https://yougov.com/en-gb/articles/52549-collagen-ashwagandha-mushroom-powders-whats-driving-supplement-use-in-the-uk . Deutschland: 24 % nennen Haut oder Haare als Grund für Nahrungsergänzung (BfR, Original gelesen, Link bei magnesium). Zahlen zu Kollagen in Deutschland oder Spanien nicht gefunden."
+  evidence: "23 Losversuche mit 1.474 Menschen: insgesamt bessere Hautfeuchte, Elastizität und Falten, ohne Geld aus der Industrie aber kein Effekt, in hochwertigen Studien ebenfalls keiner. Gegenbeleg: Eine Auswertung von 2026 mit 35 Versuchen und 2.534 Menschen sieht mehr Feuchte und Elastizität nach mindestens zwölf Wochen. Auch sie hält den Effekt auf Falten für ein Rechenartefakt durch Ausreißer. Gelenke und Knochen habe ich hier nicht geprüft."
+  pmids: [40324552, 43047141, 37432180]
+  certainty: mittel
+  season: ""
+  tool: "Schalter: Alle Studien gegen unabhängige Studien, das Ergebnis kippt sichtbar (Werte vorher aus dem Volltext holen)."
+  risk: "Gering. Allergien gegen Fisch oder Rind, tierische Herkunft nennen. Hersteller nicht pauschal Betrug unterstellen. Den Rat Sonnenschutz im Artikel sun-skin belegen."
+  scores: {interest: 4, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: microplastics
+  title_de: "Mikroplastik im Körper: Wie sicher sind die Messungen?"
+  angle: "Gehört zum Themenfeld environment, verdient aber einen eigenen Artikel. Fast alle berichten über Funde in Blut und Gefäßen, kaum jemand darüber, dass körpereigene Stoffe bei einem gängigen Messverfahren Plastik vortäuschen können. Unsicher heißt weder harmlos noch bewiesen gefährlich."
+  practical: "Bluttests auf Mikroplastik nicht kaufen. Einfache Schritte ohne Angst: Essen nicht in Plastik erhitzen, lüften und feucht wischen. Der gesundheitliche Nutzen davon ist nicht belegt."
+  demand: "84 % haben von Mikroplastik in Lebensmitteln oder Kosmetik gehört (BfR-Pressemitteilung zum Verbrauchermonitor 2026, gelesen): https://www.bfr.bund.de/presseinformation/antibiotikaresistenzen-und-mikroplastik-praegen-risikowahrnehmung-der-bevoelkerung/ . 40 % halten die Folgen für schwerwiegend (Auszug aus demselben Bericht)."
+  evidence: "Italienische Beobachtung mit 257 Menschen nach Operation der Halsschlagader: Wo Plastik in den Ablagerungen gefunden wurde, waren Herzinfarkt, Schlaganfall oder Tod häufiger (HR 4,53, 2,00 bis 10,27). Eine Ursache ist damit nicht bewiesen. Gegenbeleg zur Messung: Ein australisches Labor fand das verwendete Verfahren für Polyethylen und PVC in biologischen Proben derzeit ungeeignet, weil Störsignale bleiben. Genau diese beiden Kunststoffe wurden in Italien gemeldet, dort allerdings zusätzlich mit anderen Methoden. Eine Übersicht hält Tests für einzelne Menschen für verfrüht."
+  pmids: [38446676, 39851066, 42379466]
+  certainty: niedrig
+  season: ""
+  tool: ""
+  risk: "Angst vermeiden, aber auch keine Entwarnung. Vor Blutreinigung gegen Plastik warnen (Belege noch suchen). Die Haushaltstipps sind Vorsicht und als ungeprüft zu kennzeichnen."
+  scores: {interest: 5, usefulness: 3, evidence: 2, uniqueness: 5}

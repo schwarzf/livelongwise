@@ -1,0 +1,157 @@
+# Schwerpunkt Vorsorge und Organe, Stand 2026-12-26. Alle genannten PMIDs wurden als Abstract gelesen (Aspirin 38408145 im Volltext), Rückzugs- und Korrekturhinweise beachtet.
+# "Suchtreffer" bedeutet: Angabe stammt aus der Zusammenfassung einer Websuche, die Originalseite war nicht abrufbar. Vor Veröffentlichung am Original prüfen.
+- id: medication-review
+  title_de: "Welche Medikamente brauche ich noch? Was weg darf und was man nie allein absetzt"
+  angle: "Zwei Befunde, die selten zusammen erzählt werden. Erstens: Eine Broschüre für Patienten mit Ausschleichplan brachte rund jeden vierten Langzeitnutzer von Schlaf- und Beruhigungsmitteln davon weg. Zweitens die Gegenfalle: ASS ohne Herzkrankheit neu zu beginnen, lohnt im Alter nicht. Wer es aber schon nahm und per Los absetzte, hatte danach eher mehr Gefäßereignisse. 'Nicht anfangen' und 'aufhören' sind verschiedene Fragen."
+  practical: "Alle Mittel samt rezeptfreien auf eine Liste schreiben, je Mittel notieren: wofür, seit wann, bis wann? Damit eine Medikationsprüfung in Praxis oder Apotheke vereinbaren. Nichts selbst absetzen."
+  demand: "Eigene Einschätzung. Indirekter Hinweis: 62 Prozent der Angeschriebenen sprachen nach der Broschüre Arzt oder Apotheke an (PMID 24733354)."
+  evidence: "EMPOWER (303 Personen, 65 bis 95 Jahre): 27 gegen 5 Prozent hatten nach sechs Monaten Benzodiazepine abgesetzt. D-PRESCRIBE (489 Personen): 43 gegen 12 Prozent, aber 38 Prozent derer, die Schlafmittel ausschlichen, berichteten Entzugsbeschwerden. Gegenbeleg: 118 RCTs mit 417.412 Menschen zeigen im Mittel nur 0,5 Medikamente weniger und keinen gesicherten Unterschied bei Stürzen mit Verletzung, Klinikaufenthalten oder Todesfällen (RR 0,94; 0,85 bis 1,04). ASS: in ASPREE schwere Blutungen 3,8 gegen 2,8 Prozent ohne Nutzen für ein Leben ohne Behinderung. Bei Vornutzern dagegen Gefäßereignisse 12,5 Prozent nach Absetzen gegen 10,4 Prozent bei Weiternahme (HR 1,21; 1,05 bis 1,39), nur Untergruppen aus zwei Studien, ohne nachgewiesene Wechselwirkung."
+  pmids: [24733354, 30422193, 40577011, 30221596, 38408145]
+  certainty: gemischt
+  season: ""
+  tool: "Medikamentenliste zum Ausfüllen und Drucken mit drei Fragen je Mittel, nichts wird gespeichert, keine Bewertung einzelner Mittel"
+  risk: "Hoch. Plötzliches Absetzen kann gefährlich sein (Benzodiazepine, Betablocker, Kortison, Antidepressiva; diese Aufzählung ist Allgemeinwissen, noch zu belegen). ASS nach Infarkt, Stent oder Schlaganfall ist ein anderer Fall. Medikamentenlastig: ja. Experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: thyroid-tsh
+  title_de: "TSH leicht erhöht: Brauche ich wirklich Schilddrüsentabletten?"
+  angle: "Ein Lehrstück: Dieselbe Arbeitsgruppe wertete dieselbe britische Datenbank zweimal aus. 2025 war L-Thyroxin mit 17 Prozent mehr Todesfällen verbunden, 2026 nach anderer Methode mit 29 Prozent weniger. Ein verblindeter Versuch von 2017 zeigt: Beschwerden bessert es bei Älteren mit leicht erhöhtem TSH nicht. In Deutschland stieg der Verbrauch, obwohl die Autoren weniger bedeutsame Schilddrüsenerkrankungen vermuten."
+  practical: "Bei leicht erhöhtem Wert erst nachmessen lassen und fragen: Ist das freie T4 normal? Gilt der Grenzwert für mein Alter? Wer schon Tabletten nimmt, lässt die Dosis prüfen und setzt nicht selbst ab."
+  demand: "PMID 39496719: 2019 nahmen in Deutschland 175 von 1.000 Frauen und 47 von 1.000 Männern L-Thyroxin, rund 31 Prozent mehr als 2008 (Kassendaten). Es betrifft also sehr viele."
+  evidence: "TRUST (737 Personen ab 65, TSH im Mittel 6,4): Unterschied bei Beschwerden 0,0 Punkte und bei Müdigkeit 0,4 Punkte auf einer Skala bis 100. Unter Placebo sank der TSH-Wert ebenfalls (6,4 auf 5,5). In der Rheinland-Studie nahmen 23 Prozent der Teilnehmenden L-Thyroxin, 18 Prozent davon waren überdosiert. Zu Herz und Sterblichkeit nur widersprüchliche Beobachtungsdaten (HR Tod 1,17 gegen 0,71). Ein Absetzversuch mit 45 Personen ist für Schlüsse zu klein."
+  pmids: [28402245, 40179252, 41712269, 39496719, 37656481]
+  certainty: gemischt
+  season: ""
+  tool: "Fragenliste für den Arztbesuch je nach TSH-Bereich, bewusst ohne Therapieempfehlung"
+  risk: "Gilt nicht für echte Unterfunktion, nach Schilddrüsenoperation, bei Kinderwunsch, in der Schwangerschaft oder bei deutlich erhöhtem TSH (über 10). Nicht selbst absetzen. 39496719 hat eine Korrektur (vor Nutzung lesen). Medikamentenlastig: ja. Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: hearing-vision
+  title_de: "Kann die Gleitsichtbrille zum Stolpern führen? Was gutes Sehen gegen Stürze bringt"
+  angle: "Statt des üblichen Überblicks eine Alltagsfrage mit überraschender Antwort: Eine einfache Fernbrille für draußen half in einem Versuch nur aktiven Menschen. Wer selten hinausging, stürzte draußen sogar häufiger. Dazu die Operation am grauen Star: Stürze und Brüche im Versuch, Demenz nur in Beobachtungen."
+  practical: "Wer über 70 ist, Gleitsicht trägt und viel draußen geht, kann nach einer reinen Fernbrille fragen. Wer kaum hinausgeht, wechselt besser nicht. Grauen Star nicht aus Angst vor der Operation jahrelang aufschieben."
+  demand: "Eigene Einschätzung"
+  evidence: "VISIBLE (606 Personen, im Mittel 80 Jahre): insgesamt 8 Prozent weniger Stürze, nicht gesichert (0,73 bis 1,16). Bei regelmäßig draußen Aktiven 40 Prozent weniger (IRR 0,60; 0,42 bis 0,87), eine geplante Untergruppe. Star-Operation am ersten Auge (306 Frauen über 70): Sturzrate 34 Prozent niedriger, Brüche bei 4 gegen 12 Personen. Gegenbeleg: Zwei RCTs zusammen zeigen keine gesicherte Senkung der Sturzhäufigkeit (OR 0,81; 0,55 bis 1,17). Weniger Demenz nach Operation (HR 0,71) ist nur beobachtet, eine Glaukom-Operation als Gegenprobe zeigte nichts."
+  pmids: [20501583, 15615747, 20117700, 34870676]
+  certainty: mittel
+  season: "Herbst und Winter, Dunkelheit und Glätte"
+  tool: "Zwei Fragen (Gleitsicht? Wie oft draußen?) führen zum passenden Ergebnis der Studie"
+  risk: "Zur VISIBLE-Studie gibt es eine Korrektur von 2016 (Inhalt nicht im Abstract, vorher lesen). Brillenwechsel nur mit Augenoptik oder Augenarzt. Plötzliche Sehverschlechterung ist ein Notfall. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: oral-health
+  title_de: "Bringt die professionelle Zahnreinigung etwas, und wie oft muss ich zum Zahnarzt?"
+  angle: "Bei regelmäßigen Zahnarztgängern ohne schwere Parodontitis machte die geplante Reinigung in drei Jahren keinen Unterschied beim Zahnfleisch. Auch die Kontrolle alle sechs Monate war der nach Risiko nicht überlegen. Umgekehrt ist die Behandlung einer echten Parodontitis bei Diabetes erstaunlich wirksam. Ehrlich auch zur Zahnseide: Die Belege sind dünn, Bürstchen schneiden eher besser ab."
+  practical: "Geld und Zeit nach Risiko einsetzen: täglich gründlich putzen, Zwischenraumbürsten, Zahnfleischwerte beim Zahnarzt erfragen. Bei Parodontitis behandeln lassen, vor allem mit Diabetes."
+  demand: "Suchtreffer: Laut YouGov gehen 54 Prozent der Deutschen mindestens einmal im Jahr zur Zahnreinigung, https://www.zm-online.de/news/gesellschaft/jeder-zweite-nutzt-die-pzr (Original nicht abrufbar, Jahr offen)."
+  evidence: "Cochrane 2018 (2 RCTs, 1.711 Personen): kaum oder kein Unterschied bei Zahnfleischentzündung und Taschentiefe, hohe Sicherheit, nur etwas weniger Zahnstein. IQuaD (1.877 Personen): Unterschied bei blutenden Stellen 0,87 Prozentpunkte, nicht gesichert. Recall-Abstand: über vier Jahre kein bedeutsamer Unterschied (hohe Sicherheit). Parodontitis-Behandlung bei Diabetes: HbA1c nach drei bis vier Monaten 0,43 Prozentpunkte niedriger (30 Studien, mittlere Sicherheit). Zahnverlust wurde in den Reinigungsstudien nicht gemessen, eine große Lücke."
+  pmids: [30590875, 29984691, 33053198, 30968949, 35420698]
+  certainty: hoch
+  season: ""
+  tool: "Kleiner Risikotest (Blutung, Rauchen, Diabetes, Abstand seit letzter Kontrolle) mit Hinweis, was man beim Zahnarzt ansprechen sollte"
+  risk: "Nicht als 'Zahnarzt ist unnötig' missverstehen. Gilt nicht für Parodontitis, Implantate, Schwangerschaft oder stark Rauchende. In Deutschland kann das Bonusheft jährliche Besuche verlangen (ungeprüft). Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: health-checkup
+  title_de: "Großer Check-up: Welche Werte lohnen sich, welche machen Gesunde zu Patienten?"
+  angle: "Kaum ein Portal sagt es offen: In Versuchen mit über 230.000 Menschen senkten allgemeine Check-ups die Sterblichkeit nicht (RR 1,00). Trotzdem sind einzelne Messungen sinnvoll. Der Artikel trennt beides und zeigt am Nierenwert, wie eine Altersgrenze Krankheit erzeugt, während ein einfacher Urintest unterschätzt wird."
+  practical: "Kurze Liste je Lebensjahrzehnt statt großem Laborpaket. Vor jedem Zusatzwert fragen: Was würde sich bei einem auffälligen Ergebnis ändern? Mit Diabetes oder Bluthochdruck nach Albumin im Urin fragen."
+  demand: "Suchtreffer: Teilnahme am Check-up in der gesetzlichen Kasse 42,0 Prozent (2010) und 31,6 Prozent (2019), https://thieme-connect.de/products/ejournals/pdf/10.1055/a-2446-6583.pdf (nicht geöffnet)."
+  evidence: "Cochrane 2019: 11 Studien, 233.298 Personen, 21.535 Todesfälle, RR 1,00 (0,97 bis 1,03), hohe Sicherheit, viele Studien sind aber älter als heutige Therapien (eigene Einordnung, prüfen). Nierenwert: 75 Prozent der nur nach fester Grenze Erkrankten waren mindestens 65 und hatten eGFR 45 bis 59 ohne nennenswertes Eiweiß im Urin. Ihr Risiko für Nierenversagen lag in fünf Jahren bei höchstens 0,12 Prozent, wie bei Gesunden. Urintest per Post (Niederlande): 59 Prozent machten mit, bei 3,3 Prozent bestätigte sich ein erhöhter Wert. Ob das Leben rettet, ist offen. Mehr trinken bremste den Funktionsverlust bei Nierenkranken in einem Jahr nicht (631 Personen)."
+  pmids: [30699470, 34459844, 37597522, 29801012]
+  certainty: hoch
+  season: "Januar, Vorsätze"
+  tool: "Vorsorge-Kompass: Alter, Geschlecht und Rauchen wählen, Ausgabe: gut belegt, unklar, eher nicht (Kassenanspruch vorher am Original prüfen)"
+  risk: "Darf nicht vom Blutdruckmessen oder von belegter Krebsfrüherkennung abhalten. Gilt nur ohne Beschwerden. Nierenwerte bei Jüngeren und bei Eiweiß im Urin ernst nehmen. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: whole-body-mri
+  title_de: "Ganzkörper-MRT für Gesunde: Was findet man, und was passiert danach?"
+  angle: "Es gibt gute deutsche Daten, die in der Werbung fehlen: In Vorpommern wurden Tausende Menschen aus der Allgemeinbevölkerung gescannt und nachverfolgt. Fast jeder dritte bekam einen Befund mitgeteilt. Man sieht also nicht nur die Trefferquote, sondern die Kette danach. Überraschend: Depressivität und Lebensqualität änderten sich dadurch im Mittel nicht."
+  practical: "Vor der Buchung drei Fragen klären: Wer erklärt Zufallsbefunde? Wer bezahlt Folgeuntersuchungen? Habe ich die belegte Früherkennung schon genutzt?"
+  demand: "Suchtreffer: Apotheken Umschau berichtet über wachsendes Interesse und Preise von etwa 1.000 bis 3.000 Euro, https://www.apotheken-umschau.de/diagnose/diagnoseverfahren/ganzkoerper-mrt-was-der-rundum-scan-wirklich-leistet-1568773.html (nicht abrufbar). Keine Umfrage gefunden."
+  evidence: "Metaanalyse (10 Studien, 9.024 Personen): bestätigter Krebs bei 1,57 Prozent, keine Daten, ob das Leben rettet, Studien meist mit mäßigem bis hohem Verzerrungsrisiko. SHIP: 948 von 2.969 (32 Prozent) erhielten mögliche relevante Befunde, ambulante Kosten in zwei Jahren 295 Euro höher (134 bis 456). Nach mitgeteilten Befunden (MRT oder Labor) nahmen gutartige Biopsien um 39 Prozent zu, auch bösartige Ergebnisse wurden häufiger. Kein RCT zur Sterblichkeit gefunden."
+  pmids: [40884613, 34996801, 32860149, 26597793, 29914908]
+  certainty: mittel
+  season: "Januar"
+  tool: "100 Punkte: Was geschieht mit 100 gescannten Gesunden? Durchklicken von Befund bis bestätigtem Krebs, Zahlen aus verschiedenen Studien klar getrennt"
+  risk: "Unnötige Eingriffe, falsche Sicherheit. Gilt nicht bei Beschwerden oder erblichem Krebsrisiko. Medikamentenlastig: nein. Experimentell: teilweise, Nutzen bei Gesunden unbewiesen."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 5}
+
+- id: ovarian-ultrasound
+  title_de: "Ultraschall der Eierstöcke zur Krebsvorsorge: Warum früher finden hier nicht reichte"
+  angle: "Laut IGeL-Report die am häufigsten verkaufte Selbstzahlerleistung, und zugleich eine der am besten widerlegten. Der Kern ist die Überraschung: Ein kombiniertes Blutprogramm fand mehr frühe Tumoren, trotzdem starben gleich viele Frauen. Das erklärt, warum 'früher erkannt' kein Beweis ist."
+  practical: "Das Angebot ohne Beschwerden ablehnen dürfen, mit einem fertigen Satz für die Praxis. Neue, anhaltende Beschwerden wie Blähbauch oder Unterbauchschmerz dagegen abklären lassen, dann ist der Ultraschall keine Vorsorge, sondern Diagnostik."
+  demand: "Suchtreffer: IGeL-Report 2024 (forsa, 2.013 Versicherte) führt den Ultraschall von Eierstöcken und Gebärmutter auf Platz 1, https://www.zm-online.de/artikel/2025/zm-2025-01-02/riesiger-umsatz-mit-fragwuerdigen-produkten (Original prüfen)."
+  evidence: "UKCTOCS: 202.562 Frauen, median 16,3 Jahre. Tod durch Eierstock- oder Eileiterkrebs: 0,6 Prozent mit Ultraschall, 0,6 Prozent mit Bluttest-Programm, 0,6 Prozent ohne. Auf jeden per Ultraschall entdeckten Krebs kamen 10 Operationen ohne Krebs, also 50 je 10.000 Untersuchungen. Übersicht mit 293.587 Frauen: keine Studie fand weniger Todesfälle, bei 3 bis 15 Prozent dieser Operationen schwere Komplikationen."
+  pmids: [33991479, 37183782, 29450530]
+  certainty: hoch
+  season: "8. Mai, Welt-Eierstockkrebstag (Datum ungeprüft)"
+  tool: "Punktebild: 10.000 Untersuchungen, falsche Alarme und unnötige Operationen gegen Treffer"
+  risk: "Gilt nur für Frauen mit durchschnittlichem Risiko. Bei BRCA oder familiärer Häufung spezialisierte Beratung. Beschwerden nie mit diesem Artikel wegwischen. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: aortic-aneurysm-screening
+  title_de: "Einmal Ultraschall ab 65: Lohnt der Blick auf die Bauchschlagader noch?"
+  angle: "Eine der wenigen Früherkennungen, die nur einmal nötig ist, nicht wehtut und in alten Versuchen Todesfälle verhinderte. Doch weil weniger geraucht wird, schrumpft der Nutzen: In Schweden vermied das Programm nur noch etwa 2 Todesfälle je 10.000 Eingeladene. Das zeigt, wie eine gute Vorsorge veralten kann und warum Raucher eine andere Rechnung haben."
+  practical: "Männer ab 65 mit gesetzlicher Kasse haben einmal Anspruch. Wer raucht oder früher geraucht hat, hat mehr davon. Vorher überlegen, was man bei einem kleinen Fund täte."
+  demand: "Eigene Einschätzung. Anspruch laut G-BA geprüft: https://www.g-ba.de/themen/methodenbewertung/ambulant/frueherkennung-krankheiten/erwachsene/aneurysmen-bauchaorta/ . Teilnahmequote nicht gefunden."
+  evidence: "Vier RCTs: nach 13 bis 15 Jahren 34 Prozent weniger Todesfälle durch Aneurysma, 311 Männer müssen für einen vermiedenen Todesfall untersucht werden. Gesamtsterblichkeit nur grenzwertig (RR 0,99; 0,98 bis 1,00). Schweden, Registervergleich: 2 vermiedene Todesfälle je 10.000 Eingeladene nach sechs Jahren, nicht gesichert (minus 3 bis 7), dafür 49 Überdiagnosen und 19 vermeidbare Operationen. Dort fiel die Sterblichkeit auch ohne Programm von 36 auf 10 je 100.000. Ein unterschiedlich langer Zeitraum erschwert den direkten Vergleich."
+  pmids: [30037679, 29916384]
+  certainty: gemischt
+  season: ""
+  tool: "Schieberegler zwischen alter Studienwelt und Schweden heute: Nutzen und Schaden je 10.000 Männer"
+  risk: "Mehr Nutzen für Raucher ist hier plausibel, aber noch mit eigener Quelle zu belegen. Plötzlicher starker Bauch- oder Rückenschmerz ist ein Notfall. Frauen haben den Anspruch nicht, familiäre Fälle ärztlich klären. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 3, usefulness: 4, evidence: 4, uniqueness: 5}
+
+- id: nocturia
+  title_de: "Nachts ständig aufs Klo: Ist es die Blase, das Salz oder der Schlaf?"
+  angle: "Sehr häufig und selten gut erklärt. Oft liegt es nicht an der Prostata: Salz am Abend, eingelagertes Wasser in den Beinen oder Schlafapnoe kommen infrage. Ehrlich bleibt der Artikel bei der Lücke: Für den beliebten Rat 'weniger Salz' gibt es bisher nur kleine, schwache Studien, der billigste Selbstversuch ist trotzdem vertretbar."
+  practical: "Drei Tage Trink- und Toilettentagebuch führen. Dann eines nach dem anderen testen: weniger Salz, Alkohol und Koffein am Abend. Mit Schnarchen und Atempausen die Schlafapnoe abklären. Nachtlicht und freier Weg gegen Stürze."
+  demand: "PMID 17049716: In fünf Ländern, darunter Deutschland, standen 48,6 Prozent der Männer und 54,5 Prozent der Frauen nachts mindestens einmal auf (19.165 Befragte ab 18 Jahren, 2005)."
+  evidence: "Beobachtung: 1,2-fach mehr Stürze und 1,3-fach mehr Todesfälle, die Autoren bewerten die Belege für eine Ursache aber als sehr niedrig. Salz: 56 Patienten, die sich daran hielten, kamen von 2,5 auf 1,0 Gänge je Nacht, ohne Losentscheid und mit Herzpatienten. Ein RCT mit 100 Personen und acht Verhaltensregeln verfehlte sein Ziel knapp (2,6 gegen 3,1; p = 0,056). CPAP bei Schlafapnoe: fünf Vorher-nachher-Studien mit 307 Personen zeigen deutlich weniger Gänge."
+  pmids: [31347956, 31364920, 32049435, 33458939, 26620900]
+  certainty: niedrig
+  season: ""
+  tool: "Blasentagebuch im Browser: berechnet den Anteil der nächtlichen Harnmenge und erklärt ihn, speichert nichts"
+  risk: "Neu auftretend mit starkem Durst (Diabetes), Atemnot oder geschwollenen Beinen (Herz), Blut im Urin oder Schmerzen: ärztlich klären. Nicht zu wenig trinken. Entwässerungsmittel nicht eigenmächtig verschieben. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 2, uniqueness: 5}
+
+- id: bone-health
+  title_de: "Starke Knochen: Warum Kalziumtabletten wenig bringen und was besser hilft"
+  angle: "Neue BMJ-Auswertung 2026 mit 69 Studien gegen den Klassiker aus der Apotheke. Dem steht gegenüber, was wirkt: schweres Training unter Anleitung für die Dichte, Balancetraining gegen den Sturz, gezielte Risikosuche. Und eine wenig bekannte Studie: Eine einzige Infusion wirkte offenbar rund zehn Jahre nach."
+  practical: "Kalzium zuerst über das Essen, keine Tabletten ohne Grund. Zweimal pro Woche Kraft, dazu Gleichgewicht. Ab der Menopause Risiko einschätzen lassen (früherer Bruch, Kortison, Hüftbruch der Eltern) und dann über eine Dichtemessung reden."
+  demand: "Eigene Einschätzung"
+  evidence: "Kalzium plus Vitamin D: 1 Prozentpunkt weniger Brüche, 100 Personen für einen vermiedenen Bruch, getragen vor allem von einer Studie mit sehr hohem Risiko. Vitamin D allein: kein Effekt (RR 1,00; 92.045 Personen). Training senkt Stürze um 23 Prozent, bei Brüchen ist die Sicherheit niedrig. LIFTMOR (101 Frauen, acht Monate): Dichte an der Lendenwirbelsäule plus 2,9 gegen minus 1,2 Prozent, Brüche nicht untersucht. Risikosuche bei Älteren: Hüftbrüche HR 0,80, 272 Untersuchte je vermiedenem Hüftbruch, keine geringere Sterblichkeit. Zoledronat bei Frauen von 50 bis 60: Wirbelbrüche in zehn Jahren 6,3 bis 6,6 gegen 11,1 Prozent, für die einzelne Infusion knapp nicht gesichert (p = 0,08)."
+  pmids: [42161415, 30703272, 28975661, 31838551, 39813642]
+  certainty: hoch
+  season: "20. Oktober, Welt-Osteoporose-Tag (Datum ungeprüft)"
+  tool: "Zwei Säulen je 100 Personen: Brüche mit und ohne Tabletten. Dazu ein Selbsttest Einbeinstand mit Sicherheitshinweis"
+  risk: "Schweres Heben bei Osteoporose nur angeleitet. Kalziumtabletten gehören zu manchen Osteoporose-Therapien, also nicht eigenmächtig weglassen. LIFTMOR hat eine Korrektur. Zoledronat nur kurz als Forschungsbefund. Medikamentenlastig: teilweise. Experimentell: nein. Überschneidung mit balance-falls und vitamin-d-omega-3."
+  scores: {interest: 5, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: menopause-hormones
+  title_de: "Hormone in den Wechseljahren: Risiko, Jungbrunnen oder weder noch?"
+  angle: "Zwischen Angst von 2002 und heutigem Langlebigkeitsversprechen: In 18 Jahren Nachbeobachtung starben mit und ohne Hormone gleich viele. Entscheidend ist das Alter beim Beginn, frisch belegt 2025. Und eine kaum bekannte Hilfe ohne Mittel: ein Selbsthilfeprogramm aus der Verhaltenstherapie."
+  practical: "Klären, ob Hitzewallungen den Alltag stören. Wenn ja: Gespräch über Hormone unter 60, mit Fragenliste. Alternative ohne Hormone kennen. Nicht zur Lebensverlängerung nehmen."
+  demand: "Suchtreffer: YouGov, 1.048 Frauen in Deutschland, 40 Prozent fühlen sich zu Produkten und Beratung schlecht informiert, bei 45 bis 54 Jahren 59 Prozent, https://yougov.com/de-de/artikel/56139-produkte-fur-die-menopause-vom-tabuthema-wechseljahre-zum-wachstumsmarkt (nicht abrufbar, eine zweite Suche bestätigte die Altersangabe nicht)."
+  evidence: "WHI-Versuche, 27.347 Frauen: Gesamtsterblichkeit 27,1 gegen 27,6 Prozent (HR 0,99; 0,94 bis 1,03). Bei Frauen mit starken Hitzewallungen von 50 bis 59 kein gesicherter Unterschied bei Gefäßereignissen, ab 70 dagegen 217 bis 382 zusätzliche Fälle je 10.000 Personenjahre. Geprüft wurden ältere Präparate zum Schlucken, für Pflaster und Gele gilt das nicht direkt. Verhaltenstherapie als Selbsthilfe (140 Frauen): Belastung nach sechs Wochen 2,1 Punkte niedriger auf einer Skala bis 10, ohne Scheinbehandlung verglichen."
+  pmids: [28898378, 40952729, 22336748, 36924778]
+  certainty: mittel
+  season: "18. Oktober, Welt-Menopause-Tag (Datum ungeprüft)"
+  tool: "Fragenliste für das Arztgespräch nach Alter, Abstand zur letzten Regel und Vorerkrankungen, ohne Empfehlung"
+  risk: "Brustkrebs, Thrombose und Schlaganfall müssen mit eigenen absoluten Zahlen hinein, hier noch nicht recherchiert. Die Metaanalyse PMID 39746208 zu neuen Mitteln gegen Hitzewallungen ist seit Dezember 2026 zurückgezogen, nicht verwenden. 40952729 hat zwei Korrekturen. Medikamentenlastig: ja. Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 3}
+
+- id: liver-detox
+  title_de: "Leber entgiften im Januar: Was hilft der Leber wirklich?"
+  angle: "Die Kapsel gegen den Befund: 19 von 20 meistverkauften US-Leberkuren enthalten Mariendistel, doch laut Cochrane 2025 ist ihr Nutzen unklar. Dabei stecken in 13 der 20 Produkte Kurkuma, das selbst zu den am häufigsten gemeldeten leberschädlichen Pflanzenmitteln zählt. Als Alternative ein Rechenweg aus Werten, die viele schon haben."
+  practical: "Keine Leberkur kaufen. Weniger Alkohol, bei Übergewicht schon einige Prozent abnehmen. Bei erhöhten Leberwerten alle Nahrungsergänzungsmittel in der Praxis nennen."
+  demand: "PMID 40162684: Die 20 meistverkauften Leberkuren bei Amazon USA kamen auf 1,42 Millionen Packungen und 38,8 Millionen Dollar im Jahr. Für Deutschland keine Verkaufszahl gefunden."
+  evidence: "Cochrane 2025 (17 RCTs, 2.069 Personen mit Fettleber): Leberwert ALT vielleicht 7 U/l niedriger, sehr unsichere Belege, Nutzen für Gesundheit unklar. Eine Übersicht von 2015 fand keinen RCT zu kommerziellen Detox-Diäten, neuere Suche nötig. Abnehmen: Bei Menschen mit entzündeter Fettleber verschwand die Entzündung bei 25 Prozent ab mehr als 3 Prozent Gewichtsverlust, gegen 12 Prozent insgesamt, nur Zusammenhang. Schwere Leberfolgen sind selten: 0,27 Prozent in zehn Jahren in Schweden, der CORE-Rechner aus drei Leberwerten, Alter und Geschlecht sagt sie besser voraus als FIB-4."
+  pmids: [40162684, 40552569, 39102266, 41510965, 41022462]
+  certainty: mittel
+  season: "Januar, nach den Feiertagen"
+  tool: "Zutaten-Check: Pflanzenname auswählen, Belege und bekannte Leberwarnung lesen. Den CORE-Rechner nur verlinken, nicht nachbauen"
+  risk: "Nicht jedes Kurkuma im Essen verdammen, es geht um konzentrierte Präparate. Gelbsucht, dunkler Urin oder starke Müdigkeit: sofort ärztlich klären. Bei starkem Alkoholkonsum nicht abrupt allein aufhören. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 3, uniqueness: 4}

@@ -1,0 +1,156 @@
+# Schwerpunkt Forschungsfront. Stand 2026-12-26. Alle PMIDs als Zusammenfassung in PubMed gelesen, keine Volltexte.
+- id: mammography-from-45
+  title_de: "Mammographie ab 45: Soll ich mich ab August 2027 anmelden?"
+  angle: "In Deutschland ändert sich 2027 etwas Handfestes: Frauen von 45 bis 49 dürfen ab August selbst einen Termin buchen, eine Einladung kommt erst ab 2028. Der Artikel verbindet das mit den Fragen, die Portale einzeln behandeln: Was bringt es vor 50 in absoluten Zahlen, liest die KI schon mit, was kann 3D-Mammographie und warum prüft Europa gerade Untersuchungen nach persönlichem Risiko?"
+  practical: "Entscheiden, ob man sich mit 45 bis 49 selbst anmeldet. Vor Ort fragen, ob KI mitliest und wie dicht das Brustgewebe ist. Familiäre Belastung vorher ärztlich klären, weil dann andere Programme gelten."
+  demand: "Konkreter Anlass: Beschluss vom 15.10.2026, Start voraussichtlich 1.8.2027, persönliche Einladung ab 1.1.2028 (https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/mammographie-screening-45plus/). Dass viele danach suchen werden, ist eigene Einschätzung."
+  evidence: "UK Age (160.921 Frauen, jährlich ab 40): in den ersten 10 Jahren 83 Brustkrebstote unter 53.883 eingeladenen gegen 219 unter 106.953 anderen Frauen, umgerechnet etwa 1,5 gegen 2,0 je 1.000; danach kam kein weiterer Vorteil hinzu. Schwedische KI-Studie MASAI (105.934 Frauen): 1,55 gegen 1,76 Intervallkrebse je 1.000, also nicht schlechter als zwei Menschen, ein Vorteil bei Todesfällen ist nicht geprüft. Deutsche 3D-Studie TOSYMA (99.689 Frauen): 14,2 gegen 18,6 Intervallkrebse je 10.000, Unterschied nicht gesichert (p = 0,11). WISDOM (USA, 28.372 Frauen): Untersuchen nach Risiko war bei fortgeschrittenen Tumoren nicht schlechter, sparte aber keine Biopsien."
+  pmids: [32800099, 41620232, 42854706, 41385349, 39775040]
+  certainty: mittel
+  season: "Juli/August 2027 (Start), erneut Oktober"
+  tool: "Punktebild mit 1.000 Frauen von 45 bis 49: Nutzen, Fehlalarme, Überdiagnosen nebeneinander. Zahlen für Fehlalarme in dieser Altersgruppe müssen noch recherchiert werden."
+  risk: "Überdiagnosen und Fehlalarme gleichwertig nennen, nicht zur Teilnahme drängen. UK Age begann 1990 und untersuchte jährlich ab 40, das deutsche Programm nicht. WISDOM hat ein Erratum (April 2026). Spanien und USA haben andere Altersgrenzen, für en/es getrennt prüfen. Medikamentenlastig: nein, experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: silent-inflammation
+  title_de: "Stille Entzündungen: Muss ich meinen CRP-Wert senken?"
+  angle: "Die Longevity-Szene verkauft CRP-Tests und entzündungshemmende Pulver. 2026 kam der bisher härteste Dämpfer: Ein Antikörper drückte den Entzündungswert stark, Herzinfarkte und Todesfälle blieben gleich. Zwei ältere Wirkstoffe halfen dagegen. Daraus wird eine gut verständliche Geschichte darüber, warum „weniger Entzündung“ allein kein Beweis ist. Passt zu Muster 1 der Wissenskarte: Anzeiger sind keine Hebel."
+  practical: "CRP nicht ohne Anlass messen lassen und nie direkt nach einem Infekt deuten. Statt Pulver die Dinge angehen, die ohnehin nachweislich nützen: nicht rauchen, bewegen, mediterran essen, Taille, Blutdruck, Zähne."
+  demand: "Häufung von Meldungen und Anbieterseiten, z. B. https://www.fitbook.de/gesundheit/stille-killer-im-koerper-das-hilft und https://biogena.com/de-de/wissen/blog/inflammaging-stille-entzuendungen (Verkäufer). Keine Suchzahlen gefunden, Stärke des Interesses ist eigene Einschätzung."
+  evidence: "ZEUS (6.376 Herz- und Nierenkranke, 33 Monate): 17,6 % gegen 17,7 % mit schwerem Ereignis, obwohl hs-CRP um 64 Prozentpunkte stärker fiel; schwere Infektionen 20,4 % gegen 17,9 %. Gegenbelege: Canakinumab (10.061 Menschen nach Herzinfarkt) senkte bei der mittleren Dosis Ereignisse von 4,50 auf 3,86 je 100 Personenjahre, aber nicht die Gesamtsterblichkeit, und mehr Menschen starben an Infektionen. Colchicin senkte in 6 Studien mit 21.800 Gefäßkranken die Ereignisse (HR 0,75). Mediterrane Kost senkte in 33 kleinen Studien (3.476 Menschen) hs-CRP und IL-6, das sind nur Laborwerte. Alle drei Arzneimittel wurden hier an Kranken geprüft, nicht an Gesunden."
+  pmids: [43001751, 28845751, 40314333, 41211687]
+  certainty: gemischt
+  season: "Frühjahr 2027, wenn die Herzinfarkt-Studie ARTEMIS (NCT06118281) erwartet wird"
+  tool: "Sortierspiel: „Anzeiger oder Hebel?“ mit CRP, Blutdruck, LDL, HDL, Vitamin-D-Spiegel"
+  risk: "Colchicin und Antikörper sind verschreibungspflichtig, kein Selbstversuch. Dauerhaft hohes CRP gehört abgeklärt, nicht weggegessen. Etwas medikamentenlastig, experimentell nur Ziltivekimab."
+  scores: {interest: 5, usefulness: 4, evidence: 5, uniqueness: 5}
+
+- id: whole-body-mri
+  title_de: "Ganzkörper-MRT und Krebs-Bluttest: Einmal alles prüfen lassen?"
+  angle: "Statt „sinnvoll oder nicht“ eine Reise durch die Folgen: Was passiert mit 1.000 gesunden Menschen, die so einen Test kaufen? Kaum bekannt ist, wie häufig harmlose Zufallsfunde sind, zum Beispiel Zysten in der Bauchspeicheldrüse. Beide Angebote in einem Artikel, weil sie dieselbe Hoffnung verkaufen. Hinweis: MRT und Bluttest stehen schon im Dossier cancer-screening (Abschnitte ganzkoerper-mrt und bluttest-viele-krebsarten), ein eigener Artikel sollte darauf verlinken."
+  practical: "Vor dem Kauf fünf Fragen stellen: Wer bezahlt Folgeuntersuchungen? Wer bespricht Zufallsfunde? Was würde ein unauffälliges Ergebnis bei mir ändern? Bin ich bei den empfohlenen Untersuchungen auf dem Stand? Gibt es Krebs in der Familie, der ein echtes Überwachungsprogramm rechtfertigt?"
+  demand: "Selbstzahlerpreise etwa 1.000 bis 3.000 Euro laut Apotheken Umschau (nur im Suchergebnis gelesen, vor Nutzung prüfen: https://www.apotheken-umschau.de/diagnose/diagnoseverfahren/ganzkoerper-mrt-was-der-rundum-scan-wirklich-leistet-1568773.html). Wachsender Markt laut Fachübersicht PMID 42776581. Keine Suchzahlen gefunden."
+  evidence: "MRT: in 10 Studien mit 9.024 Gesunden 1,57 % mit bestätigtem Krebs, ein Überlebensvorteil ist nicht gezeigt. Bei 21.651 Kunden eines MRT-Anbieters hatten 7,0 % eine Zyste in der Bauchspeicheldrüse, ab 80 Jahren 20,8 %. Bluttest NHS-Galleri (142.250 Menschen, randomisiert): Stadium III und IV nicht seltener (Verhältnis 1,03; 0,92 bis 1,14), Stadium IV 0,86 (0,74 bis 1,00) als offenes Nebenergebnis. In den drei Runden fand der Test nur 27 bis 37 % aller Krebsfälle, und etwa die Hälfte der Alarme war falsch (42 bis 54 %)."
+  pmids: [40884613, 41801199, 42776074, 42773209, 43227949]
+  certainty: mittel
+  season: "Januar (Vorsätze, Check-up-Pakete)"
+  tool: "Schieber „1.000 Menschen testen“: zeigt gefundene Krebse, Fehlalarme und verpasste Krebse für Bluttest Runde 1 bis 3 (Daten aus PMID 42773209)"
+  risk: "Kann falsche Sicherheit oder Angst auslösen. Gilt nicht für erbliche Krebssyndrome und nicht für Menschen mit Beschwerden. Medikamentenlastig: nein, experimentell: ja, als Früherkennung unbewiesen."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 3}
+
+- id: alzheimer-blood-test
+  title_de: "Alzheimer-Bluttest: Will ich das mit 60 wissen?"
+  angle: "Der Test ist 2026 gut geworden, die Antwort darauf fehlt noch. Der Artikel trennt drei Fragen, die Meldungen vermischen: Zeigt der Test Eiweißablagerungen? Sagt er Demenz voraus? Kann ich dann etwas tun, das ich nicht ohnehin tun sollte? Die dritte beantwortet frühestens Ende 2027 die Studie TRAILBLAZER-ALZ 3."
+  practical: "Ohne Beschwerden derzeit keinen Test kaufen. Bei Gedächtnisproblemen in eine Gedächtnisambulanz gehen, dort kann der Test nützen. Vorher überlegen, wem man ein Ergebnis erzählen müsste (Partner, Versicherung)."
+  demand: "72 % von 2.750 Befragten in Deutschland, Spanien und der Schweiz würden ihr Alzheimer-Risiko wissen wollen (PMID 43073876). Passt genau zu zwei der drei Sprachen der Website."
+  evidence: "Bei 2.684 geistig gesunden Älteren (im Mittel 70 Jahre) entwickelten bei sehr hohem p-tau217 38 % in fünf Jahren Denkprobleme, bei hohem 24 %. Umgekehrt blieb also die Mehrheit in dieser Zeit stabil. Ein positiver Test bedeutete in 12 Gruppen mit 2.916 Gesunden nur zu 79 % wirklich Ablagerungen, und dort war ein Drittel betroffen; bei Jüngeren wäre die Quote schlechter. Die Teilnehmenden waren ausgewählt, die Autoren fordern Prüfungen in der Allgemeinbevölkerung. Die Deutsche Gesellschaft für Neurologie lehnt den Test als allgemeine Vorsorge ab (3.11.2026, https://idw-online.de/de/news880170)."
+  pmids: [42449500, 40952756, 41324928, 43073876]
+  certainty: mittel
+  season: "Welt-Alzheimertag 21. September, Ergebnis der Donanemab-Studie frühestens Ende 2027"
+  tool: "Rechner: Was bedeutet ein positiver Test bei 5, 15 oder 33 von 100 Betroffenen?"
+  risk: "Hohe seelische Belastung möglich. Hinweis auf Beratung und Krisenhilfe. 42449500 und 40952756 haben Errata, vor Nutzung prüfen. Donanemab nur einordnen, nicht empfehlen. Medikamentenlastig: gering, experimentell bei Gesunden: ja."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: kidney-check
+  title_de: "Schweinenieren machen Schlagzeilen. Wie geht es eigentlich meinen eigenen?"
+  angle: "Der spektakuläre Aufhänger führt zu einem Thema, das die Website noch nicht hat. Ein Mann lebte 271 Tage mit einer Schweineniere ohne Dialyse. Für Gesunde zählt etwas Kleineres: Eiweiß im Urin zeigt Nieren- und Herzrisiko früh an, und die Laborprobe (Albumin im Verhältnis zu Kreatinin) ist etwas anderes als der übliche Teststreifen."
+  practical: "Bei Diabetes, Bluthochdruck, Herzkrankheit, starkem Übergewicht oder Nierenkranken in der Familie nach eGFR und Albumin-Kreatinin-Verhältnis fragen. Blutdruck behandeln, Schmerzmittel wie Ibuprofen nicht dauerhaft ohne Rücksprache nehmen (allgemeines Wissen, Beleg noch suchen)."
+  demand: "Aktueller Anlass: Nephrologen und Diabetologen fordern gezieltes Screening bei Risikogruppen (24.4.2026, https://www.aerzteblatt.de/news/fachgesellschaften-empfehlen-gezieltes-nierenscreening-e8cf5558-8e5e-449c-855f-3bc824339afe), der G-BA überprüft den Check-up bis Ende 2027 (https://www.g-ba.de/presse/pressemitteilungen-meldungen/1357/). Interesse der Leser: eigene Einschätzung."
+  evidence: "Niederlande, THOMAS: Von 4.484 Menschen zwischen 45 und 80, die eine Urinprobe einschickten, hatten 150 (3,3 %) bestätigt zu viel Albumin; von 124 genauer Untersuchten gingen 111 mit einem behandlungsbedürftigen Befund zum Hausarzt. In 114 Gruppen mit 27,5 Millionen Menschen hingen schon milde Einschränkungen mit mehr Herz- und Nierenereignissen zusammen (Beobachtung). Dass Reihenuntersuchungen Dialyse oder Todesfälle verhindern, ist nur modelliert, etwa 0,2 Prozentpunkte weniger Dialyse im ganzen Leben. Die App-Variante lieferte zu viele Fehlalarme (Spezifität 68 %)."
+  pmids: [42692038, 37597522, 37787795, 38299045]
+  certainty: mittel
+  season: "Weltnierentag, zweiter Donnerstag im März (11.3.2027)"
+  tool: "Kurzer Fragebogen „Gehöre ich zu einer Risikogruppe?“ nach den Kriterien der Fachgesellschaften"
+  risk: "Xenotransplantation klar als experimentell kennzeichnen: Der Fallbericht betrifft einen einzigen Menschen, das Organ versagte am Ende. Einzelne erhöhte Werte können durch Infekt oder Sport entstehen. 37787795 hat ein Erratum (September 2026). Medikamentenlastig: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: mouse-to-human
+  title_de: "„Forscher drehen das Altern zurück“: Fünf Fragen für die nächste Schlagzeile"
+  angle: "Ein zeitloser Lesekurs an echten Fällen von 2026: Zellverjüngung im Auge (drei Menschen behandelt), Fadenwürmer mit längerem Leben, Stammzellen gegen Gebrechlichkeit. Die überraschende Zahl: Aus 100 im Tier geprüften Behandlungen wurden 5 zugelassen, obwohl positive Tierergebnisse in 86 % der Fälle zu den Ergebnissen beim Menschen passten. Das widerlegt sowohl die Euphorie als auch den Satz „Mäusestudien sind wertlos“."
+  practical: "Bei jeder Meldung fragen: Maus oder Mensch? Wie viele? Gab es eine Vergleichsgruppe? Laborwert oder Gesundheit? Wer hat bezahlt? Danach weiß man, ob man etwas ändern muss (fast immer: nein)."
+  demand: "Zellverjüngung lief 2026 breit durch die Medien, z. B. https://euronews.com/health/2026/06/10/is-it-possible-to-rejuvenate-damaged-human-cells-us-biotech-firm-tests-new-gene-therapy (nur im Suchergebnis gelesen). Stärke: eigene Einschätzung."
+  evidence: "Übersicht über 122 Arbeiten und 367 Behandlungen: 50 % kamen in irgendeine Studie am Menschen, 40 % in eine randomisierte, 5 % zur Zulassung, im Mittel nach 10 Jahren. Die erste Zellverjüngung beim Menschen (ER-100, Augenkrankheiten, 18 Teilnehmende geplant) prüft vor allem die Sicherheit, bisher liegen nur Firmenangaben zu drei Behandelten ohne Vergleichsgruppe vor. Chemische Zellverjüngung verlängerte das Leben von Fadenwürmern. Stammzellen verlängerten bei 148 gebrechlichen Menschen die Gehstrecke in sechs Minuten um 63 Meter gegenüber Placebo, eine kleine Phase-2-Studie, die bestätigt werden muss."
+  pmids: [38870090, 40588563, 41747733]
+  certainty: gemischt
+  season: "ganzjährig, neue Daten zu ER-100 laut Register ab Mai 2027"
+  tool: "Schlagzeilen-Prüfer: fünf Klickfragen, am Ende eine Ampel „ändert nichts / beobachten / relevant“"
+  risk: "Vor Stammzell-Tourismus und Selbstversuchen warnen. Alle Beispiele experimentell: ja. Medikamentenlastig: nein. ER-100-Zahlen stammen nur aus einer Firmenmitteilung (https://www.lifespan.io/news/life-biosciences-announces-first-in-human-phase-1-trial-data/)."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 5}
+
+- id: biological-age-tests
+  title_de: "Herz 45, Leber 62: Was taugt ein Organalter aus dem Blut?"
+  angle: "Statt noch einmal Speicheltests zu verreißen: Organuhren sind wissenschaftlich das Neueste, und eine Berliner Studie verglich 14 Messungen direkt. Handkraft, Gleichgewicht und Denktest sagten das Sterberisiko ebenfalls voraus und kosten nichts. In einer großen europäischen Auswertung war die Eiweiß-Uhr nur etwa so gut wie die Fragen nach Rauchen, Alkohol und Bewegung."
+  practical: "Zu Hause Gleichgewicht auf einem Bein und Aufstehen vom Stuhl testen und nach drei Monaten wiederholen. Kein Geld für Organalter-Pakete ausgeben, solange niemand sagen kann, was man bei „Leber 62“ anders machen soll."
+  demand: "Wachsende Werbung durch Longevity-Kliniken und Direktverkauf laut Fachübersicht PMID 42307563. Keine Suchzahlen gefunden."
+  evidence: "BASE-II, Berlin (1.083 Menschen von 60 bis 80, gut 7 Jahre): DunedinPACE war der stärkste Einzelwert, aber auch Handkraft, Gleichgewicht, Denkleistung und IL-6 sagten Todesfälle voraus. Muskelmasse, Gleichgewicht und Uhr zusammen erreichten einen C-Index von 0,63, also nur mäßige Trefferquote. EPIC (17.473 Menschen, bis 28 Jahre): Eiweiß-Uhren etwa so aussagekräftig wie klassische Lebensstilfaktoren. Fast 20 % hatten in 5 Gruppen ein deutlich älteres Organ. Dass eine Behandlung nach Organalter hilft, hat keine Studie gezeigt."
+  pmids: [41792861, 42373948, 38057571]
+  certainty: mittel
+  season: ""
+  tool: "Einbeinstand-Stoppuhr mit Vergleichswerten nach Alter (Vergleichswerte noch zu recherchieren), Ergebnis bleibt im Browser"
+  risk: "Sturzgefahr beim Test, nur neben einer Wand. Organuhren sind experimentell: ja. Kein Ersatz für Untersuchungen bei Beschwerden. Medikamentenlastig: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: glp-1
+  title_de: "Machen Abnehmspritzen jünger, und was passiert nach dem Absetzen?"
+  angle: "Die Schlagzeile „Semaglutid bremst das Altern“ stammt aus einer nachträglichen Auswertung von 84 Menschen mit HIV. Zur gleichen Zeit scheiterte derselbe Wirkstoff an Alzheimer in zwei Studien mit 3.808 Menschen, obwohl Beobachtungsdaten Hoffnung gemacht hatten. Dieser Gegensatz ist die eigentliche Geschichte, dazu die Frage, die Nutzer am meisten betrifft: das Absetzen."
+  practical: "Wer eine Spritze nimmt oder erwägt: vor Beginn einen Plan für die Zeit danach besprechen, Krafttraining und Eiweiß einplanen, Gewicht nach dem Absetzen früh beobachten. Wer gesund und normalgewichtig ist: kein Grund für eine Anwendung."
+  demand: "Mehrere laufende Studien zu genau dieser Frage im Register (NCT07220473, NCT07293325, NCT07707778). Breites Publikumsinteresse: eigene Einschätzung."
+  evidence: "Epigenetische Uhren liefen in 32 Wochen langsamer (45 gegen 39 Menschen, nicht vorab geplant). Bei Alzheimer kein Unterschied nach zwei Jahren. Nach dem Absetzen nahmen Menschen in 6 Studien (1.776 Teilnehmende) im Mittel 1,04 Kilo pro Monat wieder zu, die Hälfte des Verlusts war rechnerisch nach 7,5 Monaten zurück; über 52 Wochen hinaus ist das eine Hochrechnung. Ob Tirzepatid Menschen mit Adipositas ohne Diabetes seltener sterben oder erkranken lässt, prüft SURMOUNT-MMO (15.374 Menschen)."
+  pmids: [42156721, 41865758, 42673571, 41399474]
+  certainty: gemischt
+  season: "Januar (Vorsätze) oder Herbst 2027, wenn SURMOUNT-MMO laut Register endet (Oktober 2027)"
+  tool: "Kurve zum Schieben: Gewichtsverlauf nach dem Absetzen mit Unsicherheitsband"
+  risk: "Medikamentenlastig: ja. Verschreibungspflichtig, keine Dosierungsangaben, Warnung vor Käufen im Netz. Mit früherer Essstörung besonders vorsichtig formulieren. Als Mittel gegen das Altern experimentell: ja."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: statins-after-70
+  title_de: "Statin mit über 70: anfangen, weiternehmen, absetzen?"
+  angle: "2026 gab es gleich zwei große Antworten, 2027 könnte die dritte folgen. Reizvoll ist der scheinbare Widerspruch: Das Statin verhinderte Herzinfarkte und Schlaganfälle, aber nicht Behinderung, Demenz oder Tod insgesamt. Damit lässt sich erklären, was „länger gesund“ in Studien wirklich heißt. Ergänzt das geplante blood-lipids, das laut Wissenskarte kein Medikamentenartikel werden soll."
+  practical: "Nie eigenmächtig absetzen. Fürs Arztgespräch drei Fragen mitnehmen: Hatte ich schon ein Herzereignis? Was ist mir wichtiger, Infarktschutz oder weniger Tabletten? Welche Beschwerden habe ich wirklich?"
+  demand: "Breite Berichterstattung nach den Kongressen im Sommer 2026, z. B. https://www.tctmd.com/news/staree-statins-cut-mace-risk-30-older-adults-no-cvd-history (nur im Suchergebnis gelesen). Stärke: eigene Einschätzung."
+  evidence: "STAREE (9.971 Menschen ab 70 ohne Herzkrankheit, 5,9 Jahre): 297 gegen 412 Herzereignisse, also etwa 6 gegen 8 von 100; Tod, Demenz oder Behinderung 637 gegen 676, kein gesicherter Unterschied. STREAM (1.880 Menschen ab 70 mit mehreren Krankheiten): Absetzen galt nach der festgelegten Grenze als nicht unterlegen, trotzdem 12,7 % gegen 9,2 % mit Infarkt, Schlaganfall oder Tod in rund zwei Jahren. Die Studie PREVENTABLE ab 75 mit Demenz und Behinderung als Hauptziel läuft noch."
+  pmids: [42670961, 43001742]
+  certainty: hoch
+  season: "Sobald PREVENTABLE veröffentlicht ist, Termin offen (Register: Dezember 2026, aber noch als rekrutierend geführt)"
+  tool: "100 Punkte: Wie viele Menschen ab 70 haben mit und ohne Statin in sechs Jahren ein Ereignis?"
+  risk: "Medikamentenlastig: ja. Gefahr, dass Leser absetzen, deshalb Warnkasten ganz oben. Gilt nicht nach Herzinfarkt oder Schlaganfall. Experimentell: nein."
+  scores: {interest: 4, usefulness: 4, evidence: 5, uniqueness: 4}
+
+- id: thymus-immune-age
+  title_de: "Der Thymus: Ein vergessenes Organ und das Alter des Immunsystems"
+  angle: "Schulwissen sagt, der Thymus sei bei Erwachsenen nutzlos. 2026 las eine KI ihn aus gewöhnlichen Lungen-CTs, und ein gut erhaltener Thymus ging mit längerem Leben einher. Zusammen mit einer Studie nach Thymus-Entfernung ergibt das ein stimmiges, aber unbewiesenes Bild. Ehrliche Frage dahinter: Ursache oder nur ein Spiegel von Rauchen und Übergewicht?"
+  practical: "Kein CT dafür machen lassen und keine Thymus-Präparate kaufen. Was mit einem besseren Thymus zusammenhing, ist bekannt: nicht rauchen, bewegen, starkes Übergewicht vermeiden. Dazu empfohlene Impfungen, weil die Abwehr mit dem Alter nachlässt."
+  demand: "Häufung von Meldungen 2026, z. B. https://web.de/magazine/gesundheit/lange-gesund-leben-rolle-thymus-spielt-42783370 und https://news.harvard.edu/gazette/story/2026/03/thymus-may-be-critical-to-adult-health (nur im Suchergebnis gelesen)."
+  evidence: "Zwei Beobachtungsgruppen (25.031 Raucher und Ex-Raucher aus einer Lungenkrebsstudie, 2.581 aus Framingham): bessere Thymuswerte mit weniger Herz-Kreislauf-Todesfällen verbunden, in der größeren Gruppe auch mit weniger Todesfällen insgesamt. Nach Entfernung des Thymus starben in fünf Jahren 8,1 % gegen 2,8 % in der Vergleichsgruppe (je 1.146 Menschen), Krebs 7,4 % gegen 3,7 %; auch das ist keine Zufallsteilung. Keine Studie zeigt, dass man den Thymus durch Lebensstil verbessert und dadurch länger lebt."
+  pmids: [41851466, 37530823]
+  certainty: niedrig
+  season: "Herbst (Erkältungs- und Impfzeit)"
+  tool: ""
+  risk: "Wer eine nötige Thymus-Operation hatte oder vor sich hat, darf nicht verunsichert werden: Hinweis aufs Fachgespräch. Wiederaufbau des Thymus ist experimentell: ja. Medikamentenlastig: nein."
+  scores: {interest: 4, usefulness: 3, evidence: 3, uniqueness: 5}
+
+- id: wearables
+  title_de: "Eine Nacht Schlaf und 130 Krankheiten: Was kann die KI wirklich vorhersagen?"
+  angle: "Gegen das Missverständnis, die eigene Uhr könne das jetzt auch. Die KI lernte an Nächten im Schlaflabor mit Hirnstrom, Atmung und Herz. Der Artikel erklärt an einem Beispiel, was ein C-Index von 0,85 bedeutet und warum gute Vorhersage noch keine Hilfe ist. Zweite Überraschung: Die Zahl der Atemaussetzer sagte in einer anderen KI-Studie wenig über das Risiko."
+  practical: "Schlafdaten der Uhr als groben Trend nutzen, nicht als Diagnose. Bei lautem Schnarchen, Atempausen oder Tagesmüdigkeit untersuchen lassen, dafür braucht es keine KI."
+  demand: "Eigene Einschätzung: Uhren und Ringe sind verbreitet, Zahlen dazu habe ich nicht geprüft."
+  evidence: "SleepFM (rund 65.000 Menschen, 585.000 Stunden Schlaflabor): 130 Krankheiten mit C-Index ab 0,75 vorhergesagt, Demenz 0,85, Sterblichkeit 0,84. In der Zusammenfassung steht nicht, wie viel davon schon Alter und Geschlecht leisten, das muss im Volltext geklärt werden. UK Biobank: niedrigste biologische Alterslücken bei 6,4 bis 7,8 Stunden, nach Selbstauskunft und ohne Beweis für Ursache. Dass jemand dank solcher Vorhersagen gesünder wird, ist nicht untersucht."
+  pmids: [41495409, 42547512, 42129562]
+  certainty: niedrig
+  season: "Weltschlaftag im März"
+  tool: "Mini-Spiel: Zwei Personen, welche hat das höhere Risiko? Zeigt spielerisch, was 0,5, 0,75 und 0,85 bedeuten"
+  risk: "Kann Schlafangst verstärken, deshalb beruhigend schreiben. 42129562 hat zwei Errata, vor Nutzung prüfen. Experimentell: ja, medikamentenlastig: nein."
+  scores: {interest: 5, usefulness: 3, evidence: 3, uniqueness: 4}
+
+- id: one-shot-cholesterol
+  title_de: "Eine Infusion statt Tabletten fürs Leben: Kommt die Genschere gegen Cholesterin?"
+  angle: "USA und China liefern sich hier ein Rennen. Der Artikel zeigt an einem greifbaren Beispiel, wie weit Geneditierung ist und warum „dauerhaft“ zugleich Vorteil und Risiko ist: Man kann es nicht absetzen. Gute Einordnung für 2027, wenn weitere Daten kommen."
+  practical: "Nichts abwarten: Wer hohes LDL hat, hat heute geprüfte Mittel. Bei sehr hohem Cholesterin in der Familie das eigene LDL einmal messen und auf familiäre Form prüfen lassen."
+  demand: "Eigene Einschätzung. Mehrere Studien 2026 in N Engl J Med und Nat Med."
+  evidence: "VERVE-102 (USA u. a., 35 Menschen, ohne Vergleichsgruppe): LDL sank bei der höchsten Dosis um 62 %, mindestens ein Jahr Beobachtung bei nur 15 Menschen. YOLT-101 (China, 6 Menschen): minus 52 % nach 24 Wochen bei der höchsten Dosis (3 Menschen). CTX310 (15 Menschen): ein plötzlicher Todesfall 179 Tage nach der niedrigsten Dosis, laut Autoren keine dosisbegrenzende Nebenwirkung des Mittels. Weniger Herzinfarkte sind nicht gezeigt, Langzeitfolgen unbekannt."
+  pmids: [42187087, 41776075, 41211945]
+  certainty: niedrig
+  season: "Weltherztag 29. September"
+  tool: ""
+  risk: "Experimentell: ja, medikamentenlastig: ja. Darf niemanden dazu bringen, Statine wegzulassen und zu warten. 41776075 hat ein Erratum (Dezember 2026). Für gesunde Leser am wenigsten praktisch, deshalb niedrigste Priorität."
+  scores: {interest: 4, usefulness: 2, evidence: 3, uniqueness: 4}

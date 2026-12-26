@@ -214,3 +214,328 @@
   area: biology
   priority: 1
   status: published
+- id: common-cold
+  title: { de: "Erkältung", en: "Common cold" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: leg-cramps
+  title: { de: "Wadenkrämpfe und Magnesium", en: "Leg cramps and magnesium" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: back-pain
+  title: { de: "Rückenschmerz", en: "Back pain" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: knee-osteoarthritis
+  title: { de: "Knie und Arthrose", en: "Knees and osteoarthritis" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: coffee
+  title: { de: "Kaffee", en: "Coffee" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: supplement-harms
+  title: { de: "Nahrungsergänzung mit Nebenwirkungen", en: "Supplements that can harm" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: sweeteners
+  title: { de: "Süßstoffe", en: "Sweeteners" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: water-intake
+  title: { de: "Trinkmenge", en: "Drinking enough water" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: recurrent-bladder-infection
+  title: { de: "Blasenentzündung vorbeugen", en: "Preventing bladder infections" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: constant-tiredness
+  title: { de: "Ständige Müdigkeit", en: "Constant tiredness" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: ai-health-advice
+  title: { de: "Gesundheitsfragen an die KI", en: "Asking AI about health" }
+  area: mind-social
+  priority: 1
+  status: planned
+- id: smartphone-breaks
+  title: { de: "Weniger Handy", en: "Less smartphone" }
+  area: mind-social
+  priority: 1
+  status: planned
+- id: sleep-apnea
+  title: { de: "Schnarchen und Schlafapnoe", en: "Snoring and sleep apnoea" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: retirement
+  title: { de: "Ruhestand und Gesundheit", en: "Retirement and health" }
+  area: mind-social
+  priority: 1
+  status: planned
+- id: daylight-saving-time
+  title: { de: "Zeitumstellung", en: "Clock change" }
+  area: environment
+  priority: 2
+  status: planned
+- id: habit-building
+  title: { de: "Gewohnheiten aufbauen", en: "Building habits" }
+  area: mind-social
+  priority: 1
+  status: planned
+- id: napping
+  title: { de: "Mittagsschlaf", en: "Napping" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: caregiver-health
+  title: { de: "Angehörige pflegen", en: "Caring for relatives" }
+  area: mind-social
+  priority: 1
+  status: planned
+- id: grief
+  title: { de: "Trauer", en: "Grief" }
+  area: mind-social
+  priority: 2
+  status: planned
+- id: dog-ownership
+  title: { de: "Leben mit Hund", en: "Living with a dog" }
+  area: mind-social
+  priority: 2
+  status: planned
+- id: age-beliefs
+  title: { de: "Altersbilder", en: "Beliefs about ageing" }
+  area: mind-social
+  priority: 2
+  status: planned
+- id: night-shift
+  title: { de: "Nachtschicht", en: "Night shifts" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: late-life-learning
+  title: { de: "Lernen im Alter", en: "Learning later in life" }
+  area: mind-social
+  priority: 2
+  status: planned
+- id: health-checkup
+  title: { de: "Check-up und Laborwerte", en: "Check-ups and lab tests" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: whole-body-mri
+  title: { de: "Ganzkörper-MRT", en: "Whole-body MRI" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: medication-review
+  title: { de: "Medikamente überprüfen", en: "Reviewing medicines" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: thyroid-tsh
+  title: { de: "Schilddrüse und TSH", en: "Thyroid and TSH" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: ovarian-ultrasound
+  title: { de: "Ultraschall der Eierstöcke", en: "Ovarian ultrasound" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: aortic-aneurysm-screening
+  title: { de: "Bauchschlagader-Ultraschall", en: "Aortic aneurysm screening" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: nocturia
+  title: { de: "Nachts zur Toilette", en: "Getting up at night to pee" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: liver-detox
+  title: { de: "Leber und Entgiften", en: "Liver and detox" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: kidney-check
+  title: { de: "Nieren-Check", en: "Kidney check" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: silent-inflammation
+  title: { de: "Stille Entzündungen", en: "Silent inflammation" }
+  area: biology
+  priority: 1
+  status: planned
+- id: mammography-from-45
+  title: { de: "Mammographie ab 45", en: "Mammography from 45" }
+  area: prevention
+  priority: 1
+  status: planned
+- id: alzheimer-blood-test
+  title: { de: "Alzheimer-Bluttest", en: "Alzheimer blood test" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: mouse-to-human
+  title: { de: "Von der Maus zum Menschen", en: "From mouse to human" }
+  area: biology
+  priority: 1
+  status: planned
+- id: statins-after-70
+  title: { de: "Statine ab 70", en: "Statins after 70" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: thymus-immune-age
+  title: { de: "Thymus und Immunsystem", en: "Thymus and immune ageing" }
+  area: biology
+  priority: 2
+  status: planned
+- id: one-shot-cholesterol
+  title: { de: "Genschere gegen Cholesterin", en: "Gene editing for cholesterol" }
+  area: experimental
+  priority: 3
+  status: planned
+- id: exercise-weight-loss
+  title: { de: "Sport und Abnehmen", en: "Exercise and weight loss" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: exercise-after-infection
+  title: { de: "Sport nach dem Infekt", en: "Exercise after infection" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: stretching
+  title: { de: "Dehnen", en: "Stretching" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: zone2-vs-intervals
+  title: { de: "Zone 2 oder Intervalle", en: "Zone 2 or intervals" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: exercise-snacks
+  title: { de: "Kurze Bewegung im Alltag", en: "Exercise snacks" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: exercise-after-cancer
+  title: { de: "Bewegung nach Krebs", en: "Exercise after cancer" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: pelvic-floor
+  title: { de: "Beckenboden", en: "Pelvic floor" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: heavy-work-paradox
+  title: { de: "Schwere Arbeit und Sport", en: "Heavy work and exercise" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: healthy-eating-budget
+  title: { de: "Günstig gesund essen", en: "Healthy eating on a budget" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: after-75
+  title: { de: "Gesundheit ab 75", en: "Health after 75" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: hospital-stay-older
+  title: { de: "Beweglich bleiben im Krankenhaus", en: "Staying mobile in hospital" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: surgery-preparation
+  title: { de: "Fit für die Operation", en: "Fit for surgery" }
+  area: prevention
+  priority: 2
+  status: planned
+- id: eclipse-eyes
+  title: { de: "Augen bei Sonnenfinsternis", en: "Eyes during a solar eclipse" }
+  area: environment
+  priority: 1
+  status: planned
+- id: tick-bite-lyme
+  title: { de: "Zecken", en: "Ticks" }
+  area: environment
+  priority: 1
+  status: planned
+- id: home-injuries
+  title: { de: "Unfälle zu Hause", en: "Injuries at home" }
+  area: environment
+  priority: 2
+  status: planned
+- id: radon-home
+  title: { de: "Radon", en: "Radon" }
+  area: environment
+  priority: 2
+  status: planned
+- id: tiger-mosquito
+  title: { de: "Tigermücke", en: "Tiger mosquito" }
+  area: environment
+  priority: 2
+  status: planned
+- id: travel-health
+  title: { de: "Gesund reisen", en: "Travel health" }
+  area: environment
+  priority: 2
+  status: planned
+- id: hay-fever-selfhelp
+  title: { de: "Heuschnupfen", en: "Hay fever" }
+  area: environment
+  priority: 2
+  status: planned
+- id: drinking-water
+  title: { de: "Trinkwasser", en: "Drinking water" }
+  area: environment
+  priority: 2
+  status: planned
+- id: microplastics
+  title: { de: "Mikroplastik", en: "Microplastics" }
+  area: environment
+  priority: 2
+  status: planned
+- id: psyllium
+  title: { de: "Flohsamenschalen", en: "Psyllium" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: multivitamins
+  title: { de: "Multivitamine", en: "Multivitamins" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: plant-milk
+  title: { de: "Pflanzendrinks und Milch", en: "Plant drinks and milk" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: collagen
+  title: { de: "Kollagen", en: "Collagen" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: supplement-interactions
+  title: { de: "Nahrungsergänzung und Medikamente", en: "Supplements and medicines" }
+  area: lifestyle
+  priority: 2
+  status: planned

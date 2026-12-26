@@ -1,0 +1,165 @@
+# Schwerpunkt Bewegung und Körper, Stand 2026-12-26. Alle genannten PMIDs als Abstract gelesen (nicht als Volltext, sofern nicht vermerkt).
+# Nachfrage-Belege aus dem Web wurden nur über Suchergebnisse gelesen, nicht am Original. Vor dem Artikel am Original prüfen.
+- id: leg-cramps
+  title_de: "Nächtliche Wadenkrämpfe: Was hilft, wenn Magnesium nicht hilft?"
+  angle: "Das bekannteste Mittel wirkt bei älteren Erwachsenen wahrscheinlich kaum. Zwei Versuche zum Dehnen widersprechen sich offen. Und die gefeierte Vitamin-K2-Studie wurde zurückgezogen und durch eine korrigierte Fassung ersetzt. Ein Lehrstück, warum eine einzelne schöne Studie nicht reicht."
+  practical: "Im akuten Krampf den Fuß zum Schienbein ziehen (übliche Empfehlung, ungeprüft). Abendliches Dehnen als kostenlosen Selbstversuch mit Strichliste testen, Magnesium nicht dauerhaft auf Verdacht nehmen, Medikamente und Warnzeichen in der Praxis besprechen."
+  demand: "Laut Suchergebnis der Pharmazeutischen Zeitung haben 33 bis 50 % der über 65-Jährigen mindestens einmal pro Woche Muskelkrämpfe (Original nicht geöffnet): https://www.pharmazeutische-zeitung.de/was-tun-bei-haeufigen-wadenkraempfen/ . Suchinteresse: eigene Einschätzung."
+  evidence: "Cochrane 2020: Magnesium senkte die Krampfzahl bei meist älteren Menschen nach vier Wochen um 9,6 % gegenüber Placebo, nicht gesichert (95 % KI -23,1 bis +4,0; 177 Personen, mittlere Sicherheit). Dehnen: 80 Personen ab 55 mit 1,2 Krämpfen pro Nacht weniger, aber 191 Chinin-Nutzer ohne Unterschied. Beide nicht verblindet bzw. klein. Vitamin K2 (199 Personen, China): 0,96 gegen 3,63 Krämpfe pro Woche, doch die Arbeit wurde 2025 zurückgezogen und ersetzt. Das angegebene Konfidenzintervall (-2,86 bis -2,49) ist nach eigener Nachrechnung aus den Standardabweichungen auffällig eng, deshalb nicht als Empfehlung nutzen."
+  pmids: [32956536, 22341378, 15808033, 39466236, 40314950]
+  certainty: gemischt
+  season: ""
+  tool: "Krampf-Strichliste: zwei Wochen ohne, zwei Wochen mit Dehnen, Vergleich nur lokal im Browser"
+  risk: "Vitamin K2 kann mit Gerinnungshemmern vom Cumarin-Typ zusammenspielen, Chinin hat schwere Nebenwirkungen (Fachinformation prüfen). Einseitige Schwellung, Schmerz beim Gehen oder Lähmung ärztlich abklären. Medikamentenlastig: etwas. Experimentell: nein. Magnesium in der Schwangerschaft getrennt behandeln."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 5}
+
+- id: back-pain
+  title_de: "Rückenschmerz: Kommt er seltener wieder, wenn ich einfach gehe?"
+  angle: "Nicht die Behandlung steht im Mittelpunkt, sondern die Zeit danach. Ein Gehprogramm verdoppelte fast die Zeit bis zum nächsten Rückfall. Rückengurte, Einlagen und Schulung allein schneiden dagegen schlecht ab, und Paracetamol wirkte bei akutem Rückenschmerz nicht besser als Placebo."
+  practical: "Nach dem Abklingen an drei Tagen pro Woche losgehen und über Monate auf fünfmal 30 Minuten steigern, so wie im Studienprotokoll. Danach eventuell Tempo oder Hügel. Geld für Gurt und Einlagen sparen."
+  demand: "RKI-Projekt BURDEN 2020 laut Ärztezeitung: knapp zwei Drittel der Befragten hatten binnen eines Jahres Rückenschmerzen (nur Suchergebnis gelesen): https://www.aerztezeitung.de/Medizin/So-verbreitet-sind-Rueckenschmerzen-in-Deutschland-417886.html"
+  evidence: "WalkBack (701 Personen, Los): im Median 208 statt 112 Tage bis zum nächsten einschränkenden Rückfall, HR 0,72. Kehrseite: Beschwerden an den Beinen 100 gegen 54. Die Kontrollgruppe bekam nichts, 81 % waren Frauen, sechs Termine Physiotherapie gehörten dazu. Meta-Analyse 2016: Training plus Schulung RR 0,55, Gurte 1,01, Einlagen 1,01, Schulung allein 1,03. Kam der Schmerz wieder, dauerte er mit Programm im Median 3 statt 4 Tage."
+  pmids: [38908392, 40875587, 33033088, 26752509, 37014979]
+  certainty: mittel
+  season: "Januar (Vorsätze) oder März (Tag der Rückengesundheit, Datum ungeprüft)"
+  tool: "Gehplan-Rechner: heutige Gehminuten eingeben, Wochenplan bis fünfmal 30 Minuten"
+  risk: "Warnzeichen nennen: Taubheit im Schritt, Lähmung, Probleme mit Blase oder Darm, Fieber, Unfall, Krebs in der Vorgeschichte. Gilt für unspezifischen Schmerz nach Erholung, nicht für den akuten Notfall. Schmerzmittel nur kurz erwähnen. Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: balance-falls
+  title_de: "Stürze verhindern: Warum Üben nebenbei im Alltag besser belegt ist als Tanzen"
+  angle: "Dass Übungen Stürze senken, steht schon im Bewegungsartikel. Neu ist die Frage: welche genau? (Alltagsübungen und Tanzen wurden nicht direkt verglichen.) Gleichgewicht in Alltagshandlungen und Tai-Chi schneiden gut ab, geselliges Tanzen und reines Gehen sind nicht belegt. Eine Studie mit Tanzkursen fand sogar eher mehr Stürze bei Menschen, die schon mehrmals gestürzt waren (nachträgliche Auswertung)."
+  practical: "Zwei bis drei feste Alltagsmomente mit einer Gleichgewichtsübung verbinden, immer mit Halt in Reichweite. Dazu ein Tai-Chi-Kurs oder ein Schrittprogramm für zu Hause. Dranbleiben: der Nutzen zeigte sich bei einem Programm erst über zwei Jahre."
+  demand: "Balance, Flow and Core Strength und Programme für Ältere stehen in den ACSM-Fitnesstrends 2027 oben (nur Suchergebnis gelesen): https://acsm.org/2027-fitness-trends/ . Sonst eigene Einschätzung."
+  evidence: "Cochrane: Übungen senken Stürze von 850 auf 655 je 1.000 Personen und Jahr, vor allem Gleichgewicht und Alltagsübungen. LiFE (317 Personen ab 70 nach Stürzen): 1,66 gegen 2,28 Stürze pro Jahr, IRR 0,69, obere Grenze 0,99. Tai-Chi-Programm bei hohem Risiko: 152 Stürze gegen 363 mit Dehnen, 218 mit gemischtem Training. Schrittspiel zu Hause IRR 0,74 (769 Personen). Gegenbelege: Tanzen 1,03 gegen 0,80 Stürze pro Jahr, nicht gesichert (530 Personen). Das App-Programm StandingTall verfehlte sein Hauptziel nach 12 Monaten, und ein Stolpertraining (ReacStep, 88 Personen, PMID 42696641) senkte Stürze nicht."
+  pmids: [30703272, 22872695, 30208396, 38228913, 27575534]
+  certainty: hoch
+  season: "Herbst und Winter (Glätte, Dunkelheit)"
+  tool: "Einbeinstand-Stoppuhr mit Sicherheitshinweis und Auswahl von Alltagsmomenten als persönliche Merkliste. Keine Risikovorhersage."
+  risk: "Übungen nur neben einem festen Halt. Wer schon gestürzt ist, Schwindel hat oder neue Medikamente nimmt, zuerst in die Praxis. PMID 33824131 und 30768195 haben Korrekturen. Experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: pelvic-floor
+  title_de: "Urin verlieren beim Husten: Was bringt Beckenbodentraining wirklich?"
+  angle: "Ein sehr häufiges Problem, über das kaum jemand spricht, und eine der größten Wirkungen im ganzen Themenfeld Bewegung. Zugleich ehrlich: für Männer nach Prostata-Operation ist der Nutzen erstaunlich unsicher."
+  practical: "Direkte, wiederholte Anspannung des Beckenbodens lernen, statt nur Bauch- oder Ganzkörperübungen zu machen. Gruppe reicht wahrscheinlich, es muss kein Einzeltermin sein. Physiotherapie nutzen, wenn unklar ist, ob man richtig anspannt."
+  demand: "Postbefragung in Deutschland: 48,3 % der antwortenden Frauen ab 18 berichteten irgendeinen ungewollten Urinverlust, Rücklauf aber nur 46,2 % (PMID 28401541)"
+  evidence: "Cochrane 2018: Bei Belastungsinkontinenz berichteten 56 % mit Training und 6 % ohne von Heilung (4 Studien, aber nur 165 Frauen). Bei allen Formen 35 % gegen 6 %. Der Blick reicht meist nur bis zwölf Monate. Cochrane 2024 (63 Studien, 4.920 Frauen): direktes Training etwas besser als indirektes, Gruppe und Einzeltermin wahrscheinlich gleichwertig. Männer nach Prostata-Operation: 25 Studien, Nutzen unsicher."
+  pmids: [30288727, 39704322, 37070660, 28401541]
+  certainty: hoch
+  season: "Juni (Welt-Kontinenz-Woche, Datum ungeprüft)"
+  tool: "Ruhiger Taktgeber für Anspannen und Loslassen, ohne Ton und ohne Speicherung"
+  risk: "Blut im Urin, Schmerzen, plötzlicher Beginn oder Taubheit abklären lassen. Bei Beckenschmerz oder Verspannung kann mehr Anspannen falsch sein (ungeprüft). Sensibel und ohne Scham formulieren. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: sedentary-time
+  title_de: "Hilft ein Stehschreibtisch, oder steht man sich nur die Beine in den Bauch?"
+  angle: "Stehen ist nicht das Gegenteil von Sitzen, Gehen ist es. Beobachtung und Experiment laufen hier auseinander: Weniger Sitzen am Schreibtisch senkte den Blutdruck im Versuch nicht, und langes Stehen geht mit mehr Venen- und Kreislaufproblemen einher."
+  practical: "Sitzen durch Gehen ersetzen statt durch Stehen. Pausen mit ein paar Minuten Gehen. Wer lange sitzen muss, gleicht mit täglich rund 30 bis 40 Minuten zügiger Bewegung wahrscheinlich einen großen Teil aus. Den teuren Tisch nur kaufen, wenn er bequem ist."
+  demand: "DKV-Report 2025: im Schnitt 613 Minuten Sitzen pro Tag in Deutschland, 2023 waren es 598 (Selbstangaben, nur Suchergebnis gelesen): https://www.dkv.com/downloads/DKV-Report-Medieninformation-2025.pdf"
+  evidence: "RESET-BP (271 Büroangestellte, Los, 3 Monate): gut eine Stunde weniger Sitzen, fast nur durch Stehen ersetzt, Blutdruck -0,2 mmHg und damit unverändert. UK Biobank (83.013 Personen): Stehen ohne Zusammenhang mit Herzkrankheiten, über 2 Stunden pro Tag aber je 30 Minuten 11 % mehr Kreislauf- und Venenleiden. Meta-Analyse mit Messgeräten (44.370 Personen): bei den Aktivsten kein gesicherter Unterschied nach Sitzzeit. Die oft zitierte Regel „alle 30 Minuten 5 Minuten gehen“ stammt aus einem Tagesversuch mit elf Personen."
+  pmids: [39166323, 39412356, 33239356, 36728338]
+  certainty: mittel
+  season: "Januar (zurück ins Büro)"
+  tool: "Tagesbalken: Sitzen, Stehen, Gehen einstellen und sehen, welche Verschiebung in Studien geprüft wurde"
+  risk: "Bei Krampfadern oder Kreislaufproblemen langes Stehen meiden. Keine Panik vor dem Sitzen schüren, auch für Rollstuhlnutzende formulieren. Experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: knee-osteoarthritis
+  title_de: "Knie kaputt durch Joggen? Was Laufen, Training und Operationen am Knie wirklich ändern"
+  angle: "Drei verbreitete Annahmen in einem Artikel: Laufen schadet dem Knie, Training heilt Arthrose, der gerissene Meniskus muss operiert werden. Alle drei halten so nicht. Besonders überraschend: Scheinoperation und echte Meniskusoperation wirkten gleich, und Training war nicht besser als offen gegebene Kochsalzspritzen."
+  practical: "Hobbylaufen muss man wegen der Knie nicht aufgeben. Bei Arthrose Bewegung nach Vorliebe wählen, denn keine Trainingsart war überlegen. Bei Übergewicht Ernährung und Training verbinden. Vor einer Meniskusoperation bei Verschleiß gezielt nach dem Nutzen fragen und eine Zweitmeinung holen."
+  demand: "Eigene Einschätzung. „Schadet Laufen den Knien“ ist eine Standardfrage, Suchzahlen nicht geprüft."
+  evidence: "Cochrane 2024 (139 Studien, 12.468 Personen): Schmerz 8,7 von 100 Punkten besser als mit Scheinbehandlung, unter der Schwelle von 12, ab der es spürbar gilt. Dänische Studie (206 Personen): Training und offene Kochsalzspritzen gleichwertig. IDEA (454 Personen mit Übergewicht): Diät plus Training besser gegen Schmerz als eines allein. Finnische Studie (146 Personen, ohne Arthrose): Meniskusoperation nicht besser als Scheinoperation, auch nach zwei Jahren (PMID 28522452). Laufen: 3,5 % Arthrose bei Hobbyläufern, 10,2 % bei Nichtläufern, 13,3 % bei Leistungssportlern, alles nur Beobachtung mit wahrscheinlicher Vorauswahl gesunder Knie."
+  pmids: [39625083, 34844929, 24065013, 24369076, 28504066]
+  certainty: gemischt
+  season: "Frühjahr (Laufsaison)"
+  tool: "Drei Aussagen mit wahr, falsch, kommt darauf an und Erklärung (wie der IQ-Test, aber kurz)"
+  risk: "Nicht auf frische Unfallrisse, blockiertes Knie oder Gelenkersatz übertragen. Niemanden vom Training abraten, denn es bleibt sicher und hilft vielen ein wenig. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: stretching
+  title_de: "Muss ich mich dehnen?"
+  angle: "Eine Gewohnheit aus dem Schulsport auf dem Prüfstand. Dehnen verhindert Muskelkater kaum und Verletzungen nicht nachweisbar. Beweglicher macht es, aber Krafttraining mit Gewichten schafft das ungefähr genauso."
+  practical: "Wer wenig Zeit hat, darf das Dehnen streichen und Kraftübungen über den vollen Bewegungsumfang machen. Wer es gern macht, macht weiter. Zum Vorbeugen von Verletzungen lohnen Kraft- und Gleichgewichtsübungen mehr."
+  demand: "Eigene Einschätzung"
+  evidence: "Cochrane: Dehnen vor dem Sport änderte Muskelkater am Folgetag um 0,5 von 100 Punkten, danach um 1 Punkt. In der größten Studie (2.377 Personen) waren es 3,8 Punkte. Verletzungen: RR 0,96 für Dehnen (nicht gesichert), 0,32 für Krafttraining, letzteres aus wenigen, teils kleinen Studien mit Sportlern. Beweglichkeit: 11 Studien (452 Personen) und eine Übersicht mit 55 Studien fanden keinen Unterschied zwischen Kraft und Dehnen. Übungen nur mit dem Körpergewicht verbesserten die Beweglichkeit allerdings nicht gesichert."
+  pmids: [21735398, 24100287, 33917036, 36622555]
+  certainty: mittel
+  season: ""
+  tool: "Entscheidungshilfe mit drei Fragen: Was erhoffst du dir vom Dehnen? Antwort mit Beleglage"
+  risk: "Gering. Ausnahmen nennen: Reha nach Operation, Kontrakturen, Sportarten mit großem Bewegungsumfang. Experimentell: nein."
+  scores: {interest: 4, usefulness: 4, evidence: 4, uniqueness: 3}
+
+- id: zone2-vs-intervals
+  title_de: "Zone 2 oder Intervalle: Was bringt mehr, wenn die Zeit knapp ist?"
+  angle: "Zone 2 wird als Schlüssel für ein langes Leben verkauft. Die Begründung stammt überwiegend von Spitzensportlern mit riesigen Umfängen. Der einzige große Fünfjahresversuch im Alter zeigt zugleich, dass auch Intervalle das Leben nicht nachweislich verlängern. Beide Lager übertreiben."
+  practical: "Bei wenigen Stunden pro Woche ein bis zwei anstrengende Einheiten einbauen, den Rest locker nach Lust. Laktatmessung und Pulszonen sind dafür nicht nötig, der Sprechtest reicht. Entscheidend ist, was man durchhält."
+  demand: "Medienhäufung 2025/2026 (NPR, Live Science, FasterSkier nennt es „latest fad“): https://fasterskier.com/2025/07/zone-2-training-the-latest-fad/ . Suchzahlen nicht gefunden."
+  evidence: "Cochrane 2026 (58 Studien, 2.075 Personen): Intervalle erhöhen die VO2max gegenüber Nichtstun um 6,0 ml/min/kg, gegenüber moderatem Training nur um 1,4 (niedrige Sicherheit). Keine Studie erfasste Sterblichkeit oder meldete Nebenwirkungen. Generation 100 (1.567 Personen ab 70, fünf Jahre): Sterblichkeit insgesamt gleich, mit Intervallen 1,7 Prozentpunkte niedriger, aber nicht gesichert (HR 0,63; 0,33 bis 1,20). Dort seltener Sarkopenie nach fünf Jahren (56 % gegen 63 %, OR 0,47). Eine Übersicht von 2025 widerspricht der Sonderrolle von Zone 2, ist aber keine systematische Arbeit."
+  pmids: [41810896, 33028588, 41936539, 40560504]
+  certainty: mittel
+  season: "Januar oder Frühjahr"
+  tool: "Intervall-Timer (zum Beispiel vier mal vier Minuten) mit Sprechtest-Anzeige"
+  risk: "Untrainierte und Herzkranke vorher ärztlich fragen, Warnzeichen aus dem Bewegungsartikel übernehmen. Alle Studien im Cochrane-Review waren betreut. Experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: exercise-after-infection
+  title_de: "Erkältet zum Sport? Wann Bewegung nach einem Infekt wieder in Ordnung ist"
+  angle: "Jeder kennt die Regel „über dem Hals ja, unter dem Hals nein“, doch gute Studien dazu sind kaum zu finden. Der Artikel trennt, was geprüft ist, was Vorsicht ist und was Angst ist. Es gab sogar einen Versuch, in dem Menschen absichtlich mit Schnupfenviren angesteckt wurden und trainierten."
+  practical: "Bei Fieber, Brustschmerz, Atemnot oder starker Abgeschlagenheit pausieren. Bei leichtem Schnupfen ist moderates Bewegen wahrscheinlich unproblematisch. Danach stufenweise steigern und bei Rückschlag zurückgehen."
+  demand: "Eigene Einschätzung, saisonal in jeder Erkältungswelle"
+  evidence: "Versuch mit Rhinovirus (50 junge Erwachsene): 40 Minuten Training jeden zweiten Tag änderten weder Schwere noch Dauer. Er ist klein, alt und gilt nicht für Grippe. IOC-Übersicht (31.065 Sportler): Beschwerden dauerten im Mittel 7 Tage, 80 % der Infekte kosteten keinen Trainingstag. Herzbeteiligung nach Corona bei jungen US-Sportlern: 21 von 3.018 (0,7 %), häufiger bei Beschwerden in Brust oder Atmung. Für Hobbysportler über 40 fehlen Daten fast völlig."
+  pmids: [9813869, 34789459, 33866822, 35695464]
+  certainty: niedrig
+  season: "Januar und Februar"
+  tool: "Kurzer Wegweiser mit Warnzeichen zuerst: heute Pause, leicht bewegen oder abklären. Keine Diagnose."
+  risk: "Höchster Sorgfaltsbedarf dieser Liste: Herzmuskelentzündung ist selten, aber gefährlich. Warnzeichen und 112 nach oben. Bei Long COVID mit Verschlechterung nach Belastung nicht zum Steigern raten (eigene Recherche nötig). Experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 2, uniqueness: 4}
+
+- id: exercise-weight-loss
+  title_de: "Warum nehme ich trotz Sport kaum ab?"
+  angle: "Ein kontrollierter Versuch hat nachgemessen, wohin die Kalorien verschwinden: Nicht der Stoffwechsel bremst und nicht die Couch danach, sondern der Appetit. Ergänzt den geplanten Artikel „Taille statt Waage“, denn am Bauch tut sich trotzdem etwas."
+  practical: "Erfolg am Maßband statt nur auf der Waage messen. Realistisch planen: Bei 150 Minuten pro Woche etwa 2 bis 3 kg. Zum Abnehmen beim Essen ansetzen, Sport für Taille, Kraft und Halten nutzen. Verbrauchsangaben der Uhr nicht als Freibrief zum Essen nehmen."
+  demand: "Vorsätze für 2026 laut Statista: 48 % mehr Sport, 37 % abnehmen (nicht repräsentativ laut Presse, nur Suchergebnis gelesen): https://de.statista.com/infografik/amp/26441/umfrage-zu-guten-vorsaetzen-fuer-das-neue-jahr"
+  evidence: "Meta-Analyse (116 Studien, 6.880 Personen mit Übergewicht): je 30 Minuten Ausdauer pro Woche 0,52 kg und 0,56 cm Taille weniger. Bei 150 Minuten rechnerisch rund 2,6 kg (eigene Rechnung). E-MECHANIC (198 Personen, Auswertung von 171): 1,5 bis 2,7 kg weniger Verlust als erwartet, weil täglich etwa 90 bis 125 kcal mehr gegessen wurden. IDEA (471 junge Erwachsene, Korrektur beachten): Mit Fitnesstracker 3,5 kg, ohne 5,9 kg Verlust nach zwei Jahren. Die Geräte waren von 2010 bis 2012."
+  pmids: [39724371, 31172175, 27654602]
+  certainty: hoch
+  season: "Januar (Vorsätze)"
+  tool: "Rechner: Minuten pro Woche eingeben, erwartbare Spanne für Gewicht und Taille aus der Meta-Analyse"
+  risk: "Keine Abnehmversprechen, Hinweis auf Essstörungen, nicht für Untergewicht und Schwangerschaft. Rechner nur für Übergewicht und bis 300 Minuten. Experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 5, uniqueness: 4}
+
+- id: exercise-snacks
+  title_de: "Reichen ein paar schnelle Minuten im Alltag? Was hinter „Exercise Snacks“ steckt"
+  angle: "Schlagzeilen versprechen fast halbiertes Sterberisiko durch vier Minuten am Tag. Eine neue US-Auswertung zeigt, wie der Vorteil schrumpft, sobald man Kranke herausnimmt. Gleichzeitig gibt es kleine, echte Versuche, die bessere Fitness zeigen. Ein gutes Beispiel für das Muster „Krankheit kommt oft zuerst“."
+  practical: "Drei Mal am Tag eine Treppe zügig hinauf, zum Bus eilen, Einkauf flott tragen. Als Einstieg für alle, die keinen Sport machen, gut geeignet, aber kein belegter Ersatz für Krafttraining und Ausdauer."
+  demand: "Eigene Einschätzung. Mehrere Übersichtsarbeiten allein 2026 zeigen starkes Forschungsinteresse."
+  evidence: "UK Biobank (25.241 Nichtsportler, 852 Todesfälle): drei kurze Schübe pro Tag gingen mit 38 bis 40 % weniger Todesfällen einher. USA (3.293 Personen, 290 Todesfälle): HR 0,56, ohne Menschen mit Herzkrankheit oder Krebs nur noch 0,68 und nicht gesichert (0,41 bis 1,11). Versuche: 11 Studien mit 472 Personen, etwas bessere Fitness und mehr Aufstehen vom Stuhl. Treppenversuch mit nur 24 jungen Erwachsenen: messbarer, aber bescheidener Gewinn. Kein Versuch zu Krankheiten oder Lebensdauer gefunden."
+  pmids: [36482104, 41612409, 41950555, 30649897]
+  certainty: niedrig
+  season: ""
+  tool: "Treppenrechner: Stockwerke pro Tag eingeben, Vergleich mit der Dosis im Versuch (dreimal 60 Stufen an drei Tagen)"
+  risk: "Plötzliche starke Anstrengung bei Untrainierten: Herzwarnzeichen nennen, Treppe mit Geländer. Hazard Ratios nie ohne absolute Zahlen zeigen, die im Abstract fehlen (Volltext prüfen). Experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 3, uniqueness: 3}
+
+- id: exercise-after-cancer
+  title_de: "Kann Bewegung nach einer Krebsbehandlung das Leben verlängern?"
+  angle: "Hier gibt es, was bei Gesunden fehlt: einen großen Versuch mit Los, in dem ein Trainingsprogramm mit längerem Überleben einherging. Das ist die passende Gegenprobe zur offenen Frage im Bewegungsartikel und zugleich Hoffnung ohne Heilsversprechen."
+  practical: "Betroffene und Angehörige erfahren, was sie im Nachsorgegespräch fragen können: Reha-Sport, betreutes Programm, realistische Ziele. Es geht um ein begleitetes Programm über drei Jahre, nicht um einen Tipp."
+  demand: "Eigene Einschätzung. Die Studie erschien 2025 im NEJM und wurde 2026 in Folgearbeiten zu Kosten und Durchhalten ausgewertet."
+  evidence: "CHALLENGE (889 Personen nach Darmkrebs-Operation und Chemotherapie): nach fünf Jahren 80,3 % gegen 73,9 % ohne Rückfall, neuen Krebs oder Tod. Nach acht Jahren lebten 90,3 % gegen 83,2 %. Muskel- und Gelenkbeschwerden 18,5 % gegen 11,5 %. Meta-Analyse 2026 (11 Studien, 3.828 Personen): Gesamtüberleben HR 0,77, mittlere Sicherheit. Grenzen: Einschluss dauerte 15 Jahre, keine Verblindung, eine Krebsart, wer mitmachen konnte, war fit genug."
+  pmids: [40450658, 42744658]
+  certainty: mittel
+  season: "März (Darmkrebsmonat) oder 4. Februar (Weltkrebstag)"
+  tool: ""
+  risk: "Niemandem Schuld am Rückfall geben, nie als Ersatz für Behandlung darstellen. Bei Knochenmetastasen, starker Blutarmut oder Herzschäden nur ärztlich abgestimmt. Zielgruppe ist teils krank, Ton entsprechend. Medikamentenlastig: nein. Experimentell: nein."
+  scores: {interest: 4, usefulness: 4, evidence: 5, uniqueness: 4}
+
+# Reserve, geprüft, aber schwächer:
+# - Fit vor der Operation (Prähabilitation): BMJ 2025, 186 Studien, 15.684 Personen, Komplikationen OR 0,50, aber sehr niedrige Sicherheit (PMID 39843215).
+# - Schnellkraft statt nur Kraft: 20 kleine Studien, SMD 0,30, niedrige Sicherheit (PMID 35544136). Sagt Sterblichkeit besser voraus als Kraft, nur Beobachtung (PMID 40304660).
+# - wearables (vorhandene id): Uhren überschätzen VO2max um rund 10 bis 15 % (PMID 39080098), erhöhen aber die Aktivität, Wirkung auf Gesundheitswerte uneinheitlich (PMID 41460208).
+# - Schulter-Operation bei Engpass: nach zehn Jahren nicht besser als Scheinoperation oder Übungen (PMID 41330610), passt als Kasten zum Knie-Artikel.
+# - Gärtnern: Los-Versuch mit 291 Personen, kleine, unsichere Effekte (PMID 36608945).
+# - Barfußlaufen: nichts Belastbares gefunden, nur kurz gesucht.

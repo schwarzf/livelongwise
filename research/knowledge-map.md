@@ -48,6 +48,10 @@ Höchstens eine neue These pro Woche veröffentlichen, Regeln in `docs/editorial
 | 40992899 | schwedische Mammographie-Studie, offizielle Bedenken |
 | 36934727 | Kälte- und Hitzetote in Europa, offizielle Bedenken. Ersatz: 39181156 |
 | 30957776 | Netzwerk-Metaanalyse im BMJ 2019, Hinweis der Herausgeber zur Methode |
+| 36372798 | Zeitumstellung und Sterblichkeit in Europa, zurückgezogen im Mai 2026 |
+| 39746208 | Mittel gegen Hitzewallungen, zurückgezogen im Dezember 2026 |
+| 39466236 | Vitamin K2 gegen Wadenkrämpfe, zurückgezogen und ersetzt (Hinweis: 40314950). Neue Fassung getrennt prüfen |
+| 41669119 | ACTIVE nach 20 Jahren: nur mit der Nachrechnung 42339399 zusammen verwenden |
 
 Diese Hinweise stammen aus den Dossiers. Vor jeder Nutzung einer Studie den aktuellen Stand in PubMed prüfen.
 
@@ -65,13 +69,8 @@ Diese Hinweise stammen aus den Dossiers. Vor jeder Nutzung einer Studie den aktu
 | Chrono-Vax | Uhrzeit und Grippeimpfung ab 60, nur Immunwerte | offen |
 | TAME (Metformin) | Bremst Metformin das Altern? | im Register am 2026-12-26 nicht gefunden |
 
-## Nächste Artikel, nach Stärke der Belege
+## Nächste Artikel
 
-1. Silvester: Feuerwerk, Augen und Luft (aktuell bis 2027-01-01, `environment`)
-2. Taille statt Waage (passt zu den Vorsätzen im Januar, `body-weight`)
-3. Diabetes vorbeugen (`blood-glucose`)
-4. Früherkennung mit fairen Zahlen (`cancer-screening`), G-BA-Angaben vorher am Original prüfen
-5. Grippe und Herz (Wintersaison, `vaccination`)
-6. Einsamkeit: Hauptsache regelmäßig (`social-connection`)
-7. Cholesterin verstehen (`blood-lipids`), nicht als Medikamentenartikel
-8. Stress (`stress-mental-health`), Krisennummern vorher am Original prüfen
+Reihenfolge und Termine stehen in [plan.yaml](plan.yaml), `npm run plan` zeigt den nächsten. Vorprüfungen zu 77 Themen liegen in [ideas/](ideas/), erwartete Studien für 2027 in [ideas/studien-2027.yaml](ideas/studien-2027.yaml), Ideen für Werkzeuge in [ideas/werkzeuge.yaml](ideas/werkzeuge.yaml).
+
+Vor dem Schreiben: Die Ideen beruhen meist auf Zusammenfassungen, Umfragezahlen teils nur auf Suchergebnissen. Alles, was in den Artikel kommt, am Original prüfen. G-BA-Angaben und Krisennummern immer an der amtlichen Quelle.

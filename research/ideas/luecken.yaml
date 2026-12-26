@@ -1,0 +1,163 @@
+# Schwerpunkt Lücken (Gruppen, die große Portale selten ansprechen). Stand 2026-12-26.
+# Portalvergleich: Selbst gelesen wurden die Übersichtsseiten von gesund.bund.de (Gesund im Alter), gesundheitsinformation.de (Themengebiete) und medizin-transparent.at (Startseite).
+#   - gesund.bund.de, „Gesund im Alter“: sieben Artikel (Ernährung/Bewegung, Schlaf, Sehen, Psyche, Inkontinenz, Hitze, Stürze). Nichts zu Klinikaufenthalt, Rente oder „lohnt sich das ab 75 noch?“. Pflegende Angehörige haben dort eigene Seiten (Belastung, ältere Pflegende).
+#   - medizin-transparent.at: prüft Einzelbehauptungen, meist zu Produkten, bietet aber keinen Weg nach Lebenslage.
+#   - gesundheitsinformation.de: auf der gelesenen Seite weder Schichtarbeit noch Rechner.
+# NHS, NIA, Harvard Health und MedlinePlus (en español) waren gesperrt oder lehnten den Abruf ab. Dazu gibt es nur Eindrücke aus Suchtreffern, also ungeprüft.
+# PMIDs: Zusammenfassungen gelesen, keine Volltexte. „selbst überschlagen“ heißt: aus Zahlen der Zusammenfassung berechnet.
+
+- id: caregiver-health
+  title_de: "Macht Pflegen krank, oder leben pflegende Angehörige sogar länger?"
+  angle: "Oft heißt es, Pflegen verkürze das Leben. Dafür wird häufig eine Studie von 1999 angeführt (Suchtreffer), doch dort galt es nur für belastete Pflegende, knapp an der statistischen Grenze. Zwei größere Auswertungen einer US-Kohorte finden das Gegenteil: Pflegende sterben seltener, obwohl sie mehr Stress und mehr depressive Beschwerden haben. Der Artikel entlastet, ohne die Last kleinzureden."
+  practical: "Warnzeichen für Überlastung kennen, eigene Arzttermine schützen, Bewältigung gezielt lernen (Programme wie START), Entlastung früh holen. Kleine Bewegung in den Pflegealltag einbauen."
+  demand: "Ende 2025 wurden in Deutschland 5,6 Millionen Pflegebedürftige zu Hause versorgt, 3,7 Millionen davon überwiegend durch Angehörige: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_444_224.html. Das belegt die Größe der Gruppe, nicht das Suchinteresse."
+  evidence: "REGARDS, USA: In rund 6 Jahren starben 264 von 3503 Pflegenden (7,5 %) und 315 von 3503 vergleichbaren Nichtpflegenden (9,0 %), HR 0,82 (0,70 bis 0,97). Die Folgeauswertung bestätigt das (HR 0,84) und zeigt zugleich mehr Stress und Depression, sie stammt aber aus derselben Kohorte. Gegenbeleg von 1999: belastete pflegende Ehepartner RR 1,63 (1,00 bis 2,65), unbelastete 1,08. Alles Beobachtung, und wer pflegt, ist oft von vornherein gesünder. Randomisiert belegt: START senkte bei Angehörigen von Menschen mit Demenz Angst und Depression um 1,8 Punkte auf der HADS-Skala."
+  pmids: [24091890, 29723004, 10605972, 24162943]
+  certainty: gemischt
+  season: "Weihnachtszeit und Januar (Familien sprechen über Pflege), Tag der pflegenden Angehörigen (Datum ungeprüft)"
+  tool: "Blatt zum Ausdrucken: Wer kann was übernehmen? Ohne Belastungs-Punktwert."
+  risk: "Nicht als „Pflegen ist gesund“ überschreiben, das setzt Überlastete unter Druck. Hinweis auf Hilfe bei Depression und Gewalt in der Pflege. Nicht medikamentenlastig, nicht experimentell."
+  scores: {interest: 4, usefulness: 5, evidence: 3, uniqueness: 5}
+
+- id: night-shift
+  title_de: "Nachtschicht: Was hilft wirklich, wenn du nicht kündigen kannst?"
+  angle: "Die meisten Texte warnen nur oder raten zu leichten Snacks in der Nacht. Neue Laborversuche sprechen eher dafür, nachts möglichst wenig oder gar nichts zu essen. Der Artikel trennt ehrlich: überzeugend im Labor, noch dünn im echten Schichtdienst. Und er ordnet das Risiko ein, das kleiner ist, als viele Schlagzeilen klingen."
+  practical: "Hauptmahlzeiten auf den Tag legen, nachts wenn möglich eine Esspause, Koffein nur zu Beginn der Schicht, Schlafraum dunkel und kühl. Blutdruck und Blutzucker regelmäßig kontrollieren lassen."
+  demand: "Knapp 4,0 Millionen Erwerbstätige in Deutschland (9,3 %) arbeiteten 2024 zumindest gelegentlich nachts: https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_13_p002.html (Zahl aus dem Suchtreffer). Suchinteresse: eigene Einschätzung."
+  evidence: "16 Kohorten mit 958.674 Menschen: Nachtarbeit hing mit 6 % mehr Todesfällen insgesamt (RR 1,06; 1,03 bis 1,08) und 15 % mehr Herz-Kreislauf-Todesfällen zusammen. Im Labor (55 junge Gesunde, vier Nachtschichten) verschlechterte eine nächtliche Mahlzeit die Blutzuckerverarbeitung deutlich, Fasten in der Nacht kaum. Gegenbeleg aus der Praxis: 19 echte Schichtarbeitende, vier Wochen Esspause von 1 bis 6 Uhr, keine besseren Zucker- oder Fettwerte, nur 0,9 kg weniger Gewicht (explorativ). Eine Übersicht von 2026 fand nur vier solche Versuche. Schlafprogramme wirken im Mittel mäßig (g 0,59), dabei sind Medikamente mitgezählt."
+  pmids: [34479052, 39422718, 33994064, 42383913, 37427284]
+  certainty: gemischt
+  season: ""
+  tool: "24-Stunden-Uhr mit drei festen Beispielschichten: Essen, Kaffee, Licht, Schlaf. Keine persönliche Berechnung."
+  risk: "Mit Diabetesmitteln, die unterzuckern können, nachts nie ohne ärztliche Absprache fasten. Müdigkeit auf dem Heimweg ansprechen. Keine Schlafmittel oder Melatonin empfehlen."
+  scores: {interest: 4, usefulness: 5, evidence: 3, uniqueness: 4}
+
+- id: heavy-work-paradox
+  title_de: "Ich schufte den ganzen Tag. Brauche ich trotzdem Sport?"
+  angle: "Pflege, Bau, Lager: Menschen mit schwerer Arbeit kommen in Langlebigkeitstexten kaum vor. Meta-Analysen meldeten, dass schwere Arbeit Männer früher sterben lässt. Eine sehr große norwegische Kohorte zeigt, wie sich das Ergebnis umkehrt, sobald man Bildung, Einkommen und Rauchen berücksichtigt. Ein Lehrstück über Störfaktoren mit direktem Nutzen."
+  practical: "Bewegung nach der Arbeit gezielt wählen: Ausdauer statt noch mehr Heben, Erholung einplanen, Rauchen und Blutdruck zuerst angehen."
+  demand: "Das Ärzteblatt berichtete 2025 über das „Paradox der Bewegung“, ORF und Ärzte Zeitung schon früher (Suchtreffer, z. B. https://orf.at/stories/3208512/). Suchinteresse: eigene Einschätzung."
+  evidence: "Meta-Analyse 2018 (193.696 Menschen): Männer mit schwerer Arbeit HR 1,18 (1,05 bis 1,34), Frauen 0,90 (nicht gesichert). Norwegen (74.203 Todesfälle, 28 Jahre): zuerst kürzere, nach Anpassung 1,7 Jahre längere Lebenserwartung (1,2 bis 2,3) bei schwerer Arbeit gegenüber sitzender, bei Frauen kein klarer Unterschied. Übersicht von 2026: für Arbeit geringe Beweiskraft, da fast alle Daten aus denselben Studien stammen. Viel Bewegung in der Freizeit hing auch bei Männern mit schwerer Arbeit mit weniger Todesfällen zusammen (HR 0,84). Keine randomisierten Studien mit Todesfällen."
+  pmids: [29760168, 33932334, 39277081, 43016835]
+  certainty: gemischt
+  season: "1. Mai, Tag der Arbeit"
+  tool: "Schalter „nur Alter“ und „auch Einkommen, Rauchen, Bildung“: Das norwegische Ergebnis dreht sich sichtbar um."
+  risk: "Keine Entwarnung für Rücken und Gelenke, dafür wurden hier keine Daten geprüft. Nicht medikamentenlastig, nicht experimentell."
+  scores: {interest: 4, usefulness: 4, evidence: 3, uniqueness: 5}
+
+- id: healthy-eating-budget
+  title_de: "Ist gesund essen wirklich teurer?"
+  angle: "Zwei angesehene Arbeiten widersprechen sich, und beide können stimmen: Gesündere Varianten im selben Regal kosten mehr, eine andere Zusammensetzung des Korbs mit Hülsenfrüchten, Getreide und weniger Fleisch kostet in reichen Ländern oft weniger. Portale zu Langlebigkeit setzen Geld meist stillschweigend voraus."
+  practical: "Wochenkorb mit günstigen Grundzutaten, Tauschliste nach Preis und Nutzen, Tiefkühlgemüse, weniger wegwerfen. Auch zeigen, wofür man kein Geld ausgeben muss."
+  demand: "Laut TK-Ernährungsstudie 2023 scheitert gesundes Essen vor allem am engen Zeitplan (Suchtreffer): https://www.tk.de/presse/themen/praevention/gesundheitsstudien/tk-ernaehrungsstudie-2023-2038862. Zur Frage der Kosten: eigene Einschätzung."
+  evidence: "Meta-Analyse von 27 Studien aus 10 Ländern: Die gesündesten Ernährungsmuster kosteten rund 1,50 US-Dollar mehr pro Tag als die ungesündesten (1,01 bis 1,95), Stand 2013. Eine Modellrechnung fand dagegen in reicheren Ländern bis zu 22 bis 34 % geringere Kosten, in ärmeren mindestens 18 bis 29 % höhere. Modelle rechnen mit Durchschnittspreisen und ohne Kochzeit. Aktuelle deutsche Preise fehlen hier und müssten eigens erhoben werden."
+  pmids: [24309174, 34715058]
+  certainty: gemischt
+  season: "Januar (Budget nach den Feiertagen) oder Monatsende"
+  tool: "Tauschrechner: eigene Preise eintragen, Kosten pro 100 g Eiweiß oder Ballaststoffe vergleichen."
+  risk: "Nicht belehren: Armut ist kein Wissensproblem. Auf Beratung und Tafeln respektvoll hinweisen. Bei Nierenkrankheit nicht einfach mehr Eiweiß oder Hülsenfrüchte."
+  scores: {interest: 5, usefulness: 5, evidence: 3, uniqueness: 4}
+
+- id: menopause-hormones
+  title_de: "Wechseljahre: Was hilft, was schützt, und was nur teuer ist"
+  angle: "Der Streit läuft gerade: Die US-Behörde FDA ließ ab November 2025 Warnhinweise zu Herz, Brustkrebs und Demenz streichen, während die neue Cochrane-Übersicht von 2026 wahrscheinlich mehr Brustkrebs bei Kombipräparaten sieht. Selten erklärt: Beschwerden zu lindern und das Leben zu verlängern sind zwei verschiedene Fragen. Dazu ein übersehener Punkt: Frühe Wechseljahre sind ein Zeichen für ein höheres Herzrisiko."
+  practical: "Vor dem Arzttermin wissen, welche Fragen wichtig sind: Alter, Beginn der Wechseljahre, Gebärmutter, Thrombosen, Brustkrebs. Kognitive Verhaltenstherapie als Möglichkeit kennen. Bei Wechseljahren vor 45 Blutdruck und Blutfette prüfen lassen."
+  demand: "FDA-Mitteilung und breite Berichterstattung im November 2025 (Suchtreffer): https://www.fda.gov/news-events/press-announcements/fda-approves-labeling-changes-menopausal-hormone-therapy-products. medizin-transparent.at führt „Menstruation und Wechseljahre“ als eines von 15 Hauptthemen."
+  evidence: "WHI, 27.347 Frauen, 18 Jahre: Gesamtsterblichkeit 27,1 % mit und 27,6 % ohne Hormone, also weder Lebensverlängerung noch Verkürzung. Cochrane 2026: Kombipräparat wahrscheinlich mehr Brustkrebs (RR 1,27), Knochenbrüche seltener (RR 0,78). Östrogen allein ohne gesicherten Anstieg bei Brustkrebs, aber mehr Schlaganfälle (RR 1,33). Das gilt für ältere Tabletten und meist über 60-Jährige, Pflaster können anders wirken. Traubensilberkerze: kein Unterschied zu Placebo bei Hitzewallungen (0,07 pro Tag), Datenlage von 2012. Verhaltenstherapie lindert Hitzewallungen etwas (g 0,39). Wechseljahre vor 40: Herzrisiko HR 1,55, ab 70 Jahren kein Unterschied mehr."
+  pmids: [42695385, 28898378, 31588031, 35199638, 22972105]
+  certainty: mittel
+  season: "Oktober (Welt-Menopause-Tag, Datum ungeprüft)"
+  tool: "Vergleich auf 1000 Frauen für beide Hormonarten, mit Schalter für Nutzen und Schaden"
+  risk: "Medikamentenlastig: ja. Nur als Orientierung für das Gespräch, keine Empfehlung für oder gegen Hormone. FDA-Aussage nicht ungeprüft auf Europa übertragen, Leitlinie vorher am Original prüfen."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: health-checkup
+  title_de: "Seit Jahren nicht beim Arzt: Was ist wirklich nötig?"
+  angle: "Statt Männer zu ermahnen, zuerst das Überraschende: Allgemeine Check-ups senken in Studien die Sterblichkeit nicht. Männer, die sie meiden, liegen also nicht ganz falsch. Einzelne, gezielte Untersuchungen helfen aber. Auch Ganzkörper-Vorsorge mit CT enttäuschte: gleich viele Todesfälle im Rahmen des Zufalls, dafür mehr schwere Blutungen."
+  practical: "Kurze Liste statt Rundumcheck: Blutdruck messen, Bauchaorta ab 65 einmal, Darmkrebs-Früherkennung ab 50. Neue Erektionsprobleme als Anlass nehmen, das Herz prüfen zu lassen."
+  demand: "Den Check-up nutzen laut Forsa für die IKK classic 76 % der Frauen und 56 % der Männer (Suchtreffer): https://www.zdfheute.de/ratgeber/gesundheit/gesundheit-untersuchung-krankenkasse-vorsorge-maenner-krebs-100.html"
+  evidence: "Cochrane: Check-ups ohne Einfluss auf die Sterblichkeit (RR 1,00; 0,97 bis 1,03; 233.298 Menschen, hohe Sicherheit). DANCAVAS II, Männer von 60 bis 64: 9,3 gegen 9,9 % Todesfälle in 7 Jahren (nicht gesichert), aber schwere Blutungen 6,0 gegen 5,1 %. Gegenbeleg: Bei 65- bis 74-Jährigen gab es in einer nachträglichen Auswertung etwas weniger der Ereignisse, die Männern selbst wichtig waren (10,8 gegen 11,5 %). Ultraschall der Bauchaorta: langfristig rund ein Drittel weniger Todesfälle durch Aneurysmen, 311 Männer müssen dafür untersucht werden. Erektionsstörungen gehen mit 43 % mehr Herz-Kreislauf-Krankheiten einher (nur Beobachtung)."
+  pmids: [30699470, 40884758, 38739644, 30037679, 31104857]
+  certainty: hoch
+  season: "November (Männergesundheit) oder Vatertag"
+  tool: "Vorsorge nach Alter, siehe screening-by-age in werkzeuge.yaml"
+  risk: "Darf Menschen mit Beschwerden nicht vom Arzt fernhalten: „Check-up ohne Beschwerden“ und „Beschwerden abklären“ klar trennen. Kein ASS ohne ärztlichen Rat. Fristen am Original des G-BA prüfen, sie ändern sich gerade."
+  scores: {interest: 5, usefulness: 5, evidence: 5, uniqueness: 4}
+
+- id: after-75
+  title_de: "Lohnt sich das mit 75 noch? Womit anfangen, was weglassen"
+  angle: "Portale empfehlen Älteren meist dasselbe wie allen, nur sanfter. Hier geht es um die Bilanz: Was bringt auch spät noch etwas, was darf man lassen, und was sollte man nicht erwarten? Überraschend: Tabletten zu streichen klingt immer gut, verlängert in großen Studien das Leben aber nicht. Es schadete im Mittel allerdings auch nicht erkennbar."
+  practical: "Kraft und Gleichgewicht üben, auch spät noch mit dem Rauchen aufhören, einmal im Jahr die gesamte Medikamentenliste in der Praxis oder Apotheke durchgehen."
+  demand: "eigene Einschätzung. Lücke belegt: Die sieben Artikel unter https://gesund.bund.de/themen/gesund-im-alter behandeln diese Abwägung laut Titeln nicht."
+  evidence: "Rauchstopp mit 75: im Schnitt 0,7 gewonnene Jahre, 14 von 100 gewinnen mindestens ein Jahr (Modell aus US-Daten). RETREAT-FRAIL (1048 Pflegeheimbewohner ab 80, Blutdruck unter 130): Mittel schrittweise reduziert, Todesfälle 61,7 gegen 60,2 %, kein Vorteil. 118 Studien zu unnötigen Medikamenten: rund ein halbes Mittel weniger pro Person, aber keine klare Wirkung auf Stürze, Klinik oder Sterblichkeit. Eine ältere Meta-Analyse sah weniger Todesfälle (OR 0,74), eine Nachprüfung führt das eher auf Mängel der Studien zurück."
+  pmids: [38936681, 40879421, 40577011, 32820421, 37376746]
+  certainty: mittel
+  season: "1. Oktober, Internationaler Tag der älteren Menschen (Datum ungeprüft)"
+  tool: "Zwei Spalten „lohnt sich noch“ und „darf weg“ als Druckblatt für das Arztgespräch"
+  risk: "Medikamentenlastig: teilweise. Deutlich: Nie selbst Tabletten absetzen. Kein altersabwertender Ton."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: hospital-stay-older
+  title_de: "Mit 80 ins Krankenhaus: Wie bleibt man auf den Beinen?"
+  angle: "Viele Ältere verlassen die Klinik schwächer, als sie gekommen sind. Eine bekannte spanische Studie zeigte, dass Training am Krankenbett das umkehren kann. Die Cochrane-Übersicht über 24 Studien ist viel nüchterner. Der Artikel zeigt beides und hilft Angehörigen, die richtigen Fragen zu stellen."
+  practical: "Packliste (Hörgerät, Brille, feste Schuhe, Medikamentenliste), beim Team nach Aufstehen und Physiotherapie fragen, Entlassung früh mitplanen."
+  demand: "eigene Einschätzung"
+  evidence: "Spanien, 370 Menschen, im Schnitt 87 Jahre: Mit fünf Tagen Training stieg die Selbstständigkeit um 1,9 Punkte (Barthel-Index), ohne sank sie um 5,0. Cochrane 2022 (24 Studien, 7511 Menschen): im Mittel nur 1,8 von 100 Punkten besser (-0,4 bis 4,1), wichtig wären etwa 11. Wahrscheinlich nicht mehr Stürze. Wirkung auf Verwirrtheit (Delir) unklar."
+  pmids: [30419096, 36355032]
+  certainty: gemischt
+  season: "Winter (Grippezeit)"
+  tool: "Packliste zum Abhaken und Drucken"
+  risk: "Übungen am Krankenbett nur nach Absprache mit dem Team, sonst Sturzgefahr. Nicht experimentell."
+  scores: {interest: 3, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: sedentary-time
+  title_de: "Stehschreibtisch: gut fürs Herz oder nur fürs Gewissen?"
+  angle: "Stehen ist nicht das Gegenteil von Sitzen, Gehen ist es. In einer großen Messstudie hing Stehen nicht mit weniger Herzkrankheiten zusammen, dafür mit mehr Krampfadern und Kreislaufproblemen. Zugleich verringert der Tisch das Sitzen nachweislich. Der Artikel klärt, wann sich die Anschaffung lohnt."
+  practical: "Lieber kurz gehen als lange stehen: etwa alle 30 Minuten 5 Minuten, sonst jede Stunde 1 Minute. Telefonate im Gehen. Erst Gewohnheit testen, dann Möbel kaufen."
+  demand: "eigene Einschätzung"
+  evidence: "UK Biobank (83.013 Menschen, 6,9 Jahre): Stehen ohne Zusammenhang mit Herzkrankheiten, ab 2 Stunden pro Tag je weitere 30 Minuten 11 % mehr Kreislauf- und Venenprobleme. Über 10 Stunden Sitzen war ungünstig. Britische Studie in Büros: mit Tisch 64 Minuten weniger Sitzen pro Tag, ohne Tisch 22, dazu nur kleine Verbesserungen bei Stress und Wohlbefinden. Kleiner Laborversuch: 5 Minuten Gehen pro halbe Stunde dämpften den Blutzuckeranstieg, der Blutdruck sank bei allen Pausenformen. Ob Pausen Krankheiten verhindern, ist nicht gezeigt."
+  pmids: [39412356, 35977732, 36728338, 39630056]
+  certainty: mittel
+  season: "Januar, Neustart im Büro"
+  tool: "Pausenuhr im Browser-Tab, die an kurzes Gehen erinnert"
+  risk: "Bei Krampfadern oder Schwindel nicht zu langem Stehen raten. Nicht medikamentenlastig."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 3}
+
+- id: exercise-snacks
+  title_de: "Keine Zeit für Sport: Reichen ein paar Minuten am Tag?"
+  angle: "Für Eltern, Pflegende und Menschen mit zwei Jobs. Schlagzeilen über „44 % weniger Todesfälle durch eine Minute“ stammen aus Beobachtungen mit wenigen Todesfällen. Die Versuche zeigen etwas Bescheideneres, aber Echtes: Die Ausdauer wird besser, Gewicht, Blutdruck und Blutfette nicht erkennbar."
+  practical: "Zwei- bis dreimal am Tag bis zu fünf Minuten zügig Treppen steigen oder aufstehen und hinsetzen, an feste Anlässe gekoppelt. Klare Ansage, wofür das nicht reicht."
+  demand: "TK 2023: Zeitmangel ist das große Hindernis bei gesundem Essen (Suchtreffer, siehe healthy-eating-budget). Für Bewegung: eigene Einschätzung."
+  evidence: "Meta-Analyse 2026 mit 11 RCTs, aber nur 414 Menschen: bessere Ausdauer (g 1,37, mittlere Sicherheit), keine gesicherte Wirkung auf Beinkraft, Gewicht, Blutdruck oder Blutfette. 83 % hielten durch. US-Beobachtung an 3293 Menschen ohne Sport: rund 5 kurze Anstrengungen am Tag gingen mit 44 % weniger Todesfällen einher (HR 0,56; 0,39 bis 0,82), bei nur 290 Todesfällen und vermutlich teils, weil Kranke sich weniger anstrengen. Teilt sich Grundlagen mit dem Artikel „Bewegung“, dort werden kurze Einheiten bisher nur als Tipp genannt."
+  pmids: [41057224, 41612409]
+  certainty: mittel
+  season: "Januar, Vorsätze"
+  tool: "Stoppuhr für drei Mini-Einheiten ohne Bewertung"
+  risk: "Bei Herzkrankheit, Brustschmerz oder langer Pause langsam beginnen und vorher fragen."
+  scores: {interest: 5, usefulness: 5, evidence: 3, uniqueness: 3}
+
+- id: retirement
+  title_de: "Stirbt man früher, wenn man früh in Rente geht?"
+  angle: "Ein hartnäckiger Mythos, der auf einem Denkfehler beruht: Wer krank ist, hört früher auf. Sobald Studien die Gesundheit vorher berücksichtigen, verschwindet der Unterschied. Der Übergang in die Rente ist trotzdem ein guter Moment, um Gewohnheiten neu zu ordnen."
+  practical: "Vor dem letzten Arbeitstag planen, was Bewegung, Kontakte und Tagesstruktur ersetzt. Besonders wichtig nach körperlicher Arbeit, weil danach oft das Gewicht steigt."
+  demand: "eigene Einschätzung, gestützt auf die laufende Debatte um das Rentenalter"
+  evidence: "Meta-Analyse von 12 Studien: Frührente gegenüber Weiterarbeiten HR 1,05 (0,87 bis 1,28), also kein gesicherter Unterschied. Beim Arbeiten über das Rentenalter hinaus schrumpfte der scheinbare Nachteil der Rente von 1,56 auf 1,12 (0,98 bis 1,28), sobald die Gesundheit vorher zählte. Eine Übersicht über 82 Studien fand in mehreren europäischen Ländern ungünstige Folgen für das Herz, in den USA oft keine, dazu mehr Bewegung in der Freizeit. Randomisierte Studien gibt es nicht."
+  pmids: [32079605, 31091304]
+  certainty: mittel
+  season: "Jahreswechsel, viele beginnen dann die Rente (eigene Einschätzung)"
+  tool: "Wochenplan für die ersten Monate, siehe week-plan in werkzeuge.yaml"
+  risk: "Keine politische Wertung zum Rentenalter. Hinweis auf Depression nach unfreiwilligem Ausscheiden."
+  scores: {interest: 4, usefulness: 4, evidence: 3, uniqueness: 4}
+
+- id: surgery-preparation
+  title_de: "OP-Termin in sechs Wochen: Was du bis dahin tun kannst"
+  angle: "Die Wartezeit vor einer geplanten Operation ist ein seltenes Fenster mit hoher Motivation, wird aber meist nur mit Verboten gefüllt. Der Artikel ordnet, was belegt ist und was nur plausibel klingt."
+  practical: "Früh mit dem Rauchen aufhören, möglichst vier bis acht Wochen vorher mit Beratung. Täglich gehen, Kraft üben, genug essen, Fragenliste und Medikamentenliste vorbereiten."
+  demand: "eigene Einschätzung"
+  evidence: "Übersicht über 55 Übersichten: Vorbereitung verbessert bei Krebsoperationen mit mittlerer Sicherheit die Erholung. Für weniger Komplikationen und kürzere Klinikzeit ist die Sicherheit gering bis sehr gering. Rauchstopp-Hilfen vor Operationen (13 Studien, 2010 Menschen) wirken auf den Rauchstopp. Weniger Komplikationen sind möglich, am ehesten bei intensiver Beratung ab vier Wochen vorher, das stützt sich aber auf zwei kleine Studien."
+  pmids: [34922735, 24671929]
+  certainty: mittel
+  season: ""
+  tool: "Rückwärtskalender: OP-Datum eingeben, Druckblatt mit allgemeinen Schritten pro Woche"
+  risk: "Medikamente (Blutverdünner, Diabetesmittel) nur nach Anweisung der Klinik ändern. Dringende Operationen nie für die Vorbereitung verschieben."
+  scores: {interest: 3, usefulness: 5, evidence: 3, uniqueness: 5}

@@ -1,0 +1,95 @@
+# Interaktive Werkzeuge. Alle laufen nur im Browser, speichern und senden nichts. Stand 2026-12-26.
+# MDR-Einschätzung ist eine eigene Einordnung, keine Rechtsberatung. Das Original von MDCG 2019-11 (Rev. 1, Juni 2025) und die BfArM-Seite waren hier gesperrt und sind UNGEPRÜFT.
+# Grundlage ist ein gelesener Fachartikel (PMID 32589154, PMC7381013, von 2020, also vor Rev. 1): Software ist sehr wahrscheinlich ein Medizinprodukt, wenn sie
+#   (1) Daten verarbeitet und mehr tut als speichern, übertragen oder einfach suchen, (2) das zu einem medizinischen Zweck
+#   (Diagnose, Vorbeugung, Überwachung, Vorhersage, Prognose, Behandlung) und (3) zum Nutzen einer einzelnen Person. Es zählt der erklärte Zweck des Herstellers.
+# Faustregel für diese Website: allgemeine Zahlen für Gruppen zeigen = eher unkritisch. Persönliche Gesundheitswerte in ein persönliches Risiko umrechnen = kritisch.
+# Was die vorhandenen Tests gut machen und neue übernehmen sollten: Rechnung und Texte getrennt (model.mjs, quiz.mjs), nichts gespeichert, Teilen nur über den Teil hinter #, offene Annahmen genannt.
+
+- id: risk-translator
+  title_de: "Was heißt „30 % weniger Risiko“?"
+  what: "Zwei Regler: Ausgangsrisiko je 1000 Menschen und relative Änderung aus einer Schlagzeile. Ausgabe: „Statt 10 sind es 7 von 1000. Für 3 ändert sich etwas, für 997 nicht“, dazu ein Punktefeld und Beispiele aus eigenen Artikeln. Lässt sich auch in Artikel einbetten."
+  benefit: "Macht relative Prozente durchschaubar, das Grundproblem fast aller Gesundheitsmeldungen. Passt genau zum Kern der Website."
+  data_basis: "Cochrane (35 Studien): Natürliche Häufigkeiten werden besser verstanden als Wahrscheinlichkeiten (SMD 0,69), relative Angaben wirken größer und überzeugender. Gegenbeleg: In einer randomisierten Umfrage mit 393 Menschen verbesserten Grafiken das Verständnis einzelner Zahlen nicht. Deshalb den Satz in Worten in den Mittelpunkt stellen, nicht das Punktefeld."
+  pmids: [21412897, 31901707]
+  mdr_risk: niedrig
+  safer_variant: "Bereits unkritisch, solange nur Zahlen aus Studien eingegeben werden und nicht nach dem „eigenen Risiko“ gefragt wird."
+  effort: klein
+  score: 5
+
+- id: screening-by-age
+  title_de: "Welche Vorsorge steht mir zu?"
+  what: "Alter und Geschlecht wählen, dann erscheint die Liste der angebotenen Untersuchungen mit Abstand, Nutzen und Schaden je 1000 und Link zur offiziellen Stelle. Umschaltbar: Deutschland, Österreich, Schweiz, Spanien, Großbritannien, USA."
+  benefit: "Ersetzt langes Suchen und zeigt ehrlich, dass manches wenig bringt. Hilft besonders Menschen, die selten zum Arzt gehen."
+  data_basis: "Offizielle Listen: G-BA (https://www.g-ba.de/institution/themenschwerpunkte/frueherkennung/erwachsene/) und STIKO, je Land eigene Quelle. Achtung, die Regeln ändern sich: Lungenkrebs-Früherkennung seit April 2026, Hautkrebs-Screening wird überprüft, bei der Mammographie steht auf der G-BA-Seite eine Meldung ab 45. Jede Zeile braucht Stand und Prüftermin. Nutzenzahlen: Check-up ohne Wirkung auf die Sterblichkeit, Bauchaorta bei Männern langfristig 311 Untersuchte je verhindertem Tod durch ein Aneurysma."
+  pmids: [30699470, 30037679]
+  mdr_risk: niedrig
+  safer_variant: "Nur nach Alter und Geschlecht filtern, wie eine Tabelle. Sobald Rauchen, Familie oder Werte abgefragt werden, steigt das Risiko auf mittel bis hoch. Solche Angebote nur als Text nennen: „Für Menschen, die lange stark geraucht haben“."
+  effort: groß
+  score: 5
+
+- id: study-check
+  title_de: "Studien-Check: Kann ich dieser Meldung trauen?"
+  what: "Acht einfache Fragen zu einer Schlagzeile: Menschen oder Mäuse? Ausgelost oder nur beobachtet? Absolute Zahlen genannt? Wer bezahlt? Ergebnis ist keine Note, sondern eine Liste der offenen Fragen. Dazu fünf echte Meldungen zum Üben."
+  benefit: "Stärkt das eigene Urteil dauerhaft und erklärt nebenbei, wie diese Website arbeitet."
+  data_basis: "Bedarf: In Deutschland haben 72,6 % große Schwierigkeiten, Gesundheitsinformationen zu beurteilen (HLS-GER 3, Suchtreffer: https://www.uni-bielefeld.de/fakultaeten/erziehungswissenschaft/izgk/forschung/hls-ger-3-1/Factsheet-HLS-GER-3.pdf). Wirkung: Unterricht nach „Informed Health Choices“ hob in Kenia den Anteil bestandener Tests von 34 auf 62 % (3362 Jugendliche). Bei Erwachsenen online bisher nur ein Pilotversuch mit 43 Menschen, digital und ohne Unterschied bei der eigenen Einschätzung. Ein kurzes Webwerkzeug ist weniger als ein Schulkurs."
+  pmids: [37735827, 42541744]
+  mdr_risk: niedrig
+  safer_variant: "Bereits unkritisch, bewertet werden Texte und keine Personen."
+  effort: mittel
+  score: 5
+
+- id: week-plan
+  title_de: "Mein Wochenplan: klein anfangen, dranbleiben"
+  what: "Ein bis drei Vorhaben auswählen (z. B. zügig gehen, Kraft, Freunde treffen) und als Wenn-dann-Satz festlegen: „Wenn ich Kaffee aufsetze, mache ich zehn Kniebeugen“. Ausgabe als Druckblatt und Kalenderdatei. Modus „nur 10 Minuten“ und Modus „Schichtdienst“."
+  benefit: "Schließt die Lücke zwischen Lesen und Tun, auch für Menschen mit wenig Zeit."
+  data_basis: "13 RCTs zu Wenn-dann-Plänen und Bewegung: kleiner Effekt (0,25; 0,05 bis 0,45) in der Gruppe, die zusätzlich erinnert oder bestärkt wurde. Daher die Kalenderdatei als Erinnerung. Einmal planen ohne Erinnerung ist weniger gut belegt."
+  pmids: [30427874]
+  mdr_risk: niedrig
+  safer_variant: "Allgemeine Vorhaben zur Auswahl, keine Fragen nach Krankheiten und kein Plan „gegen“ Bluthochdruck oder Diabetes. Sonst eher mittel."
+  effort: mittel
+  score: 5
+
+- id: visit-sheet
+  title_de: "Arzttermin vorbereiten: ein Blatt, alles drauf"
+  what: "Felder für drei wichtigste Fragen, Beginn der Beschwerden in eigenen Worten, Medikamente und Nahrungsergänzung, offene Punkte. Bausteine wie „Was passiert, wenn wir abwarten?“. Ergebnis ist ein Druckblatt, nach dem Schließen ist alles weg. Variante für pflegende Angehörige."
+  benefit: "Hilft allen, die im Termin die Hälfte vergessen, und in kurzen Sprechstunden."
+  data_basis: "Zehn RCTs mit Krebskranken: Fragelisten verschieben die Themen und helfen, Wichtiges nicht zu vergessen, wirken aber kaum auf die Psyche. Kurz vor dem Gespräch gab es schwache Hinweise auf mehr Angst. Bei Operationsgesprächen sind die Ergebnisse gemischt. Für gesunde Menschen in der Hausarztpraxis nicht geprüft."
+  pmids: [33593643, 36184314]
+  mdr_risk: niedrig
+  safer_variant: "Nur aufschreiben und drucken. Kein Prüfen auf Wechselwirkungen, keine Einschätzung der Dringlichkeit, beides wäre hoch."
+  effort: klein
+  score: 4
+
+- id: drink-counter
+  title_de: "Wie viel Alkohol ist das eigentlich?"
+  what: "Getränke einer Woche antippen, Ausgabe in Gramm reinem Alkohol, Kalorien und Kosten pro Jahr. Dazu der allgemeine Vergleich: „So viel tranken Menschen in Gruppe A der Studie“. Schieber „zwei Gläser weniger“."
+  benefit: "Fast niemand rechnet in Gramm, alle Studien aber schon. Ergänzt den vorhandenen Artikel über Alkohol."
+  data_basis: "Cochrane (41 Studien, 19.241 Menschen in der Hauptauswertung): Persönliche digitale Hilfen senkten den Konsum um rund 23 g pro Woche (15 bis 30), mittlere Sicherheit. Geprüft bei Menschen mit riskantem Konsum und meist mit umfangreicheren Programmen, ein reiner Zähler dürfte weniger bewirken. Umrechnung: Milliliter mal Volumenprozent mal 0,8."
+  pmids: [28944453]
+  mdr_risk: niedrig
+  safer_variant: "Nur umrechnen. Keine Einstufung als „riskant“ oder „abhängig“ und kein AUDIT-Fragebogen, das wäre mindestens mittel. Fester Hinweis: Wer täglich viel trinkt, soll nicht allein plötzlich aufhören."
+  effort: klein
+  score: 4
+
+- id: life-years-spread
+  title_de: "Wie alt werden Menschen in meinem Alter?"
+  what: "Alter und Geschlecht wählen, dann zeigt eine Kurve, wie viele von 100 Gleichaltrigen 80, 90 oder 100 werden. Kernsatz: Die Lebenserwartung bei Geburt gilt nicht mehr für dich, wer 65 ist, hat schon viele Risiken hinter sich."
+  benefit: "Korrigiert einen verbreiteten Irrtum und hilft bei Planung von Rente und Vorsorge. Passt zu „Wie alt kann ein Mensch werden?“ und zum Thema Rente."
+  data_basis: "Amtliche Sterbetafeln 2023/2025 von Destatis (Tabelle 12621-0001, bei Geburt 78,8 und 83,4 Jahre): https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Sterbefaelle-Lebenserwartung/_inhalt.html. Lizenz vor Nutzung prüfen. Für en und es eigene Tafeln (ONS, INE, ungeprüft). Die Tafel nimmt an, dass die heutige Sterblichkeit so bleibt. Kein Wirkungsnachweis für den Nutzen des Werkzeugs gefunden."
+  pmids: []
+  mdr_risk: niedrig
+  safer_variant: "Nur Alter, Geschlecht und Land. Mit Rauchen, Blutdruck oder Krankheiten würde daraus eine persönliche Prognose, dann mittel bis hoch. Vorher fragen, ob man die Zahlen sehen möchte, und keine Todesuhr zeigen."
+  effort: mittel
+  score: 4
+
+- id: heart-risk
+  title_de: "Mein Herzrisiko in den nächsten zehn Jahren"
+  what: "GEKENNZEICHNET: nicht in dieser Form bauen. Idee wäre ein Rechner nach SCORE2 mit Alter, Rauchen, Blutdruck und Cholesterin."
+  benefit: "Sehr gefragt (eigene Einschätzung) und medizinisch sinnvoll, weil Behandlungen sich am Gesamtrisiko ausrichten."
+  data_basis: "SCORE2: entwickelt an 677.684 Menschen aus 13 Ländern, geprüft an gut 1,1 Millionen (C-Index 0,67 bis 0,81). Gilt für 40 bis 69 Jahre ohne Herzkrankheit und Diabetes. Das Ergebnis hängt stark vom Land ab: Derselbe 50-jährige rauchende Mann hat 5,9 % in Ländern mit niedrigem und 14,0 % in Ländern mit sehr hohem Risiko."
+  pmids: [34120177]
+  mdr_risk: hoch
+  safer_variant: "„Vier Menschen, vier Risiken“: erfundene Personen mit vorab berechneten Werten. Leser schalten um, was sich ändert, wenn Person B nicht mehr raucht oder der Blutdruck sinkt. Keine Eingabe eigener Werte, dafür der Rat, den eigenen Wert in der Praxis berechnen zu lassen. So eher niedrig. Aufwand klein bis mittel."
+  effort: mittel
+  score: 3

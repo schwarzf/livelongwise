@@ -1,0 +1,99 @@
+# Redaktionsplan. `npm run plan` zeigt, was heute dran ist. Regeln: docs/editorial-guidelines.md.
+# dates: feste Anlässe mit Zeitfenster. queue: Reihenfolge für alle anderen Tage. approval: erst nach Freigabe durch den Betreiber.
+# Nach der Veröffentlichung `done: "JJJJ-MM-TT"` am Eintrag ergänzen. checked: false = Termin vorher an amtlicher Quelle prüfen.
+# Winkel, Beleglage, PMIDs und Risiken je Thema: research/ideas/ (Vorprüfung, meist nur Zusammenfassungen) oder das Dossier unter research/topics/.
+dates:
+  - { from: "2026-12-27", until: "2026-12-31", topic: environment, title: "Feuerwerk: Wie schütze ich Augen und Lunge?", occasion: "Silvester", checked: true }
+  - { from: "2026-12-30", until: "2027-01-10", topic: body-weight, title: "Taille statt Waage: der bessere Vorsatz fürs neue Jahr", occasion: "Neujahr", checked: true }
+  - { from: "2027-01-15", until: "2027-01-25", topic: habit-building, title: "Wie lange dauert es, bis eine Gewohnheit sitzt?", occasion: "Vorsätze wackeln", checked: true }
+  - { from: "2027-01-25", until: "2027-02-04", topic: eclipse-eyes, title: "Sonnenfinsternis 2027: Wie gefährlich ist der Blick in die Sonne?", occasion: "6. Februar, Chile, Argentinien, Uruguay", checked: true }
+  - { from: "2027-02-01", until: "2027-02-12", topic: smartphone-breaks, title: "Weniger Handy: Was passiert nach zwei Wochen?", occasion: "Fastenzeit ab 10. Februar", checked: true }
+  - { from: "2027-02-22", until: "2027-03-03", topic: hearing-vision, title: "Hörgerät früh oder spät: Was bringt es Ohr und Gehirn?", occasion: "Welttag des Hörens, 3. März", checked: true }
+  - { from: "2027-03-01", until: "2027-03-11", topic: kidney-check, title: "Wie geht es meinen Nieren?", occasion: "Weltnierentag, 11. März", checked: true }
+  - { from: "2027-03-11", until: "2027-03-22", topic: drinking-water, title: "Leitungswasser, Flasche oder Filter: Was ist wirklich sauberer?", occasion: "Weltwassertag, 22. März", checked: true }
+  - { from: "2027-03-17", until: "2027-03-28", topic: daylight-saving-time, title: "Mehr Herzinfarkte durch die Zeitumstellung: Stimmt das noch?", occasion: "Sommerzeit, 28. März", checked: true }
+  - { from: "2027-03-26", until: "2027-04-15", topic: hay-fever-selfhelp, title: "Heuschnupfen ohne Rezept: Was hilft?", occasion: "Birkenpollen", checked: false }
+  - { from: "2027-04-19", until: "2027-04-28", topic: environment, title: "Nachtlärm und Herz: Wie sicher ist der Zusammenhang?", occasion: "Tag gegen Lärm, 28. April", checked: false }
+  - { from: "2027-04-24", until: "2027-05-01", topic: heavy-work-paradox, title: "Ich schufte den ganzen Tag. Brauche ich trotzdem Sport?", occasion: "Tag der Arbeit, 1. Mai", checked: true }
+  - { from: "2027-04-26", until: "2027-05-15", topic: tick-bite-lyme, title: "Zecke entdeckt: Habe ich wirklich 24 Stunden Zeit?", occasion: "Zeckenzeit", checked: false }
+  - { from: "2027-05-03", until: "2027-05-20", topic: tiger-mosquito, title: "Tigermücke: Was schützt mich zu Hause und auf Reisen?", occasion: "Mückensaison", checked: false }
+  - { from: "2027-05-20", until: "2027-05-31", topic: smoking-nicotine, title: "Beruhigt Nikotin wirklich, oder nur den eigenen Entzug?", occasion: "Weltnichtrauchertag, 31. Mai", checked: true }
+  - { from: "2027-06-01", until: "2027-06-15", topic: environment, title: "Heiße Wohnung: Ab wann macht der Ventilator alles schlimmer?", occasion: "Hitzeaktionstag und erste Hitze", checked: false }
+  - { from: "2027-06-10", until: "2027-06-25", topic: sun-skin, title: "Schirm, Shirt oder Creme: Was schützt am Strand am besten?", occasion: "Sommeranfang", checked: false }
+  - { from: "2027-06-17", until: "2027-07-05", topic: travel-health, title: "Langstreckenflug: Thrombose, Strümpfe und Jetlag in ehrlichen Zahlen", occasion: "Sommerferien", checked: false }
+  - { from: "2027-07-19", until: "2027-08-01", topic: eclipse-eyes, title: "Sonnenfinsternis am 2. August: So schützt du deine Augen", occasion: "Südspanien total, Deutschland teilweise. Bestehenden Artikel aktualisieren", checked: true }
+  - { from: "2027-07-20", until: "2027-08-05", topic: mammography-from-45, title: "Mammographie ab 45: Soll ich mich anmelden?", occasion: "geplanter Start in Deutschland, vorher beim G-BA prüfen", checked: false }
+  - { from: "2027-08-27", until: "2027-09-07", topic: environment, title: "Luftreiniger: Helfen sie gegen Erkältungen und hohen Blutdruck?", occasion: "Tag der sauberen Luft, 7. September", checked: true }
+  - { from: "2027-09-10", until: "2027-09-21", topic: alzheimer-blood-test, title: "Alzheimer-Bluttest: Will ich das mit 60 wissen?", occasion: "Welt-Alzheimertag, 21. September", checked: false }
+  - { from: "2027-09-22", until: "2027-10-01", topic: home-injuries, title: "Der gefährlichste Ort ist zu Hause: Welche Umbauten Unfälle verhindern", occasion: "Tag der älteren Menschen, 1. Oktober", checked: true }
+  - { from: "2027-10-04", until: "2027-10-31", topic: vaccination, title: "Hochdosis ab 65: Wie viel besser ist die stärkere Grippeimpfung?", occasion: "Impfzeit", checked: false }
+  - { from: "2027-10-27", until: "2027-11-07", topic: radon-home, title: "Radon im Keller: Lohnt sich eine Messung?", occasion: "Europäischer Radontag, 7. November", checked: true }
+  - { from: "2027-11-08", until: "2027-11-21", topic: grief, title: "Kann man an gebrochenem Herzen sterben?", occasion: "Trauermonat November", checked: false }
+  - { from: "2027-12-10", until: "2027-12-24", topic: social-connection, title: "Allein an den Feiertagen: Was hilft gegen Einsamkeit?", occasion: "Weihnachten", checked: true }
+queue:
+  - { topic: common-cold, title: "Was hilft wirklich gegen Erkältungen?" }
+  - { topic: liver-detox, title: "Leber entgiften im Januar: Was hilft der Leber wirklich?" }
+  - { topic: health-checkup, title: "Großer Check-up: Welche Werte lohnen sich?" }
+  - { topic: back-pain, title: "Rückenschmerz: Was hilft, und was kann ich mir sparen?" }
+  - { topic: blood-glucose, title: "Diabetes vorbeugen: Was hilft, und um wie viele Jahre?" }
+  - { topic: leg-cramps, title: "Wadenkrämpfe: Was hilft, wenn Magnesium nicht hilft?" }
+  - { topic: exercise-weight-loss, title: "Warum nehme ich trotz Sport kaum ab?" }
+  - { topic: cancer-screening, title: "Krebsfrüherkennung mit fairen Zahlen" }
+  - { topic: supplement-harms, title: "Welche Vitamine und Kräuterkapseln können krank machen?" }
+  - { topic: sleep-apnea, title: "Schnarchen und Atemaussetzer: Was bringt die Behandlung?" }
+  - { topic: vaccination, title: "Grippe und Herz: der unterschätzte Schutz" }
+  - { topic: coffee, title: "Ist Kaffee gesund, oder trinken Gesunde nur mehr Kaffee?" }
+  - { topic: constant-tiredness, title: "Warum bin ich ständig müde, und welche Untersuchung lohnt sich?" }
+  - { topic: knee-osteoarthritis, title: "Knie kaputt durch Joggen?" }
+  - { topic: ai-health-advice, title: "Kann ich eine KI nach meinen Beschwerden fragen?" }
+  - { topic: social-connection, title: "Einsamkeit: Was hilft, und warum regelmäßig wichtiger ist als viel" }
+  - { topic: silent-inflammation, title: "Stille Entzündungen: Muss ich meinen CRP-Wert senken?" }
+  - { topic: healthy-eating-budget, title: "Ist gesund essen wirklich teurer?" }
+  - { topic: blood-lipids, title: "Cholesterin verstehen" }
+  - { topic: retirement, title: "Macht der Ruhestand krank oder gesund?" }
+  - { topic: protein, title: "Mehr Eiweiß im Alter: Bringt das auch ohne Training etwas?" }
+  - { topic: whole-body-mri, title: "Ganzkörper-MRT für Gesunde: Was findet man, und was passiert danach?" }
+  - { topic: balance-falls, title: "Stürze verhindern: Was wirklich schützt" }
+  - { topic: caregiver-health, title: "Macht Pflegen krank, oder leben pflegende Angehörige länger?" }
+  - { topic: mouse-to-human, title: "„Forscher drehen das Altern zurück“: Fünf Fragen für die nächste Schlagzeile" }
+  - { topic: sweeteners, title: "Süßstoffe: besser oder schlechter als Zucker?" }
+  - { topic: stress-mental-health, title: "Stress: Was hilft, und lebt man dann länger?" }
+  - { topic: zone2-vs-intervals, title: "Zone 2 oder Intervalle: Was bringt mehr, wenn die Zeit knapp ist?" }
+  - { topic: oral-health, title: "Professionelle Zahnreinigung: Bringt sie etwas?" }
+  - { topic: water-intake, title: "Muss ich wirklich zwei Liter am Tag trinken?" }
+  - { topic: bone-health, title: "Starke Knochen: Warum Kalziumtabletten wenig bringen" }
+  - { topic: sedentary-time, title: "Hilft ein Stehschreibtisch?" }
+  - { topic: pelvic-floor, title: "Urin verlieren beim Husten: Was bringt Beckenbodentraining?" }
+  - { topic: biological-age-tests, title: "Herz 45, Leber 62: Was taugt ein Organalter aus dem Blut?" }
+  - { topic: recurrent-bladder-infection, title: "Blasenentzündung vorbeugen: Helfen Cranberry und viel trinken?" }
+  - { topic: night-shift, title: "Nachtschicht: Was hilft, wenn du sie nicht vermeiden kannst?" }
+  - { topic: collagen, title: "Kollagen: Wer hat die Studien bezahlt?" }
+  - { topic: exercise-snacks, title: "Reichen ein paar schnelle Minuten im Alltag?" }
+  - { topic: nocturia, title: "Nachts ständig aufs Klo: Woran liegt es?" }
+  - { topic: microplastics, title: "Mikroplastik im Körper: Wie sicher sind die Messungen?" }
+  - { topic: multivitamins, title: "Lohnt sich eine Multivitamintablette am Tag?" }
+  - { topic: exercise-after-infection, title: "Erkältet zum Sport?" }
+  - { topic: after-75, title: "Lohnt sich das mit 75 noch?" }
+  - { topic: stretching, title: "Muss ich mich dehnen?" }
+  - { topic: napping, title: "Mittagsschlaf: Jungbrunnen oder Warnzeichen?" }
+  - { topic: ovarian-ultrasound, title: "Ultraschall der Eierstöcke: Warum früher finden hier nicht reichte" }
+  - { topic: late-life-learning, title: "Sprache, Klavier oder Gehirntraining: Was hält den Kopf fit?" }
+  - { topic: psyllium, title: "Flohsamenschalen: Was kann der günstige Ballaststoff?" }
+  - { topic: exercise-after-cancer, title: "Kann Bewegung nach einer Krebsbehandlung das Leben verlängern?" }
+  - { topic: dog-ownership, title: "Leben Menschen mit Hund länger?" }
+  - { topic: plant-milk, title: "Haferdrink statt Milch: Fehlt dir dann etwas?" }
+  - { topic: aortic-aneurysm-screening, title: "Einmal Ultraschall ab 65: Lohnt der Blick auf die Bauchschlagader?" }
+  - { topic: age-beliefs, title: "Lebt länger, wer gut übers Altern denkt?" }
+  - { topic: surgery-preparation, title: "OP-Termin in sechs Wochen: Was du bis dahin tun kannst" }
+  - { topic: thymus-immune-age, title: "Der Thymus: ein vergessenes Organ" }
+  - { topic: wearables, title: "Eine Nacht Schlaf und 130 Krankheiten: Was kann die KI vorhersagen?" }
+  - { topic: hospital-stay-older, title: "Mit 80 ins Krankenhaus: Wie bleibt man auf den Beinen?" }
+approval:
+  - { topic: medication-review, title: "Welche Medikamente brauche ich noch?", reason: "Medikamente" }
+  - { topic: thyroid-tsh, title: "TSH leicht erhöht: Brauche ich Tabletten?", reason: "Medikamente" }
+  - { topic: menopause-hormones, title: "Hormone in den Wechseljahren", reason: "Medikamente" }
+  - { topic: statins-after-70, title: "Statin mit über 70?", reason: "Medikamente" }
+  - { topic: glp-1, title: "Abnehmspritzen: Was passiert nach dem Absetzen?", reason: "Medikamente" }
+  - { topic: supplement-interactions, title: "Welche Nahrungsergänzung verträgt sich nicht mit Medikamenten?", reason: "Medikamente" }
+  - { topic: fasting, title: "Fasten auf Zeit: für wen ist es riskant?", reason: "experimentell, Risikogruppen" }
+  - { topic: one-shot-cholesterol, title: "Eine Infusion statt Tabletten fürs Leben?", reason: "experimentell" }

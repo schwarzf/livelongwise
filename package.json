@@ -14,6 +14,7 @@
     "build": "npm run build -w site",
     "validate": "node scripts/validate.mjs",
     "test": "node --test scripts/*.test.mjs",
+    "plan": "node scripts/plan.mjs",
     "radar": "node --use-env-proxy scripts/research-radar.mjs",
     "dossier:check": "node --use-env-proxy scripts/check-dossier.mjs",
     "source:add": "node --use-env-proxy scripts/add-source.mjs",

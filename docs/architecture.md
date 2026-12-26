@@ -10,7 +10,7 @@ site/      Astro-Website → GitHub Pages
 
 | Pfad | Zweck |
 |---|---|
-| `research/` | Themenliste, Protokolle, Suchprotokolle, Synthesen |
+| `research/` | Themenliste, Redaktionsplan (`plan.yaml`), Vorprüfungen (`ideas/`), Protokolle, Suchprotokolle, Synthesen |
 | `data/schema.mjs` | Datenmodell und Berechnung der Ampel |
 | `data/sources/` | Eine YAML-Datei je Quelle |
 | `data/claims/<thema>/` | Eine YAML-Datei je Aussage |

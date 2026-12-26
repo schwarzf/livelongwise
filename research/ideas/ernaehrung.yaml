@@ -1,0 +1,168 @@
+# Schwerpunkt Ernährung und Nahrungsergänzung. Stand 2026-12-26.
+# Alle PMIDs in "pmids" wurden als Abstract über lit.py gelesen, keine ist dort als zurückgezogen markiert. Volltexte nur stichprobenweise (PMC7682057, PMC9170475, PMC11581596).
+# "Suchtreffer" heißt: Zahl steht im Auszug der Websuche, die Seite selbst war nicht abrufbar. Vor Veröffentlichung am Original prüfen.
+# Reihenfolge = eigene Rangfolge.
+
+- id: leg-cramps
+  title_de: "Hilft Magnesium wirklich gegen nächtliche Wadenkrämpfe?"
+  angle: "Das meistgenutzte Präparat gegen eine sehr häufige Plage, und ausgerechnet dafür fanden die Studien bei älteren Menschen kaum einen Vorteil gegenüber Scheinmedikament. Spannend auch: Zwei Studien zum Dehnen widersprechen sich, und eine einzelne Studie zu Vitamin K2 klingt fast zu gut. Der Artikel Biohacking behandelt Magnesium nur beim Schlaf."
+  practical: "Magnesium höchstens als befristeten Versuch mit Krampftagebuch nehmen und absetzen, wenn sich nichts ändert. Dehnen am Abend ist einen Versuch wert, weil es wenig kostet. Wissen, wann Krämpfe ärztlich abgeklärt gehören."
+  demand: "Magnesium führt in der BfR-Befragung (1.071 Personen, September 2024, veröffentlicht April 2026) mit 54 % die Liste der meistgenutzten Präparate an (Suchtreffer, https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/Wissenschaftsberichte_deutsch/wissenschaftsbericht-sozialforschung-wahrnehmung-von-mikronaehrstoffen-in-nahrungsergaenzungsmitteln.pdf). Wie viele es wegen Krämpfen nehmen, ist offen."
+  evidence: "Cochrane 2020: bei älteren Menschen mit Krämpfen ohne erkennbare Ursache nur 0,18 Krämpfe pro Woche weniger als mit Placebo, statistisch nicht gesichert (5 Studien, 307 Personen, moderate Sicherheit). Für die Schwangerschaft sind die Ergebnisse widersprüchlich, zu Krämpfen beim Sport gab es keine Studie. Dehnen: eine kleine Studie (80 Personen) positiv, eine größere (191 Personen, alle mit Chinin) ohne Effekt. Vitamin K2: eine Studie aus dem Jahr 2024 (199 Personen) mit 0,96 gegen 3,63 Krämpfen pro Woche. Das ist unbestätigt, und in der Placebogruppe nahmen die Krämpfe sogar zu."
+  pmids: [32956536, 22341378, 15808033, 39466236]
+  certainty: mittel
+  season: ""
+  tool: "Krampftagebuch für vier Wochen (nur im Browser gespeichert), das Vorher und Nachher vergleicht"
+  risk: "Magnesium: Durchfall, Vorsicht bei Nierenkrankheit. Vitamin K2 nicht zusammen mit Gerinnungshemmern vom Typ Phenprocoumon oder Warfarin. Chinin nur ärztlich. Die deutsche Leitlinie empfiehlt laut Suchtreffer trotzdem einen Versuch mit Magnesium, das muss fair erwähnt werden. Einseitig geschwollene, schmerzende Wade ist ein Warnzeichen für Thrombose. Diese Hinweise sind allgemeines Wissen und noch zu belegen. Medikamentenlastig: nein. Experimentell: nur K2."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: coffee
+  title_de: "Ist Kaffee gesund, oder trinken Gesunde nur mehr Kaffee?"
+  angle: "Drei Arten von Studien erzählen drei Geschichten: Beobachtungen sehen ein niedrigeres Sterberisiko, Genstudien bestätigen das nicht, und Losversuche überraschen beim Herzrhythmus. Dazu ein kaum bekannter praktischer Punkt: Die Zubereitung entscheidet, ob Kaffee das LDL-Cholesterin erhöht."
+  practical: "Kaffee weiter genießen, aber nicht als Medizin beginnen. Bei hohem LDL Filterkaffee statt ungefiltertem wählen. Den eigenen Schlaf prüfen. Bei Vorhofflimmern nicht vorsorglich verzichten, sondern in der Praxis fragen."
+  demand: "Rund 163 Liter pro Kopf und Jahr in Deutschland (Suchtreffer, https://www.nordkurier.de/wirtschaft/deutsche-trinken-mehr-nachhaltigen-kaffee-3390250). Das belegt Verbrauch, nicht Suchinteresse. Hohes Interesse: eigene Einschätzung."
+  evidence: "Beobachtung: 10 bis 15 % niedrigeres Sterberisiko, in genetischen Studien ohne Bestätigung, außer bei Gallensteinen. DECAF (Losversuch, 200 Personen nach Elektroschock wegen Vorhofflimmern): Rückfall bei 47 % mit etwa einer Tasse täglich gegen 64 % ohne Kaffee. Die Studie war offen und umfasste nur Menschen, die Kaffee gewohnt waren. CRAVE (gesunde Erwachsene): an Kaffeetagen rund 1.000 Schritte mehr, 36 Minuten weniger Schlaf und mehr Extraschläge aus den Herzkammern (154 gegen 102 pro Tag). In 14 Versuchen erhöhte ungefilterter Kaffee das LDL, gefilterter kaum."
+  pmids: [41206802, 34319429, 36947466, 11207153, 39776171]
+  certainty: gemischt
+  season: ""
+  tool: "Zubereitung und Tassen antippen: zeigt, was zu Schlaf und LDL belegt ist, ohne scheingenaue Prognose"
+  risk: "Schwangerschaft, Angststörung, Schlafprobleme und einzelne Medikamente ansprechen (noch zu belegen). DECAF nicht auf alle mit Herzrhythmusstörungen übertragen. Morgens statt ganztags zu trinken (PMID 39776171) ist reine Beobachtung. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: supplement-harms
+  title_de: "Welche Vitamine und Kräuterkapseln können krank machen?"
+  angle: "Vitamin B6 kann genau die Nervenbeschwerden auslösen, gegen die es oft genommen wird. Kurkuma und Ashwagandha tauchen in Registern für Leberschäden auf. Große Portale sagen meist nur „nicht überdosieren“. Hier gäbe es konkrete Mengen und Warnzeichen."
+  practical: "Alle Präparate zusammen auf den Tisch stellen und Vitamin B6 aus Multivitamin, Magnesium-Mischung und Energydrink addieren. Kribbeln in den Füßen, dunkler Urin oder gelbe Haut ernst nehmen, absetzen und ärztlich abklären lassen, Packungen mitbringen."
+  demand: "Mehr als drei Viertel der Befragten nahmen in den letzten zwölf Monaten ein Präparat, das BfR beschreibt dabei eine Optimismus-Verzerrung, also unterschätzte Risiken (Suchtreffer, BfR-Bericht wie bei leg-cramps)."
+  evidence: "Die EFSA hat die sichere Obergrenze für Vitamin B6 auf 12 mg am Tag festgelegt. Dass zu viel Nervenschäden verursacht, gilt dort als gut belegt. In den Niederlanden gab es 90 Meldungen, auch bei Präparaten unter 50 mg ließ sich ein Zusammenhang nicht ausschließen. Zehn Leberschäden durch Kurkuma im US-Register 2004 bis 2022, fünf Personen im Krankenhaus, eine starb. 7 der 10 trugen dieselbe Genvariante. Ashwagandha: fünf Fälle mit Gelbsucht. Wie häufig das ist, lässt sich aus Fallserien nicht berechnen. Bei rund 15,6 Millionen Nutzenden von sechs verdächtigen Pflanzen in den USA ist es vermutlich selten."
+  pmids: [37207271, 29737502, 36252717, 31991029, 39102266]
+  certainty: mittel
+  season: "Januar (Vorsätze, Kuren)"
+  tool: "Vitamin-B6-Rechner: Mengen von mehreren Etiketten eintragen, Summe gegen 12 mg"
+  risk: "Keine Panik erzeugen, normale Lebensmittel und Gewürze sind nicht gemeint. Ärztlich verordnetes B6 oder B12 nicht eigenmächtig absetzen. Das BfR schlägt für Präparate höchstens 0,9 mg B6 pro Tagesportion vor (Suchtreffer, am Original prüfen). Nicht medikamentenlastig, nicht experimentell."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: recurrent-bladder-infection
+  title_de: "Blasenentzündung vorbeugen: Helfen Cranberry und viel trinken?"
+  angle: "Ein Hausmittel, das den Test bestanden hat. Einfaches Wasser halbierte in einem Losversuch die Zahl der Entzündungen etwa, und Cranberry hat 50 Studien hinter sich. Genauso wichtig ist, wem es nicht hilft: Bewohnern von Pflegeheimen und Schwangeren."
+  practical: "Wer oft Blasenentzündungen hat und wenig trinkt, kann 1,5 Liter Wasser am Tag zusätzlich ausprobieren. Cranberry-Produkte als Versuch zur Vorbeugung, nicht zur Behandlung einer akuten Entzündung."
+  demand: "Eigene Einschätzung. Dafür spricht, dass Cochrane die Frage seit 1998 fünfmal aktualisiert hat und 2023 26 neue Studien dazukamen (PMID 37947276)."
+  evidence: "Wasser: 140 Frauen vor den Wechseljahren mit mindestens drei Entzündungen im Jahr, die weniger als 1,5 Liter tranken. Nach zwölf Monaten 1,7 gegen 3,2 Entzündungen und 1,9 gegen 3,6 Antibiotikabehandlungen. Es ist nur eine Studie, sie war nicht verblindet. Cranberry: bei Frauen mit häufigen Entzündungen 26 % weniger Risiko (8 Studien, 1.555 Personen, Unsicherheit 1 bis 45 %). In Heimen (RR 0,93) und in der Schwangerschaft (RR 1,06) kein erkennbarer Nutzen."
+  pmids: [30285042, 37947276, 39585691]
+  certainty: mittel
+  season: ""
+  tool: ""
+  risk: "Fieber, Flankenschmerz, Blut im Urin, Schwangerschaft und Beschwerden bei Männern gehören in ärztliche Behandlung. Bei Herzschwäche, Nierenkrankheit oder Entwässerungsmitteln nicht ohne Rücksprache mehr trinken. Cranberry wird in einer Übersicht als mögliche Wechselwirkung mit Warfarin genannt (PMID 32478963). Medikamentenlastig/experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: supplement-interactions
+  title_de: "Welche Nahrungsergänzung verträgt sich nicht mit deinen Medikamenten?"
+  angle: "Ein Alltagsproblem, über das in der Praxis oft niemand spricht. Statt einer endlosen Liste: die wenigen Kombinationen, bei denen es wirklich gefährlich wird, getrennt von solchen, bei denen ein zeitlicher Abstand genügt."
+  practical: "Eine Liste aller Präparate, Tees und Pflanzenmittel anlegen und zu Apotheke, Hausarztpraxis und vor jeder Operation mitnehmen. Bei Johanniskraut immer nachfragen, auch bei der Pille."
+  demand: "In einer kleinen britischen Umfrage nahm jede dritte ältere Person (33,6 %) mit Rezept zusätzlich Präparate oder Pflanzenmittel (PMID 30249608). Interesse an der Frage selbst: eigene Einschätzung."
+  evidence: "Für Johanniskraut ist die Wirkung gut belegt: Es beschleunigt den Abbau vieler Mittel, darunter Warfarin, Simvastatin und die Pille. Zwei Herztransplantierte erlitten eine Abstoßung. Für Warfarin sind Wechselwirkungen mit 78 Lebensmitteln, Kräutern und Präparaten beschrieben, viele davon nur als Einzelfälle. In der Umfrage (155 Antworten) hatten 16 Personen ein mögliches Wechselwirkungsrisiko, tatsächliche Schäden wurden nicht gemessen. Gegenbeispiel: Der oft beschriebene Störeffekt von Biotin auf Laborwerte kam in einer britischen Laborreihe praktisch nicht vor (PMID 32936669). Schilddrüsenhormon mit Calcium oder Eisen sowie Grapefruit: noch ungeprüft."
+  pmids: [31742659, 32478963, 30249608, 32936669]
+  certainty: gemischt
+  season: ""
+  tool: "Druckbare Liste „Was ich einnehme“ für Praxis und Apotheke, ohne Speicherung auf dem Server. Bewusst kein Wechselwirkungs-Checker"
+  risk: "Höchstes Risiko dieser Liste: Leser könnten Medikamente absetzen oder die Liste für vollständig halten. Beides klar ausschließen, an Apotheke verweisen. Medikamentenlastig: ja. Experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: sweeteners
+  title_de: "Süßstoffe: Machen sie dick und schaden sie dem Herzen?"
+  angle: "Musterfall für den Unterschied zwischen Beobachtung und Experiment. In Beobachtungen schneiden Menschen mit viel Süßstoff schlechter ab, in Losversuchen nehmen sie eher etwas mehr ab. Kaum bekannt: Der Körper bildet Erythrit selbst. Ein hoher Blutwert beweist also nicht, dass jemand viel davon gegessen hat."
+  practical: "Wer Limonade trinkt, kann mit der Light-Version Zucker und etwas Gewicht sparen. Wasser bleibt die einfachste Wahl. Große Mengen Erythrit, etwa in Keto-Süßwaren, vorerst eher meiden."
+  demand: "Das BfR hat die Haltung der Bevölkerung zu künstlichen Süßungsmitteln eigens abgefragt und nennt sie gespalten (Suchtreffer, https://www.bfr.bund.de/presseinformation/was-denkt-die-bevoelkerung-ueber-kuenstliche-suessungsmittel/)."
+  evidence: "Losversuche: SWEET (341 Erwachsene, ein Jahr) 1,6 kg mehr gehaltener Gewichtsverlust als mit Zucker, eine britische Studie (493 Personen) 7,5 gegen 6,1 kg im Vergleich zu Wasser, von den Forschenden als klinisch nicht bedeutsam eingestuft. Beobachtung in Frankreich (103.388 Personen): 346 gegen 314 Herz- und Gefäßerkrankungen je 100.000 Personen und Jahr, also 32 mehr. Erythrit im Blut ging mit mehr Herzereignissen einher, aber auch mit schlechterem Stoffwechsel, der Trinkversuch umfasste nur 8 Personen. Große Versuche mit Herzinfarkten als Ergebnis haben wir nicht gefunden."
+  pmids: [41057614, 37794246, 36638072, 36849732, 39983608]
+  certainty: gemischt
+  season: "Januar (Vorsätze)"
+  tool: "Kleiner Vergleich: gleiche Frage, Ergebnis aus Beobachtung und aus Losversuch nebeneinander"
+  risk: "Menschen mit Phenylketonurie müssen Aspartam meiden. Xylit ist für Hunde giftig (beides allgemeines Wissen, noch zu belegen). Finanzierung der Studien offenlegen, Volltexte dazu noch lesen. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 4}
+
+- id: protein
+  title_de: "Mehr Eiweiß im Alter: Bringt das auch ohne Training etwas?"
+  angle: "High-Protein-Produkte versprechen Muskeln aus dem Becher. Die Versuche zeigen: Ohne Krafttraining kommt dabei kaum Kraft heraus. Die große Ausnahme sind sehr alte Menschen, die zu wenig bekommen. Dort verhinderten Milch, Joghurt und Käse Knochenbrüche, ganz ohne Pulver."
+  practical: "Erst zweimal pro Woche Kraft trainieren, dann über Eiweiß nachdenken. Den eigenen Tag grob zusammenrechnen und Quark, Linsen, Eier oder Tofu mit teuren Protein-Produkten vergleichen. Bei hochbetagten Eltern auf Appetit und Eiweiß achten."
+  demand: "48 % der Verbraucher in Deutschland kaufen als „High Protein“ beworbene Lebensmittel (YouGov, Januar 2026), der Absatz wuchs im Mai 2026 gegenüber dem Vorjahr um 39,1 % (Suchtreffer, https://yougov.com/de-de/artikel/55076-high-protein-ist-vom-fitness-zum-massenmarkt-geworden)."
+  evidence: "Metaanalyse 2022 (28 Studien, ab 50 Jahren): Eiweiß allein ohne gesicherte Wirkung auf Muskeln oder Kraft, mit Krafttraining rund 0,5 kg mehr Muskelmasse an Armen und Beinen und 1,7 kg mehr Griffkraft. Der Effekt auf die Muskelmasse zeigte sich nur bei Gebrechlichen. Eine zweite Metaanalyse fand bei Älteren 0,46 kg mehr fettfreie Masse, aber keine gesicherte Verbesserung der Kraft, der Zeitpunkt war egal. Heimversuch in Australien (7.195 Bewohner, im Schnitt 86 Jahre): 42 gegen 93 Hüftbrüche in zwei Jahren, Sterblichkeit gleich. Dort stiegen Calcium und Eiweiß zusammen, die Wirkung lässt sich nicht trennen."
+  pmids: [34673936, 32232404, 34670754]
+  certainty: mittel
+  season: ""
+  tool: "Eiweiß-Tagesrechner mit normalen Lebensmitteln und Preis pro 20 g Eiweiß (Preise selbst eintragen)"
+  risk: "Bei Nierenkrankheit vorher ärztlich klären. Ungewollter Gewichtsverlust im Alter gehört abgeklärt. Überschneidung mit dem Artikel Krafttraining klein halten. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 3}
+
+- id: psyllium
+  title_de: "Flohsamenschalen: Was kann der günstige Ballaststoff wirklich?"
+  angle: "Ein billiges Mittel aus der Drogerie, das in vielen Losversuchen messbar wirkt, und zwar auf zwei Dinge zugleich: Verdauung und LDL-Cholesterin. Für Präparate ist das selten. Das Gegenstück zu all den Artikeln, in denen nichts hilft."
+  practical: "Langsam steigern bis rund 10 g am Tag, immer mit einem großen Glas Wasser, vier Wochen testen. Abstand zu Medikamenten halten."
+  demand: "Eigene Einschätzung."
+  evidence: "28 Losversuche (1.924 Personen): rund 10 g am Tag senkten LDL um 0,33 mmol/l, das sind etwa 13 mg/dl. Bei chronischer Verstopfung sprachen mit Ballaststoffpräparaten 66 % an, ohne 41 % (16 Studien, 1.251 Personen), vor allem Flohsamen und Pektin, ab 10 g am Tag und vier Wochen. Mehr Blähungen. Ob dadurch weniger Herzinfarkte auftreten, haben wir nicht belegt gefunden."
+  pmids: [30239559, 35816465]
+  certainty: mittel
+  season: ""
+  tool: ""
+  risk: "Ohne genug Wasser drohen Verschluss von Speiseröhre oder Darm. Nicht bei Schluckstörung oder Darmverengung. Kann die Aufnahme von Medikamenten stören. Kein Ersatz für ein verordnetes Statin. Neue Verstopfung ab 50 oder Blut im Stuhl abklären lassen. Warnhinweise vor Veröffentlichung belegen. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: common-cold
+  title_de: "Erkältung: Bringen Zink und Vitamin C etwas?"
+  angle: "Vitamin C wirkt anders, als die meisten es nehmen. Wer es dauerhaft nimmt, ist minimal kürzer krank. Wer erst beim ersten Kratzen im Hals damit anfängt, hat davon keinen klaren Nutzen. Bei Zink ist es umgekehrt: Vorbeugen klappt eher nicht, der Beginn bei Symptomen vielleicht."
+  practical: "Kein Geld für Vitamin C erst bei Krankheitsbeginn ausgeben. Zink höchstens kurz und nur, wenn man Übelkeit und schlechten Geschmack in Kauf nimmt. Kein Zink in die Nase."
+  demand: "Vitamin C (32 %) und Zink (26 %) gehören zu den meistgenutzten Präparaten in der BfR-Befragung (Suchtreffer, Quelle wie bei leg-cramps). Dazu passt die Jahreszeit."
+  evidence: "Vitamin C dauerhaft: kaum weniger Erkältungen (RR 0,97, über 10.700 Personen), Dauer bei Erwachsenen 8 % kürzer, also bei einer Woche etwa ein halber Tag. Beginn erst bei Symptomen: kein einheitlicher Effekt. Ausnahme sind Menschen unter extremer Belastung (598 Marathonläufer, Skifahrer und Soldaten) mit etwa halb so vielen Erkältungen. Zink ab Symptombeginn: rund 2,4 Tage kürzer (8 Studien, 972 Personen), aber sehr uneinheitlich und niedrige Sicherheit, dazu mehr Nebenwirkungen (RR 1,34)."
+  pmids: [23440782, 38719213]
+  certainty: gemischt
+  season: "Dezember bis März"
+  tool: ""
+  risk: "Atemnot, hohes Fieber über Tage oder Brustschmerz ärztlich abklären. Zink nicht dauerhaft hoch dosieren. Zink in der Nase kann den Geruchssinn schädigen (noch zu belegen). Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 4, uniqueness: 3}
+
+- id: multivitamins
+  title_de: "Lohnt sich eine Multivitamintablette am Tag?"
+  angle: "390.000 Menschen beobachtet und 21.000 ausgelost, beide sagen: Man lebt damit nicht nachweisbar länger. Trotzdem gibt es einen überraschenden Lichtblick beim Gedächtnis. Der Artikel erklärt, was „zwei Jahre jüngeres Gehirn“ in echten Zahlen heißt."
+  practical: "Entscheiden, wofür man die Tablette nimmt. Wer ausgewogen isst, kann sie weglassen. Einzelne Nährstoffe nur bei Grund ergänzen, etwa B12 bei veganer Kost oder Folsäure bei Kinderwunsch."
+  demand: "Laut Verbraucherzentrale nimmt etwa jede zweite Person Vitamine als Präparat, mehr als ein Drittel jede Woche (Suchtreffer, https://www.verbraucherzentrale.de/wissen/lebensmittel/nahrungsergaenzungsmittel/drei-von-vier-personen-kaufen-regelmaessig-nahrungsergaenzungsmittel-70191)."
+  evidence: "COSMOS (Losversuch, 21.442 Personen ab 60, 3,6 Jahre): 518 gegen 535 Krebsfälle und 429 gegen 437 Herz- und Gefäßereignisse, beides kein gesicherter Unterschied, ebenso die Sterblichkeit (HR 0,93, 0,81 bis 1,08). Drei US-Kohorten (390.124 gesunde Erwachsene, bis 27 Jahre): kein Vorteil, in der ersten Hälfte sogar HR 1,04. Drei Teilstudien von COSMOS fanden etwas bessere Gedächtniswerte, allerdings nur 0,07 Standardabweichungen. Ob das Demenz verhindert, ist nicht gezeigt."
+  pmids: [35294969, 38922615, 38244989]
+  certainty: hoch
+  season: "Januar"
+  tool: ""
+  risk: "Doppelte Einnahme mehrerer Präparate, siehe supplement-harms. Rauchende sollten kein hoch dosiertes Beta-Carotin nehmen (im Projekt liegt dazu bereits die ATBC-Quelle). Offenlegen: Die Tabletten in COSMOS stellte Pfizer, den Kakaoextrakt Mars Edge (Volltext PMC9170475). Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 4, evidence: 5, uniqueness: 3}
+
+- id: plant-milk
+  title_de: "Haferdrink statt Milch: Fehlt dir dann etwas?"
+  angle: "Der Streit „Milch ist Gift“ gegen „Milch macht starke Knochen“ verdeckt die nützliche Frage: Was muss man ersetzen? Kaum jemand denkt an Jod. Und der wichtigste Versuch zu Milchprodukten und Knochenbrüchen gilt nur für Hochbetagte mit wenig Calcium und Eiweiß."
+  practical: "Auf der Packung nach Calcium und Jod schauen, Jodsalz verwenden, Vitamin B12 ergänzen, Kraft trainieren. Niemand muss Milch trinken, aber jeder braucht einen Ersatz für das, was drinsteckt."
+  demand: "Das BfR hat im Oktober 2026 seine Fragen und Antworten zur rückläufigen Jodversorgung aktualisiert (Suchtreffer, https://www.bfr.bund.de/fragen-und-antworten/thema/jodversorgung-in-deutschland-wieder-ruecklaeufig-tipps-fuer-eine-gute-jodversorgung/). Interesse der Leser: eigene Einschätzung."
+  evidence: "Losversuch in 60 Heimen: mehr Milchprodukte, 121 gegen 203 Brüche in zwei Jahren (HR 0,67). In Beobachtungen ist der Zusammenhang zwischen Milch und Brüchen uneinheitlich. EPIC-Oxford: vegan Lebende hatten 14,9 zusätzliche Hüftbrüche je 1.000 Personen in zehn Jahren, auch nach Berücksichtigung von Gewicht, Calcium und Eiweiß blieb ein Unterschied. Das ist Beobachtung, und die Teilnehmenden kamen zwischen 1993 und 2001 dazu, heutige angereicherte Produkte sind also kaum abgebildet (eigene Einschätzung). Übersicht mit 4.421 Personen: Jodzufuhr bei veganer Kost nur rund 17 Mikrogramm am Tag."
+  pmids: [34670754, 33222682, 36912094, 40944114]
+  certainty: gemischt
+  season: "Januar (Veganuary)"
+  tool: "Etikett-Check: fünf Fragen an den Pflanzendrink (Calcium, Jod, B12, Zucker, Eiweiß)"
+  risk: "Zu viel Jod schadet bei manchen Schilddrüsenkrankheiten, Algenprodukte können extrem viel enthalten (noch zu belegen). Schwangerschaft und Kinder brauchen eigene Beratung. Nicht als Angriff auf vegane Kost formulieren. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 4, usefulness: 5, evidence: 3, uniqueness: 4}
+
+- id: collagen
+  title_de: "Kollagen für Haut und Gelenke: Wer hat die Studien bezahlt?"
+  angle: "Der Lehrfall zum Thema Geld und Ergebnis. Alle Studien zusammen sehen gut aus. Trennt man sie danach, wer bezahlt hat, verschwindet der Nutzen für die Haut. Daran lernen Leser eine Prüffrage, die bei jedem Präparat funktioniert."
+  practical: "Vor dem Kauf nachsehen, wer die beworbene Studie bezahlt hat. Für die Haut lieber Sonnenschutz und nicht rauchen. Wer es bei Kniearthrose testen will, setzt sich eine Frist."
+  demand: "Kollagen-Produkte waren 2025 in Deutschland in 2,8 Millionen Einkäufen enthalten (YouGov, Suchtreffer, https://yougov.com/de-de/artikel/54627-beyond-nutrition-gesundheit-ist-mehr-als-proteinpulver-yougov-analyse-zeigt-paradigmenwechsel-im-gesundheitsmarkt)."
+  evidence: "Haut: 23 Losversuche mit 1.474 Personen zeigen zusammen bessere Feuchtigkeit, Elastizität und Falten. In den Studien ohne Geld von Firmen und in den hochwertigen Studien blieb kein gesicherter Effekt. Kniearthrose: 4 Studien (507 Personen) mit weniger Schmerz, alle mit hohem Verzerrungsrisiko. Dass die Untergruppen kleiner sind und deshalb Effekte übersehen können, gehört dazu."
+  pmids: [40324552, 37717022]
+  certainty: niedrig
+  season: ""
+  tool: "Schalter „alle Studien / nur unabhängige / nur hochwertige“, der das Ergebnis umspringen lässt (Zahlen aus dem Volltext nötig)"
+  risk: "Meist aus Rind, Schwein oder Fisch: Allergie und Ernährungsweise beachten. Anhaltende Gelenkschmerzen abklären lassen. Tonfall sachlich halten, keine Firmen nennen. Medikamentenlastig/experimentell: nein."
+  scores: {interest: 5, usefulness: 3, evidence: 4, uniqueness: 5}
+
+# Reserve (Abstracts gelesen, aber nicht unter den besten zwölf):
+# - Samenöle: Beobachtung günstig (30971107), Losversuche neutral, alte Studien ungünstig (27071971, 23386268, beide mit Erratum), Übersicht 43092919. In den USA meiden laut IFIC 28 % Samenöle, für Deutschland kein Beleg gefunden.
+# - Bio und Krebs: Frankreich 25 % weniger (30422212), Großbritannien (24675385) und Dänemark (36592285) ohne Unterschied insgesamt.
+# - Probiotika bei Antibiotika: weniger Durchfall (40931979, 33234881), aber verzögerte Erholung der Darmflora in kleiner Studie (30193113). Fermentiertes: nur 18 Personen je Gruppe (34256014).
+# - Gesund essen mit wenig Geld: Modell für reiche Länder bis 22 bis 34 % günstiger (34715058, mit Erratum), ältere Preisvergleiche 1,48 US-Dollar am Tag teurer (24309174). Für Deutschland eigene Preisdaten nötig. 50 % finden Obst und Gemüse oft zu teuer (vzbv, Suchtreffer).
+# - Eier: Versuch mit 61 Personen spricht für gesättigtes Fett als Haupttreiber des LDL (40339906). Es gibt eine Korrektur (41138747), deren Inhalt noch nicht geprüft ist.
+# - Großes Frühstück oder spätes Abendessen: bei gleichen Kalorien gleiches Gewicht, morgens weniger Hunger (36087576), Metaanalyse mit kleinem Vorteil und hohem Verzerrungsrisiko (39485353). Passt zu `fasting`.

@@ -1,0 +1,157 @@
+# Stand 2026-12-26. PMIDs wurden als Zusammenfassung gelesen, bei 41316418 zusätzlich Volltextteile.
+# Angaben aus Websuchen beruhen auf Suchergebnissen, nicht auf dem geöffneten Original, und sind so gekennzeichnet.
+- id: common-cold
+  title_de: "Erkältung im Anmarsch: Hilft ein einfaches Salzwasser-Spray wirklich?"
+  angle: "Fast unbekannter Großversuch mit 13.799 Erwachsenen: billiges Salzwasser-Spray schnitt so gut ab wie das teurere Gel-Spray. Daneben gestellt: Vitamin D und Zink, die viel bekannter, aber schwächer belegt sind. Bonus: In den Spray-Gruppen wurden weniger Antibiotika genommen."
+  practical: "Beim ersten Kratzen oder nach engem Kontakt mit Erkrankten sprühen (im Versuch zwei Hübe je Nasenloch, bis sechsmal täglich) und wissen, was man sich an Vitaminkapseln eher sparen kann."
+  demand: "Eigene Einschätzung. Hinweis: Apotheken-Umschau meldet laut Suchergebnis über fünf Millionen Atemwegsinfekte pro Woche in der Saison 2026/27 (ungeprüft): https://www.apotheken-umschau.de/krankheiten-symptome/infektionskrankheiten/erkaeltung/erkaeltungssaison-2026-2027-diese-viren-sind-besonders-verbreitet-1422553.html"
+  evidence: "Immune Defence (Großbritannien): in 6 Monaten 8,2 Krankheitstage ohne Spray, 6,4 mit Salzwasser, 6,5 mit Gel-Spray. Nach 12 Monaten 21,8 gegenüber 17,7 Tagen (Salzwasser). Gegenargumente: offen, kein Scheinspray, Krankheitstage selbst berichtet, und teilnehmen durften nur Menschen mit Risikofaktor oder häufigen Infekten. Vitamin D: 40 Studien, 61.589 Personen, Vorteil statistisch nicht gesichert (OR 0,94; 0,88 bis 1,00). Zink: beugt kaum vor, verkürzt eine Erkältung vielleicht um rund 2 Tage, Belege aber schwach und umstritten."
+  pmids: [39004091, 41136239, 39993397, 38719213]
+  certainty: mittel
+  season: "Januar, wieder ab Oktober. Südhalbkugel: April bis Juli. Gut zur Antibiotika-Woche 18. bis 24. November"
+  tool: "Rechner: eigene Krankheitstage pro Winter eingeben, zeigt den im Versuch gesehenen Unterschied samt Unsicherheit"
+  risk: "Nicht medikamentenlastig. Gel-Spray machte häufiger Kopf- oder Nebenhöhlenschmerz (7,8 gegenüber 4,8 %). Nicht mit abschwellenden Sprays verwechseln. Atemnot, hohes Fieber: ärztlich abklären. Kein Ersatz für die Grippeimpfung."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: eclipse-eyes
+  title_de: "Sonnenfinsternis 2027: Wie gefährlich ist der Blick in die Sonne?"
+  angle: "2027 gibt es gleich zwei Anlässe: ringförmig am 6. Februar (Chile, Argentinien, Uruguay) und total am 2. August (Südspanien), in Deutschland teilweise. Ehrliche Zahlen statt Alarm: Schäden sind selten, aber vermeidbar und manchmal bleibend. Trifft alle drei Sprachversionen."
+  practical: "Checkliste: geeigneter Filter, wann er abgenommen werden darf (nur bei völliger Bedeckung, nie bei ringförmig oder teilweise), was Sonnenbrille, Handy und Fernglas anrichten, was bei Sehstörungen zu tun ist."
+  demand: "Die spanische Finsternis vom 12.08.2026 löste viele Augenberichte aus, z. B. https://www.elespanol.com/ciencia/20260813/alfonso-hernandez-oftalmologo-eclipse-causa-retinopatia-solar-indolora-no-tratamiento/1003744351435_0.html (Häufung von Meldungen, kein Suchvolumen)."
+  evidence: "Leicester 1999: 45 Menschen kamen nach der Finsternis in die Augenambulanz, 20 hatten Beschwerden, 5 sichtbare Netzhautveränderungen, 4 noch nach 7 Monaten Beschwerden. Australien 2023: 8 Fälle, niemand hatte den Schutz richtig benutzt, Blickdauer ab 5 Sekunden (Selbstauskunft). Fallserie nach der Finsternis 2015: 7 Patienten, Sehschärfe erholte sich meist, kleiner Defekt blieb. Gegenbeleg: In US-Notaufnahmen 2024 kein gesicherter Anstieg (853 vorher, 921 nachher)."
+  pmids: [11213101, 43038510, 27283596, 41554171]
+  certainty: mittel
+  season: "Veröffentlichen ab 25. Januar (Spanisch zuerst) und mit Update ab 19. Juli"
+  tool: "Ortsauswahl mit Zeiten und dem Hinweis, ob die Brille irgendwann abgenommen werden darf (in Deutschland: nie). Daten von NASA und IGN fest einbauen"
+  risk: "Falsche Zeit- oder Ortsangaben könnten Augen schädigen: Zeiten am Original (IGN, NASA) prüfen. Norm für Finsternisbrillen vor dem Schreiben belegen (ungeprüft). Nicht medikamentenlastig."
+  scores: {interest: 5, usefulness: 5, evidence: 3, uniqueness: 4}
+
+- id: tick-bite-lyme
+  title_de: "Zecke entdeckt: Habe ich wirklich 24 Stunden Zeit?"
+  angle: "Die beliebte 24-Stunden-Regel ist zu beruhigend: Auch früher entfernte Zecken führten zu Borreliose. Zugleich ist das Risiko je Stich klein. Dazu das ehrliche Update zur Borreliose-Impfung: gute Wirkung, aber das Hauptziel der Studie wurde knapp verfehlt."
+  practical: "Zecke sofort ziehen, Datum und Foto notieren, Haut einige Wochen beobachten (die polnische Studie fragte nach 8 Wochen nach), bei wachsender Rötung zum Arzt. Entscheidungshilfe FSME-Impfung nach Region."
+  demand: "RKI-Risikogebiete 2026: 185 Kreise, 693 FSME-Fälle 2025, laut Suchergebnis: https://www.aerzteblatt.de/news/fsme-deutschland-hat-nun-185-risikogebiete-4cddb277-b624-4397-9fb6-0a255979ee26 . Interesse: eigene Einschätzung"
+  evidence: "Niederlande: 2,6 von 100 Stichen führten zu Borreliose, 2,0 bei unter 12 Stunden, 5,2 ab 4 Tagen (Dauer von Betroffenen geschätzt). Polen: 3,1 von 100. Bei infizierten Zecken 10 % nach Entfernung binnen 24 Stunden und 30 % nach über 48 Stunden, aber nur 54 Fälle insgesamt, und über alle Zecken war der Unterschied nicht gesichert. Imprägnierte Kleidung halbierte Stiche bei Außenarbeitern etwa (58 % weniger, 82 Personen). Impfstoff laut Hersteller 73 % wirksam, sehr unsicher (15,8 bis 93,5 %), nur Pressemitteilung: https://businesswire.com/news/home/20260322114817/en/Pfizer-and-Valneva-Announce-Lyme-Disease-Vaccine-Candidate-Demonstrates-Strong-Efficacy-in-Phase-3-VALOR-Trial"
+  pmids: [28742149, 41316418, 32277701, 34749665]
+  certainty: mittel
+  season: "Ende April bis Juni"
+  tool: "Zeckentagebuch nur im Browser: Datum eintragen, zeigt, bis wann man die Stelle beobachten sollte"
+  risk: "Vorbeugendes Antibiotikum nach jedem Stich nicht empfehlen (ob die Daten für Europa gelten, ist ungeprüft; deutsche Leitlinie vorher lesen). Permethrin ist giftig für Katzen (ungeprüft, belegen). FSME-Impfstatus getrennt von Borreliose erklären. Zulassungsstand der Impfung am Erscheinungstag prüfen."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: sun-skin
+  title_de: "Jeden Tag Sonnencreme: Was bringt es, und was kostet es an Vitamin D?"
+  angle: "Es gibt seltene Zufallsversuche zu beiden Seiten. Der neueste (2025) widerspricht dem verbreiteten Satz, Sonnencreme beeinflusse Vitamin D nicht. Und: Der Sonnenschirm allein schützt am Strand schlecht."
+  practical: "UV-Index ab 3 als Startsignal, Schatten, Kleidung und Creme kombinieren, einschätzen, wer über Vitamin D sprechen sollte."
+  demand: "Faktenchecks zu Sonnencreme-Mythen bei ZDF, ADAC und Barmer, z. B. https://www.zdfheute.de/panorama/sonnencreme-hautkrebs-gefahr-inhaltsstoffe-faktencheck-100.html (Häufung, kein Suchvolumen)"
+  evidence: "Nambour, Australien (1.621 Personen): 11 gegenüber 22 Melanome etwa 10 Jahre nach Ende des Versuchs, knapp nicht gesichert (HR 0,50; 0,24 bis 1,02), invasive 3 gegenüber 11. Sun-D-Versuch (639 Personen, ein Jahr): Vitamin-D-Mangel bei 45,7 gegenüber 36,9 %, mittlerer Unterschied aber nur 5,2 nmol/l. Ob das krank macht, wurde nicht geprüft. Strandversuch: Sonnenbrand bei 78 % unter dem Schirm, 25 % mit LSF 100, 81 Personen."
+  pmids: [21135266, 40927943, 28114650, 34698024]
+  certainty: mittel
+  season: "Mai bis Juli in Europa, Dezember bis Februar auf der Südhalbkugel"
+  tool: "UV-Index-Wahl plus Hauttyp ergibt passende Schutzstufen (keine Minutenangabe, das wäre Scheingenauigkeit)"
+  risk: "Australien ist nicht Deutschland: UV-Stärke und Hauttypen beachten. Nicht als Argument gegen Sonnenschutz oder für hoch dosiertes Vitamin D lesen lassen. Finanzierung des Strandversuchs prüfen. Dunkle Haut und Chile/Argentinien mitdenken."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: environment
+  title_de: "Heiße Wohnung: Ab wann macht der Ventilator alles schlimmer?"
+  angle: "Behörden nennen unterschiedliche Grenzen (35 oder 40 °C). Kontrollierte Versuche mit Älteren zeigen, was im Zimmer wirklich hilft, und dass eine nasse Haut bei extremer trockener Hitze dem Ventilator überlegen war. Baut auf das vorhandene Umwelt-Dossier auf."
+  practical: "Thermometer aufstellen, 26 °C als Ziel für gefährdete Menschen, klare Regel je Temperatur, Hitzeplan für alleinlebende Angehörige."
+  demand: "Bundesweiter Hitzeaktionstag seit Jahren, 2026 am 11. Juni: https://www.bundesaerztekammer.de/presse/aktuelles/detail/gemeinsam-vorsorgen-fuer-extremhitze . Interesse: eigene Einschätzung"
+  evidence: "16 Ältere, je 8 Stunden: Körpertemperatur bei 31 °C um 0,7 °C höher als bei 22 °C, bei 26 °C nur 0,2 °C. Deckenventilator bei 31 °C: 0,2 °C weniger. Bei 47 °C trockener Hitze heizte der Ventilator zusätzlich auf (+0,6 °C), Wasser auf der Haut kühlte (0,24 °C weniger). Alles Laborwerte bei wenigen, meist gesunden Menschen, keine Todesfälle gemessen. Zwischen 35 und 40 °C ist die Fachwelt uneins."
+  pmids: [38329752, 41014079, 40531347, 38580427]
+  certainty: mittel
+  season: "Anfang Juni, Südhalbkugel Dezember"
+  tool: "Regler Raumtemperatur und Alter: zeigt Ventilator ja, nur mit Wasser, oder besser kühlen Raum aufsuchen"
+  risk: "Falsche Sicherheit kann tödlich sein: Verwirrtheit bei Hitze ist ein Notfall. Medikamente nie eigenmächtig absetzen. Trinkmengen bei Herz- oder Nierenschwäche ärztlich klären."
+  scores: {interest: 5, usefulness: 5, evidence: 4, uniqueness: 4}
+
+- id: home-injuries
+  title_de: "Der gefährlichste Ort ist zu Hause: Welche kleinen Umbauten Unfälle wirklich verhindern"
+  angle: "Kaum bekannte Zufallsversuche aus Neuseeland: Handläufe, Griffe, Licht und rutschfeste Stufen senken Verletzungen, auch bei Jüngeren im Haushalt. Ergänzt das geplante Thema balance-falls (Training) um die Wohnung selbst."
+  practical: "Rundgang mit acht Punkten: Treppenlauf, Haltegriff im Bad, Licht außen, Stufenkanten, Teppichränder, Badematte und mehr."
+  demand: "ZDF nennt laut Suchergebnis rund 17.000 Tote durch häusliche Unfälle 2025 (etwa 3.000 im Verkehr), am Original von Destatis zu prüfen: https://zdfheute.de/ratgeber/unfall-zuhause-haushalt-toedlicher-unfall-vermeiden-100.html . Interesse: eigene Einschätzung"
+  evidence: "842 Haushalte: 26 % weniger behandlungsbedürftige Sturzverletzungen nach Ausgleich von Unterschieden (0,58 bis 0,94). In Rohzahlen 61 gegenüber 72 je 1.000 Personen und Jahr, dieser Unterschied allein war nicht gesichert. Zweiter Versuch mit 254 Haushalten von Maori: 31 % weniger, knapp an der Grenze (0,47 bis 1,00). Unklar bleibt, welcher Umbau am meisten bringt, und ob das für deutsche Mietwohnungen gilt."
+  pmids: [25255696, 34371005]
+  certainty: mittel
+  season: "1. Oktober (Tag der älteren Menschen), dunkle Jahreszeit"
+  tool: "Abhakliste Zimmer für Zimmer, druckbar, Speicherung nur im Browser"
+  risk: "Gering. Haltegriffe brauchen tragfähige Wand, keine Saugnapfgriffe als Ersatz empfehlen (ungeprüft). Teilnehmende wohnten im Eigentum und in Häusern vor 1980."
+  scores: {interest: 3, usefulness: 5, evidence: 4, uniqueness: 5}
+
+- id: radon-home
+  title_de: "Radon im Keller: Lohnt sich eine Messung, auch wenn ich nie geraucht habe?"
+  angle: "Relatives Risiko klingt schlimm, absolute Zahlen ordnen ein: Bei gleicher Belastung ist das Lungenkrebsrisiko von Rauchern rund 25-mal so hoch. Die beste Radon-Maßnahme ist für viele der Rauchstopp."
+  practical: "Radonkarte prüfen, passives Messgerät ein Jahr aufstellen, bei hohen Werten lüften und abdichten lassen."
+  demand: "Eigene Einschätzung. Fachlich relevant, bei Lesern wenig bekannt."
+  evidence: "13 europäische Studien (7.148 Fälle): 16 % mehr Lungenkrebs je 100 Bq/m3. Bis 75 Jahre erkranken Nichtraucher bei 0, 100 und 400 Bq/m3 zu etwa 0,4, 0,5 und 0,7 %, Raucher zu 10, 12 und 16 %. Galicien, nie Rauchende: ab 200 Bq/m3 Chancenverhältnis 1,73. Deutschland: rechnerisch rund 2.800 Todesfälle pro Jahr, sehr unsicher (900 bis 5.100). Ein Versuch, dass Sanierung Krebs verhindert, wurde nicht gefunden."
+  pmids: [15613366, 39537856, 30903971]
+  certainty: hoch
+  season: "7. November (Europäischer Radontag), Start der Heizzeit"
+  tool: "Schieberegler Radonwert und Raucherstatus: zeigt Punkte von 1.000 Menschen"
+  risk: "Teure Sanierung ohne Messung vermeiden. Messkosten (TÜV SÜD etwa 40 Euro plus Steuer, Stand 2024) und deutscher Referenzwert vor Veröffentlichung am Original (BfS) prüfen."
+  scores: {interest: 3, usefulness: 4, evidence: 5, uniqueness: 4}
+
+- id: daylight-saving-time
+  title_de: "Mehr Herzinfarkte durch die Zeitumstellung: Stimmt das noch?"
+  angle: "Eine Meldung, die jedes Jahr wiederkommt, wackelt. Das größte US-Register fand 2025 nichts, die Übersicht von 2026 sieht die Sommerzeit sogar teils mit weniger Todesfällen verbunden. Lehrstück für die Rubrik Was dem Test standhält."
+  practical: "Entspannen, früher ins Bett, morgens Licht, am Montag nach der Umstellung vorsichtig Auto fahren."
+  demand: "Jährlich wiederkehrende Meldungen, z. B. https://www.muenchen.de/aktuell/sommerzeit-winterzeit-uhr-umstellung-2027 . Stärke des Interesses: eigene Einschätzung"
+  evidence: "Metaanalyse 2024 mit 12 Studien: 4 % mehr Infarkte nach der Umstellung im Frühjahr (1,02 bis 1,07), im Herbst nichts Gesichertes. US-Register mit 168.870 Patienten: 28.678 in der Umstellungswoche gegenüber 28.596 davor, kein gesicherter Unterschied. Übersicht mit 157 Studien: mehr Infarkte und tödliche Verkehrsunfälle im Frühjahr möglich, aber nicht durchweg schädlich. Alles Beobachtung."
+  pmids: [40924425, 38888468, 41721993]
+  certainty: gemischt
+  season: "28. März und 31. Oktober 2027"
+  tool: "Schlafplaner: Schlafenszeit über vier Tage um je 15 Minuten verschieben (Nutzen ungeprüft, so kennzeichnen)"
+  risk: "Gering. Brustschmerz bleibt an jedem Tag ein Notfall. Politische Bewertung der Abschaffung vermeiden."
+  scores: {interest: 5, usefulness: 3, evidence: 4, uniqueness: 5}
+
+- id: tiger-mosquito
+  title_de: "Tigermücke, Dengue und Chikungunya: Was schützt mich zu Hause und auf Reisen?"
+  angle: "Ein Artikel, der in Spanien und Lateinamerika Alltag und in Deutschland Zukunft ist. Der seltene Fall eines Zufallsversuchs aus Peru zeigt, dass Verdunster in Wohnräumen Infektionen senken, nicht nur Mücken."
+  practical: "Wasserstellen wöchentlich leeren, Mittel mit DEET oder Icaridin richtig dosieren, bei Fieber nach Reisen Arzt informieren."
+  demand: "ECDC zählte laut Suchergebnis bis 30.09.2026 in Europa 125 örtliche Chikungunya-Fälle (124 davon in Frankreich) und 65 Dengue-Fälle, 59 davon in Italien: https://www.ecdc.europa.eu/en/public-health-events/2026-evd-00016/2026-10-02 . Amerika 2026 über 2,1 Millionen Verdachtsfälle: https://www.paho.org/es/noticias/9-12-2026-ops-advierte-que-riesgo-dengue-persiste-pese-caida-casos-pide-prepararse-ante"
+  evidence: "Iquitos, Peru: 34 % weniger Infektionen mit Transfluthrin-Verdunster (untere Grenze 6,9 %, einseitig getestet). DEET und Icaridin wirken bei gleicher Dosis ähnlich, Studien überwiegend schwach. In Europa schrumpfte der Abstand zwischen Ansiedlung der Mücke und erstem Ausbruch von 25 auf unter 5 Jahre. Impfstoff TAK-003: 61 % weniger Dengue bei 4- bis 16-Jährigen, ohne frühere Infektion kein belegter Schutz gegen Typ 3."
+  pmids: [35737833, 29718433, 40381632, 38245116]
+  certainty: mittel
+  season: "Europa Mai bis Oktober, Südhalbkugel Spätsommer (Februar bis April, Zeitraum ungeprüft)"
+  tool: "Wochen-Erinnerung und Rundgang: welche Gefäße leeren"
+  risk: "Transfluthrin ist ein Insektizid: nicht als Dauerlösung für Kinderzimmer empfehlen. Bei Dengue-Verdacht kein ASS oder Ibuprofen ohne Arzt (gängiger Rat, hier ungeprüft, belegen). Impfung ist ärztliche Entscheidung."
+  scores: {interest: 4, usefulness: 5, evidence: 4, uniqueness: 3}
+
+- id: travel-health
+  title_de: "Langstreckenflug: Thrombose, Kompressionsstrümpfe und Jetlag in ehrlichen Zahlen"
+  angle: "Angst und Nutzen in absoluten Zahlen: eine Thrombose auf etwa 4.700 Langstreckenflüge. Strümpfe verhindern stumme Gerinnsel, ob sie gefährliche verhindern, weiß niemand."
+  practical: "Einschätzen, ob man zur Risikogruppe gehört, aufstehen und bewegen, Lichtplan gegen Jetlag."
+  demand: "Eigene Einschätzung, Anlass Sommerferien"
+  evidence: "8.755 Beschäftigte: 22 Thrombosen binnen 8 Wochen nach Langstrecke, eine je 4.656 Flüge, Risiko rund dreifach gegenüber ohne Flug. Mehr Risiko bei Pille, Übergewicht, sehr kleinen oder großen Menschen. Cochrane mit 2.637 Personen: 3 stumme Gerinnsel mit Strümpfen, 47 ohne, keine Embolien oder Todesfälle in beiden Gruppen. Melatonin half in 9 von 10 älteren Versuchen gegen Jetlag, die Übersicht ist aber von 2001/2002."
+  pmids: [17896862, 33878207, 11279722]
+  certainty: hoch
+  season: "Mitte Juni vor den Ferien, Dezember für Lateinamerika"
+  tool: "Jetlag-Planer: Zeitzonen und Richtung ergeben Zeiten für Licht und Dunkelheit"
+  risk: "Teils medikamentennah (Melatonin): Wechselwirkung mit Gerinnungshemmern und Epilepsie nennen. Frühere Thrombose, Schwangerschaft, Krebs: vorher ärztlich beraten. Strümpfe bei schwerer Durchblutungsstörung ungeeignet (belegen)."
+  scores: {interest: 4, usefulness: 4, evidence: 4, uniqueness: 3}
+
+- id: hay-fever-selfhelp
+  title_de: "Heuschnupfen ohne Rezept: Helfen Nasendusche, Honig und Fensterzu?"
+  angle: "Trennt billige Hilfe mit Belegen (Salzwasser) von Hoffnung (Honig). Beim Honig half in Finnland der gewöhnliche fast so gut wie der mit Birkenpollen, das spricht für einen Erwartungseffekt."
+  practical: "Nasenspülung sicher durchführen, Zeitpunkt für das Gespräch über Allergieimpfung (vor der Saison) nicht verpassen."
+  demand: "Eigene Einschätzung"
+  evidence: "Cochrane-Übersicht: 14 kleine Studien, 747 Personen, große Besserung der Beschwerden mit Salzwasser, Qualität aber niedrig und höchstens drei Monate. Birkenhonig-Versuch mit 44 Personen plus 17 in der Vergleichsgruppe: besser als keine Zusatzbehandlung, aber kein gesicherter Unterschied zwischen beiden Honigen. Helsinki: an Tagen mit sehr viel Erlenpollen 10 % mehr Todesfälle (1 bis 19 %), reine Beobachtung. Zu Fenster, Haarewaschen und Masken nichts Belastbares gefunden."
+  pmids: [29932206, 21196761, 33822900]
+  certainty: niedrig
+  season: "Ende März (Birke), Südhalbkugel ab September"
+  tool: "Kalender: eigene Pollen anklicken, zeigt den besten Zeitpunkt für Arzttermin und Vorbereitung"
+  risk: "Spülwasser muss abgekocht oder steril sein, falls Leitungswasser nicht sicher ist. Honig nie für Babys unter einem Jahr und Pollenhonig kann Allergien auslösen (beides belegen). Asthmazeichen ernst nehmen."
+  scores: {interest: 5, usefulness: 4, evidence: 2, uniqueness: 4}
+
+- id: drinking-water
+  title_de: "Leitungswasser, Flasche oder Filter: Was ist wirklich sauberer?"
+  angle: "Die Schlagzeile von 240.000 Plastikteilchen pro Liter betraf Flaschenwasser, und die Messtechnik ist umstritten. Ein Filter kann die Lage bei schlechter Pflege sogar verschlechtern."
+  practical: "Meist genügt Leitungswasser, abgestandenes ablaufen lassen, Hausbrunnen testen, Filter nur mit klarem Grund und Wartungsplan."
+  demand: "Mikroplastik gehört laut BfR-Verbrauchermonitor 2026 zu den prägenden Sorgen: https://www.bfr.bund.de/presseinformation/antibiotikaresistenzen-und-mikroplastik-praegen-risikowahrnehmung-der-bevoelkerung/ (Titel im Suchergebnis gesehen, Prozentzahlen ungeprüft)"
+  evidence: "Flaschenwasser: etwa 240.000 Teilchen je Liter, rund 90 % Nanoplastik, eine Laborstudie. Dass sie krank machen, zeigt sie nicht. PFAS-Filter: Nur fünf Studien prüften die Wirkung im echten Haushalt, nicht alle Geräte halfen, schlecht gewartete Kohlefilter könnten Werte erhöhen. Nitrat: Zusammenhang mit Magenkrebs (OR 1,91 je 10 mg/l), aber nur vier Studien, mit Darmkrebs keiner."
+  pmids: [38190543, 39393709, 35217009]
+  certainty: gemischt
+  season: "22. März (Weltwassertag)"
+  tool: "Entscheidungsbaum: Stadtwerk, Brunnen, alte Rohre, Reiseland"
+  risk: "Regionen unterscheiden: In Teilen Lateinamerikas ist Leitungswasser nicht überall trinkbar, die spanische Fassung braucht eigenen Text. Keine Angst vor Leitungswasser schüren. PFAS-Grenzwert (seit 12.01.2026 laut Suchergebnis 0,1 Mikrogramm je Liter für 20 Stoffe) am Original prüfen."
+  scores: {interest: 5, usefulness: 4, evidence: 2, uniqueness: 4}
