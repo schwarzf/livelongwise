@@ -30,4 +30,4 @@ Noch nicht umgesetzt: Suche, Rechner, KI-Assistent.
 
 ## Besucherzählung
 
-GoatCounter, Konto `florianschwarz`. Statt `count.js` nutzt die Website ein eigenes Skript (`site/src/scripts/count.ts`), das nur Pfad, Titel und Herkunfts-Domain sendet. Seiten mit `noindex` werden nicht gezählt, Do Not Track und Global Privacy Control werden beachtet. Änderungen daran immer zuerst in der Datenschutzerklärung nachziehen.
+GoatCounter, Konto `florianschwarz`. Ein Zählbild ohne JavaScript in `Base.astro` überträgt nur Pfad und Titel, `referrerpolicy="no-referrer"` unterdrückt die Herkunft. So wird auf dem Gerät nichts ausgelesen. Seiten mit `noindex` werden nicht gezählt. Offen: Vertrag zur Auftragsverarbeitung mit GoatCounter. Änderungen immer zuerst in der Datenschutzerklärung nachziehen.
