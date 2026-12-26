@@ -1,6 +1,7 @@
 import type { Lang } from '.';
 
-export const verdicts = ['supported', 'linked', 'uncertain', 'risk', 'no-benefit', 'unknown'] as const;
+/** Reihenfolge überall auf der Website: vom besten Beleg für einen Nutzen bis zu fehlenden Daten. */
+export const verdicts = ['supported', 'uncertain', 'linked', 'no-benefit', 'risk', 'unknown'] as const;
 export type Verdict = (typeof verdicts)[number];
 /** Linien in einem Feld von 24 mal 24, Mitte bei 12/12. Gezeichnet statt Schrift, damit sie wirklich mittig sitzen. */
 export const symbols: Record<Verdict, string> = {

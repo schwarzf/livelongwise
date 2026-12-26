@@ -79,3 +79,15 @@ test('Startseite: Jedes Ziel führt zu einem Artikel mit erstem Schritt', async 
   }
   await context.close();
 });
+
+test('Urteile stehen überall in derselben Reihenfolge', async () => {
+  const order = ['supported', 'uncertain', 'linked', 'no-benefit', 'risk', 'unknown'];
+  const { context, page } = await visitor(browser);
+  for (const [path, box, all] of [['/de/evidenz/', '.legend', true], ['/en/evidence/', '.legend', true], ['/es/evidencia/', '.legend', true], ['/de/demenz-vorbeugen/', '.overview', false], ['/de/was-wirkt/', 'main', false]]) {
+    await page.goto(origin + path);
+    const seen = await page.locator(box).first().locator('.verdict').evaluateAll((list, names) => [...new Set(list.map((v) => names.find((n) => v.classList.contains(n))))], order);
+    assert.ok(seen.length > 1, path);
+    assert.deepEqual(seen, all ? order : order.filter((v) => seen.includes(v)), path);
+  }
+  await context.close();
+});
