@@ -1,10 +1,21 @@
 ---
 // Eigens für Livelongwise gezeichnete Bilder, keine fremden Vorlagen. Farben passen sich hell und dunkel an.
-interface Props { name: 'fondue' | 'cookies' | 'birthday' | 'icebath'; alt: string; caption?: string }
+interface Props { name: 'fondue' | 'cookies' | 'birthday' | 'icebath' | 'birthdays'; alt: string; caption?: string }
 const { name, alt, caption } = Astro.props;
 ---
 <figure class="drawing">
-  {name === 'fondue' ? (
+  {name === 'birthdays' ? (
+    <svg viewBox="0 0 720 300" role="img" aria-label={alt}>
+      <rect width="720" height="300" rx="14" fill="var(--sky-2)" />
+      <path d="M0 250H720V286Q720 300 706 300H14Q0 300 0 286Z" fill="var(--wood)" />
+      <path d="M360 40V250" stroke="var(--muted)" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round" />
+      <rect x="70" y="62" width="112" height="112" rx="10" fill="#fdf6e6" /><path d="M70 92V72Q70 62 80 62H172Q182 62 182 72V92Z" fill="#b5383f" /><path d="M100 52V74M152 52V74" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" /><text x="126" y="156" text-anchor="middle" font-size="58" font-weight="700" fill="#2b2b33">1</text>
+      <circle cx="260" cy="150" r="20" fill="#e2ab84" /><path d="M240 146Q242 124 260 126 278 124 280 146 260 134 240 146Z" fill="#d9dde2" /><path d="M230 250Q228 176 260 176 292 176 290 250Z" fill="var(--jacket)" />
+      <rect x="430" y="62" width="112" height="112" rx="10" fill="#fdf6e6" /><path d="M430 92V72Q430 62 440 62H532Q542 62 542 72V92Z" fill="#b5383f" /><path d="M460 52V74M512 52V74" stroke="var(--ink)" stroke-width="6" stroke-linecap="round" /><text x="486" y="156" text-anchor="middle" font-size="58" font-weight="700" fill="#2b2b33">2</text>
+      <circle cx="620" cy="150" r="20" fill="#e2ab84" /><path d="M600 146Q602 124 620 126 638 124 640 146 620 134 600 146Z" fill="#d9dde2" /><path d="M590 250Q588 176 620 176 652 176 650 250Z" fill="var(--accent)" />
+      <rect x="626" y="188" width="26" height="14" rx="7" fill="#fdf6e6" transform="rotate(-28 639 195)" /><path d="M636 195H642" stroke="#b5383f" stroke-width="3" transform="rotate(-28 639 195)" />
+    </svg>
+  ) : name === 'fondue' ? (
     <svg viewBox="0 0 720 300" role="img" aria-label={alt}>
       <rect width="720" height="300" rx="14" fill="var(--sky-2)" />
       <rect x="40" y="26" width="150" height="120" rx="6" fill="var(--wood)" /><rect x="50" y="36" width="130" height="100" fill="var(--far-shade)" />

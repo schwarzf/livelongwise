@@ -1,0 +1,59 @@
+id: shingles-vaccine-brain
+title:
+  de: "Die Gürtelrose-Impfung schützt auch das Gehirn, nur weniger als gehofft"
+  en: "The shingles vaccine also protects the brain, just less than hoped"
+  es: "La vacuna del herpes zóster también protege el cerebro, pero menos de lo esperado"
+summary:
+  de: "Schlagzeilen melden 20 bis 50 % weniger Demenz. Wir wetten: Der Effekt ist echt, liegt aber eher unter 20 %. Und er kommt vermutlich vom trainierten Immunsystem, nicht nur vom besiegten Virus."
+  en: "Headlines report 20 to 50% less dementia. Our bet: the effect is real but probably below 20%. And it likely comes from a trained immune system, not only from a defeated virus."
+  es: "Los titulares hablan de un 20 a un 50 % menos de demencia. Nuestra apuesta: el efecto es real, pero probablemente inferior al 20 %. Y es posible que venga de un sistema inmunitario entrenado, no solo de un virus vencido."
+article: brain-health
+confidence: 60
+pro:
+  - text:
+      de: "In Wales, Australien und Kanada entschied der Geburtstag über die Impfung. In allen drei Ländern gab es unter Impfberechtigten weniger Demenz-Diagnosen."
+      en: "In Wales, Australia and Canada, a birthday decided who could be vaccinated. In all three countries, eligible people had fewer dementia diagnoses."
+      es: "En Gales, Australia y Canadá, la fecha de nacimiento decidía quién podía vacunarse. En los tres países hubo menos diagnósticos de demencia entre quienes tenían derecho."
+    sources: [eyting-2025, pomirchy-2025, pomirchy-2026]
+  - text:
+      de: "Gegenüber Ungeimpften war das Risiko 51 % niedriger, gegenüber Menschen mit einer anderen Impfung nur 27 %. Ein großer Teil liegt also daran, wer sich impfen lässt."
+      en: "Compared with unvaccinated people, risk was 51% lower, but only 27% lower than in people who had a different vaccine. So a large part comes from who gets vaccinated."
+      es: "Frente a personas no vacunadas, el riesgo fue un 51 % menor, pero solo un 27 % menor que en quienes recibieron otra vacuna. Gran parte se debe, pues, a quién se vacuna."
+    sources: [rayens-2026]
+  - text:
+      de: "Gürtelrose selbst erhöhte das Demenzrisiko in Dänemark nicht. Das spricht für einen Weg über das Immunsystem."
+      en: "Shingles itself did not raise dementia risk in Denmark. That points to a route through the immune system."
+      es: "El herpes zóster en sí no aumentó el riesgo de demencia en Dinamarca. Eso apunta a una vía a través del sistema inmunitario."
+    sources: [schmidt-2022]
+contra:
+  - text:
+      de: "Eine aktuelle Übersicht hält die Belege für zu schwach, um von einer Ursache zu sprechen. Die Studien unterscheiden sich stark."
+      en: "A recent review finds the evidence too weak to speak of a cause. The studies differ widely."
+      es: "Una revisión reciente considera los datos demasiado débiles para hablar de causa. Los estudios difieren mucho."
+    sources: [zhang-2026]
+  - text:
+      de: "Bei Männern war in den Geburtstags-Studien kein klarer Effekt zu sehen. Ein echter Schutz müsste das erst erklären."
+      en: "In men, the birthday studies saw no clear effect. A real protection would have to explain that first."
+      es: "En los hombres, los estudios de la fecha de nacimiento no vieron un efecto claro. Una protección real tendría que explicarlo primero."
+    sources: [eyting-2025, pomirchy-2026]
+refute:
+  de: "Eine große Studie mit Zufallsgruppen, in der Geimpfte nach mindestens fünf Jahren genauso oft an Demenz erkranken wie Ungeimpfte. Zu niedrig geschätzt hätten wir, wenn sie deutlich mehr als 20 % Schutz zeigt."
+  en: "A large trial with random groups in which vaccinated people develop dementia just as often after at least five years. We would have guessed too low if it shows clearly more than 20% protection."
+  es: "Un gran ensayo con grupos al azar en el que las personas vacunadas desarrollen demencia con la misma frecuencia tras al menos cinco años. Nos habríamos quedado cortos si muestra claramente más de un 20 % de protección."
+action:
+  de: "Lass dich wegen der Gürtelrose impfen, wenn die Impfung für dein Alter empfohlen ist. Dafür ist der Nutzen gut belegt. Ein Schutz fürs Gehirn wäre ein Geschenk obendrauf."
+  en: "Get vaccinated because of shingles if the vaccine is recommended for your age. That benefit is well supported. Protection for the brain would be a gift on top."
+  es: "Vacúnate por el herpes zóster si la vacuna está recomendada a tu edad. Ese beneficio está bien respaldado. La protección del cerebro sería un regalo añadido."
+warning:
+  de: "Besprich die Impfung vorher in der Praxis, wenn du gerade krank bist, ein geschwächtes Immunsystem hast oder auf eine Impfung schon einmal stark allergisch reagiert hast. Sie ersetzt keine Behandlung bei Gedächtnisproblemen."
+  en: "Talk to your doctor first if you are currently ill, have a weakened immune system or have had a severe allergic reaction to a vaccine. It does not replace treatment for memory problems."
+  es: "Consulta antes con tu médico si estás enfermo, tienes las defensas bajas o has tenido una reacción alérgica grave a una vacuna. No sustituye el tratamiento de los problemas de memoria."
+status: open
+published: "2026-12-26"
+history:
+  - date: "2026-12-26"
+    confidence: 60
+    reason:
+      de: "Erste Einschätzung"
+      en: "First assessment"
+      es: "Primera valoración"

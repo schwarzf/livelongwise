@@ -1,0 +1,21 @@
+id: cholesterol-lowering-dementia
+topic: brain-health
+short:
+  de: "Cholesterin senken und Demenz"
+  en: "Lowering cholesterol and dementia"
+  es: "Bajar el colesterol y demencia"
+statement:
+  de: "In 15 Studien verhinderten Cholesterinsenker in knapp drei Jahren keine Demenz. Ob Jahrzehnte mit niedrigeren Werten schützen, ist offen."
+  en: "In 15 trials, cholesterol-lowering medicines did not prevent dementia over almost three years. Whether decades of lower values protect is open."
+  es: "En 15 ensayos, los fármacos para el colesterol no evitaron la demencia en casi tres años. No se sabe si protegen décadas con valores más bajos."
+certainty: low
+direction: none
+basis: causal
+sources: [reddin-2025, iwagami-2021]
+caveat:
+  de: "Drei Jahre sind für Demenz sehr kurz. Für Herz und Gefäße ist der Nutzen ein anderes Thema: Setz solche Medikamente nie selbst ab."
+  en: "Three years is very short for dementia. The benefit for heart and vessels is a separate matter: never stop such medicines on your own."
+  es: "Tres años es muy poco para la demencia. El beneficio para el corazón y los vasos es otro tema: nunca dejes estos medicamentos por tu cuenta."
+rationale: "OR 0,96 (0,74 bis 1,26) nach 34,5 Monaten. Beobachtung: LDL unter 65 und Demenz nach über 10 Jahren RR 1,17 je SD (1,08 bis 1,27)."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,21 @@
+id: structured-lifestyle-cognition
+topic: brain-health
+short:
+  de: "Lebensstil-Programm mit Begleitung"
+  en: "Lifestyle programme with support"
+  es: "Programa de hábitos con apoyo"
+statement:
+  de: "Bewegung, Ernährung, Denktraining und Kontakte im Paket: Mit festen Terminen verbesserten sich Denktests in zwei Jahren etwas mehr als in Eigenregie."
+  en: "Exercise, food, brain training and company as a package: with fixed appointments, thinking tests improved slightly more over two years than with self-guidance."
+  es: "Ejercicio, alimentación, entrenamiento mental y compañía en un paquete: con citas fijas, las pruebas mentales mejoraron en dos años algo más que por cuenta propia."
+certainty: low
+direction: benefit
+basis: causal
+sources: [baker-2025]
+caveat:
+  de: "Der Unterschied war klein, und auch die Gruppe in Eigenregie wurde besser. Ob das Demenz verhindert, wurde nicht untersucht."
+  en: "The difference was small, and the self-guided group improved as well. Whether this prevents dementia was not studied."
+  es: "La diferencia fue pequeña y también mejoró el grupo que iba por su cuenta. No se estudió si esto evita la demencia."
+rationale: "US POINTER, 2.111 Menschen: 0,029 SD pro Jahr Unterschied (0,008 bis 0,050). Keine unbehandelte Gruppe, Übungseffekt möglich."
+status: reviewed
+updated: "2026-12-26"

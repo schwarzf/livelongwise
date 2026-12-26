@@ -1,0 +1,21 @@
+id: hearing-aids-cognition
+topic: brain-health
+short:
+  de: "Hörgeräte und Denken"
+  en: "Hearing aids and thinking"
+  es: "Audífonos y pensamiento"
+statement:
+  de: "Hörgeräte bremsten den geistigen Abbau in drei Jahren insgesamt nicht. Bei Menschen mit höherem Risiko war er aber rund halb so stark."
+  en: "Overall, hearing aids did not slow mental decline over three years. In people at higher risk, though, decline was about half as strong."
+  es: "En conjunto, los audífonos no frenaron el deterioro mental en tres años. Pero en personas con más riesgo fue aproximadamente la mitad."
+certainty: low
+direction: mixed
+basis: causal
+sources: [lin-2023]
+caveat:
+  de: "Der Nutzen zeigte sich nur in einer Teilgruppe von 238 Menschen. Solche Ergebnisse können Zufall sein."
+  en: "The benefit appeared only in a subgroup of 238 people. Such results can be chance."
+  es: "El beneficio solo apareció en un subgrupo de 238 personas. Resultados así pueden deberse al azar."
+rationale: "ACHIEVE, 977 Menschen: Differenz 0,002 SD (-0,077 bis 0,081). ARIC-Teilgruppe 48 % weniger Abbau, Interaktion p=0,010, vorab festgelegt."
+status: reviewed
+updated: "2026-12-26"

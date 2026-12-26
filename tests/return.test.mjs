@@ -26,7 +26,8 @@ test('Frage des Tages wechselt täglich, löst auf und sendet und speichert nich
     assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length), 0);
     assert.deepEqual(errors, []);
     await page.click('.daily .solution a');
-    assert.ok(await page.locator(':target.claim').count());
+    await page.waitForURL(/#/);
+    await page.locator(':target.claim').waitFor();
     await context.close();
   }
   assert.equal(seen.size, 4);
@@ -36,7 +37,11 @@ test('Richtige Antwort passt zum Urteil', () => {
   for (const [lang, good] of [['de', 'Gut belegt'], ['en', 'Well supported'], ['es', 'Bien demostrado']]) {
     const list = JSON.parse(dist(`${lang}/`).querySelector('#daily-data').rawText);
     assert.ok(list.length > 60);
-    for (const x of list) assert.equal(x.answer === 'yes', x.verdict === good, x.name);
+    for (const x of list) {
+      assert.equal(x.answer === 'yes', x.verdict === good, x.name);
+      const [path, anchor] = x.path.slice(1).split('#');
+      assert.ok(dist(path).querySelector(`.claim[id="${anchor}"]`), `${x.path} führt ins Leere`);
+    }
   }
 });
 

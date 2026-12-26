@@ -1,0 +1,21 @@
+id: cataract-surgery-dementia
+topic: brain-health
+short:
+  de: "Grauer Star und Demenz"
+  en: "Cataracts and dementia"
+  es: "Cataratas y demencia"
+statement:
+  de: "Menschen, die sich am Grauen Star operieren ließen, erkrankten rund 26 % seltener an Demenz als Menschen ohne Operation."
+  en: "People who had cataract surgery developed dementia about 26% less often than people who did not."
+  es: "Las personas operadas de cataratas desarrollaron demencia cerca de un 26 % menos que las no operadas."
+certainty: low
+direction: benefit
+basis: association
+sources: [liu-2024b, lee-2022]
+caveat:
+  de: "Wer geistig fitter ist, lässt sich vielleicht eher operieren. Ob die Operation selbst schützt, ist nicht bewiesen."
+  en: "People who are mentally fitter may be more likely to have surgery. It is not proven that the operation itself protects."
+  es: "Quizá quien está mejor mentalmente se opera más. No está demostrado que proteja la operación en sí."
+rationale: "Metaanalyse RR 0,74 (0,67 bis 0,81); Kohorte HR 0,71, Glaukom-Operation als Gegenprobe ohne Zusammenhang (HR 1,08). Auswahl zur Operation bleibt mögliche Verzerrung."
+status: reviewed
+updated: "2026-12-26"

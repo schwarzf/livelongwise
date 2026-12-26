@@ -83,7 +83,7 @@
   title: { de: "Demenzprävention und Gehirn", en: "Dementia prevention and brain health" }
   area: prevention
   priority: 1
-  status: planned
+  status: published
 - id: protein
   title: { de: "Eiweißbedarf", en: "Protein needs" }
   area: lifestyle

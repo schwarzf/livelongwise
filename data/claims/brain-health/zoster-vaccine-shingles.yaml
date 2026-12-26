@@ -1,0 +1,21 @@
+id: zoster-vaccine-shingles
+topic: brain-health
+short:
+  de: "Impfung gegen Gürtelrose"
+  en: "Shingles vaccine"
+  es: "Vacuna contra el herpes zóster"
+statement:
+  de: "Der heutige Totimpfstoff schützt gesunde Menschen ab 50 in Studien zu rund 95 % vor Gürtelrose."
+  en: "In trials, today's non-live vaccine protects healthy people aged 50 and over from shingles by about 95%."
+  es: "En los ensayos, la vacuna inactivada actual protege del herpes zóster a las personas sanas a partir de 50 años en torno a un 95 %."
+certainty: high
+direction: benefit
+basis: causal
+sources: [heen-2026]
+caveat:
+  de: "Im Alltag schwanken die Werte stärker. Wie lange der Schutz über elf Jahre hinaus hält, ist offen."
+  en: "Results vary more in everyday use. How long protection lasts beyond eleven years is open."
+  es: "En la vida real los resultados varían más. No se sabe cuánto dura la protección más allá de once años."
+rationale: "Metaanalyse mit GRADE: 3 RCTs, rund 95 % Wirksamkeit, hohe Sicherheit. Langzeitschutz mindestens 11 Jahre, niedrige Sicherheit."
+status: reviewed
+updated: "2026-12-26"

@@ -5,9 +5,9 @@ short:
   en: "Blood pressure and memory"
   es: "Tensión arterial y memoria"
 statement:
-  de: "Eine intensive Blutdruckbehandlung verringerte leichte Gedächtnis- und Denkstörungen. Ob sie auch Demenz verhindert, ist nicht bewiesen."
-  en: "Intensive blood pressure treatment reduced mild memory and thinking problems. Whether it also prevents dementia is not proven."
-  es: "Un tratamiento intensivo de la tensión arterial redujo los problemas leves de memoria y pensamiento. No está demostrado que también evite la demencia."
+  de: "Eine intensive Blutdruckbehandlung verringerte leichte Gedächtnis- und Denkstörungen. Bei Demenz war der Unterschied in dieser Studie nicht sicher."
+  en: "Intensive blood pressure treatment reduced mild memory and thinking problems. For dementia, the difference in this trial was not certain."
+  es: "Un tratamiento intensivo de la tensión arterial redujo los problemas leves de memoria y pensamiento. En la demencia, la diferencia en este ensayo no fue segura."
 certainty: low
 direction: benefit
 basis: causal

@@ -1,0 +1,21 @@
+id: speed-training-dementia
+topic: brain-health
+short:
+  de: "Tempo-Training am Computer"
+  en: "Speed training on a computer"
+  es: "Entrenar la velocidad en el ordenador"
+statement:
+  de: "Wer am Computer schnelles Erkennen übte und später auffrischte, bekam in 20 Jahren seltener eine Demenz-Diagnose: 40 statt 49 von 100."
+  en: "People who practised fast recognition on a computer and later had refreshers were diagnosed with dementia less often over 20 years: 40 instead of 49 in 100."
+  es: "Quienes practicaron el reconocimiento rápido en el ordenador y luego lo repasaron recibieron menos diagnósticos de demencia en 20 años: 40 en lugar de 49 de cada 100."
+certainty: low
+direction: benefit
+basis: causal
+sources: [coe-2026]
+caveat:
+  de: "Ohne Auffrischung gab es keinen Unterschied, und die ganze Tempo-Gruppe lag nur im Bereich des Zufalls besser. Gedächtnis- und Logiktraining halfen nicht nachweisbar."
+  en: "Without refreshers there was no difference, and the speed group as a whole did better only within the range of chance. Memory and reasoning training showed no proven effect."
+  es: "Sin repaso no hubo diferencia, y el grupo de velocidad en conjunto solo salió mejor dentro del margen del azar. Entrenar la memoria o la lógica no mostró un efecto demostrado."
+rationale: "ACTIVE: Tempo mit Auffrischung HR 0,75 (0,59 bis 0,95), gesamt HR 0,87 (0,72 bis 1,05), ohne 1,01. Nachträgliche Verknüpfung mit Abrechnungsdaten, mehrere Vergleiche."
+status: reviewed
+updated: "2026-12-26"

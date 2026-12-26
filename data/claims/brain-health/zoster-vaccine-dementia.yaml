@@ -1,0 +1,21 @@
+id: zoster-vaccine-dementia
+topic: brain-health
+short:
+  de: "Gürtelrose-Impfung und Demenz"
+  en: "Shingles vaccine and dementia"
+  es: "Vacuna del herpes zóster y demencia"
+statement:
+  de: "Wo der Geburtstag über die Gürtelrose-Impfung entschied, bekamen Impfberechtigte seltener eine Demenz-Diagnose. In Wales waren es unter Geimpften rechnerisch 20 % weniger."
+  en: "Where a birthday decided who could have the shingles vaccine, eligible people were diagnosed with dementia less often. In Wales, the calculated reduction among vaccinated people was 20%."
+  es: "Donde la fecha de nacimiento decidía quién podía vacunarse contra el herpes zóster, las personas con derecho a la vacuna recibieron menos diagnósticos de demencia. En Gales, la reducción calculada entre las vacunadas fue del 20 %."
+certainty: low
+direction: benefit
+basis: causal
+sources: [eyting-2025, pomirchy-2025, pomirchy-2026, heen-2026]
+caveat:
+  de: "Untersucht wurde dort der alte Lebendimpfstoff. Die Spanne ist groß (6,5 bis 33 %), bei Männern war kein klarer Effekt zu sehen, und eine Studie mit Zufallsgruppen fehlt."
+  en: "These studies looked at the older live vaccine. The range is wide (6.5 to 33%), no clear effect was seen in men, and a trial with random groups is missing."
+  es: "Estos estudios analizaron la antigua vacuna viva. El margen es amplio (del 6,5 al 33 %), en los hombres no se vio un efecto claro y falta un ensayo con grupos al azar."
+rationale: "Regressions-Diskontinuität in Wales (-3,5 Prozentpunkte, 0,6 bis 7,1; relativ 20 %, 6,5 bis 33,4), Australien (-1,8 je Zulassung) und Ontario (-2,0 je Zulassung). Quasi-experimentell, deshalb causal, aber GRADE niedrig (Heen 2026)."
+status: reviewed
+updated: "2026-12-26"

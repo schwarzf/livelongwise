@@ -1,0 +1,21 @@
+id: blood-pressure-dementia
+topic: brain-health
+short:
+  de: "Blutdruck senken und Demenz"
+  en: "Lowering blood pressure and dementia"
+  es: "Bajar la tensión y demencia"
+statement:
+  de: "Wird Bluthochdruck behandelt, erkranken etwas weniger Menschen an Demenz. In einer Studie mit fast 34.000 Menschen in China waren es 15 % weniger."
+  en: "When high blood pressure is treated, slightly fewer people develop dementia. In a trial of almost 34,000 people in China, it was 15% fewer."
+  es: "Cuando se trata la hipertensión, algo menos de personas desarrollan demencia. En un ensayo con casi 34.000 personas en China fueron un 15 % menos."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [he-2025, hughes-2020, peters-2022]
+caveat:
+  de: "In absoluten Zahlen ist der Effekt klein: In zwölf Studien traf eine Demenz oder Denkstörung in vier Jahren 7,0 statt 7,5 von 100. Er gilt für Menschen mit Bluthochdruck, nicht für normale Werte."
+  en: "In absolute numbers the effect is small: across twelve trials, 7.0 instead of 7.5 in 100 developed dementia or cognitive impairment in four years. It applies to people with high blood pressure, not to normal values."
+  es: "En cifras absolutas el efecto es pequeño: en doce ensayos, 7,0 en lugar de 7,5 de cada 100 desarrollaron demencia o deterioro cognitivo en cuatro años. Vale para personas con hipertensión, no para valores normales."
+rationale: "Cluster-RCT RR 0,85 (0,76 bis 0,95); Metaanalysen OR 0,93 (0,88 bis 0,98, mit leichter Denkstörung) und OR 0,87 (0,75 bis 0,99). Abgewertet: teils kombinierte Endpunkte, offene Studie."
+status: reviewed
+updated: "2026-12-26"

@@ -1,0 +1,21 @@
+id: antiviral-early-alzheimer
+topic: brain-health
+short:
+  de: "Herpes-Mittel bei Alzheimer"
+  en: "Herpes medicine in Alzheimer's"
+  es: "Antivirales en el alzhéimer"
+statement:
+  de: "Ein Mittel gegen Herpesviren half Menschen mit früher Alzheimer-Krankheit nicht. Ihr Denken wurde sogar schneller schlechter als mit Scheinmedikament."
+  en: "A medicine against herpes viruses did not help people with early Alzheimer's disease. Their thinking even declined faster than with a dummy pill."
+  es: "Un fármaco contra los virus del herpes no ayudó a personas con alzhéimer inicial. Su pensamiento empeoró incluso más rápido que con placebo."
+certainty: low
+direction: harm
+basis: causal
+sources: [devanand-2026]
+caveat:
+  de: "Es war eine kleine Studie mit 120 Menschen, die schon krank waren. Für die Behandlung von Gürtelrose sagt sie nichts aus."
+  en: "It was a small trial of 120 people who were already ill. It says nothing about treating shingles."
+  es: "Fue un ensayo pequeño con 120 personas ya enfermas. No dice nada sobre el tratamiento del herpes zóster."
+rationale: "VALAD: ADAS-Cog-Differenz 3,93 (1,03 bis 6,83) zuungunsten von Valaciclovir nach 78 Wochen."
+status: reviewed
+updated: "2026-12-26"
