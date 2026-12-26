@@ -27,3 +27,7 @@ site/      Astro-Website → GitHub Pages
 ## Stand
 Umgesetzt: Datenmodell, Prüfung, Artikelseiten mit Evidenz-Ampel, Deployment.
 Noch nicht umgesetzt: Suche, Rechner, KI-Assistent.
+
+## Besucherzählung
+
+GoatCounter, Konto `florianschwarz`. Statt `count.js` nutzt die Website ein eigenes Skript (`site/src/scripts/count.ts`), das nur Pfad, Titel und Herkunfts-Domain sendet. Seiten mit `noindex` werden nicht gezählt, Do Not Track und Global Privacy Control werden beachtet. Änderungen daran immer zuerst in der Datenschutzerklärung nachziehen.

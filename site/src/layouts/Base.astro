@@ -54,5 +54,6 @@ const footerPages = (await getCollection('articles', (a) => a.data.kind === 'pag
       <slot />
     </main>
     <footer><div class="wrap"><p>{t.footer}</p><ul>{footerPages.map((a) => <li><a href={href(articlePath(a.id))}>{a.data.title}</a></li>)}</ul></div></footer>
+    <script>import '../scripts/count';</script>
   </body>
 </html>
