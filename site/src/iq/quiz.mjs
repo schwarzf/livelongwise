@@ -3,7 +3,9 @@
 
 export const minutes = 10;
 export const areas = /** @type {const} */ (['patterns', 'numbers', 'logic', 'space']);
-export const ages = ['18', '30', '40', '50', '60', '70', '80'];
+/** Altersgruppen unter 18. Die Umrechnung in eine IQ-Zahl passt für sie nicht, deshalb gibt es dort einen Hinweis. */
+export const youth = ['00', '14'];
+export const ages = [...youth, '18', '30', '40', '50', '60', '70', '80'];
 export const perArea = 6;
 
 /** @typedef {{ s?: 'circle' | 'square' | 'triangle', n?: number, small?: boolean, f?: 'none' | 'mid' | 'full', arrow?: number, dots?: number, seg?: number }} Cell */

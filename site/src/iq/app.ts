@@ -2,7 +2,7 @@
 import type { iq } from '../i18n/iq';
 import { $, clearError, clearHash, fill, focusOn, markSteps, required, resultActions, sections, shareBox, stepButtons } from '../quiz/test-ui';
 import { cell, net, shape } from './draw.mjs';
-import { areas, decode, encode, estimate, items, optionCount, profile, score } from './quiz.mjs';
+import { areas, decode, encode, estimate, items, optionCount, profile, score, youth } from './quiz.mjs';
 
 type Texts = (typeof iq)['de'] & { sleepUrl: string; studyUrl: string; minutes: number };
 type Details = { age: string; sleep?: string; focus?: string; native?: string };
@@ -104,8 +104,11 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
   const link = `${location.origin}${location.pathname}${encode(d.age, scores)}`;
   const list = (title: string, keys: readonly (typeof areas)[number][], texts: Record<string, string>) => `<div><h3>${title}</h3><ul>${keys.map((k) => `<li><strong>${t.areas[k]}</strong><br>${texts[k]}</li>`).join('')}</ul></div>`;
   const ageHint = `${t.ageHint} <a href="${t.studyUrl}">${t.ageHintLink}</a>`;
+  // Unter 18 passt weder die Umrechnung noch der Hinweis zum Altern.
+  const young = youth.includes(d.age);
+  const youngText = young ? (own ? t.youthHint : t.sharedYouth) : '';
   const hints = [
-    ageHint,
+    !young && ageHint,
     d.sleep === 'low' && `${t.sleepHint} <a href="${t.sleepUrl}">${t.sleepLink}</a>`,
     d.focus === 'noisy' && t.focusHint,
     d.native === 'no' && t.nativeHint,
@@ -114,18 +117,19 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
     <div class="iq-score"><p><span>${t.iq}</span><strong>${value}</strong></p>
       <p>${fill(t.points, { n: scores.reduce((a, b) => a + b, 0) })}. ${t.ageGroup}: ${t.ages[d.age as keyof Texts['ages']]}.</p>
       <p class="small">${t.inaccurate}</p></div>
+    ${young ? `<p class="warn">${youngText}</p>` : ''}
     ${few ? `<p class="warn">${t.few}</p>` : ''}
     <figure class="bars"><figcaption>${t.areaTitle}</figcaption><dl>${areas.map((a, i) => `<div><dt>${t.areas[a]}</dt><dd><span class="bar strong" style="--p:${scores[i] / 6}"></span><span class="val">${fill(t.ofSix, { n: scores[i] })}</span></dd></div>`).join('')}</dl></figure>
     ${weaknesses.length ? `<div class="profile">${strengths.length ? list(t.strengths, strengths, t.strong) : ''}${list(t.weaknesses, weaknesses, t.weak)}</div>` : `<p>${own ? t.balanced : t.sharedBalanced}</p>`}
-    ${own ? `<h3>${t.hints}</h3><ul>${hints.map((h) => `<li>${h}</li>`).join('')}</ul>
-      ${shareBox(t, link)}` : `<p>${ageHint}</p>`}
+    ${own ? `${hints.length ? `<h3>${t.hints}</h3><ul>${hints.map((h) => `<li>${h}</li>`).join('')}</ul>` : ''}
+      ${shareBox(t, link)}` : young ? '' : `<p>${ageHint}</p>`}
     <button type="button" class="${own ? 'quiet' : 'button'}" data-do="again">${own ? t.again : t.own}</button>`;
   /** Dasselbe Ergebnis als Text für Nachrichten. */
   const summary = () => [`${t.iq}: ${value}`, `${fill(t.points, { n: scores.reduce((a, b) => a + b, 0) })}. ${t.ageGroup}: ${t.ages[d.age as keyof Texts['ages']]}.`,
     '', `${t.areaTitle}:`, ...areas.map((a, i) => `- ${t.areas[a]}: ${fill(t.ofSix, { n: scores[i] })}`),
     ...(strengths.length ? ['', `${t.strengths}: ${strengths.map((k) => t.areas[k]).join(', ')}`] : []),
     ...(weaknesses.length ? [`${t.weaknesses}: ${weaknesses.map((k) => t.areas[k]).join(', ')}`] : []),
-    '', t.inaccurate, '', t.shareText].join('\n');
+    '', t.inaccurate, ...(young ? [t.sharedYouth] : []), '', t.shareText].join('\n');
   show(result);
   if (own) focusOn(result, $('#iq-result'));
   resultActions(result, t, { link, summary, again: reset });

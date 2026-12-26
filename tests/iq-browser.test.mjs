@@ -135,3 +135,19 @@ test('Antworten bleiben beim Zurückgehen erhalten, Tastatur reicht zur Bedienun
   assert.equal(await page.innerText('[data-go=next]'), 'Auswerten');
   await context.close();
 });
+
+for (const [age, name] of [['00', 'Unter 14'], ['14', '14 bis 17']]) test(`${name}: Das Ergebnis warnt, dass die Zahl für Erwachsene gerechnet ist`, async () => {
+  const { context, page } = await visitor(browser);
+  await page.goto(url.de);
+  assert.equal(await page.innerText(`#iq-age option[value="${age}"]`), name);
+  await begin(page, age);
+  await solve(page, () => 0);
+  const own = await page.innerText('.result');
+  assert.match(own, /Du bist unter 18[\s\S]*Frag deine Eltern/);
+  assert.doesNotMatch(own, /Erwachsenenalter/);
+  assert.equal(await page.innerText('.share .link'), `${url.de}#e=${age}-6.6.6.6`);
+  await page.goto('about:blank');
+  await page.goto(`${url.de}#e=${age}-3.3.3.3`);
+  assert.match(await page.innerText('.result'), new RegExp(`Altersgruppe: ${name}[\\s\\S]*Diese Person ist unter 18`));
+  await context.close();
+});
