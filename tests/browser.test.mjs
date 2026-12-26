@@ -17,6 +17,8 @@ test('Alle Seiten laden fehlerfrei, passen aufs Handy und speichern nichts', asy
     if (path === '/') await page.waitForURL(`${origin}/de/`);
     const state = await page.evaluate(() => ({ width: document.documentElement.scrollWidth, stored: localStorage.length + sessionStorage.length }));
     assert.ok(state.width <= 390, `${path} ist ${state.width} Pixel breit`);
+    const cut = await page.locator('.scale .target').evaluateAll((all) => all.filter((e) => e.scrollWidth > e.clientWidth).map((e) => e.textContent));
+    assert.deepEqual(cut, [], `${path}: Beschriftung ragt aus dem Balken`);
     assert.equal(state.stored, 0, `${path} speichert Daten`);
   }
   assert.deepEqual(errors, []);

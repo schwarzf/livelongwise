@@ -5,7 +5,7 @@
 2. Einstieg aus dem Alltag in drei bis fünf Sätzen, dann `<FirstStep minutes={…}>`: ein kleiner, ungefährlicher Schritt für heute
 3. Konkrete Tipps
 4. Für wen das nicht gilt und wann ärztlicher Rat nötig ist
-5. Studienlage mit Zahlen und Grenzen. Kurze Sätze führen von einer Aussage zur nächsten, statt Kästen nur aneinanderzureihen
+5. Studienlage mit Zahlen und Grenzen. Ein schlichter Satz darf zur nächsten Aussage führen, nötig ist er nicht. Keine Frage und kein Doppelpunkt als Aufhänger vor einem Kasten
 6. Quellen und Datum der letzten Prüfung
 
 ## Sprache
@@ -16,9 +16,18 @@
 
 ## Ton
 
-- Schreib, wie man es einem Freund am Küchentisch erklärt: Bilder aus dem Alltag, kurze Sätze, gern ein Augenzwinkern. Kein Zeigefinger, keine Angst.
+- Schreib wie eine gute Fachjournalistin: sachlich, freundlich, in ganzen Sätzen, die aneinander anschließen. Kein Zeigefinger, keine Angst. Humor nur, wo er sich ergibt.
+- Die Texte sollen nicht nach KI klingen. Dass eine KI sie schreibt, steht weiterhin offen auf jeder Seite. Vermeide:
+  - fetten Merksatz am Anfang jedes Punkts. Fett nur in Warnhinweisen und dort, wo man wirklich danach sucht
+  - Fragen, die der Text gleich selbst beantwortet, und „Die gute Nachricht:“, „Jetzt wird es unbequem“ und ähnliche Ankündigungen
+  - „nicht X, sondern Y“ und „Das ist kein X“ als Stilmittel
+  - Ketten aus Drei-Wort-Sätzen und Dreierreihen
+  - vermenschlichte Bilder („stiller Mitbewohner“, „langweiliger Sieger“) und „Hebel“
+  - Sinnsprüche oder Gegenfragen als Schluss. Der Artikel darf einfach enden
+  - dieselbe Wendung in mehreren Artikeln
+- Lies jeden Absatz einmal laut. Was man so nicht sagen würde, schreib um.
 - Motivierend heißt: den nächsten machbaren Schritt zeigen. Nicht: mehr versprechen, als die Studien hergeben.
-- `npm test` prüft Satzlänge, ersten Schritt und gleichen Aufbau in allen Sprachen.
+- `npm test` prüft Satzlänge, ersten Schritt, gleichen Aufbau in allen Sprachen und die häufigsten dieser Muster.
 
 ## Frage des Tages
 

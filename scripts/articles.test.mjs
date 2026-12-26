@@ -20,7 +20,7 @@ const sentences = (body) => body
   .replace(/<(Bars|Scale|TypeTest|MythQuiz|Drawing)\b[\s\S]*?\/>/g, '')
   .replace(/<[^>]+>/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_]/g, '')
   .split(/\n+/).filter((line) => line && !line.startsWith('#'))
-  .flatMap((line) => line.split(/(?<=[.!?:])\s+(?=[\p{Lu}„"«¿¡])/u))
+  .flatMap((line) => line.split(/(?<=[.!?:])\s+(?=[\p{Lu}„“"«¿¡])/u))
   .map((s) => s.split(/\s+/).filter((w) => /\p{L}/u.test(w)).length).filter((n) => n > 2);
 
 test('Jeder Artikel hat in allen Sprachen denselben Aufbau, dieselben Aussagen und Zahlen', () => {
@@ -52,4 +52,19 @@ test('Sätze bleiben kurz: im Schnitt höchstens 14 Wörter, keiner über 40', (
 test('Kein Heilsversprechen und keine Panikmache', () => {
   const banned = /\b(garantiert gesund|heilt|Wundermittel|guaranteed to|cures? (?:cancer|dementia)|miracle cure|milagros[oa] remedio|garantiza la salud)\b/i;
   for (const a of topics) assert.doesNotMatch(a.body, banned, a.name);
+});
+
+test('Texte vermeiden typische KI-Muster', () => {
+  const phrases = /(gute Nachricht|unbequem|Hebel|kein Drama|Entscheidend ist|Unser Fazit|good news|biggest lever|Your lever|By the way|buena noticia|palanca|Por cierto)/i;
+  for (const a of topics) {
+    assert.doesNotMatch(a.body, phrases, a.name);
+    // Kurzfassung: kein fetter Merksatz vor jedem Punkt.
+    const summary = a.body.slice(0, a.body.indexOf('</div>'));
+    const points = summary.match(/^- .+$/gm) ?? [];
+    assert.ok(points.length >= 3, `${a.name}: Kurzfassung fehlt`);
+    assert.ok(points.filter((p) => p.startsWith('- **')).length <= 1, `${a.name}: zu viele fette Anfänge in der Kurzfassung`);
+    // Kein Aufhänger mit Frage oder Doppelpunkt direkt vor einem Kasten.
+    const lines = a.body.split('\n').filter((l) => l.trim());
+    lines.forEach((l, i) => { if (l.startsWith('<Claim')) assert.doesNotMatch(lines[i - 1], /^[^#<].*[:?]$/, a.name); });
+  }
 });
