@@ -11,7 +11,7 @@ const updated = Object.fromEntries(readdirSync(root, { recursive: true }).filter
 }));
 
 const newest = Object.values(updated).filter(Boolean).sort().at(-1);
-const lastChange = (path) => updated[path] ?? (/^\/(de|en)\/(was-wirkt\/|what-works\/)?$/.test(path) ? newest : undefined);
+const lastChange = (path) => updated[path] ?? (/^\/(de|en)\/(was-wirkt\/|what-works\/|neu\/|new\/)?$/.test(path) ? newest : undefined);
 
 export default defineConfig({
   site: 'https://livelongwise.com',

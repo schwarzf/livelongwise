@@ -86,3 +86,7 @@ Trackboxx, Website-ID `TB-61828899`, Vertrag zur Auftragsverarbeitung vom 27.10.
 | `npm run check:sources` | Bei PubMed: Studie zurückgezogen, verschwunden oder verwechselt? Läuft montags automatisch |
 
 Vor jeder Veröffentlichung laufen die ersten beiden Zeilen, bei Fehlern geht nichts online. Die Tests sichern ab, dass die Website zu den Rechtstexten passt. Eine Rechtsberatung ersetzen sie nicht.
+
+## Suchmaschinen benachrichtigen
+
+Nach jedem Deployment meldet `scripts/indexnow.mjs` neue und geänderte Seiten per IndexNow an Bing und weitere Suchmaschinen. Google nutzt das Verfahren nicht und liest die Sitemap. Verglichen wird die gebaute mit der veröffentlichten Sitemap, eine Änderung zählt also nur mit neuem `updated`. Gesendet werden nur Adressen aus der Sitemap, nie Daten von Besuchern. Impressum und Datenschutz stehen dort nicht. Die Datei mit dem langen Namen in `site/public/` ist der öffentliche Schlüssel und muss liegen bleiben. Schlägt die Meldung fehl, geht die Website trotzdem online, im Protokoll steht eine Warnung.
