@@ -1,17 +1,17 @@
 // Bedienung des IQ-Tests. Alles bleibt in Variablen dieser Seite: kein Speicher, keine Anfragen.
 import type { iq } from '../i18n/iq';
+import { $, clearError, clearHash, fill, focusOn, markSteps, required, resultActions, sections, shareBox, stepButtons } from '../quiz/test-ui';
 import { cell, net, shape } from './draw.mjs';
 import { areas, decode, encode, estimate, items, optionCount, profile, score } from './quiz.mjs';
 
 type Texts = (typeof iq)['de'] & { sleepUrl: string; studyUrl: string; minutes: number };
 type Details = { age: string; sleep?: string; focus?: string; native?: string };
-const $ = <T extends HTMLElement = HTMLElement>(s: string, from: ParentNode = document) => from.querySelector<T>(s)!;
 const t = JSON.parse($('#iq-texts').textContent!) as Texts;
 const lang = document.documentElement.lang as 'de' | 'en' | 'es';
 const root = $('#iq');
-const [intro, quiz, result] = ['.intro', '.quiz', '.result'].map((s) => $(s, root));
+const { intro, quiz, result, show } = sections(root);
+const ageSelect = $<HTMLSelectElement>('#iq-age');
 const live = $('#iq-live');
-const fill = (text: string, values: Record<string, string | number>) => text.replace(/\{(\w+)\}/g, (_, k) => String(values[k]));
 
 let details: Details = { age: '' };
 let answers: (number | null)[] = [];
@@ -20,10 +20,6 @@ let current = 0;
 let deadline = 0;
 let timer = 0;
 
-function show(section: HTMLElement) {
-  for (const s of [intro, quiz, result]) s.hidden = s !== section;
-  root.hidden = false;
-}
 const shuffle = (n: number) => {
   const a = Array.from({ length: n }, (_, i) => i);
   for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
@@ -32,12 +28,9 @@ const shuffle = (n: number) => {
 
 function start() {
   const value = (id: string) => $<HTMLSelectElement>(`#iq-${id}`).value;
-  if (!value('age')) {
-    $('#iq-error').textContent = t.ageMissing;
-    $('#iq-age').setAttribute('aria-invalid', 'true');
-    return $('#iq-age').focus();
-  }
-  details = { age: value('age'), sleep: value('sleep'), focus: value('focus'), native: value('native') };
+  const age = required(ageSelect, $('#iq-error'), t.ageMissing);
+  if (!age) return;
+  details = { age, sleep: value('sleep'), focus: value('focus'), native: value('native') };
   answers = items.map(() => null);
   orders = items.map((q) => shuffle(optionCount(q.item)));
   current = 0;
@@ -45,7 +38,7 @@ function start() {
   quiz.innerHTML = `<div class="status"><h2 id="iq-count" tabindex="-1"></h2><p class="time">${t.timeLeft} <span role="timer"></span></p></div>
     <div class="task"></div>
     <div class="steps"><button type="button" class="quiet" data-go="back">${t.back}</button><button type="button" class="button" data-go="next"></button></div>
-    <nav aria-label="${t.jump}">${items.map((_, i) => `<button type="button" data-jump="${i}">${i + 1}</button>`).join('')}</nav>`;
+    ${stepButtons(items.length, t.jump)}`;
   show(quiz);
   draw();
   clearInterval(timer);
@@ -62,7 +55,7 @@ function tick() {
   if (left === 0) finish(true);
 }
 
-function draw(focus = true) {
+function draw() {
   const { area, item } = items[current];
   let prompt: string;
   let picture = '';
@@ -93,16 +86,11 @@ function draw(focus = true) {
     <div class="options ${item.kind === 'logic' ? 'text' : ''}" role="group" aria-labelledby="iq-prompt">${orders[current].map((i, k) => `<button type="button" data-option="${i}" aria-pressed="${answers[current] === i}"${visual ? ` aria-label="${t.answer} ${'ABCDE'[k]}"` : ''}>${option(i)}</button>`).join('')}</div>`;
   $<HTMLButtonElement>('[data-go=back]', quiz).disabled = current === 0;
   update();
-  if (focus) $('#iq-count').focus({ preventScroll: true });
-  if (focus) quiz.scrollIntoView({ block: 'start' });
+  focusOn(quiz, $('#iq-count'));
 }
 function update() {
   $('[data-go=next]', quiz).textContent = current === items.length - 1 ? t.finish : answers[current] === null ? t.skip : t.next;
-  quiz.querySelectorAll<HTMLElement>('[data-jump]').forEach((b, i) => {
-    b.classList.toggle('done', answers[i] !== null);
-    b.setAttribute('aria-label', fill(t.question, { n: i + 1 }) + (answers[i] === null ? '' : `, ${t.answered}`));
-    if (i === current) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
-  });
+  markSteps(quiz, current, (i) => answers[i] !== null, (i, done) => fill(t.question, { n: i + 1 }) + (done ? `, ${t.answered}` : ''));
 }
 
 function finish(timeUp = false) {
@@ -130,8 +118,7 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
     <figure class="bars"><figcaption>${t.areaTitle}</figcaption><dl>${areas.map((a, i) => `<div><dt>${t.areas[a]}</dt><dd><span class="bar strong" style="--p:${scores[i] / 6}"></span><span class="val">${fill(t.ofSix, { n: scores[i] })}</span></dd></div>`).join('')}</dl></figure>
     ${weaknesses.length ? `<div class="profile">${strengths.length ? list(t.strengths, strengths, t.strong) : ''}${list(t.weaknesses, weaknesses, t.weak)}</div>` : `<p>${own ? t.balanced : t.sharedBalanced}</p>`}
     ${own ? `<h3>${t.hints}</h3><ul>${hints.map((h) => `<li>${h}</li>`).join('')}</ul>
-      <div class="share"><h3>${t.share}</h3><p>${t.linkText}</p><p class="link" aria-label="${t.linkLabel}">${link}</p>
-        <button type="button" class="button" data-do="copy">${t.copy}</button> <button type="button" class="quiet" data-do="text">${t.copyText}</button>${'share' in navigator ? ` <button type="button" class="quiet" data-do="share">${t.share}</button>` : ''}<p class="done" role="status"></p></div>` : `<p>${ageHint}</p>`}
+      ${shareBox(t, link)}` : `<p>${ageHint}</p>`}
     <button type="button" class="${own ? 'quiet' : 'button'}" data-do="again">${own ? t.again : t.own}</button>`;
   /** Dasselbe Ergebnis als Text für Nachrichten. */
   const summary = () => [`${t.iq}: ${value}`, `${fill(t.points, { n: scores.reduce((a, b) => a + b, 0) })}. ${t.ageGroup}: ${t.ages[d.age as keyof Texts['ages']]}.`,
@@ -140,25 +127,16 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
     ...(weaknesses.length ? [`${t.weaknesses}: ${weaknesses.map((k) => t.areas[k]).join(', ')}`] : []),
     '', t.inaccurate, '', t.shareText].join('\n');
   show(result);
-  if (own) { $('#iq-result').focus({ preventScroll: true }); result.scrollIntoView({ block: 'start' }); }
-  result.onclick = async (e) => {
-    const action = (e.target as HTMLElement).closest<HTMLElement>('[data-do]')?.dataset.do;
-    const status = result.querySelector<HTMLElement>('.done');
-    const copy = (text: string, done: string) => navigator.clipboard.writeText(text).then(() => { status!.textContent = done; }, () => { status!.textContent = t.copyFailed; });
-    if (action === 'copy') await copy(link, t.copied);
-    if (action === 'text') await copy(`${summary()}\n\n${link}`, t.copiedText);
-    if (action === 'share') await navigator.share({ text: summary(), url: link }).catch(() => {});
-    if (action === 'again') reset();
-  };
+  if (own) focusOn(result, $('#iq-result'));
+  resultActions(result, t, { link, summary, again: reset });
 }
 
 function reset() {
-  if (location.hash) history.replaceState(null, '', location.pathname);
+  clearHash();
   result.innerHTML = '';
   live.textContent = '';
   show(intro);
-  intro.scrollIntoView({ block: 'start' });
-  $('#iq-age').focus({ preventScroll: true });
+  focusOn(intro, ageSelect);
 }
 
 function open() {
@@ -169,7 +147,7 @@ function open() {
 }
 
 $('#iq-start').addEventListener('click', start);
-$('#iq-age').addEventListener('change', () => { $('#iq-error').textContent = ''; $('#iq-age').removeAttribute('aria-invalid'); });
+clearError(ageSelect, $('#iq-error'));
 quiz.addEventListener('click', (e) => {
   const b = (e.target as HTMLElement).closest<HTMLElement>('button');
   if (!b) return;

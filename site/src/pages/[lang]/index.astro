@@ -1,5 +1,6 @@
 ---
 import TestPromo from '../../components/TestPromo.astro';
+import Goals from '../../components/Goals.astro';
 import Daily from '../../components/Daily.astro';
 import Legend from '../../components/Legend.astro';
 import Base from '../../layouts/Base.astro';
@@ -20,6 +21,7 @@ const groups = Object.entries(categories[lang]).map(([key, name]) => ({ key, nam
 ---
 <Base lang={lang} heading={t.heading} lead={t.intro} paths={homePaths}>
   <div class="wrap">
+    <Goals lang={lang} />
     <TestPromo lang={lang} />
     <h2>{t.articles}</h2>
     {articles.slice(0, newest).map((a) => (

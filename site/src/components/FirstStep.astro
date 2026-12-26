@@ -1,0 +1,11 @@
+---
+// Ein kleiner Schritt, den man heute noch machen kann. Steht in jedem Artikel vor den Tipps.
+import { ui, type Lang } from '../i18n';
+interface Props { minutes: number }
+const { minutes } = Astro.props;
+const t = ui[Astro.params.lang as Lang];
+---
+<aside class="first-step" aria-labelledby="first-step">
+  <p class="title" id="first-step"><strong>{t.firstStep}</strong> <span>{minutes === 1 ? t.minute : t.minutes.replace('{n}', String(minutes))}</span></p>
+  <slot />
+</aside>

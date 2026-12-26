@@ -1,0 +1,17 @@
+---
+import { articlePath, href, type Lang } from '../i18n';
+import { goals, goalsTitle } from '../i18n/goals';
+import { topics } from '../i18n/topics';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const articles = await topics(lang);
+const links = goals.map((g) => {
+  const article = articles.find((a) => a.data.key === g.key);
+  if (!article) throw new Error(`Artikel "${g.key}" für die Ziele der Startseite fehlt (${lang})`);
+  return { text: g.text[lang], path: articlePath(article.id) };
+});
+---
+<nav class="goals" aria-labelledby="goals">
+  <h2 id="goals">{goalsTitle[lang]}</h2>
+  <ul>{links.map((l) => <li><a href={href(l.path)}>{l.text}</a></li>)}</ul>
+</nav>

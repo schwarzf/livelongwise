@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import { articlePath, href, ui, type Lang } from '../i18n';
+import { bio, bioPaths } from '../i18n/bio';
+import { iq, iqPaths } from '../i18n/iq';
+import { findingsPaths, knowledge, newsPaths, thesesPaths } from '../i18n/knowledge';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = ui[lang];
+const k = knowledge[lang];
+const pages = (await getCollection('articles', (a) => a.data.kind === 'page' && a.id.startsWith(`${lang}/`)))
+  .sort((a, b) => a.data.key.localeCompare(b.data.key));
+const links = [
+  { path: findingsPaths[lang], name: k.findings },
+  { path: thesesPaths[lang], name: k.theses },
+  { path: newsPaths[lang], name: k.news },
+  { path: bioPaths[lang], name: bio[lang].title },
+  { path: iqPaths[lang], name: iq[lang].link },
+  { path: `${lang}/feed.xml`, name: k.feed },
+  ...pages.map((a) => ({ path: articlePath(a.id), name: a.data.title })),
+];
+---
+<footer>
+  <div class="wrap">
+    <p>{t.footer}</p>
+    <p>{t.copyright}</p>
+    <ul>{links.map((l) => <li><a href={href(l.path)}>{l.name}</a></li>)}</ul>
+  </div>
+</footer>

@@ -1,15 +1,15 @@
 // Bedienung des Tests „Biologisches Alter“. Alles bleibt in Variablen dieser Seite: kein Speicher, keine Anfragen.
 import type { bio } from '../i18n/bio';
+import { $, clearError, clearHash, fill, focusOn, markSteps, required, resultActions, sections, shareBox, stepButtons } from '../quiz/test-ui';
 import { decode, difference, encode, encodeShort, enough, parts, questions } from './model.mjs';
 
 type Texts = (typeof bio)['de'];
-const $ = <T extends HTMLElement = HTMLElement>(s: string, from: ParentNode = document) => from.querySelector<T>(s)!;
 const t = JSON.parse($('#bio-texts').textContent!) as Texts;
 const lang = document.documentElement.lang;
 const root = $('#bio');
-const [intro, quiz, result] = ['.intro', '.quiz', '.result'].map((s) => $(s, root));
+const { intro, quiz, result, show } = sections(root);
+const ageSelect = $<HTMLSelectElement>('#bio-age');
 const live = $('#bio-live');
-const fill = (text: string, values: Record<string, string | number>) => text.replace(/\{(\w+)\}/g, (_, k) => String(values[k]));
 const span = (n: number) => (n === 1 ? t.oneYear : fill(t.manyYears, { n }));
 const decimal = (n: number) => n.toLocaleString(lang, { maximumFractionDigits: 1, minimumFractionDigits: 1 });
 
@@ -20,25 +20,15 @@ let declined = new Set<number>();
 let current = 0;
 let clock = 0;
 
-function show(section: HTMLElement) {
-  for (const s of [intro, quiz, result]) s.hidden = s !== section;
-  root.hidden = false;
-}
-
 function start() {
-  const select = $<HTMLSelectElement>('#bio-age');
-  if (!select.value) {
-    $('#bio-error').textContent = t.ageMissing;
-    select.setAttribute('aria-invalid', 'true');
-    return select.focus();
-  }
-  age = Number(select.value);
+  age = Number(required(ageSelect, $('#bio-error'), t.ageMissing));
+  if (!age) return;
   answers = questions.map(() => null);
   declined = new Set();
   current = 0;
   quiz.innerHTML = `<div class="status"><h2 id="bio-count" tabindex="-1"></h2></div><div class="task"></div>
     <div class="steps"><button type="button" class="quiet" data-go="back">${t.back}</button><button type="button" class="button" data-go="next"></button></div>
-    <nav aria-label="${t.jump}">${questions.map((_, i) => `<button type="button" data-jump="${i}">${i + 1}</button>`).join('')}</nav>`;
+    ${stepButtons(questions.length, t.jump)}`;
   show(quiz);
   draw();
 }
@@ -53,17 +43,11 @@ function draw() {
     <div class="options text" role="group" aria-labelledby="bio-prompt">${text.options.map((o, i) => `<button type="button" data-option="${i}" aria-pressed="${answers[current] === i}">${o}</button>`).join('')}${text.none ? `<button type="button" data-option="none" aria-pressed="${declined.has(current)}">${text.none}</button>` : ''}</div>`;
   $<HTMLButtonElement>('[data-go=back]', quiz).disabled = current === 0;
   update();
-  $('#bio-count').focus({ preventScroll: true });
-  quiz.scrollIntoView({ block: 'start' });
+  focusOn(quiz, $('#bio-count'));
 }
 function update() {
   $('[data-go=next]', quiz).textContent = current === questions.length - 1 ? t.finish : answers[current] === null && !declined.has(current) ? t.skip : t.next;
-  quiz.querySelectorAll<HTMLElement>('[data-jump]').forEach((b, i) => {
-    const done = answers[i] !== null || declined.has(i);
-    b.classList.toggle('done', done);
-    b.setAttribute('aria-label', fill(t.question, { n: i + 1, total: questions.length }) + (done ? `, ${t.answered}` : ''));
-    if (i === current) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
-  });
+  markSteps(quiz, current, (i) => answers[i] !== null || declined.has(i), (i, done) => fill(t.question, { n: i + 1, total: questions.length }) + (done ? `, ${t.answered}` : ''));
 }
 /** Stoppuhr für Puls und Gleichgewicht. */
 function run(seconds: number) {
@@ -111,9 +95,7 @@ function render({ d, age, answers = [] }: NonNullable<ReturnType<typeof decode>>
     ${chart(list, own)}
     ${levers.some((p) => !alerts.includes(p.id)) ? `<h3>${own ? t.levers : t.sharedLevers}</h3><p>${own ? t.leversText : t.sharedLeversText}</p><ol class="levers">${levers.filter((p) => !alerts.includes(p.id)).map((p) => item(p.id)).join('')}</ol>` : ''}
     ${own && !levers.length && !alerts.length && list.length >= enough ? `<p>${t.good}</p>` : ''}
-    ${own ? `<div class="share"><h3>${t.share}</h3><p>${t.linkText}</p><p class="link" aria-label="${t.linkLabel}">${link}</p>
-        <button type="button" class="button" data-do="copy">${t.copy}</button> <button type="button" class="quiet" data-do="text">${t.copyText}</button>${'share' in navigator ? ` <button type="button" class="quiet" data-do="share">${t.share}</button>` : ''}<p class="done" role="status"></p>
-        <p>${t.shortText}<br><button type="button" class="quiet" data-do="short">${t.copyShort}</button></p></div>` : ''}
+    ${own ? shareBox(t, link, `<p>${t.shortText}<br><button type="button" class="quiet" data-do="short">${t.copyShort}</button></p>`) : ''}
     <button type="button" class="${own ? 'quiet' : 'button'}" data-do="again">${own ? t.again : t.own}</button>`;
   /** Dasselbe Ergebnis als Text für Nachrichten. */
   const summary = () => {
@@ -126,27 +108,17 @@ function render({ d, age, answers = [] }: NonNullable<ReturnType<typeof decode>>
       '', t.inaccurate, '', t.shareText].join('\n');
   };
   show(result);
-  if (own) { $('#bio-result').focus({ preventScroll: true }); result.scrollIntoView({ block: 'start' }); }
-  result.onclick = async (e) => {
-    const action = (e.target as HTMLElement).closest<HTMLElement>('[data-do]')?.dataset.do;
-    const status = result.querySelector<HTMLElement>('.done');
-    const copy = (text: string, done: string) => navigator.clipboard.writeText(text).then(() => { status!.textContent = done; }, () => { status!.textContent = t.copyFailed; });
-    if (action === 'copy') await copy(link, t.copied);
-    if (action === 'text') await copy(`${summary()}\n\n${link}`, t.copiedText);
-    if (action === 'short') await copy(`${page}${encodeShort(d)}`, t.copied);
-    if (action === 'share') await navigator.share({ text: summary(), url: link }).catch(() => {});
-    if (action === 'again') reset();
-  };
+  if (own) focusOn(result, $('#bio-result'));
+  resultActions(result, t, { link, summary, short: `${page}${encodeShort(d)}`, again: reset });
 }
 
 function reset() {
-  if (location.hash) history.replaceState(null, '', location.pathname);
+  clearHash();
   answers = [];
   result.innerHTML = '';
   live.textContent = '';
   show(intro);
-  intro.scrollIntoView({ block: 'start' });
-  $('#bio-age').focus({ preventScroll: true });
+  focusOn(intro, ageSelect);
 }
 function open() {
   clearInterval(clock);
@@ -155,7 +127,7 @@ function open() {
 }
 
 $('#bio-start').addEventListener('click', start);
-$('#bio-age').addEventListener('change', () => { $('#bio-error').textContent = ''; $('#bio-age').removeAttribute('aria-invalid'); });
+clearError(ageSelect, $('#bio-error'));
 quiz.addEventListener('click', (e) => {
   const b = (e.target as HTMLElement).closest<HTMLElement>('button');
   if (!b) return;

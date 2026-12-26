@@ -1,0 +1,73 @@
+// Gemeinsame Bausteine von IQ-Test und Alterstest. Nichts wird gespeichert oder gesendet.
+
+/** Erstes passendes Element. Fehlt es, ist die Seite falsch gebaut, und die Browsertests schlagen an. */
+export const $ = <T extends HTMLElement = HTMLElement>(selector: string, from: ParentNode = document) => from.querySelector<T>(selector)!;
+
+/** Setzt Werte in Platzhalter wie {n} ein. */
+export const fill = (text: string, values: Record<string, string | number>) => text.replace(/\{(\w+)\}/g, (_, key) => String(values[key]));
+
+/** Die drei Abschnitte eines Tests und eine Funktion, die genau einen davon zeigt. */
+export function sections(root: HTMLElement) {
+  const [intro, quiz, result] = ['.intro', '.quiz', '.result'].map((s) => $(s, root));
+  const show = (section: HTMLElement) => {
+    for (const s of [intro, quiz, result]) s.hidden = s !== section;
+    root.hidden = false;
+  };
+  return { intro, quiz, result, show };
+}
+
+/** Pflichtangabe prüfen: zeigt die Meldung am Feld oder liefert den Wert. */
+export function required(select: HTMLSelectElement, error: HTMLElement, message: string) {
+  if (select.value) return select.value;
+  error.textContent = message;
+  select.setAttribute('aria-invalid', 'true');
+  select.focus();
+  return '';
+}
+export const clearError = (select: HTMLSelectElement, error: HTMLElement) => select.addEventListener('change', () => {
+  error.textContent = '';
+  select.removeAttribute('aria-invalid');
+});
+
+/** Überschrift ansteuern und den Abschnitt an den Anfang holen. */
+export function focusOn(section: HTMLElement, target: HTMLElement) {
+  target.focus({ preventScroll: true });
+  section.scrollIntoView({ block: 'start' });
+}
+
+/** Leiste mit den Nummern der Fragen: beantwortete und aktuelle markieren. */
+export function markSteps(quiz: HTMLElement, current: number, done: (i: number) => boolean, label: (i: number, done: boolean) => string) {
+  quiz.querySelectorAll<HTMLElement>('[data-jump]').forEach((button, i) => {
+    button.classList.toggle('done', done(i));
+    button.setAttribute('aria-label', label(i, done(i)));
+    if (i === current) button.setAttribute('aria-current', 'step'); else button.removeAttribute('aria-current');
+  });
+}
+export const stepButtons = (count: number, label: string) =>
+  `<nav aria-label="${label}">${Array.from({ length: count }, (_, i) => `<button type="button" data-jump="${i}">${i + 1}</button>`).join('')}</nav>`;
+
+type ShareTexts = { share: string; linkText: string; linkLabel: string; copy: string; copyText: string; copied: string; copiedText: string; copyFailed: string };
+/** Kasten zum Teilen. Der Teilen-Knopf erscheint nur, wenn das Gerät ihn unterstützt. */
+export const shareBox = (t: ShareTexts, link: string, extra = '') => `<div class="share"><h3>${t.share}</h3><p>${t.linkText}</p><p class="link" aria-label="${t.linkLabel}">${link}</p>
+  <button type="button" class="button" data-do="copy">${t.copy}</button> <button type="button" class="quiet" data-do="text">${t.copyText}</button>${'share' in navigator ? ` <button type="button" class="quiet" data-do="share">${t.share}</button>` : ''}<p class="done" role="status"></p>${extra}</div>`;
+
+/** Knöpfe unter dem Ergebnis. `short` ist der kurze Link, falls es einen gibt. */
+export function resultActions(result: HTMLElement, t: ShareTexts, { link, summary, short, again }: { link: string; summary: () => string; short?: string; again: () => void }) {
+  const copy = async (text: string, done: string) => {
+    const message = await navigator.clipboard.writeText(text).then(() => done, () => t.copyFailed);
+    $('.done', result).textContent = message;
+  };
+  result.onclick = async (event) => {
+    switch ((event.target as HTMLElement).closest<HTMLElement>('[data-do]')?.dataset.do) {
+      case 'copy': return copy(link, t.copied);
+      case 'text': return copy(`${summary()}\n\n${link}`, t.copiedText);
+      case 'short': return copy(short!, t.copied);
+      // Abbrechen im Teilen-Menü ist kein Fehler.
+      case 'share': return navigator.share({ text: summary(), url: link }).catch(() => {});
+      case 'again': return again();
+    }
+  };
+}
+
+/** Geteiltes Ergebnis aus der Adresse entfernen. */
+export const clearHash = () => { if (location.hash) history.replaceState(null, '', location.pathname); };

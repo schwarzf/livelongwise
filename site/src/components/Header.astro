@@ -1,0 +1,35 @@
+---
+import { href, ui, type Lang } from '../i18n';
+import { bio, bioPaths } from '../i18n/bio';
+import { iq, iqPaths } from '../i18n/iq';
+import { findingsPaths, knowledge, newsPaths, thesesPaths } from '../i18n/knowledge';
+import LanguageMenu from './LanguageMenu.astro';
+import ThemeToggle from './ThemeToggle.astro';
+interface Props { lang: Lang; paths: Record<Lang, string> }
+const { lang, paths } = Astro.props;
+const t = ui[lang];
+const k = knowledge[lang];
+const sections = [
+  { path: findingsPaths[lang], name: k.findings },
+  { path: thesesPaths[lang], name: k.theses },
+  { path: newsPaths[lang], name: k.newsLink },
+];
+const tests = [
+  { path: bioPaths[lang], name: bio[lang].link },
+  { path: iqPaths[lang], name: iq[lang].link },
+];
+const current = (path: string) => (paths[lang] === path ? 'page' : undefined);
+---
+<header class="wrap top">
+  <a class="brand" href={href(`${lang}/`)}><img src={href('favicon.svg')} alt="" width="28" height="28" />Livelongwise</a>
+  <nav class="sections" aria-label={k.knowledge}>
+    {sections.map((l) => <a href={href(l.path)} aria-current={current(l.path)}>{l.name}</a>)}
+  </nav>
+  <div class="tools">
+    <nav class="tests-nav" aria-label={t.tests}>
+      {tests.map((l) => <a class="test-link" href={href(l.path)} aria-current={current(l.path)}>{l.name}</a>)}
+    </nav>
+    <LanguageMenu lang={lang} paths={paths} />
+    <ThemeToggle lang={lang} />
+  </div>
+</header>

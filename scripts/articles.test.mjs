@@ -1,0 +1,55 @@
+// Prüft die Artikeltexte selbst: gleicher Aufbau in allen Sprachen, ein erster Schritt, gut lesbare Sätze.
+import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import { test } from 'node:test';
+
+const root = new URL('../site/src/content/articles/', import.meta.url);
+const articles = readdirSync(root).flatMap((lang) => readdirSync(new URL(`${lang}/`, root)).map((file) => {
+  const text = readFileSync(new URL(`${lang}/${file}`, root), 'utf8');
+  const [, front, body] = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  return { name: `${lang}/${file}`, lang, key: front.match(/^key: (.*)$/m)[1], topic: /^kind: topic$/m.test(front), body };
+}));
+const topics = articles.filter((a) => a.topic);
+const languages = [...new Set(articles.map((a) => a.lang))];
+
+/** Bausteine in ihrer Reihenfolge: Überschriften, Aussagen, Quellen und Zahlen der Diagramme. */
+const outline = (body) => [...body.matchAll(/^#{2,3} |<([A-Z]\w+)(?:\s+(?:id|name)="([^"]+)")?|\b(?:value|minutes|from|to|max|mark)(?:: |=\{)(-?[\d.]+)/gm)].map((m) => m[1] ? `${m[1]} ${m[2] ?? ''}`.trim() : m[3] ?? m[0].trim());
+
+/** Fließtext ohne Bausteine, Tabellen und Verweise, als Liste von Sätzen. */
+const sentences = (body) => body
+  .replace(/<(Bars|Scale|TypeTest|MythQuiz|Drawing)\b[\s\S]*?\/>/g, '')
+  .replace(/<[^>]+>/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_]/g, '')
+  .split(/\n+/).filter((line) => line && !line.startsWith('#'))
+  .flatMap((line) => line.split(/(?<=[.!?:])\s+(?=[\p{Lu}„"«¿¡])/u))
+  .map((s) => s.split(/\s+/).filter((w) => /\p{L}/u.test(w)).length).filter((n) => n > 2);
+
+test('Jeder Artikel hat in allen Sprachen denselben Aufbau, dieselben Aussagen und Zahlen', () => {
+  for (const key of new Set(articles.map((a) => a.key))) {
+    const versions = articles.filter((a) => a.key === key);
+    assert.equal(versions.length, languages.length, `${key} fehlt in einer Sprache`);
+    for (const v of versions) assert.deepEqual(outline(v.body), outline(versions[0].body), `${v.name} weicht von ${versions[0].name} ab`);
+  }
+});
+
+test('Jeder Artikel hat genau einen ersten Schritt, und er steht vor den Tipps', () => {
+  for (const a of topics) {
+    assert.equal(a.body.match(/<FirstStep /g)?.length, 1, a.name);
+    const headings = [...a.body.matchAll(/^## /gm)].map((m) => m.index);
+    const step = a.body.indexOf('<FirstStep ');
+    assert.ok(step > headings[0] && step < headings[1], a.name);
+  }
+});
+
+test('Sätze bleiben kurz: im Schnitt höchstens 14 Wörter, keiner über 40', () => {
+  for (const a of topics) {
+    const lengths = sentences(a.body);
+    const mean = lengths.reduce((x, y) => x + y, 0) / lengths.length;
+    assert.ok(mean <= 14, `${a.name}: ${mean.toFixed(1)} Wörter je Satz`);
+    assert.ok(Math.max(...lengths) <= 40, `${a.name}: Satz mit ${Math.max(...lengths)} Wörtern`);
+  }
+});
+
+test('Kein Heilsversprechen und keine Panikmache', () => {
+  const banned = /\b(garantiert gesund|heilt|Wundermittel|guaranteed to|cures? (?:cancer|dementia)|miracle cure|milagros[oa] remedio|garantiza la salud)\b/i;
+  for (const a of topics) assert.doesNotMatch(a.body, banned, a.name);
+});

@@ -91,6 +91,14 @@ Vor jeder Veröffentlichung laufen die ersten beiden Zeilen, bei Fehlern geht ni
 
 Nach jedem Deployment meldet `scripts/indexnow.mjs` neue und geänderte Seiten per IndexNow an Bing und weitere Suchmaschinen. Google nutzt das Verfahren nicht und liest die Sitemap. Verglichen wird die gebaute mit der veröffentlichten Sitemap, eine Änderung zählt also nur mit neuem `updated`. Gesendet werden nur Adressen aus der Sitemap, nie Daten von Besuchern. Impressum und Datenschutz stehen dort nicht. Die Datei mit dem langen Namen in `site/public/` ist der öffentliche Schlüssel und muss liegen bleiben. Schlägt die Meldung fehl, geht die Website trotzdem online, im Protokoll steht eine Warnung.
 
+## Code der Website
+
+- `layouts/Base.astro` ist der Rahmen, `components/Head.astro` enthält alles für Suchmaschinen, `Header.astro` und `Footer.astro` die Navigation.
+- Beide Tests teilen sich `quiz/test-ui.ts` (Abschnitte, Fragenleiste, Teilen). Rechnen und Auswerten stehen getrennt in `iq/quiz.mjs` und `bio/model.mjs`.
+- Ziele auf der Startseite: `i18n/goals.ts`.
+- `tests/quality.test.mjs` prüft Barrierefreiheit mit axe, Skalen und Navigation.
+- TypeScript bleibt bei Version 6, bis `@astrojs/check` und `typescript-eslint` Version 7 unterstützen. Der Eintrag `overrides` in `package.json` hebt `css-what` und `css-select` auf Versionen ohne bekannte Lücken. Er kann weg, sobald `svgo` nachzieht.
+
 ## Neue Sprache
 
 1. `languages` in `site/src/i18n/index.ts` sowie `languages` und `translated` in `data/schema.mjs` ergänzen. `npm run check` und `npm run validate` melden danach jeden fehlenden Text.

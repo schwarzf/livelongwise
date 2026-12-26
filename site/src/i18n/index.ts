@@ -21,7 +21,7 @@ export const contactEmail = 'crowtech1322@gmail.com';
 export const articlePath = (id: string) => `${id}/`;
 
 export const ui: Record<Lang, {
-  locale: string; homeTitle: string; darkMode: string; more: string; tests: string;
+  locale: string; homeTitle: string; darkMode: string; more: string; firstStep: string; minute: string; minutes: string; tests: string;
   description: string; skip: string; home: string; language: string;
   notice: string; intro: string; articles: string; allArticles: string; topics: string; method: string; methodText: string; heading: string; read: string; pilotNotice: string; footer: string; copyright: string;
 }> = {
@@ -30,6 +30,9 @@ export const ui: Record<Lang, {
     homeTitle: 'Gesund lange leben: Was Studien wirklich zeigen',
     darkMode: 'Dunkle Darstellung',
     more: 'Weiterlesen',
+    firstStep: 'Dein erster Schritt',
+    minute: 'dauert 1 Minute',
+    minutes: 'dauert etwa {n} Minuten',
     tests: 'Tests',
     description: 'Praktische Tipps für ein langes, gesundes Leben. Jede wichtige Aussage mit Quelle und ehrlicher Einschätzung, wie gut sie belegt ist.',
     skip: 'Zum Inhalt springen',
@@ -53,6 +56,9 @@ export const ui: Record<Lang, {
     homeTitle: 'Living long and healthy: what studies really show',
     darkMode: 'Dark mode',
     more: 'Read next',
+    firstStep: 'Your first step',
+    minute: 'takes 1 minute',
+    minutes: 'takes about {n} minutes',
     tests: 'Tests',
     description: 'Practical tips for a long, healthy life. Every key statement comes with its sources and an honest rating of how well it is supported.',
     skip: 'Skip to content',
@@ -76,6 +82,9 @@ export const ui: Record<Lang, {
     homeTitle: 'Vivir muchos años con salud: lo que muestran los estudios',
     darkMode: 'Modo oscuro',
     more: 'Sigue leyendo',
+    firstStep: 'Tu primer paso',
+    minute: 'dura 1 minuto',
+    minutes: 'dura unos {n} minutos',
     tests: 'Tests',
     description: 'Consejos prácticos para una vida larga y sana. Cada afirmación importante lleva sus fuentes y una valoración honesta de lo bien demostrada que está.',
     skip: 'Saltar al contenido',

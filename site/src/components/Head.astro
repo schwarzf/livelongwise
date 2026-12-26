@@ -1,0 +1,73 @@
+---
+// Alles für Suchmaschinen und Vorschauen: Titel, Beschreibung, Sprachfassungen, strukturierte Daten.
+import { getCollection } from 'astro:content';
+import { href, langs, ui, type Lang } from '../i18n';
+import { knowledge } from '../i18n/knowledge';
+import { categories, type Category } from '../i18n/topics';
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  seoTitle?: string;
+  description: string;
+  noindex: boolean;
+  updated?: string;
+  published?: string;
+  category?: Category;
+  citations: string[];
+  paths: Record<Lang, string>;
+  crumbs: { name: string; path: string }[];
+}
+const { lang, title, description, noindex, updated, published, category, citations, paths, crumbs } = Astro.props;
+const t = ui[lang];
+const k = knowledge[lang];
+const seoTitle = Astro.props.seoTitle ?? title ?? t.homeTitle;
+const absolute = (path: string) => new URL(href(path), Astro.site).href;
+const url = absolute(paths[lang]);
+const image = absolute(`social-${lang}.png`);
+const cited = (await getCollection('sources', (s) => citations.includes(s.id))).map((s) => s.data.pmid ? `https://pubmed.ncbi.nlm.nih.gov/${s.data.pmid}/` : s.data.doi ? `https://doi.org/${s.data.doi}` : s.data.url!);
+const publisher = { '@type': 'Organization', name: 'Livelongwise', url: Astro.site!.href, logo: absolute('icon.png') };
+// Strukturierte Daten nur mit Angaben, die auch auf der Seite stehen.
+const structured = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    ...(updated ? [{
+      '@type': 'Article', headline: seoTitle, description, inLanguage: lang, dateModified: updated,
+      ...(published && { datePublished: published.slice(0, 10) }), ...(category && { articleSection: categories[lang][category] }), ...(cited.length && { citation: cited }),
+      mainEntityOfPage: url, image, author: publisher, publisher,
+    }] : []),
+    ...(crumbs.length
+      ? [{ '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: absolute(c.path) })) }]
+      : [{ '@type': 'WebSite', name: 'Livelongwise', url: Astro.site!.href, inLanguage: lang, description, publisher }]),
+  ],
+};
+---
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
+<title>{`${seoTitle} | Livelongwise`}</title>
+<meta name="description" content={description} />
+<link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
+<link rel="apple-touch-icon" href={href('icon.png')} />
+{!noindex && (
+  <Fragment>
+    {langs.map((l) => <link rel="alternate" hreflang={l} href={absolute(paths[l])} />)}
+    <meta name="robots" content="max-image-preview:large" />
+    <link rel="alternate" hreflang="x-default" href={title ? absolute(paths.en) : Astro.site} />
+    <link rel="alternate" type="application/rss+xml" title={k.feedTitle} href={href(`${lang}/feed.xml`)} />
+    {updated && published && <meta property="article:published_time" content={published.slice(0, 10)} />}
+    {updated && <meta property="article:modified_time" content={updated} />}
+    <meta property="og:site_name" content="Livelongwise" />
+    <meta property="og:type" content={updated ? 'article' : 'website'} />
+    <meta property="og:title" content={seoTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:locale" content={t.locale} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={t.homeTitle} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify(structured).replace(/</g, '\\u003c')} />
+  </Fragment>
+)}

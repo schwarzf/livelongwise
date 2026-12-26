@@ -2,16 +2,23 @@
 
 ## Aufbau eines Artikels
 1. Kurzfassung in drei bis fünf Punkten: zuerst der belegte Nutzen, motivierend, dann das Ziel. Unsicherheiten kurz nennen, im Forschungsteil erklären
-2. Konkrete Tipps
-3. Für wen das nicht gilt und wann ärztlicher Rat nötig ist
-4. Studienlage mit Zahlen und Grenzen
-5. Quellen und Datum der letzten Prüfung
+2. Einstieg aus dem Alltag in drei bis fünf Sätzen, dann `<FirstStep minutes={…}>`: ein kleiner, ungefährlicher Schritt für heute
+3. Konkrete Tipps
+4. Für wen das nicht gilt und wann ärztlicher Rat nötig ist
+5. Studienlage mit Zahlen und Grenzen. Kurze Sätze führen von einer Aussage zur nächsten, statt Kästen nur aneinanderzureihen
+6. Quellen und Datum der letzten Prüfung
 
 ## Sprache
 - Du-Form im Deutschen, "you" im Englischen, "tú" im Spanischen (neutral, möglichst ohne grammatisches Geschlecht; „tensión arterial“, Dezimalkomma, „31 %“). Klar, ruhig, ohne Heilsversprechen.
 - "Ist verbunden mit" bei Beobachtungsstudien, "senkt" nur bei kausaler Evidenz.
 - Relative Risiken möglichst durch absolute ergänzen.
 - Alle Sprachfassungen sagen inhaltlich dasselbe. Bei nationalen Empfehlungen (z. B. STIKO, USPSTF) das Land nennen.
+
+## Ton
+
+- Schreib, wie man es einem Freund am Küchentisch erklärt: Bilder aus dem Alltag, kurze Sätze, gern ein Augenzwinkern. Kein Zeigefinger, keine Angst.
+- Motivierend heißt: den nächsten machbaren Schritt zeigen. Nicht: mehr versprechen, als die Studien hergeben.
+- `npm test` prüft Satzlänge, ersten Schritt und gleichen Aufbau in allen Sprachen.
 
 ## Sicherheit
 - Allgemeine Information, keine Diagnose oder Behandlung.

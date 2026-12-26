@@ -280,8 +280,19 @@ main:has(> .method) + footer { margin-top: 0; }
 .coin [data-flip] { margin-bottom: 1.25rem; }
 
 /* Wissen: Navigation, Brotkrumen, Aussagen, Thesen */
-.sections { display: none !important; }
-@media (min-width: 60rem) { .top .sections { display: flex !important; margin-right: auto; } .sections a[aria-current] { font-weight: 650; } }
+.sections a { flex: none; white-space: nowrap; }
+.sections a[aria-current] { font-weight: 650; }
+@media (min-width: 60rem) { .top .sections { margin-right: auto; } }
+/* Schmal: oben Name, Sprache und Darstellung, darunter Tests und Bereiche zum Wischen. */
+@media (max-width: 59.99rem) {
+  .top .tools { display: contents; }
+  .top .brand { margin-right: auto; }
+  .top .tests-nav, .top .sections { order: 1; }
+  .top .tests-nav { flex: none; }
+  .top .sections { order: 2; overflow-x: auto; scrollbar-width: none; gap: 1rem; }
+  .top .theme { margin-left: -1rem; }
+  .top::after { content: ''; order: 0; flex-basis: 100%; }
+}
 .meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; padding-top: 1rem; font-size: .95rem; color: var(--muted); }
 .meta p { margin: 0; padding-block: .3rem; }
 .meta ol { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
@@ -313,7 +324,7 @@ main:has(> .method) + footer { margin-top: 0; }
 h2 > .verdict { font-size: 1.35rem; }
 
 /* Test „Biologisches Alter“ und Kasten mit beiden Tests */
-.start { margin-top: 1.75rem; }
+.iq .start { margin-top: 1.75rem; }
 .tool { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
 .tool .quiet { font: inherit; font-weight: 650; color: var(--ink); background: var(--bg); border: 1px solid var(--muted); border-radius: .5rem; cursor: pointer; }
 .tool [role='timer'] { font-size: 1.4rem; font-variant-numeric: tabular-nums; }
@@ -351,3 +362,13 @@ h2 > .verdict { font-size: 1.35rem; }
 .news li > span { display: block; }
 .news li a { font-size: 1.15rem; font-weight: 650; }
 .news li p { margin: .3rem 0 0; }
+
+.first-step { margin: 2rem 0; padding: 1.1rem 1.35rem 1.2rem; border-radius: .75rem; background: var(--deep); color: #fff; font-size: 1.15rem; }
+.first-step p { margin: 0; }
+.first-step .title { display: flex; flex-wrap: wrap; gap: .1rem .75rem; align-items: baseline; margin-bottom: .4rem; font-size: 1rem; }
+.first-step .title span { font-size: .95rem; opacity: .85; }
+
+.goals h2 { margin-top: 2.25rem; }
+.goals ul { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; margin: 0; padding: 0; }
+.goals a { display: block; padding: .6rem 1.1rem; border: 2px solid var(--link); border-radius: 2rem; font-weight: 650; text-decoration: none; }
+.goals a:hover { background: var(--tint); }

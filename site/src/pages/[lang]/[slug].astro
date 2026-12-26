@@ -9,6 +9,7 @@ import Bars from '../../components/Bars.astro';
 import Overview from '../../components/Overview.astro';
 import Scale from '../../components/Scale.astro';
 import CoinFlip from '../../components/CoinFlip.astro';
+import FirstStep from '../../components/FirstStep.astro';
 import Drawing from '../../components/Drawing.astro';
 import MythQuiz from '../../components/MythQuiz.astro';
 import TypeTest from '../../components/TypeTest.astro';
@@ -56,7 +57,7 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
         <ul>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
       </nav>
       <div class="content">
-        <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, CoinFlip, Drawing, MythQuiz, TypeTest }} /></article>
+        <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, CoinFlip, Drawing, FirstStep, MythQuiz, TypeTest }} /></article>
         <References body={article.body ?? ''} lang={lang} />
         {own.length > 0 && (
           <section class="own"><h2>{knowledge[lang].articleTheses}</h2>
