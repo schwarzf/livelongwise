@@ -8,5 +8,6 @@ Zweisprachige (de/en) Website zu Gesundheit und Langlebigkeit für weitgehend ge
 - Das Repo ist öffentlich: keine persönlichen Daten (Ausnahme: Impressum, vom Betreiber freigegeben), Schlüssel oder kopierten Volltexte.
 - Jeder Push auf `main` geht live. Vorher `npm run validate && npm test && npm run check && npm run build`.
 - Interne Links immer über `href()` aus `site/src/i18n`, wegen des Basispfads.
-- `noindex` bleibt, bis die Datenschutzerklärung vorhanden ist.
+- `noindex` bleibt, bis der Betreiber die Freigabe für Suchmaschinen gibt.
+- Neue Funktionen, die Daten speichern oder an Dritte senden: zuerst die Datenschutzerklärung (`datenschutz.mdx`, `privacy.mdx`) anpassen.
 - Dokumentation auf Deutsch, Bezeichner in Code und Daten auf Englisch.

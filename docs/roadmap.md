@@ -7,7 +7,8 @@
 - [x] Schlaf
 - [ ] Übrige Themen mit Priorität 1
 - [x] Impressum
-- [ ] Datenschutz, medizinischer Hinweis, Lizenz
+- [x] Datenschutzerklärung
+- [ ] medizinischer Hinweis, Lizenz
 - [ ] `noindex` entfernen und offiziell veröffentlichen
 - [ ] Priorität 2 und 3, Suche
 - [ ] Rechner und Selbstchecks im Browser
