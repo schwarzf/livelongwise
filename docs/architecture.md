@@ -30,4 +30,4 @@ Noch nicht umgesetzt: Suche, Rechner, KI-Assistent.
 
 ## Besucherzählung
 
-Derzeit keine. GoatCounter wurde am 2026-12-26 entfernt, weil es keinen Vertrag zur Auftragsverarbeitung anbietet. Vor jeder neuen Zählung zuerst die Datenschutzerklärung anpassen.
+Trackboxx, Website-ID `TB-61828899`, Vertrag zur Auftragsverarbeitung vom 27.10.2026 (liegt beim Betreiber). Statt `tracker.js` lädt `Base.astro` dessen Zählbild direkt und ohne JavaScript. Das Originalskript würde Bildschirmgröße, Zeitzone, Herkunft und Klicks auf fremde Links übertragen und `localStorage` lesen. Der direkte Aufruf ist vom Anbieter nicht dokumentiert: Bleiben die Zahlen aus, zuerst hier nachsehen. Seiten mit `noindex` werden nicht gezählt. Änderungen immer zuerst in der Datenschutzerklärung nachziehen. GoatCounter wurde am 2026-12-26 entfernt, weil es keinen solchen Vertrag anbietet.
