@@ -624,3 +624,43 @@
   area: lifestyle
   priority: 1
   status: published
+- id: vegan-month
+  title: { de: "Ein Monat vegan", en: "A vegan month" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: plant-protein-swap
+  title: { de: "Pflanzliches statt tierisches Eiweiß", en: "Plant instead of animal protein" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: vegan-myths
+  title: { de: "Vorurteile über vegane Ernährung", en: "Myths about vegan diets" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: vegan-lifespan
+  title: { de: "Vegane Ernährung und Lebensdauer", en: "Vegan diets and lifespan" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: climate-plate
+  title: { de: "Gesund und klimafreundlich essen", en: "Eating for health and climate" }
+  area: lifestyle
+  priority: 2
+  status: planned
+- id: exercise-enjoyment
+  title: { de: "Freude an Bewegung", en: "Enjoying exercise" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: exercise-mood
+  title: { de: "Bewegung und Stimmung", en: "Exercise and mood" }
+  area: lifestyle
+  priority: 1
+  status: planned
+- id: daily-steps
+  title: { de: "Schritte pro Tag", en: "Steps per day" }
+  area: lifestyle
+  priority: 1
+  status: planned

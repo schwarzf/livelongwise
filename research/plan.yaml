@@ -1,11 +1,13 @@
 # Redaktionsplan. `npm run plan` zeigt, was heute dran ist. Regeln: docs/editorial-guidelines.md.
 # dates: feste Anlässe mit Zeitfenster. queue: Reihenfolge für alle anderen Tage. approval: erst nach Freigabe durch den Betreiber.
 # Nach der Veröffentlichung `done: "JJJJ-MM-TT"` am Eintrag ergänzen. checked: false = Termin vorher an amtlicher Quelle prüfen.
+# Titel dürfen zugespitzt sein, müssen aber im Artikel belegt werden: Abschnitt „Reichweite“ in den Redaktionsregeln. Trägt die Recherche den Titel nicht, Titel ändern.
 # Winkel, Beleglage, PMIDs und Risiken je Thema: research/ideas/ (Vorprüfung, meist nur Zusammenfassungen) oder das Dossier unter research/topics/.
 dates:
   - { from: "2026-12-27", until: "2026-12-31", topic: fireworks, title: "Feuerwerk: Wie schütze ich Augen und Lunge?", occasion: "Silvester", checked: true, done: "2026-12-27" }
-  - { from: "2026-12-30", until: "2027-01-10", topic: body-weight, title: "Taille statt Waage: der bessere Vorsatz fürs neue Jahr", occasion: "Neujahr", checked: true }
-  - { from: "2027-01-15", until: "2027-01-25", topic: habit-building, title: "Vorsatz gebrochen: Wie fängt man wieder an?", occasion: "Vorsätze wackeln", checked: true }
+  - { from: "2026-12-30", until: "2027-01-10", topic: body-weight, title: "Vergiss die Waage: Warum dein Bauchumfang mehr verrät", occasion: "Neujahr", checked: true }
+  - { from: "2026-12-31", until: "2027-01-06", topic: vegan-month, title: "Vier Wochen vegan: Was dann in deinem Körper passiert", occasion: "Januar, viele probieren Veganes aus", checked: true }
+  - { from: "2027-01-15", until: "2027-01-25", topic: habit-building, title: "Vorsatz gebrochen? Gut so, jetzt zählt der zweite Start", occasion: "Vorsätze wackeln", checked: true }
   - { from: "2027-01-25", until: "2027-02-04", topic: eclipse-eyes, title: "Sonnenfinsternis 2027: Wie gefährlich ist der Blick in die Sonne?", occasion: "6. Februar, Chile, Argentinien, Uruguay", checked: true }
   - { from: "2027-02-01", until: "2027-02-12", topic: smartphone-breaks, title: "Weniger Handy: Was passiert nach zwei Wochen?", occasion: "Fastenzeit ab 10. Februar", checked: true }
   - { from: "2027-02-22", until: "2027-03-03", topic: hearing-vision, title: "Hörgerät früh oder spät: Was bringt es Ohr und Gehirn?", occasion: "Welttag des Hörens, 3. März", checked: true }
@@ -31,50 +33,59 @@ dates:
   - { from: "2027-11-08", until: "2027-11-21", topic: grief, title: "Kann man an gebrochenem Herzen sterben?", occasion: "Trauermonat November", checked: false }
   - { from: "2027-12-10", until: "2027-12-24", topic: social-connection, title: "Allein an den Feiertagen: Was hilft gegen Einsamkeit?", occasion: "Weihnachten", checked: true }
 queue:
-  - { topic: risk-in-years, title: "20 % weniger Risiko: Wie viele Jahre sind das wirklich?" }
-  - { topic: league-table, title: "Was verlängert mein Leben wirklich, und um wie viel?" }
-  - { topic: common-cold, title: "Was hilft wirklich gegen Erkältungen?" }
-  - { topic: liver-detox, title: "Leber entgiften im Januar: Was hilft der Leber wirklich?" }
-  - { topic: frontier-2026, title: "Neun Jahre Bewegungspost: Warum ein guter Rat so wenig bringt" }
-  - { topic: country-gap, title: "Warum leben Menschen in Spanien länger als in Deutschland?" }
-  - { topic: health-checkup, title: "Großer Check-up: Welche Werte lohnen sich?" }
-  - { topic: seasonal-mortality, title: "Warum sterben im milden Portugal mehr Menschen im Winter als in Finnland?" }
-  - { topic: back-pain, title: "Rückenschmerz: Was hilft, und was kann ich mir sparen?" }
-  - { topic: combination-response, title: "Ich trainiere, und nichts passiert: Spreche ich nicht darauf an?" }
-  - { topic: blood-glucose, title: "Diabetes vorbeugen: Was hilft, und um wie viele Jahre?" }
-  - { topic: leg-cramps, title: "Wadenkrämpfe: Was hilft, wenn Magnesium nicht hilft?" }
+  - { topic: exercise-enjoyment, title: "Sport macht mehr Spaß, als du glaubst. Dein Kopf irrt sich" }
+  - { topic: common-cold, title: "Erkältet? Was wirklich hilft und was du dir sparen kannst" }
+  - { topic: plant-protein-swap, title: "Wurst raus, Bohnen rein: ein kleiner Tausch mit viel Wirkung?" }
+  - { topic: back-pain, title: "Rücken kaputt? Geh los: Wie Gehen den nächsten Schub hinauszögert" }
+  - { topic: liver-detox, title: "Leber entgiften? Spar dir den Tee" }
+  - { topic: exercise-mood, title: "Raus aus dem Januartief: Warum schon Gehen die Stimmung hebt" }
+  - { topic: vegan-myths, title: "Vegan macht schwach? Sechs Vorurteile im Faktencheck" }
+  - { topic: daily-steps, title: "10.000 Schritte? Schon ab 6.000 wird es richtig gut" }
+  - { topic: constant-tiredness, title: "Immer müde? Diese Untersuchung lohnt sich, diese nicht" }
+  - { topic: climate-plate, title: "Ein Teller, zwei Gewinner: gut für dich und fürs Klima" }
+  - { topic: exercise-snacks, title: "Keine Zeit für Sport? Fang mit drei Treppen an" }
+  - { topic: coffee, title: "Kaffee: Herzgift oder Herzfreund?" }
+  - { topic: combination-response, title: "Du trainierst, und nichts passiert? Daran liegt es meistens" }
+  - { topic: vegan-lifespan, title: "Leben Veganer länger? Die ehrliche Antwort" }
+  - { topic: country-gap, title: "Warum Spanier länger leben als wir" }
+  - { topic: exercise-weight-loss, title: "Viel Sport, kaum abgenommen: Warum sich das Schwitzen trotzdem lohnt" }
+  - { topic: plant-milk, title: "Haferdrink statt Milch: Fehlt dir dann etwas?" }
+  - { topic: water-intake, title: "Zwei Liter am Tag? Woher die Regel kommt und wer sie braucht" }
+  - { topic: league-table, title: "Was dein Leben wirklich verlängert, und um wie viel" }
+  - { topic: knee-osteoarthritis, title: "Knie kaputt durch Joggen? Eher im Gegenteil" }
+  - { topic: sweeteners, title: "Cola light: besser oder schlimmer als Zucker?" }
+  - { topic: blood-glucose, title: "Diabetes aufhalten: Was dir Jahre schenken kann" }
+  - { topic: health-checkup, title: "Großer Check-up: Diese Werte lohnen sich, diese nicht" }
+  - { topic: critical-windows, title: "Mit 60 noch anfangen? Unbedingt, und zwar damit" }
+  - { topic: risk-in-years, title: "„20 % weniger Risiko“: So viele Jahre sind das wirklich" }
+  - { topic: sex-gap, title: "Warum Frauen länger leben, und was Männer sich abschauen können" }
+  - { topic: leg-cramps, title: "Wadenkrampf um drei Uhr nachts: Was hilft, wenn Magnesium versagt" }
+  - { topic: healthy-eating-budget, title: "Gesund essen für wenig Geld: Linsen schlagen Superfood" } # Vorarbeit: topics/optimal-diet/dossier-practice.md
   - { topic: life-expectancy-gains, title: "Wie Irland und Südkorea in 20 Jahren über vier Lebensjahre gewannen" }
-  - { topic: sex-gap, title: "Warum leben Frauen länger, und was können Männer daraus machen?" }
-  - { topic: exercise-weight-loss, title: "Warum nehme ich trotz Sport kaum ab?" }
   - { topic: cancer-screening, title: "Krebsfrüherkennung mit fairen Zahlen" }
-  - { topic: j-curves, title: "Zu viel des Guten: Wann stimmt das wirklich?" }
   - { topic: supplement-harms, title: "Welche Vitamine und Kräuterkapseln können krank machen?" }
   - { topic: sleep-apnea, title: "Schnarchen und Atemaussetzer: Was bringt die Behandlung?" }
   - { topic: underrated, title: "Vor der großen Operation: Was eine halbe Stunde Atemtraining bringt" }
   - { topic: vaccination, title: "Grippe und Herz: der unterschätzte Schutz" }
-  - { topic: coffee, title: "Ist Kaffee gesund, oder trinken Gesunde nur mehr Kaffee?" }
   - { topic: infections-ageing, title: "Welche Infektionen machen Jahre später krank?" }
-  - { topic: constant-tiredness, title: "Warum bin ich ständig müde, und welche Untersuchung lohnt sich?" }
-  - { topic: knee-osteoarthritis, title: "Knie kaputt durch Joggen?" }
-  - { topic: critical-windows, title: "Mit 60 noch anfangen: Wofür ist es zu spät?" }
   - { topic: ai-health-advice, title: "Kann ich eine KI nach meinen Beschwerden fragen?" }
   - { topic: social-connection, title: "Einsamkeit: Was hilft, und warum regelmäßig wichtiger ist als viel" }
-  - { topic: natural-experiments, title: "Fit mit 18, länger leben? Was Zwillinge darüber verraten" }
   - { topic: silent-inflammation, title: "Stille Entzündungen: Muss ich meinen CRP-Wert senken?" }
-  - { topic: healthy-eating-budget, title: "Ist gesund essen wirklich teurer?" } # Vorarbeit: topics/optimal-diet/dossier-practice.md
-  - { topic: trial-registry, title: "Was Anti-Aging-Studien wirklich messen" }
   - { topic: blood-lipids, title: "Cholesterin verstehen" }
   - { topic: retirement, title: "Macht der Ruhestand krank oder gesund?" }
   - { topic: protein, title: "Mehr Eiweiß im Alter: Bringt das auch ohne Training etwas?" } # Vorarbeit: topics/optimal-diet/dossier-macros.md
   - { topic: whole-body-mri, title: "Ganzkörper-MRT für Gesunde: Was findet man, und was passiert danach?" }
+  - { topic: frontier-2026, title: "Neun Jahre Bewegungspost: Warum ein guter Rat so wenig bringt" }
+  - { topic: seasonal-mortality, title: "Warum sterben im milden Portugal mehr Menschen im Winter als in Finnland?" }
+  - { topic: natural-experiments, title: "Fit mit 18, länger leben? Was Zwillinge darüber verraten" }
+  - { topic: trial-registry, title: "Was Anti-Aging-Studien wirklich messen" }
+  - { topic: j-curves, title: "Zu viel des Guten: Wann stimmt das wirklich?" }
   - { topic: balance-falls, title: "Stürze verhindern: Was wirklich schützt" } # Vorarbeit: topics/optimal-training/dossier-age.md
   - { topic: caregiver-health, title: "Macht Pflegen krank, oder leben pflegende Angehörige länger?" }
   - { topic: mouse-to-human, title: "„Forscher drehen das Altern zurück“: Fünf Fragen für die nächste Schlagzeile" }
-  - { topic: sweeteners, title: "Süßstoffe: besser oder schlechter als Zucker?" }
   - { topic: stress-mental-health, title: "Stress: Was hilft, und lebt man dann länger?" }
   - { topic: zone2-vs-intervals, title: "Zone 2 oder Intervalle: Was bringt mehr, wenn die Zeit knapp ist?" } # Vorarbeit: topics/optimal-training/dossier-endurance.md
   - { topic: oral-health, title: "Professionelle Zahnreinigung: Bringt sie etwas?" }
-  - { topic: water-intake, title: "Muss ich wirklich zwei Liter am Tag trinken?" }
   - { topic: bone-health, title: "Starke Knochen: Warum Kalziumtabletten wenig bringen" }
   - { topic: sedentary-time, title: "Hilft ein Stehschreibtisch?" }
   - { topic: pelvic-floor, title: "Urin verlieren beim Husten: Was bringt Beckenbodentraining?" }
@@ -82,7 +93,6 @@ queue:
   - { topic: recurrent-bladder-infection, title: "Blasenentzündung vorbeugen: Helfen Cranberry und viel trinken?" }
   - { topic: night-shift, title: "Nachtschicht: Was hilft, wenn du sie nicht vermeiden kannst?" }
   - { topic: collagen, title: "Kollagen: Wer hat die Studien bezahlt?" }
-  - { topic: exercise-snacks, title: "Reichen ein paar schnelle Minuten im Alltag?" }
   - { topic: nocturia, title: "Nachts ständig aufs Klo: Woran liegt es?" }
   - { topic: microplastics, title: "Mikroplastik im Körper: Wie sicher sind die Messungen?" }
   - { topic: multivitamins, title: "Lohnt sich eine Multivitamintablette am Tag?" }
@@ -95,7 +105,6 @@ queue:
   - { topic: psyllium, title: "Flohsamenschalen: Was kann der günstige Ballaststoff?" }
   - { topic: exercise-after-cancer, title: "Kann Bewegung nach einer Krebsbehandlung das Leben verlängern?" }
   - { topic: dog-ownership, title: "Leben Menschen mit Hund länger?" }
-  - { topic: plant-milk, title: "Haferdrink statt Milch: Fehlt dir dann etwas?" }
   - { topic: aortic-aneurysm-screening, title: "Einmal Ultraschall ab 65: Lohnt der Blick auf die Bauchschlagader?" }
   - { topic: age-beliefs, title: "Lebt länger, wer gut übers Altern denkt?" }
   - { topic: surgery-preparation, title: "OP-Termin in sechs Wochen: Was du bis dahin tun kannst" }

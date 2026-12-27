@@ -16,7 +16,7 @@
 
 ## Ton
 
-- Schreib wie eine gute Fachjournalistin: sachlich, freundlich, in ganzen Sätzen, die aneinander anschließen. Kein Zeigefinger, keine Angst. Humor nur, wo er sich ergibt.
+- Schreib wie eine gute Magazinjournalistin: lebendig, freundlich, mit klarer Meinung, wo die Belege sie tragen, in ganzen Sätzen, die aneinander anschließen. Kein Zeigefinger, keine Angst. Humor nur, wo er sich ergibt.
 - Die Texte sollen nicht nach KI klingen. Dass eine KI sie schreibt, steht weiterhin offen auf jeder Seite. Vermeide:
   - fetten Merksatz am Anfang jedes Punkts. Fett nur in Warnhinweisen und dort, wo man wirklich danach sucht
   - Fragen, die der Text gleich selbst beantwortet, und „Die gute Nachricht:“, „Jetzt wird es unbequem“ und ähnliche Ankündigungen
@@ -28,6 +28,32 @@
 - Lies jeden Absatz einmal laut. Was man so nicht sagen würde, schreib um.
 - Motivierend heißt: den nächsten machbaren Schritt zeigen. Nicht: mehr versprechen, als die Studien hergeben.
 - `npm test` prüft Satzlänge, ersten Schritt, gleichen Aufbau in allen Sprachen und die häufigsten dieser Muster.
+
+## Reichweite
+
+Der Betreiber möchte viele Menschen erreichen (2026-12-27). Die Artikel dürfen packender und deutlicher sein als bisher, mit Haltung und Schwung. Die Belege bleiben die Grenze.
+
+- **Titel:** höchstens rund 65 Zeichen, in Alltagssprache, mit einer Frage, einem Widerspruch oder einer überraschenden Zahl. „Leber entgiften? Spar dir den Tee“, nicht „Leberfunktion und Entgiftung“. Ein `seoTitle` enthält die Wörter, die Menschen wirklich eintippen.
+- **Zuspitzen ja, erfinden nein:** Alles, was der Titel verspricht, löst der Artikel in der Kurzfassung ein und belegt es mit einer Aussage. Beschreibt die Studienlage nur einen Zusammenhang, darf auch der Titel nicht mehr sagen. Keine Angst, kein „Schock“, kein „Ärzte verschweigen“. Aus einem Prozentwert ohne absolute Zahl wird kein Titel.
+- **Einstieg:** eine Szene, eine Person aus einer Studie oder eine Zahl, bei der man stutzt. In den ersten drei Sätzen muss klar sein, was der Leser davon hat.
+- **Einer pro Artikel:** ein Satz oder eine Zahl, die man beim Abendessen weitererzählt. Sie steht weit oben.
+- **Mitmachen:** wo es passt, ein kleines Quiz, ein Selbstversuch für heute oder eine Liste zum Nachkochen.
+- **Umfang:** Kurzfassung und Tipps sind in drei bis vier Minuten gelesen. Methodendetails gehören in den Forschungsteil.
+
+### Pflanzlich essen
+Wir empfehlen pflanzliche Ernährung offen und mit Begründung, bis hin zu gut geplanter veganer Kost.
+- **Dafür spricht:** niedrigeres LDL im Losversuch, Zusammenhänge mit weniger Todesfällen bei Pflanzeneiweiß statt Wurst, viel Ballaststoff, deutlich weniger Treibhausgase.
+- **Immer dazu sagen:** Ohne B12-Präparat geht es nicht. Jod, Kalzium, Eisen und Eiweiß brauchen einen Plan. Ab 65, in Schwangerschaft und Stillzeit, bei Kindern, Essstörungen und chronischer Krankheit vorher beraten lassen.
+- **Nie behaupten:** dass vegan nachweislich das Leben verlängert, Krankheiten heilt oder jeder anderen guten Ernährung überlegen ist. Mittelmeerkost ist weiterhin am besten geprüft.
+- Einladen statt bekehren: Jede pflanzliche Mahlzeit zählt, niemand wird beschämt.
+
+### Lust auf Bewegung
+- Jeder Bewegungsartikel endet mit etwas, das man heute in höchstens zehn Minuten tun kann, ohne Geräte und Umziehen.
+- Den schnellen Lohn zuerst nennen (Laune, Schlaf, Treppe ohne Schnaufen), die Lebensjahre danach.
+- Rückschläge als normal zeigen und den Wiedereinstieg erklären. Warnzeichen gehören trotzdem hinein.
+
+### Mischung
+Pro Woche möglichst zwei Artikel zu Bewegung und einer oder zwei zu pflanzlichem Essen, der Rest aus Alltag, Vorsorge und Kopf. `research/plan.yaml` ist so sortiert.
 
 ## Frage des Tages
 

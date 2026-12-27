@@ -7,7 +7,7 @@ const root = new URL('../site/src/content/articles/', import.meta.url);
 const articles = readdirSync(root).flatMap((lang) => readdirSync(new URL(`${lang}/`, root)).map((file) => {
   const text = readFileSync(new URL(`${lang}/${file}`, root), 'utf8');
   const [, front, body] = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
-  return { name: `${lang}/${file}`, lang, key: front.match(/^key: (.*)$/m)[1], topic: /^kind: topic$/m.test(front), body };
+  return { name: `${lang}/${file}`, lang, key: front.match(/^key: (.*)$/m)[1], topic: /^kind: topic$/m.test(front), titles: [...front.matchAll(/^(?:title|seoTitle|description): (.*)$/gm)].map((m) => m[1]).join('\n'), published: front.match(/^published: "(.*)"$/m)?.[1], title: front.match(/^title: "?(.*?)"?$/m)[1], body };
 }));
 const topics = articles.filter((a) => a.topic);
 const languages = [...new Set(articles.map((a) => a.lang))];
@@ -82,4 +82,18 @@ test('Texte vermeiden typische KI-Muster', () => {
     const lines = a.body.split('\n').filter((l) => l.trim());
     lines.forEach((l, i) => { if (l.startsWith('<Claim')) assert.doesNotMatch(lines[i - 1], /^[^#<].*[:?]$/, a.name); });
   }
+});
+
+test('Titel dürfen zuspitzen, aber nicht täuschen oder Angst machen', () => {
+  const bait = /(schock|verschweig|Geheimnis der Ärzte|Ärzte hassen|garantiert|\bheilt\b|tödliche Gefahr|nie wieder krank|shocking|doctors hate|they don.t want|guaranteed|\bcures?\b|impactante|garantizad|médicos odian|\bcura\b)/i;
+  const longerLife = /(vegan[^.?\n]*(verlängert|lebst du länger|leben länger[^?\n]*$)|vegan[^.?\n]*(makes you live longer|extends your life)|vegan[^.?\n]*alarga la vida)/im;
+  for (const a of topics) {
+    assert.doesNotMatch(a.titles, bait, a.name);
+    assert.doesNotMatch(a.titles, longerLife, a.name);
+    if (a.published > '2026-12-28') assert.ok(a.title.length <= 75, `${a.name}: Titel mit ${a.title.length} Zeichen`);
+  }
+});
+
+test('Artikel über vegane Ernährung nennen Vitamin B12', () => {
+  for (const a of topics.filter((x) => /vegan/i.test(x.title))) assert.match(a.body, /B12/, a.name);
 });
