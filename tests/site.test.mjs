@@ -95,7 +95,8 @@ check('Suchmaschinen: Adresse, Sprachfassungen und strukturierte Daten stimmen',
 
 test('Sitemap enthält genau die freigegebenen Seiten', () => {
   const urls = [...readFileSync(join(dist, 'sitemap-0.xml'), 'utf8').matchAll(/<loc>([^<]+)/g)].map((m) => m[1].replace(origin, ''));
-  assert.deepEqual(urls.sort(), ['/', ...indexable.map((p) => p.path)].sort());
+  // Die Startadresse fehlt absichtlich: Sie leitet nur zur passenden Sprache weiter.
+  assert.deepEqual(urls.sort(), indexable.map((p) => p.path).sort());
   const dated = [...readFileSync(join(dist, 'sitemap-0.xml'), 'utf8').matchAll(/<loc>[^<]+\/(was-wirkt|themen\/[^<]+|thesen)\/<\/loc>(<lastmod>)?/g)];
   assert.ok(dated.length >= 3 && dated.every((m) => m[2]), 'Übersichten brauchen ein Änderungsdatum, sonst erfahren Suchmaschinen nichts davon');
   assert.match(readFileSync(join(dist, 'robots.txt'), 'utf8'), /Sitemap: https:\/\/livelongwise\.com\/sitemap-index\.xml/);

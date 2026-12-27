@@ -26,7 +26,8 @@ export default defineConfig({
   build: { inlineStylesheets: 'always' },
   // Seiten mit noindex gehören nicht in die Sitemap.
   integrations: [mdx(), afterBuild(), sitemap({
-    filter: (url) => !/\/(impressum|legal-notice|datenschutz|privacy|aviso-legal|privacidad)\/$/.test(url),
+    // Ohne Rechtstexte (noindex) und ohne Startadresse, die nur zur passenden Sprache weiterleitet.
+    filter: (url) => new URL(url).pathname !== '/' && !/\/(impressum|legal-notice|datenschutz|privacy|aviso-legal|privacidad)\/$/.test(url),
     serialize: (item) => ({ ...item, lastmod: lastChange(new URL(item.url).pathname) }),
   })],
 });

@@ -13,7 +13,7 @@ const read = (p) => readFileSync(path(p), 'utf8');
 const page = (url) => parse(read(`site/dist${url}index.html`));
 const text = (el) => el.text.replace(/\s+/g, ' ').trim();
 const theses = readdirSync(path('data/theses')).map((f) => yaml(read(`data/theses/${f}`)));
-const urls = [...read('site/dist/sitemap-0.xml').matchAll(/<loc>([^<]+)/g)].map((m) => m[1].replace(origin, '')).filter((u) => u !== '/');
+const urls = [...read('site/dist/sitemap-0.xml').matchAll(/<loc>([^<]+)/g)].map((m) => m[1].replace(origin, ''));
 const special = {
   de: { theses: '/de/thesen/', findings: '/de/was-wirkt/', hubs: '/de/themen/' },
   en: { theses: '/en/theses/', findings: '/en/what-works/', hubs: '/en/topics/' },
