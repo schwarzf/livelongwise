@@ -1,0 +1,288 @@
+Hauptliste 36 ['AUS', 'AUT', 'BEL', 'BGR', 'CAN', 'CHE', 'CHL', 'CRI', 'CZE', 'DEU', 'DNK', 'ESP', 'EST', 'FIN', 'FRA', 'GBR', 'GRC', 'HRV', 'HUN', 'IRL', 'ISR', 'ITA', 'JPN', 'KOR', 'LTU', 'LVA', 'NLD', 'NOR', 'NZL', 'POL', 'PRT', 'ROU', 'SVK', 'SVN', 'SWE', 'USA']
+
+== Y65 10 Jahre, größter Zuwachs
+IRL 2000-2010 16.3->19.2  +2.93  Median 1.72 (n=34)  mehr +1.22  Verlust vorher 0.00 netto 2.93
+KOR 2000-2010 16.2->19.1  +2.82  Median 1.72 (n=34)  mehr +1.10  Verlust vorher 0.00 netto 2.82
+EST 2002-2012 15.1->17.6  +2.48  Median 1.65 (n=35)  mehr +0.83  Verlust vorher 0.00 netto 2.48
+SVN 2002-2012 16.7->19.1  +2.47  Median 1.65 (n=35)  mehr +0.82  Verlust vorher 0.00 netto 2.47
+FRA 2002-2012 19.2->21.4  +2.25  Median 1.65 (n=35)  mehr +0.60  Verlust vorher 0.02 netto 2.23
+FIN 1997-2007 17.0->19.2  +2.18  Median 1.68 (n=34)  mehr +0.51  Verlust vorher 0.00 netto 2.18
+JPN 1975-1985 15.1->17.3  +2.18  Median 0.85 (n=26)  mehr +1.33  Verlust vorher 0.00 netto 2.18
+AUS 1996-2006 17.8->19.9  +2.15  Median 1.66 (n=34)  mehr +0.49  Verlust vorher 0.00 netto 2.15
+PRT 2002-2012 17.5->19.6  +2.12  Median 1.65 (n=35)  mehr +0.47  Verlust vorher 0.00 netto 2.12
+ISR 1999-2009 17.7->19.8  +2.12  Median 1.74 (n=34)  mehr +0.38  Verlust vorher 0.00 netto 2.12
+ESP 2000-2010 18.6->20.7  +2.10  Median 1.72 (n=34)  mehr +0.38  Verlust vorher 0.00 netto 2.10
+CHL 1983-1993 14.4->16.5  +2.10  Median 1.03 (n=31)  mehr +1.07  Verlust vorher 0.00 netto 2.10
+NLD 2000-2010 17.3->19.4  +2.08  Median 1.72 (n=34)  mehr +0.37  Verlust vorher 0.00 netto 2.08
+GBR 2000-2010 17.3->19.4  +2.08  Median 1.72 (n=34)  mehr +0.37  Verlust vorher 0.00 netto 2.08
+
+== Y65 10 J., größter Vorsprung vor dem Median
+KOR 2005-2015 17.5->20.3  +2.77  Median 1.22 (n=36)  mehr +1.55  Verlust vorher 0.00 netto 2.77
+JPN 1975-1985 15.1->17.3  +2.18  Median 0.85 (n=26)  mehr +1.33  Verlust vorher 0.00 netto 2.18
+IRL 2000-2010 16.3->19.2  +2.93  Median 1.72 (n=34)  mehr +1.22  Verlust vorher 0.00 netto 2.93
+PRT 1975-1985 13.2->15.2  +1.92  Median 0.85 (n=26)  mehr +1.07  Verlust vorher 0.33 netto 1.58
+CHL 1983-1993 14.4->16.5  +2.10  Median 1.03 (n=31)  mehr +1.07  Verlust vorher 0.00 netto 2.10
+FIN 1972-1982 13.3->15.2  +1.98  Median 0.93 (n=25)  mehr +1.05  Verlust vorher 0.00 netto 1.98
+FRA 1981-1991 16.1->18.1  +2.00  Median 0.97 (n=29)  mehr +1.03  Verlust vorher 0.00 netto 2.00
+EST 2006-2016 15.8->17.9  +2.15  Median 1.13 (n=36)  mehr +1.02  Verlust vorher 0.00 netto 2.15
+ITA 1983-1993 15.6->17.6  +1.98  Median 1.03 (n=31)  mehr +0.95  Verlust vorher 0.00 netto 1.98
+AUS 1971-1981 14.2->15.9  +1.72  Median 0.80 (n=24)  mehr +0.92  Verlust vorher 0.00 netto 1.72
+
+== Y65 10 J., kleinster Zuwachs
+LTU 1974-1984 15.5->14.9  +-0.60  Median 0.92 (n=25)  mehr -1.52  Verlust vorher 0.00 netto -0.60
+EST 1983-1993 14.0->13.7  +-0.30  Median 1.03 (n=31)  mehr -1.33  Verlust vorher 0.10 netto -0.40
+ROU 1976-1986 13.9->13.7  +-0.22  Median 0.90 (n=27)  mehr -1.12  Verlust vorher 0.00 netto -0.22
+BGR 1987-1997 13.9->13.7  +-0.22  Median 1.13 (n=33)  mehr -1.35  Verlust vorher 0.70 netto -0.92
+HUN 1973-1983 13.5->13.3  +-0.18  Median 1.02 (n=25)  mehr -1.20  Verlust vorher 0.03 netto -0.22
+POL 1982-1992 14.4->14.3  +-0.10  Median 0.95 (n=29)  mehr -1.05  Verlust vorher 0.00 netto -0.10
+DNK 1984-1994 15.9->15.9  +0.02  Median 1.15 (n=31)  mehr -1.13  Verlust vorher 0.03 netto -0.02
+CZE 1972-1982 12.9->13.1  +0.15  Median 0.93 (n=25)  mehr -0.78  Verlust vorher 0.37 netto -0.22
+SVK 1973-1983 13.8->14.0  +0.18  Median 1.02 (n=25)  mehr -0.83  Verlust vorher 0.32 netto -0.13
+GRC 1974-1984 16.0->16.4  +0.35  Median 0.92 (n=25)  mehr -0.57  Verlust vorher 0.00 netto 0.35
+
+== Y65 M 10 J.
+IRL 2000-2010 14.6->17.7  +3.10  Median 1.87 (n=34)  mehr +1.23  Verlust vorher 0.00 netto 3.10
+SVN 2003-2013 14.6->17.3  +2.67  Median 1.70 (n=36)  mehr +0.97  Verlust vorher 0.00 netto 2.67
+KOR 2006-2016 15.8->18.4  +2.63  Median 1.28 (n=36)  mehr +1.35  Verlust vorher 0.00 netto 2.63
+AUS 1996-2006 15.9->18.3  +2.43  Median 1.80 (n=34)  mehr +0.63  Verlust vorher 0.00 netto 2.43
+NLD 2002-2012 15.7->18.1  +2.43  Median 1.80 (n=35)  mehr +0.63  Verlust vorher 0.00 netto 2.43
+GBR 1998-2008 15.2->17.5  +2.37  Median 1.88 (n=34)  mehr +0.48  Verlust vorher 0.00 netto 2.37
+
+== Y65 F 10 J.
+KOR 2000-2010 18.2->21.3  +3.07  Median 1.68 (n=34)  mehr +1.38  Verlust vorher 0.00 netto 3.07
+EST 2002-2012 17.4->20.2  +2.80  Median 1.70 (n=35)  mehr +1.10  Verlust vorher 0.00 netto 2.80
+IRL 1999-2009 17.8->20.6  +2.80  Median 1.72 (n=34)  mehr +1.08  Verlust vorher 0.00 netto 2.80
+FIN 1972-1982 14.8->17.4  +2.60  Median 1.13 (n=25)  mehr +1.47  Verlust vorher 0.00 netto 2.60
+JPN 1992-2002 20.4->22.9  +2.53  Median 1.42 (n=34)  mehr +1.12  Verlust vorher 0.00 netto 2.53
+PRT 1973-1983 14.2->16.6  +2.37  Median 1.17 (n=25)  mehr +1.20  Verlust vorher 0.47 netto 1.90
+
+== Y60 10 Jahre, größter Zuwachs
+KOR 2000-2010 20.1->23.3  +3.15  Median 1.83 (n=34)  mehr +1.33  Verlust vorher 0.00 netto 3.15
+IRL 1999-2009 20.0->23.1  +3.13  Median 1.85 (n=34)  mehr +1.28  Verlust vorher 0.00 netto 3.13
+EST 2002-2012 18.4->21.2  +2.78  Median 1.73 (n=35)  mehr +1.05  Verlust vorher 0.00 netto 2.78
+SVN 2002-2012 20.5->23.1  +2.63  Median 1.73 (n=35)  mehr +0.90  Verlust vorher 0.00 netto 2.63
+JPN 1973-1983 18.6->20.9  +2.37  Median 1.03 (n=25)  mehr +1.33  Verlust vorher 0.00 netto 2.37
+CHL 1983-1993 17.9->20.2  +2.37  Median 1.23 (n=31)  mehr +1.13  Verlust vorher 0.00 netto 2.37
+AUS 1996-2006 21.8->24.1  +2.35  Median 1.83 (n=34)  mehr +0.52  Verlust vorher 0.00 netto 2.35
+FRA 2002-2012 23.2->25.5  +2.30  Median 1.73 (n=35)  mehr +0.57  Verlust vorher 0.02 netto 2.28
+ISR 1999-2009 21.7->24.0  +2.28  Median 1.85 (n=34)  mehr +0.43  Verlust vorher 0.00 netto 2.28
+GBR 2000-2010 21.2->23.5  +2.27  Median 1.83 (n=34)  mehr +0.44  Verlust vorher 0.00 netto 2.27
+FIN 1997-2007 21.0->23.2  +2.25  Median 1.81 (n=34)  mehr +0.44  Verlust vorher 0.00 netto 2.25
+NLD 2000-2010 21.4->23.6  +2.23  Median 1.83 (n=34)  mehr +0.41  Verlust vorher 0.00 netto 2.23
+ITA 1984-1994 19.5->21.7  +2.22  Median 1.35 (n=31)  mehr +0.87  Verlust vorher 0.00 netto 2.22
+PRT 2002-2012 21.6->23.8  +2.20  Median 1.73 (n=35)  mehr +0.47  Verlust vorher 0.00 netto 2.20
+
+== Y65 15 Jahre, größter Zuwachs
+KOR 2000-2015 16.2->20.3  +4.05  Median 2.14 (n=34)  mehr +1.91  Verlust vorher 0.00 netto 4.05
+IRL 1996-2011 15.6->19.3  +3.73  Median 2.46 (n=34)  mehr +1.28  Verlust vorher 0.00 netto 3.73
+SVN 1994-2009 15.4->18.6  +3.20  Median 2.39 (n=34)  mehr +0.81  Verlust vorher 0.00 netto 3.20
+JPN 1973-1988 14.7->17.9  +3.18  Median 1.48 (n=25)  mehr +1.70  Verlust vorher 0.00 netto 3.18
+EST 1997-2012 14.4->17.6  +3.17  Median 2.40 (n=34)  mehr +0.77  Verlust vorher 0.00 netto 3.17
+FIN 1992-2007 16.1->19.2  +3.10  Median 2.38 (n=34)  mehr +0.73  Verlust vorher 0.00 netto 3.10
+PRT 1997-2012 16.6->19.6  +2.98  Median 2.40 (n=34)  mehr +0.58  Verlust vorher 0.00 netto 2.98
+GBR 1996-2011 16.5->19.5  +2.93  Median 2.46 (n=34)  mehr +0.48  Verlust vorher 0.00 netto 2.93
+ISR 1987-2002 15.7->18.6  +2.88  Median 1.83 (n=33)  mehr +1.05  Verlust vorher 0.05 netto 2.83
+ITA 1985-2000 15.9->18.7  +2.82  Median 1.93 (n=32)  mehr +0.88  Verlust vorher 0.00 netto 2.82
+AUT 1992-2007 16.4->19.2  +2.80  Median 2.38 (n=34)  mehr +0.42  Verlust vorher 0.00 netto 2.80
+AUS 1995-2010 17.6->20.4  +2.77  Median 2.45 (n=34)  mehr +0.32  Verlust vorher 0.00 netto 2.77
+CHL 1986-2001 15.0->17.7  +2.75  Median 2.00 (n=33)  mehr +0.75  Verlust vorher 0.00 netto 2.75
+POL 1996-2011 14.8->17.5  +2.73  Median 2.46 (n=34)  mehr +0.28  Verlust vorher 0.00 netto 2.73
+
+== Y65 15 J., größter Vorsprung vor dem Median
+KOR 2001-2016 16.4->20.5  +4.05  Median 2.05 (n=34)  mehr +2.00  Verlust vorher 0.00 netto 4.05
+JPN 1971-1986 14.4->17.6  +3.17  Median 1.22 (n=24)  mehr +1.95  Verlust vorher 0.00 netto 3.17
+FRA 1978-1993 15.8->18.4  +2.58  Median 1.28 (n=27)  mehr +1.30  Verlust vorher 0.00 netto 2.58
+IRL 1999-2014 16.1->19.6  +3.50  Median 2.22 (n=34)  mehr +1.28  Verlust vorher 0.00 netto 3.50
+PRT 1973-1988 13.1->15.7  +2.65  Median 1.48 (n=25)  mehr +1.17  Verlust vorher 0.52 netto 2.13
+ITA 1978-1993 15.1->17.6  +2.43  Median 1.28 (n=27)  mehr +1.15  Verlust vorher 0.00 netto 2.43
+CHE 1971-1986 14.9->17.3  +2.32  Median 1.22 (n=24)  mehr +1.10  Verlust vorher 0.00 netto 2.32
+AUS 1971-1986 14.2->16.5  +2.30  Median 1.22 (n=24)  mehr +1.08  Verlust vorher 0.00 netto 2.30
+ISR 1987-2002 15.7->18.6  +2.88  Median 1.83 (n=33)  mehr +1.05  Verlust vorher 0.05 netto 2.83
+CHL 1983-1998 14.4->17.1  +2.70  Median 1.67 (n=31)  mehr +1.03  Verlust vorher 0.00 netto 2.70
+
+== Y65 15 J., kleinster Zuwachs
+LTU 1979-1994 15.1->14.8  +-0.35  Median 1.45 (n=27)  mehr -1.80  Verlust vorher 0.42 netto -0.77
+BGR 1982-1997 13.8->13.7  +-0.17  Median 1.67 (n=29)  mehr -1.83  Verlust vorher 0.75 netto -0.92
+EST 1978-1993 13.9->13.7  +-0.13  Median 1.28 (n=27)  mehr -1.42  Verlust vorher 0.27 netto -0.40
+ROU 1978-1993 13.9->14.0  +0.03  Median 1.28 (n=27)  mehr -1.25  Verlust vorher 0.00 netto 0.03
+POL 1973-1988 14.2->14.2  +0.08  Median 1.48 (n=25)  mehr -1.40  Verlust vorher 0.00 netto 0.08
+DNK 1978-1993 15.8->16.0  +0.15  Median 1.28 (n=27)  mehr -1.13  Verlust vorher 0.00 netto 0.15
+HUN 1971-1986 13.3->13.5  +0.22  Median 1.22 (n=24)  mehr -1.00  Verlust vorher 0.22 netto 0.00
+SVK 1976-1991 13.8->14.2  +0.32  Median 1.58 (n=27)  mehr -1.27  Verlust vorher 0.23 netto 0.08
+CZE 1971-1986 12.8->13.2  +0.42  Median 1.22 (n=24)  mehr -0.80  Verlust vorher 0.43 netto -0.02
+GRC 1971-1986 15.9->16.4  +0.45  Median 1.22 (n=24)  mehr -0.77  Verlust vorher 0.00 netto 0.45
+
+== Y65 M 15 J.
+IRL 1996-2011 13.8->17.8  +4.00  Median 2.67 (n=34)  mehr +1.33  Verlust vorher 0.00 netto 4.00
+KOR 2001-2016 14.5->18.4  +3.90  Median 2.20 (n=34)  mehr +1.70  Verlust vorher 0.00 netto 3.90
+GBR 1996-2011 14.8->18.2  +3.40  Median 2.67 (n=34)  mehr +0.73  Verlust vorher 0.00 netto 3.40
+SVN 1999-2014 14.1->17.4  +3.30  Median 2.45 (n=34)  mehr +0.85  Verlust vorher 0.00 netto 3.30
+AUS 1996-2011 15.9->19.0  +3.17  Median 2.67 (n=34)  mehr +0.50  Verlust vorher 0.00 netto 3.17
+NZL 1991-2006 14.8->17.9  +3.13  Median 2.30 (n=34)  mehr +0.83  Verlust vorher 0.00 netto 3.13
+
+== Y65 F 15 J.
+KOR 2000-2015 18.2->22.4  +4.23  Median 1.93 (n=34)  mehr +2.30  Verlust vorher 0.00 netto 4.23
+EST 1997-2012 16.5->20.2  +3.70  Median 2.20 (n=34)  mehr +1.50  Verlust vorher 0.00 netto 3.70
+JPN 1973-1988 16.2->19.7  +3.57  Median 1.63 (n=25)  mehr +1.93  Verlust vorher 0.00 netto 3.57
+IRL 1995-2010 17.3->20.8  +3.47  Median 2.33 (n=34)  mehr +1.13  Verlust vorher 0.00 netto 3.47
+SVN 1994-2009 17.3->20.7  +3.33  Median 2.28 (n=34)  mehr +1.05  Verlust vorher 0.00 netto 3.33
+POL 1996-2011 16.6->19.7  +3.13  Median 2.22 (n=34)  mehr +0.92  Verlust vorher 0.00 netto 3.13
+
+== Y60 15 Jahre, größter Zuwachs
+KOR 2000-2015 20.1->24.6  +4.48  Median 2.35 (n=34)  mehr +2.13  Verlust vorher 0.00 netto 4.48
+IRL 1996-2011 19.5->23.5  +4.00  Median 2.63 (n=34)  mehr +1.37  Verlust vorher 0.00 netto 4.00
+SVN 1994-2009 19.0->22.6  +3.58  Median 2.59 (n=34)  mehr +0.99  Verlust vorher 0.00 netto 3.58
+EST 1997-2012 17.7->21.2  +3.58  Median 2.62 (n=34)  mehr +0.97  Verlust vorher 0.03 netto 3.55
+JPN 1971-1986 18.1->21.6  +3.48  Median 1.42 (n=24)  mehr +2.07  Verlust vorher 0.00 netto 3.48
+FIN 1992-2007 19.9->23.2  +3.30  Median 2.55 (n=33)  mehr +0.75  Verlust vorher 0.00 netto 3.30
+GBR 1996-2011 20.4->23.6  +3.18  Median 2.63 (n=34)  mehr +0.55  Verlust vorher 0.00 netto 3.18
+ISR 1994-2009 20.8->24.0  +3.17  Median 2.59 (n=34)  mehr +0.57  Verlust vorher 0.00 netto 3.17
+ITA 1985-2000 19.7->22.9  +3.17  Median 2.17 (n=32)  mehr +1.00  Verlust vorher 0.00 netto 3.17
+PRT 1997-2012 20.6->23.8  +3.13  Median 2.62 (n=34)  mehr +0.52  Verlust vorher 0.00 netto 3.13
+CHL 1986-2001 18.5->21.6  +3.08  Median 2.25 (n=33)  mehr +0.83  Verlust vorher 0.00 netto 3.08
+NZL 1987-2002 19.5->22.6  +3.07  Median 2.07 (n=33)  mehr +1.00  Verlust vorher 0.00 netto 3.07
+AUT 1992-2007 20.2->23.3  +3.02  Median 2.55 (n=33)  mehr +0.47  Verlust vorher 0.00 netto 3.02
+AUS 1996-2011 21.8->24.8  +3.00  Median 2.63 (n=34)  mehr +0.37  Verlust vorher 0.00 netto 3.00
+
+== Y65 20 Jahre, größter Zuwachs
+KOR 1998-2018 16.0->20.9  +4.92  Median 2.65 (n=34)  mehr +2.27  Verlust vorher 0.00 netto 4.92
+IRL 1998-2018 15.9->20.2  +4.30  Median 2.65 (n=34)  mehr +1.65  Verlust vorher 0.00 netto 4.30
+SVN 1993-2013 15.3->19.2  +3.97  Median 2.97 (n=34)  mehr +1.00  Verlust vorher 0.00 netto 3.97
+EST 1994-2014 13.8->17.7  +3.92  Median 2.91 (n=34)  mehr +1.01  Verlust vorher 0.38 netto 3.53
+JPN 1971-1991 14.4->18.2  +3.82  Median 1.94 (n=24)  mehr +1.88  Verlust vorher 0.00 netto 3.82
+PRT 1992-2012 15.9->19.6  +3.72  Median 3.05 (n=34)  mehr +0.67  Verlust vorher 0.00 netto 3.72
+FIN 1992-2012 16.1->19.8  +3.68  Median 3.05 (n=34)  mehr +0.63  Verlust vorher 0.00 netto 3.68
+ISR 1987-2007 15.7->19.4  +3.67  Median 3.00 (n=33)  mehr +0.67  Verlust vorher 0.05 netto 3.62
+NZL 1986-2006 15.6->19.3  +3.65  Median 2.97 (n=33)  mehr +0.68  Verlust vorher 0.00 netto 3.65
+CZE 1990-2010 13.6->17.2  +3.63  Median 3.10 (n=33)  mehr +0.53  Verlust vorher 0.00 netto 3.63
+CHL 1983-2003 14.4->17.9  +3.57  Median 2.60 (n=31)  mehr +0.97  Verlust vorher 0.00 netto 3.57
+GBR 1992-2012 16.0->19.6  +3.52  Median 3.05 (n=34)  mehr +0.47  Verlust vorher 0.00 netto 3.52
+ITA 1981-2001 15.4->18.9  +3.50  Median 2.37 (n=29)  mehr +1.13  Verlust vorher 0.00 netto 3.50
+AUT 1986-2006 15.5->19.0  +3.45  Median 2.97 (n=33)  mehr +0.48  Verlust vorher 0.00 netto 3.45
+
+== Y65 20 J., größter Vorsprung vor dem Median
+KOR 1998-2018 16.0->20.9  +4.92  Median 2.65 (n=34)  mehr +2.27  Verlust vorher 0.00 netto 4.92
+JPN 1974-1994 14.9->18.7  +3.82  Median 1.83 (n=25)  mehr +1.98  Verlust vorher 0.00 netto 3.82
+IRL 1998-2018 15.9->20.2  +4.30  Median 2.65 (n=34)  mehr +1.65  Verlust vorher 0.00 netto 4.30
+FRA 1974-1994 15.2->18.5  +3.33  Median 1.83 (n=25)  mehr +1.50  Verlust vorher 0.00 netto 3.33
+ITA 1976-1996 14.7->18.0  +3.35  Median 2.00 (n=27)  mehr +1.35  Verlust vorher 0.00 netto 3.35
+PRT 1974-1994 13.1->16.2  +3.17  Median 1.83 (n=25)  mehr +1.33  Verlust vorher 0.50 netto 2.67
+AUS 1971-1991 14.2->17.2  +3.03  Median 1.94 (n=24)  mehr +1.09  Verlust vorher 0.00 netto 3.03
+BEL 1974-1994 14.0->16.9  +2.90  Median 1.83 (n=25)  mehr +1.07  Verlust vorher 0.00 netto 2.90
+EST 1994-2014 13.8->17.7  +3.92  Median 2.91 (n=34)  mehr +1.01  Verlust vorher 0.38 netto 3.53
+SVN 1993-2013 15.3->19.2  +3.97  Median 2.97 (n=34)  mehr +1.00  Verlust vorher 0.00 netto 3.97
+
+== Y65 20 J., kleinster Zuwachs
+LTU 1974-1994 15.5->14.8  +-0.77  Median 1.83 (n=25)  mehr -2.60  Verlust vorher 0.00 netto -0.77
+EST 1973-1993 14.1->13.7  +-0.40  Median 1.98 (n=25)  mehr -2.38  Verlust vorher 0.00 netto -0.40
+BGR 1977-1997 13.7->13.7  +-0.05  Median 2.07 (n=27)  mehr -2.12  Verlust vorher 0.87 netto -0.92
+ROU 1976-1996 13.9->13.9  +0.00  Median 2.00 (n=27)  mehr -2.00  Verlust vorher 0.00 netto 0.00
+POL 1973-1993 14.2->14.5  +0.30  Median 1.98 (n=25)  mehr -1.68  Verlust vorher 0.00 netto 0.30
+HUN 1973-1993 13.5->13.8  +0.33  Median 1.98 (n=25)  mehr -1.65  Verlust vorher 0.03 netto 0.30
+DNK 1976-1996 15.7->16.1  +0.40  Median 2.00 (n=27)  mehr -1.60  Verlust vorher 0.00 netto 0.40
+SVK 1972-1992 13.7->14.2  +0.53  Median 2.03 (n=25)  mehr -1.50  Verlust vorher 0.40 netto 0.13
+CZE 1971-1991 12.8->13.8  +0.97  Median 1.94 (n=24)  mehr -0.98  Verlust vorher 0.43 netto 0.53
+GRC 1971-1991 15.9->16.9  +1.02  Median 1.94 (n=24)  mehr -0.92  Verlust vorher 0.00 netto 1.02
+
+== Y65 M 20 J.
+KOR 1998-2018 14.0->18.8  +4.83  Median 3.03 (n=34)  mehr +1.80  Verlust vorher 0.00 netto 4.83
+IRL 1998-2018 14.1->18.9  +4.80  Median 3.03 (n=34)  mehr +1.77  Verlust vorher 0.00 netto 4.80
+NZL 1986-2006 13.7->17.9  +4.20  Median 3.03 (n=33)  mehr +1.17  Verlust vorher 0.00 netto 4.20
+GBR 1992-2012 14.2->18.3  +4.10  Median 3.25 (n=34)  mehr +0.85  Verlust vorher 0.00 netto 4.10
+SVN 1994-2014 13.5->17.4  +3.90  Median 3.13 (n=34)  mehr +0.77  Verlust vorher 0.00 netto 3.90
+AUS 1988-2008 14.7->18.6  +3.87  Median 3.10 (n=33)  mehr +0.77  Verlust vorher 0.00 netto 3.87
+
+== Y65 F 20 J.
+KOR 1998-2018 18.0->23.0  +5.00  Median 2.53 (n=34)  mehr +2.47  Verlust vorher 0.00 netto 5.00
+JPN 1981-2001 18.0->22.7  +4.70  Median 2.27 (n=29)  mehr +2.43  Verlust vorher 0.00 netto 4.70
+EST 1993-2013 15.8->20.2  +4.40  Median 2.72 (n=34)  mehr +1.68  Verlust vorher 0.17 netto 4.23
+SVN 1992-2012 17.1->21.2  +4.13  Median 2.88 (n=34)  mehr +1.25  Verlust vorher 0.00 netto 4.13
+IRL 1990-2010 16.8->20.8  +3.97  Median 2.97 (n=33)  mehr +1.00  Verlust vorher 0.00 netto 3.97
+PRT 1992-2012 17.5->21.5  +3.97  Median 2.88 (n=34)  mehr +1.08  Verlust vorher 0.00 netto 3.97
+
+== Y60 20 Jahre, größter Zuwachs
+KOR 1998-2018 19.8->25.3  +5.55  Median 2.87 (n=34)  mehr +2.68  Verlust vorher 0.00 netto 5.55
+IRL 1998-2018 19.8->24.4  +4.63  Median 2.87 (n=34)  mehr +1.76  Verlust vorher 0.00 netto 4.63
+EST 1994-2014 16.8->21.4  +4.53  Median 3.14 (n=34)  mehr +1.39  Verlust vorher 0.85 netto 3.68
+SVN 1992-2012 18.7->23.1  +4.43  Median 3.33 (n=33)  mehr +1.10  Verlust vorher 0.08 netto 4.35
+JPN 1971-1991 18.1->22.3  +4.18  Median 2.13 (n=24)  mehr +2.05  Verlust vorher 0.00 netto 4.18
+NZL 1986-2006 19.3->23.4  +4.12  Median 3.27 (n=33)  mehr +0.85  Verlust vorher 0.00 netto 4.12
+CZE 1990-2010 17.0->21.0  +4.00  Median 3.32 (n=33)  mehr +0.68  Verlust vorher 0.00 netto 4.00
+ISR 1987-2007 19.6->23.6  +3.98  Median 3.23 (n=33)  mehr +0.75  Verlust vorher 0.02 netto 3.97
+FIN 1989-2009 19.5->23.5  +3.98  Median 3.32 (n=33)  mehr +0.67  Verlust vorher 0.00 netto 3.98
+PRT 1992-2012 19.8->23.8  +3.97  Median 3.33 (n=33)  mehr +0.63  Verlust vorher 0.00 netto 3.97
+CHL 1983-2003 17.9->21.8  +3.95  Median 2.95 (n=31)  mehr +1.00  Verlust vorher 0.00 netto 3.95
+ITA 1981-2001 19.1->23.0  +3.92  Median 2.73 (n=30)  mehr +1.19  Verlust vorher 0.00 netto 3.92
+GBR 1990-2010 19.6->23.5  +3.88  Median 3.32 (n=33)  mehr +0.57  Verlust vorher 0.00 netto 3.88
+AUS 1988-2008 20.6->24.4  +3.78  Median 3.18 (n=33)  mehr +0.60  Verlust vorher 0.00 netto 3.78
+
+== Aufholeffekt: Korrelation Startwert/Zuwachs
+1971 1991 24 0.04
+1998 2018 34 -0.1
+1991 2011 34 0.04
+
+== Mitte 1998 bis Mitte 2018 nach Geschlecht und Alter; e0 dazu
+AUS 1998-2018 e65 M 3.5 F 2.5 e0 B 4.1 | 2010-2018 e65 B 0.8 | 1971-91 B 3.0
+AUT 1998-2018 e65 M 2.9 F 2.2 e0 B 4.0 | 2010-2018 e65 B 0.3 | 1971-91 B 2.8
+BEL 1998-2018 e65 M 3.1 F 2.1 e0 B 4.0 | 2010-2018 e65 B 0.5 | 1971-91 B 2.8
+BGR 1998-2018 e65 M 1.5 F 2.8 e0 B 3.8 | 2010-2018 e65 B 0.4 | 1971-91 B 0.2
+CAN 1998-2018 e65 M 3.1 F 2.2 e0 B 3.3 | 2010-2018 e65 B 0.6 | 1971-91 B -
+CHE 1998-2018 e65 M 3.2 F 1.9 e0 B 4.0 | 2010-2018 e65 B 0.5 | 1971-91 B 2.8
+CHL 1998-2018 e65 M 3.3 F 2.9 e0 B 4.7 | 2010-2018 e65 B 1.3 | 1971-91 B -
+CRI 1998-2018 e65 M 1.6 F 1.9 e0 B 3.1 | 2010-2018 e65 B 0.4 | 1971-91 B -
+CZE 1998-2018 e65 M 2.7 F 2.9 e0 B 4.5 | 2010-2018 e65 B 0.8 | 1971-91 B 1.0
+DEU 1998-2018 e65 M 2.6 F 1.9 e0 B 3.4 | 2010-2018 e65 B 0.2 | 1971-91 B 2.5
+DNK 1998-2018 e65 M 3.3 F 2.7 e0 B 4.8 | 2010-2018 e65 B 1.1 | 1971-91 B 0.8
+ESP 1998-2018 e65 M 3.0 F 2.7 e0 B 4.4 | 2010-2018 e65 B 0.4 | 1971-91 B -
+EST 1998-2018 e65 M 3.1 F 3.8 e0 B 8.2 | 2010-2018 e65 B 1.0 | 1971-91 B 0.0
+FIN 1998-2018 e65 M 3.3 F 2.6 e0 B 4.4 | 2010-2018 e65 B 0.6 | 1971-91 B -
+FRA 1998-2018 e65 M 3.0 F 2.2 e0 B 3.8 | 2010-2018 e65 B 0.2 | 1971-91 B 3.2
+GBR 1998-2018 e65 M 3.5 F 2.5 e0 B 4.0 | 2010-2018 e65 B 0.5 | 1971-91 B -
+GRC 1998-2018 e65 M 1.6 F 2.4 e0 B 2.9 | 2010-2018 e65 B 0.3 | 1971-91 B 1.0
+HRV 1998-2018 e65 M - F - e0 B - | 2010-2018 e65 B 0.8 | 1971-91 B -
+HUN 1998-2018 e65 M 1.9 F 2.0 e0 B 4.9 | 2010-2018 e65 B 0.2 | 1971-91 B 0.4
+IRL 1998-2018 e65 M 4.8 F 3.8 e0 B 6.0 | 2010-2018 e65 B 1.0 | 1971-91 B -
+ISR 1998-2018 e65 M 3.1 F 3.4 e0 B 4.5 | 2010-2018 e65 B 0.8 | 1971-91 B -
+ITA 1998-2018 e65 M 3.0 F 2.1 e0 B 3.9 | 2010-2018 e65 B 0.7 | 1971-91 B -
+JPN 1998-2018 e65 M 2.7 F 2.6 e0 B 3.8 | 2010-2018 e65 B 0.8 | 1971-91 B 3.8
+KOR 1998-2018 e65 M 4.8 F 5.0 e0 B 7.8 | 2010-2018 e65 B 1.8 | 1971-91 B 2.2
+LTU 1998-2018 e65 M 1.1 F 2.0 e0 B 4.4 | 2010-2018 e65 B 0.5 | 1971-91 B 0.0
+LVA 1998-2018 e65 M - F - e0 B - | 2010-2018 e65 B 0.8 | 1971-91 B -
+NLD 1998-2018 e65 M 3.5 F 1.8 e0 B 3.9 | 2010-2018 e65 B 0.5 | 1971-91 B 2.1
+NOR 1998-2018 e65 M 3.6 F 2.1 e0 B 4.4 | 2010-2018 e65 B 0.9 | 1971-91 B 1.5
+NZL 1998-2018 e65 M 3.3 F 2.2 e0 B 4.0 | 2010-2018 e65 B 0.7 | 1971-91 B 2.3
+POL 1998-2018 e65 M 2.6 F 3.0 e0 B 4.7 | 2010-2018 e65 B 0.6 | 1971-91 B 0.5
+PRT 1998-2018 e65 M 3.5 F 3.6 e0 B 5.6 | 2010-2018 e65 B 1.0 | 1971-91 B 2.5
+ROU 1998-2018 e65 M 1.8 F 2.9 e0 B 5.4 | 2010-2018 e65 B 0.5 | 1971-91 B 0.5
+SVK 1998-2018 e65 M 2.5 F 2.6 e0 B 4.4 | 2010-2018 e65 B 1.2 | 1971-91 B 0.6
+SVN 1998-2018 e65 M 3.6 F 3.3 e0 B 5.8 | 2010-2018 e65 B 0.7 | 1971-91 B -
+SWE 1998-2018 e65 M 2.8 F 1.6 e0 B 3.2 | 2010-2018 e65 B 0.7 | 1971-91 B 1.8
+USA 1998-2018 e65 M 2.1 F 1.5 e0 B 2.1 | 2010-2018 e65 B 0.4 | 1971-91 B 2.1
+
+== Einzelwerte e65 M/F
+KOR 1960:-/- 1970:10.2/14.9 1980:10.6/15.6 1990:12.6/16.7 1995:13.4/17.5 2000:14.3/18.2 2005:15.5/19.6 2010:16.8/21.2 2015:18.2/22.4 2019:19.1/23.4 2021:19.3/23.7 2022:18.6/22.8 2023:19.2/23.6 2024:19.5/23.7
+JPN 1960:11.6/14.1 1970:12.5/15.3 1980:14.6/17.7 1990:16.2/20.0 1995:16.5/20.9 2000:17.5/22.4 2005:18.1/23.2 2010:18.7/23.8 2015:19.4/24.2 2019:19.8/24.6 2021:19.9/24.7 2022:19.4/24.3 2023:19.5/24.4 2024:19.5/24.4
+IRL 1960:12.6/14.4 1970:12.4/15.0 1980:12.6/15.7 1990:13.3/17.0 1995:13.5/17.2 2000:14.6/18.0 2005:16.5/19.7 2010:17.7/20.8 2015:18.3/20.9 2019:19.1/21.7 2021:18.8/21.5 2022:19.1/21.4 2023:19.4/21.8 2024:19.8/22.2
+DNK 1960:13.7/15.3 1970:13.7/16.7 1980:13.6/17.7 1990:14.0/17.9 1995:14.1/17.6 2000:15.2/18.3 2005:16.1/19.1 2010:17.0/19.7 2015:17.9/20.6 2019:18.3/21.0 2021:18.2/20.9 2022:18.1/20.7 2023:18.3/21.1 2024:18.7/21.3
+FIN 1960:11.5/13.7 1970:-/- 1980:12.6/17.0 1990:13.8/17.8 1995:14.6/18.7 2000:15.5/19.5 2005:16.8/21.0 2010:17.5/21.5 2015:18.1/21.6 2019:18.6/22.1 2021:18.4/22.0 2022:17.9/21.3 2023:18.3/21.7 2024:18.7/22.2
+EST 1960:12.3/15.5 1970:12.1/15.5 1980:11.8/15.6 1990:12.0/15.8 1995:11.9/16.1 2000:12.7/17.1 2005:13.1/18.1 2010:14.3/19.5 2015:15.3/20.3 2019:15.7/20.8 2021:14.5/19.6 2022:15.2/20.4 2023:15.9/21.1 2024:16.3/21.3
+CZE 1960:12.4/14.6 1970:11.0/14.3 1980:11.2/14.4 1990:11.7/15.3 1995:12.7/16.2 2000:13.7/17.2 2005:14.4/17.7 2010:15.5/19.0 2015:15.8/19.3 2019:16.3/20.0 2021:14.5/18.6 2022:16.0/19.7 2023:16.7/20.4 2024:16.9/20.6
+USA 1960:12.8/15.8 1970:13.1/17.0 1980:14.1/18.3 1990:15.1/18.9 1995:15.6/18.9 2000:16.0/19.0 2005:16.9/19.6 2010:17.7/20.3 2015:18.0/20.5 2019:18.2/20.8 2021:17.0/19.7 2022:17.5/20.2 2023:18.2/20.7 2024:18.4/20.8
+GBR 1960:11.9/15.1 1970:12.0/16.0 1980:12.9/16.8 1990:14.0/17.9 1995:14.6/18.2 2000:15.7/18.9 2005:16.9/19.6 2010:18.0/20.6 2015:18.4/20.7 2019:18.9/21.3 2021:18.3/20.8 2022:18.6/21.0 2023:18.7/21.1 2024:18.9/21.4
+DEU 1960:12.2/14.2 1970:11.9/14.9 1980:12.8/16.3 1990:14.0/17.7 1995:14.8/18.7 2000:15.8/19.6 2005:16.9/20.1 2010:17.8/20.9 2015:17.7/20.8 2019:18.1/21.3 2021:17.6/20.9 2022:17.4/20.7 2023:17.7/20.9 2024:18.0/21.2
+AUS 1960:12.5/15.6 1970:11.9/15.6 1980:13.7/17.9 1990:15.2/19.0 1995:15.7/19.5 2000:16.9/20.4 2005:18.1/21.4 2010:18.9/21.8 2015:19.5/22.3 2019:20.0/22.7 2021:20.3/23.0 2022:20.2/22.8 2023:20.1/22.7 2024:20.1/22.7
+FRA 1960:12.5/15.6 1970:13.0/16.8 1980:13.6/18.2 1990:15.7/20.2 1995:16.2/20.9 2000:16.8/21.4 2005:17.7/22.0 2010:18.9/23.4 2015:19.1/23.0 2019:19.6/23.5 2021:19.0/23.1 2022:19.2/23.0 2023:19.7/23.5 2024:19.9/23.6
+NLD 1960:13.9/15.3 1970:13.3/16.1 1980:13.7/18.0 1990:14.4/19.1 1995:14.7/19.2 2000:15.4/19.3 2005:16.4/20.1 2010:17.7/21.0 2015:18.2/20.9 2019:18.8/21.2 2021:18.2/20.7 2022:18.6/20.8 2023:18.8/20.9 2024:18.9/20.9
+
+== Gegenprobe Eurostat (M/F)
+IE [(1990, 13.3, 17.0), (1998, 14.2, 17.8), (2000, 14.6, 18.0), (2010, 17.7, 20.8), (2018, 18.8, 21.4), (2019, 19.1, 21.7), (2023, 19.4, 21.8), (2024, 19.8, 22.2)]
+DK [(1990, 14.0, 17.9), (1998, 14.9, 18.3), (2000, 15.2, 18.3), (2010, 17.0, 19.7), (2018, 18.0, 20.7), (2019, 18.3, 21.0), (2023, 18.3, 21.1), (2024, 18.7, 21.3)]
+FI [(1990, 13.8, 17.8), (1998, 15.0, 19.3), (2000, 15.5, 19.5), (2010, 17.5, 21.5), (2018, 18.4, 21.9), (2019, 18.6, 22.1), (2023, 18.3, 21.7), (2024, 18.7, 22.2)]
+EE [(1990, 12.0, 15.8), (1998, 12.2, 16.4), (2000, 12.7, 17.1), (2010, 14.3, 19.5), (2018, 15.5, 20.4), (2019, 15.7, 20.8), (2023, 15.9, 21.1), (2024, 16.3, 21.3)]
+CZ [(1990, 11.7, 15.3), (1998, 13.5, 17.0), (2000, 13.7, 17.2), (2010, 15.5, 19.0), (2018, 16.1, 19.7), (2019, 16.3, 20.0), (2023, 16.7, 20.4), (2024, 16.9, 20.6)]
+DE [(1990, 15.1, 19.0), (1998, 15.4, 19.3), (2000, 15.8, 19.6), (2010, 17.8, 20.9), (2018, 17.9, 21.0), (2019, 18.1, 21.3), (2023, 17.7, 20.9), (2024, 18.0, 21.2)]
+SI [(1990, 13.3, 17.1), (1998, 13.9, 18.1), (2000, 14.2, 18.7), (2010, 16.8, 21.0), (2018, 17.6, 21.4), (2019, 17.8, 21.5), (2023, 18.1, 21.8), (2024, 18.3, 21.9)]
+PT [(1990, 14.0, 17.1), (1998, 15.0, 18.6), (2000, 15.4, 19.1), (2010, 17.2, 21.0), (2018, 18.4, 22.0), (2019, 18.7, 22.3), (2023, 19.1, 22.6), (2024, 19.3, 22.8)]
+
+== Gegenprobe OWID/UN WPP, beide Geschlechter, 20-Jahres-Fenster
+[('KOR', 1995, 5.08), ('CHL', 1983, 4.49), ('IRL', 1998, 4.39), ('JPN', 1971, 4.04), ('EST', 1994, 3.77), ('NZL', 1986, 3.59), ('SVN', 1993, 3.5), ('PRT', 1992, 3.48), ('CZE', 1990, 3.47), ('ITA', 1985, 3.44), ('GBR', 1992, 3.43), ('ISR', 1981, 3.43)]

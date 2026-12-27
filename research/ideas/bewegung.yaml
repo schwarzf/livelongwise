@@ -119,14 +119,14 @@
 
 - id: exercise-weight-loss
   title_de: "Warum nehme ich trotz Sport kaum ab?"
-  angle: "Ein kontrollierter Versuch hat nachgemessen, wohin die Kalorien verschwinden: Nicht der Stoffwechsel bremst und nicht die Couch danach, sondern der Appetit. Ergänzt den geplanten Artikel „Taille statt Waage“, denn am Bauch tut sich trotzdem etwas."
+  angle: "Ein kontrollierter Versuch hat nachgemessen, wohin die Kalorien verschwinden, und zwei Auswertungen davon nennen verschiedene Gründe: einmal mehr Essen, einmal weniger Verbrauch außerhalb des Trainings (siehe Dossier). Ergänzt den geplanten Artikel „Taille statt Waage“, denn am Bauch tut sich trotzdem etwas."
   practical: "Erfolg am Maßband statt nur auf der Waage messen. Realistisch planen: Bei 150 Minuten pro Woche etwa 2 bis 3 kg. Zum Abnehmen beim Essen ansetzen, Sport für Taille, Kraft und Halten nutzen. Verbrauchsangaben der Uhr nicht als Freibrief zum Essen nehmen."
   demand: "Vorsätze für 2026 laut Statista: 48 % mehr Sport, 37 % abnehmen (nicht repräsentativ laut Presse, nur Suchergebnis gelesen): https://de.statista.com/infografik/amp/26441/umfrage-zu-guten-vorsaetzen-fuer-das-neue-jahr"
   evidence: "Meta-Analyse (116 Studien, 6.880 Personen mit Übergewicht): je 30 Minuten Ausdauer pro Woche 0,52 kg und 0,56 cm Taille weniger. Bei 150 Minuten rechnerisch rund 2,6 kg (eigene Rechnung). E-MECHANIC (198 Personen, Auswertung von 171): 1,5 bis 2,7 kg weniger Verlust als erwartet, weil täglich etwa 90 bis 125 kcal mehr gegessen wurden. IDEA (471 junge Erwachsene, Korrektur beachten): Mit Fitnesstracker 3,5 kg, ohne 5,9 kg Verlust nach zwei Jahren. Die Geräte waren von 2010 bis 2012."
   pmids: [39724371, 31172175, 27654602]
   certainty: hoch
   season: "Januar (Vorsätze)"
-  tool: "Rechner: Minuten pro Woche eingeben, erwartbare Spanne für Gewicht und Taille aus der Meta-Analyse"
+  tool: "Kein Abnehmrechner (Risiko bei Essstörungen). Stattdessen ein Schätzspiel ohne persönliche Daten, siehe Dossier"
   risk: "Keine Abnehmversprechen, Hinweis auf Essstörungen, nicht für Untergewicht und Schwangerschaft. Rechner nur für Übergewicht und bis 300 Minuten. Experimentell: nein."
   scores: {interest: 5, usefulness: 4, evidence: 5, uniqueness: 4}
 

@@ -43,6 +43,7 @@ queue:
   - { topic: combination-response, title: "Ich trainiere, und nichts passiert: Spreche ich nicht darauf an?" }
   - { topic: blood-glucose, title: "Diabetes vorbeugen: Was hilft, und um wie viele Jahre?" }
   - { topic: leg-cramps, title: "Wadenkrämpfe: Was hilft, wenn Magnesium nicht hilft?" }
+  - { topic: life-expectancy-gains, title: "Wie Irland und Südkorea in 20 Jahren über vier Lebensjahre gewannen" }
   - { topic: sex-gap, title: "Warum leben Frauen länger, und was können Männer daraus machen?" }
   - { topic: exercise-weight-loss, title: "Warum nehme ich trotz Sport kaum ab?" }
   - { topic: cancer-screening, title: "Krebsfrüherkennung mit fairen Zahlen" }

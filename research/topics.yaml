@@ -223,12 +223,12 @@
   title: { de: "Wadenkrämpfe und Magnesium", en: "Leg cramps and magnesium" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: synthesized
 - id: back-pain
   title: { de: "Rückenschmerz", en: "Back pain" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: synthesized
 - id: knee-osteoarthritis
   title: { de: "Knie und Arthrose", en: "Knees and osteoarthritis" }
   area: lifestyle
@@ -243,7 +243,7 @@
   title: { de: "Nahrungsergänzung mit Nebenwirkungen", en: "Supplements that can harm" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: synthesized
 - id: sweeteners
   title: { de: "Süßstoffe", en: "Sweeteners" }
   area: lifestyle
@@ -278,7 +278,7 @@
   title: { de: "Schnarchen und Schlafapnoe", en: "Snoring and sleep apnoea" }
   area: prevention
   priority: 1
-  status: planned
+  status: synthesized
 - id: retirement
   title: { de: "Ruhestand und Gesundheit", en: "Retirement and health" }
   area: mind-social
@@ -413,7 +413,7 @@
   title: { de: "Sport und Abnehmen", en: "Exercise and weight loss" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: synthesized
 - id: exercise-after-infection
   title: { de: "Sport nach dem Infekt", en: "Exercise after infection" }
   area: lifestyle
@@ -609,3 +609,8 @@
   area: environment
   priority: 3
   status: published
+- id: life-expectancy-gains
+  title: { de: "Länder mit schnell steigender Lebenserwartung", en: "Countries with fast-rising life expectancy" }
+  area: prevention
+  priority: 1
+  status: synthesized
