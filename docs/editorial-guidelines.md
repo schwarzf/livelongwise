@@ -37,8 +37,17 @@ Außerhalb von `<Research>` höchstens 750 Wörter. Eine Frage pro Artikel: Gro�
 
 Der Betreiber möchte viele Menschen erreichen (2026-12-27). Die Artikel dürfen packender und deutlicher sein als bisher, mit Haltung und Schwung. Die Belege bleiben die Grenze.
 
-- **Titel:** höchstens rund 65 Zeichen, in Alltagssprache, mit einer Frage, einem Widerspruch oder einer überraschenden Zahl. „Leber entgiften? Spar dir den Tee“, nicht „Leberfunktion und Entgiftung“. Ein `seoTitle` enthält die Wörter, die Menschen wirklich eintippen.
-- **Zuspitzen ja, erfinden nein:** Alles, was der Titel verspricht, löst der Artikel in der Kurzfassung ein und belegt es mit einer Aussage. Beschreibt die Studienlage nur einen Zusammenhang, darf auch der Titel nicht mehr sagen. Keine Angst, kein „Schock“, kein „Ärzte verschweigen“. Aus einem Prozentwert ohne absolute Zahl wird kein Titel.
+- **Titel:** Er darf klingen wie Clickbait, muss aber halten, was er verspricht (Wunsch des Betreibers: eingängig bis reißerisch, dabei motivierend). Höchstens rund 65 Zeichen, direkt an den Leser, mit einem Rest Neugier. Schreib mindestens fünf und nimm den, den du selbst antippen würdest. Was funktioniert:
+  - Entlasten: „Kein Bock auf Sport? Dein Gehirn lügt dich an“
+  - Widersprechen: „Sport macht kaum schlank. Mach ihn trotzdem, und zwar deshalb“
+  - Raten lassen: „Ein Zwilling isst vegan, der andere nicht. Rate, wer gewinnt“
+  - Anstupsen: „Januartief? Zieh die Schuhe an, bevor du weiterliest“
+  - Ehrliche Überraschung: „Sechs Vegan-Sprüche im Test: Einer stimmt leider“
+- **Neugier einlösen:** Der Kernsatz beantwortet den Titel sofort. Wer nur den Titel und den Kernsatz liest, geht mit etwas Richtigem nach Hause.
+- **Der Titel gibt Energie:** Er macht Lust auf den nächsten Schritt. Nie Angst, Scham oder Druck, kein „Schock“, kein „Ärzte verschweigen“, keine Wunder. Bei Krankheit, Medikamenten und Vorsorge ruhiger formulieren, und nie so, dass jemand eine Behandlung oder Untersuchung auslässt.
+- **Nur Belegtes:** Zeigen Studien einen Zusammenhang, behauptet auch der Titel keine Wirkung. Kein Titel aus einem Prozentwert ohne absolute Zahl.
+- **`seoTitle` bleibt sachlich** und enthält die Wörter, die Menschen eintippen. Er steht bei Google, der packende Titel auf der Website und beim Teilen.
+- **Jede Sprache bekommt ihren eigenen Titel** mit derselben Aussage. Ein wörtlich übersetzter Witz ist keiner.
 - **Einstieg:** eine Szene, eine Person aus einer Studie oder eine Zahl, bei der man stutzt. In den ersten drei Sätzen muss klar sein, was der Leser davon hat.
 - **Einer pro Artikel:** ein Satz oder eine Zahl, die man beim Abendessen weitererzählt. Sie steht weit oben.
 - **Mitmachen:** wo es passt, ein kleines Quiz, ein Selbstversuch für heute oder eine Liste zum Nachkochen.
