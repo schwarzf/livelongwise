@@ -9,9 +9,9 @@ question:
   en: "Do multivitamin tablets extend life?"
   es: "¿Alargan la vida los comprimidos multivitamínicos?"
 statement:
-  de: "Multivitamintabletten verlängern das Leben nicht."
-  en: "Multivitamin tablets do not extend life."
-  es: "Los comprimidos multivitamínicos no alargan la vida."
+  de: "Multivitamintabletten verlängern das Leben nicht nachweisbar."
+  en: "Multivitamin tablets have not been shown to extend life."
+  es: "Los comprimidos multivitamínicos no han demostrado alargar la vida."
 certainty: moderate
 direction: none
 basis: causal
@@ -22,4 +22,4 @@ caveat:
   es: "Con un déficit demostrado o durante el embarazo valen otras reglas."
 rationale: "macpherson-2013: RCTs, RR 0,98 (0,94 bis 1,02), im Schnitt 43 Monate. wang-2026: 19 Meta-Analysen, kein Nutzen für die Gesamtsterblichkeit."
 status: reviewed
-updated: "2026-12-26"
+updated: "2026-12-27"

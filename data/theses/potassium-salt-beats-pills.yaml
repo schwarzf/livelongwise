@@ -11,19 +11,19 @@ article: blood-pressure
 confidence: 60
 pro:
   - text:
-      de: "In einer Studie mit 20.995 Menschen in China gab es mit Salzersatz 14 % weniger Schlaganfälle und 12 % weniger Todesfälle."
-      en: "In a study of 20,995 people in China, salt substitutes led to 14% fewer strokes and 12% fewer deaths."
-      es: "En un estudio con 20.995 personas en China, la sal con potasio supuso un 14 % menos de ictus y un 12 % menos de muertes."
+      de: "In China bekamen 20.995 Menschen Salzersatz oder normales Salz. Sie hatten schon einen Schlaganfall gehabt oder waren ab 60 mit hohem Blutdruck. Mit Salzersatz gab es im Jahr 29 statt 34 Schlaganfälle und 39 statt 45 Todesfälle je 1.000 Menschen."
+      en: "In China, 20,995 people received a salt substitute or regular salt. They had already had a stroke, or were 60 or older with high blood pressure. With the substitute there were 29 instead of 34 strokes and 39 instead of 45 deaths per 1,000 people a year."
+      es: "En China, 20.995 personas recibieron sal con potasio o sal normal. Ya habían tenido un ictus, o tenían 60 años o más e hipertensión. Con la sal con potasio hubo al año 29 ictus en lugar de 34 y 39 muertes en lugar de 45 por cada 1.000 personas."
     sources: [neal-2021]
   - text:
-      de: "Bei älteren Menschen mit normalem Blutdruck entstand mit Salzersatz seltener Bluthochdruck: 12 statt 24 Fälle je 100 Personen und Jahr."
-      en: "Older people with normal blood pressure developed high blood pressure less often with a salt substitute: 12 instead of 24 cases per 100 people a year."
-      es: "Las personas mayores con tensión normal desarrollaron hipertensión con menos frecuencia usando esta sal: 12 en lugar de 24 casos por cada 100 personas al año."
+      de: "In chinesischen Pflegeheimen bekamen Menschen mit normalem Blutdruck seltener Bluthochdruck: 12 statt 24 Fälle je 100 Personen und Jahr. Das wurde erst nachträglich ausgewertet."
+      en: "In Chinese care homes, people with normal blood pressure developed high blood pressure less often: 12 instead of 24 cases per 100 people a year. This was only analysed afterwards."
+      es: "En residencias chinas, las personas con tensión normal desarrollaron hipertensión con menos frecuencia: 12 en lugar de 24 casos por cada 100 personas al año. Esto se analizó a posteriori."
     sources: [zhang-2024]
   - text:
-      de: "Multivitamine verlängern das Leben laut Studien dagegen nicht, und für Rapamycin fehlt jeder Nachweis."
-      en: "In studies, by contrast, multivitamins do not extend life, and for rapamycin there is no proof at all."
-      es: "En los estudios, en cambio, las multivitaminas no alargan la vida, y para la rapamicina no hay ninguna prueba."
+      de: "Für Multivitamine ist dagegen kein längeres Leben nachgewiesen, und für Rapamycin fehlt dazu jede Studie am Menschen."
+      en: "For multivitamins, by contrast, no longer life has been demonstrated, and for rapamycin there is no human study of this at all."
+      es: "Con las multivitaminas, en cambio, no se ha demostrado una vida más larga, y con la rapamicina no hay ningún estudio en humanos sobre ello."
     sources: [macpherson-2013, lee-2024]
 contra:
   - text:
@@ -36,6 +36,11 @@ contra:
       en: "People there add much of their salt themselves. For Western countries, the evidence is less certain."
       es: "Allí, gran parte de la sal la añade uno mismo. Para los países occidentales, los datos son menos seguros."
     sources: [greenwood-2024]
+  - text:
+      de: "In den Pflegeheimen hatten mit Salzersatz mehr Menschen zu hohe Kaliumwerte im Blut. Folgen fielen nicht auf, aber genau das ist die Gefahr bei kranken Nieren."
+      en: "In the care homes, more people had raised potassium levels in their blood with the salt substitute. No consequences were noticed, but this is exactly the danger with diseased kidneys."
+      es: "En las residencias, más personas tenían demasiado potasio en sangre con esta sal. No se observaron consecuencias, pero ese es justo el peligro con los riñones enfermos."
+    sources: [yuan-2023]
 refute:
   de: "Eine große Studie in Europa oder den USA, in der Salzersatz Schlaganfälle nicht verringert oder häufiger gefährlich hohe Kaliumwerte auslöst."
   en: "A large trial in Europe or the USA in which salt substitutes do not reduce strokes or more often cause dangerously high potassium."
@@ -57,3 +62,9 @@ history:
       de: "Erste Einschätzung"
       en: "First assessment"
       es: "Primera valoración"
+  - date: "2026-12-27"
+    confidence: 60
+    reason:
+      de: "Ergänzt: Die Teilnehmenden der großen Studie waren krank oder hatten Bluthochdruck, und hohe Kaliumwerte kamen häufiger vor. Die Zuversicht bleibt gleich."
+      en: "Added: participants in the large study were ill or had high blood pressure, and raised potassium levels were more common. Our confidence stays the same."
+      es: "Añadido: los participantes del gran estudio estaban enfermos o tenían hipertensión, y los valores altos de potasio eran más frecuentes. Nuestra confianza no cambia."

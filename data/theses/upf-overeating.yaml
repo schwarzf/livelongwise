@@ -8,7 +8,7 @@ summary:
   en: "Ultra-processed food is now treated almost like a toxin. We suspect that most of the harm arises because it is easy to eat too much of it and leave out better food. Additives play a smaller part."
   es: "Los alimentos ultraprocesados se tratan ya casi como una toxina. Sospechamos que la mayor parte del daño se debe a que es fácil comer demasiado y dejar de lado alimentos mejores. Los aditivos tienen un papel menor."
 article: dietary-patterns
-confidence: 70
+confidence: 65
 pro:
   - text:
       de: "Im Versuch aßen Menschen mit Hochverarbeitetem rund 500 Kilokalorien am Tag mehr und nahmen zu. Wer mehr aß, nahm mehr zu."
@@ -36,6 +36,11 @@ contra:
       en: "High intake is linked to many diseases, including mental ones. Whether overeating alone explains this is open. Most of these data are weak."
       es: "Un consumo alto está asociado a muchas enfermedades, también mentales. No se sabe si comer de más lo explica por sí solo. La mayoría de estos datos son débiles."
     sources: [lane-2024]
+  - text:
+      de: "Ein Versuch mit Männern von 2025 spricht direkt gegen uns: Mit Hochverarbeitetem waren Gewicht und Blutfette ungünstiger, unabhängig von der Kalorienmenge. Ob daraus Krankheiten entstehen, zeigt er nicht."
+      en: "A 2025 trial in men speaks directly against us: with ultra-processed food, weight and blood lipids were less favourable regardless of the amount of calories. It does not show whether this leads to disease."
+      es: "Un ensayo con hombres de 2025 habla directamente en nuestra contra: con ultraprocesados, el peso y las grasas en sangre eran peores con independencia de las calorías. No muestra si eso acaba en enfermedades."
+    sources: [preston-2025]
 refute:
   de: "Versuche mit genau gleicher Kalorienmenge und gleichen Nährstoffen, in denen Hochverarbeitetes trotzdem deutlich schadet."
   en: "Trials with exactly the same calories and nutrients in which ultra-processed food still does clear harm."
@@ -59,3 +64,9 @@ history:
       de: "Neue US-Studie: Die Qualität der Kost zählte, der Grad der Verarbeitung kaum. Wir werden etwas sicherer."
       en: "New US study: the quality of the diet counted, the degree of processing hardly at all. We are a little more confident."
       es: "Nuevo estudio de Estados Unidos: contaba la calidad de la dieta, el grado de procesado apenas. Estamos algo más seguros."
+  - date: "2026-12-27"
+    confidence: 65
+    reason:
+      de: "Wir nehmen die letzte Erhöhung zurück. Ein Versuch fand Nachteile unabhängig von der Kalorienmenge, und die US-Studie beruht nur auf Beobachtung."
+      en: "We are taking back the last increase. One trial found disadvantages regardless of calories, and the US study is only observational."
+      es: "Retiramos la última subida. Un ensayo encontró desventajas con independencia de las calorías, y el estudio de Estados Unidos es solo de observación."

@@ -15,11 +15,11 @@ statement:
 certainty: low
 direction: none
 basis: causal
-sources: [zhang-2025b, prokopidis-2025]
+sources: [zhang-2025b, prokopidis-2025, brakedal-2026]
 caveat:
-  de: "Es gibt nur kleine, kurze Studien. Ob NMN das Leben verlängert, wurde beim Menschen nicht untersucht."
-  en: "There are only small, short trials. Whether NMN extends life has not been tested in humans."
-  es: "Solo hay ensayos pequeños y cortos. No se ha estudiado en humanos si el NMN alarga la vida."
-rationale: "zhang-2025b: 12 RCTs, 513 Menschen, klinische Werte überwiegend ohne Unterschied, Autoren sehen Übertreibung im Feld. prokopidis-2025: Muskelmasse, Griffkraft, Gehtempo ohne Unterschied. Aussage zur fehlenden Lebensdauerstudie: keine in den gelesenen Übersichten."
+  de: "Zu NMN gibt es nur kleine, kurze Studien. Das verwandte NR schnitt bei 410 Menschen mit früher Parkinson-Krankheit nach einem Jahr etwas schlechter ab als ein Scheinmittel. Ob eines von beiden das Leben verlängert, wurde beim Menschen nicht untersucht."
+  en: "For NMN there are only small, short trials. The related NR did slightly worse than a dummy pill after a year in 410 people with early Parkinson's disease. Whether either extends life has not been tested in humans."
+  es: "Sobre el NMN solo hay ensayos pequeños y cortos. El NR, un compuesto parecido, salió algo peor que un placebo tras un año en 410 personas con párkinson inicial. No se ha estudiado en humanos si alguno de los dos alarga la vida."
+rationale: "zhang-2025b: 12 RCTs, 513 Menschen, klinische Werte überwiegend ohne Unterschied, Autoren sehen Übertreibung im Feld. prokopidis-2025: Muskelmasse, Griffkraft, Gehtempo ohne Unterschied. brakedal-2026 (NOPARK): 2,72 Punkte zuungunsten von NR auf der Parkinson-Skala, unter der Grenze für einen spürbaren Unterschied; nicht auf Gesunde übertragbar. Aussage zur fehlenden Lebensdauerstudie: keine in den gelesenen Übersichten."
 status: reviewed
-updated: "2026-12-26"
+updated: "2026-12-27"

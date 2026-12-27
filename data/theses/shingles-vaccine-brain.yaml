@@ -4,9 +4,9 @@ title:
   en: "The shingles vaccine also protects the brain, just less than hoped"
   es: "La vacuna del herpes zóster también protege el cerebro, pero menos de lo esperado"
 summary:
-  de: "Schlagzeilen melden 20 bis 50 % weniger Demenz. Wir halten den Effekt für echt, schätzen ihn aber auf unter 20 %. Vermutlich hängt er auch mit dem Immunsystem zusammen und nicht allein mit dem Virus."
-  en: "Headlines report 20 to 50% less dementia. We think the effect is real but probably below 20%. It is likely linked to the immune system as well, and not to the virus alone."
-  es: "Los titulares hablan de un 20 a un 50 % menos de demencia. Creemos que el efecto es real, pero probablemente inferior al 20 %. Es posible que tenga que ver también con el sistema inmunitario y no solo con el virus."
+  de: "Schlagzeilen melden 20 bis 50 % weniger Demenz. Wir halten den Effekt für echt, schätzen ihn aber auf unter 20 %. Ob er über das Virus oder über das Immunsystem zustande kommt, ist offen."
+  en: "Headlines report 20 to 50% less dementia. We think the effect is real but probably below 20%. Whether it works through the virus or through the immune system is open."
+  es: "Los titulares hablan de un 20 a un 50 % menos de demencia. Creemos que el efecto es real, pero probablemente inferior al 20 %. No se sabe si actúa a través del virus o del sistema inmunitario."
 article: brain-health
 confidence: 60
 pro:
@@ -21,10 +21,10 @@ pro:
       es: "Frente a personas no vacunadas, el riesgo fue un 51 % menor, pero solo un 27 % menor que en quienes recibieron otra vacuna. Gran parte se debe, pues, a quién se vacuna."
     sources: [rayens-2026]
   - text:
-      de: "Gürtelrose selbst erhöhte das Demenzrisiko in Dänemark nicht. Das spricht für einen Weg über das Immunsystem."
-      en: "Shingles itself did not raise dementia risk in Denmark. That points to a route through the immune system."
-      es: "El herpes zóster en sí no aumentó el riesgo de demencia en Dinamarca. Eso apunta a una vía a través del sistema inmunitario."
-    sources: [schmidt-2022]
+      de: "In über 100 Millionen US-Krankenakten ließ der mögliche Schutz vor Demenz mit den Jahren nach, und zwar parallel zum Schutz vor der Gürtelrose. Das passt zu einer echten Wirkung der Impfung."
+      en: "In more than 100 million US health records, the possible protection against dementia faded over the years, in step with the protection against shingles. That fits a real effect of the vaccine."
+      es: "En más de 100 millones de historias clínicas de Estados Unidos, la posible protección contra la demencia se fue perdiendo con los años, a la par que la protección contra el herpes zóster. Eso encaja con un efecto real de la vacuna."
+    sources: [polisky-2025]
 contra:
   - text:
       de: "Eine aktuelle Übersicht hält die Belege für zu schwach, um von einer Ursache zu sprechen. Die Studien unterscheiden sich stark."
@@ -32,10 +32,20 @@ contra:
       es: "Una revisión reciente considera los datos demasiado débiles para hablar de causa. Los estudios difieren mucho."
     sources: [zhang-2026]
   - text:
-      de: "Bei Männern war in den Geburtstags-Studien kein klarer Effekt zu sehen. Ein echter Schutz müsste das erst erklären."
-      en: "In men, the birthday studies saw no clear effect. A real protection would have to explain that first."
-      es: "En los hombres, los estudios de la fecha de nacimiento no vieron un efecto claro. Una protección real tendría que explicarlo primero."
+      de: "In den Geburtstags-Studien war der Effekt nur bei Frauen gesichert. Ob er bei Männern fehlt oder die Studien dafür zu klein waren, ist offen."
+      en: "In the birthday studies, the effect was only statistically clear in women. Whether it is absent in men or the studies were too small to see it is open."
+      es: "En los estudios de la fecha de nacimiento, el efecto solo quedó claro en las mujeres. No se sabe si falta en los hombres o si los estudios eran demasiado pequeños para verlo."
     sources: [eyting-2025, pomirchy-2026]
+  - text:
+      de: "In Dänemark hatten Menschen nach einer Gürtelrose nicht mehr Demenz als andere. Die Forschenden schließen daraus, dass eine Impfung das Demenzrisiko wahrscheinlich nicht senkt."
+      en: "In Denmark, people did not have more dementia after shingles than others. The researchers conclude that vaccination probably does not lower dementia risk."
+      es: "En Dinamarca, las personas no tenían más demencia después de un herpes zóster que las demás. Los investigadores concluyen que la vacunación probablemente no reduce el riesgo de demencia."
+    sources: [schmidt-2022]
+  - text:
+      de: "„Unter 20 %“ ist unsere Schätzung, nicht das Ergebnis der Studien. In Wales waren es 20 % für Geimpfte, möglich sind 7 bis 33 %."
+      en: "“Below 20%” is our estimate, not the result of the studies. In Wales it was 20% for vaccinated people, with 7 to 33% possible."
+      es: "«Menos del 20 %» es nuestra estimación, no el resultado de los estudios. En Gales fue un 20 % en las personas vacunadas, y es posible entre un 7 y un 33 %."
+    sources: [eyting-2025]
 refute:
   de: "Eine große Studie mit Zufallsgruppen, in der Geimpfte nach mindestens fünf Jahren genauso oft an Demenz erkranken wie Ungeimpfte. Zu niedrig geschätzt hätten wir, wenn sie deutlich mehr als 20 % Schutz zeigt."
   en: "A large trial with random groups in which vaccinated people develop dementia just as often after at least five years. We would have guessed too low if it shows clearly more than 20% protection."
@@ -57,3 +67,9 @@ history:
       de: "Erste Einschätzung"
       en: "First assessment"
       es: "Primera valoración"
+  - date: "2026-12-27"
+    confidence: 60
+    reason:
+      de: "Wir hatten die dänische Studie falsch eingeordnet: Ihre Autoren schließen das Gegenteil unserer These. Sie steht jetzt bei den Gegenargumenten. Neu dabei ist eine große US-Auswertung, die für eine Wirkung spricht."
+      en: "We had misplaced the Danish study: its authors conclude the opposite of our thesis. It is now listed among the counterarguments. A large US analysis that points to an effect is new."
+      es: "Habíamos clasificado mal el estudio danés: sus autores concluyen lo contrario de nuestra tesis. Ahora figura entre los argumentos en contra. Es nuevo un gran análisis de Estados Unidos que apunta a un efecto."

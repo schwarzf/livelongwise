@@ -11,19 +11,19 @@ article: maximum-lifespan
 confidence: 60
 pro:
   - text:
-      de: "Britische Daten zeigen den Widerspruch: Einsamkeit hing mit 30 Krankheiten zusammen. Bei 20 von 26 genetisch prüfbaren fand sich kein Hinweis auf eine Ursache, auch nicht bei Herzkrankheiten und Typ-2-Diabetes."
-      en: "UK data show the contradiction: loneliness was linked to 30 diseases. For 20 of the 26 that could be tested genetically, there was no sign that it was a cause, including heart disease and type 2 diabetes."
-      es: "Datos del Reino Unido muestran la contradicción: la soledad estaba asociada a 30 enfermedades. En 20 de las 26 que se pudieron comprobar genéticamente no hubo indicios de que fuera la causa, tampoco en las enfermedades del corazón ni en la diabetes tipo 2."
+      de: "Britische Daten zeigen den Widerspruch: Einsamkeit hing mit 30 Krankheiten zusammen. Bei 20 von 26 genetisch prüfbaren fand sich kein Hinweis auf eine Ursache, auch nicht bei Herzkrankheiten und Typ-2-Diabetes. Kleine Wirkungen können solchen Tests aber entgehen."
+      en: "UK data show the contradiction: loneliness was linked to 30 diseases. For 20 of the 26 that could be tested genetically, there was no sign that it was a cause, including heart disease and type 2 diabetes. Such tests can miss small effects, though."
+      es: "Datos del Reino Unido muestran la contradicción: la soledad estaba asociada a 30 enfermedades. En 20 de las 26 que se pudieron comprobar genéticamente no hubo indicios de que fuera la causa, tampoco en las enfermedades del corazón ni en la diabetes tipo 2. Aun así, a estas pruebas se les pueden escapar efectos pequeños."
     sources: [liang-2024]
   - text:
-      de: "In derselben Studie erklärten Lebensumstände, Gewohnheiten, depressive Beschwerden und Vorerkrankungen den Zusammenhang weitgehend."
-      en: "In the same study, living conditions, habits, depressive symptoms and existing illness largely explained the link."
-      es: "En el mismo estudio, las condiciones de vida, los hábitos, los síntomas depresivos y las enfermedades previas explicaban en gran parte la relación."
-    sources: [liang-2024]
+      de: "Bei 467.000 Briten verschwand das höhere Sterberisiko Einsamer, sobald man Lebensumstände, Gewohnheiten, depressive Beschwerden und Gesundheit einrechnete. Bei Menschen mit wenig Kontakten blieb ein Teil. Eine Schwäche: Depression kann auch Folge der Einsamkeit sein, dann rechnet man zu viel heraus."
+      en: "Among 467,000 Britons, the higher death risk of lonely people disappeared once living conditions, habits, depressive symptoms and health were taken into account. For people with few contacts, part of it remained. One weakness: depression can also result from loneliness, and then too much is subtracted."
+      es: "Entre 467.000 británicos, el mayor riesgo de muerte de las personas solas desaparecía al tener en cuenta las condiciones de vida, los hábitos, los síntomas depresivos y la salud. En quienes tenían pocos contactos quedaba una parte. Una debilidad: la depresión también puede ser consecuencia de la soledad, y entonces se descuenta demasiado."
+    sources: [liang-2024, elovainio-2017]
   - text:
-      de: "Der größte Versuch dazu fand keinen Vorteil: 2.481 Menschen nach einem Herzinfarkt bekamen Hilfe gegen Depression und fehlende Unterstützung oder die übliche Behandlung. Neue Herzinfarkte und Todesfälle waren gleich häufig."
-      en: "The largest trial found no advantage: 2,481 people after a heart attack received help for depression and lack of support, or usual care. New heart attacks and deaths were equally common."
-      es: "El mayor ensayo no encontró ventaja: 2.481 personas tras un infarto recibieron ayuda contra la depresión y la falta de apoyo, o la atención habitual. Los nuevos infartos y las muertes fueron igual de frecuentes."
+      de: "Der größte Versuch dazu fand keinen Vorteil: 2.481 Menschen nach einem Herzinfarkt bekamen Hilfe gegen Depression und fehlende Unterstützung oder die übliche Behandlung. Neue Herzinfarkte und Todesfälle waren gleich häufig. Die Unterstützung nahm allerdings kaum stärker zu als in der Vergleichsgruppe."
+      en: "The largest trial found no advantage: 2,481 people after a heart attack received help for depression and lack of support, or usual care. New heart attacks and deaths were equally common. However, support grew hardly more than in the comparison group."
+      es: "El mayor ensayo no encontró ventaja: 2.481 personas tras un infarto recibieron ayuda contra la depresión y la falta de apoyo, o la atención habitual. Los nuevos infartos y las muertes fueron igual de frecuentes. Eso sí, el apoyo apenas aumentó más que en el grupo de comparación."
     sources: [berkman-2003]
 contra:
   - text:
@@ -64,3 +64,9 @@ history:
       de: "Drei weitere Studien ergänzt. Sie ziehen in beide Richtungen, die Zuversicht bleibt gleich."
       en: "Three more studies added. They pull in both directions, so our confidence stays the same."
       es: "Añadidos tres estudios más. Apuntan en ambas direcciones, así que nuestra confianza no cambia."
+  - date: "2026-12-27"
+    confidence: 60
+    reason:
+      de: "Vorsichtiger formuliert: Genetische Tests übersehen kleine Wirkungen, und Depression kann auch eine Folge von Einsamkeit sein. Eine große britische Studie ist neu dabei."
+      en: "Worded more carefully: genetic tests miss small effects, and depression can also result from loneliness. A large British study is new."
+      es: "Formulado con más prudencia: las pruebas genéticas pasan por alto efectos pequeños, y la depresión también puede ser consecuencia de la soledad. Es nuevo un gran estudio británico."

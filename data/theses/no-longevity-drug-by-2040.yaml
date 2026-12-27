@@ -1,12 +1,12 @@
 id: no-longevity-drug-by-2040
 title:
-  de: "Bis 2040 verlängert keine Pille nachweislich das Leben Gesunder"
-  en: "By 2040, no pill will be proven to extend healthy lives"
-  es: "Hasta 2040 ninguna pastilla demostrará que alarga la vida sana"
+  de: "Bis 2040 beweist kein Anti-Aging-Mittel, dass Gesunde damit länger leben"
+  en: "By 2040, no anti-ageing drug will be proven to extend healthy lives"
+  es: "Hasta 2040 ningún fármaco antiedad demostrará que alarga la vida sana"
 summary:
-  de: "Alle paar Monate wird ein Durchbruch gegen das Altern verkündet. Wir glauben, dass bis Ende 2040 kein Mittel in einem Versuch mit gesunden Menschen gezeigt haben wird, dass sie damit länger leben."
-  en: "Every few months, a breakthrough against ageing is announced. We believe that by the end of 2040, no drug will have shown in a trial that healthy people live longer with it."
-  es: "Cada pocos meses se anuncia un gran avance contra el envejecimiento. Creemos que hasta finales de 2040 ningún medicamento habrá mostrado en un ensayo que las personas sanas viven más con él."
+  de: "Alle paar Monate wird ein Durchbruch gegen das Altern verkündet. Wir glauben, dass bis Ende 2040 kein Mittel, das das Altern selbst bremsen soll, in einem Versuch mit Zufallsgruppen das Leben gesunder Menschen verlängert. Medikamente gegen ein bekanntes Risiko meinen wir nicht: Statine senkten in Versuchen auch bei Menschen ohne Herzkrankheit die Zahl der Todesfälle etwas."
+  en: "Every few months, a breakthrough against ageing is announced. We believe that by the end of 2040, no drug meant to slow ageing itself will have extended the lives of healthy people in a randomised trial. We do not mean medicines against a known risk: in trials, statins slightly reduced deaths even in people without heart disease."
+  es: "Cada pocos meses se anuncia un gran avance contra el envejecimiento. Creemos que hasta finales de 2040 ningún fármaco pensado para frenar el envejecimiento en sí habrá alargado la vida de personas sanas en un ensayo aleatorizado. No nos referimos a los medicamentos contra un riesgo conocido: en los ensayos, las estatinas redujeron un poco las muertes también en personas sin enfermedad cardíaca."
 article: maximum-lifespan
 confidence: 80
 pro:
@@ -16,9 +16,9 @@ pro:
       es: "Incluso para la rapamicina, el candidato más conocido, una revisión encontró 19 estudios en humanos. Medían funciones del cuerpo y signos de enfermedad, no la duración de la vida."
     sources: [lee-2024]
   - text:
-      de: "Bei Multivitaminen brauchte es viele Versuche mit Zehntausenden Menschen, um zu zeigen, dass sie nichts bringen."
-      en: "For multivitamins, it took many trials with tens of thousands of people to show that they do nothing."
-      es: "Con las multivitaminas hicieron falta muchos ensayos con decenas de miles de personas para mostrar que no aportan nada."
+      de: "In 21 Versuchen mit gut 91.000 Menschen fand sich für Multivitamine kein gesicherter Überlebensvorteil. So groß müssen Studien sein, und selbst dann bleibt ein kleiner Nutzen möglich."
+      en: "In 21 trials with just over 91,000 people, multivitamins showed no reliable survival benefit. That is how large studies need to be, and even then a small benefit remains possible."
+      es: "En 21 ensayos con algo más de 91.000 personas, las multivitaminas no mostraron una ventaja segura en la supervivencia. Así de grandes tienen que ser los estudios, y aun así sigue siendo posible un pequeño beneficio."
     sources: [macpherson-2013]
   - text:
       de: "Gesunde sterben selten. Ein Nachweis braucht deshalb sehr viele Menschen, sehr viele Jahre und sehr viel Geld."
@@ -32,22 +32,22 @@ contra:
       es: "La rapamicina mejoró algunos valores también en personas sanas, por ejemplo del sistema inmunitario. Podría ser una primera señal."
     sources: [lee-2024]
   - text:
-      de: "Vielleicht zeigt ein bekanntes Mittel, etwa gegen Diabetes oder Übergewicht, den Nutzen nebenbei."
-      en: "Perhaps a familiar drug, for example against diabetes or obesity, will show the benefit along the way."
-      es: "Quizá un medicamento conocido, por ejemplo contra la diabetes o la obesidad, muestre ese beneficio de paso."
-    sources: []
+      de: "Unmöglich ist es nicht. In einer großen Studie mit anscheinend gesunden Menschen, die einen erhöhten Entzündungswert hatten, starben mit einem Statin 1,00 statt 1,25 von 100 im Jahr. Ein bekanntes Mittel könnte also auch das Altern bremsen, ohne dass wir es schon wissen."
+      en: "It is not impossible. In a large trial of apparently healthy people with a raised inflammation marker, 1.00 instead of 1.25 in 100 died per year with a statin. So a familiar drug might also slow ageing without our knowing it yet."
+      es: "No es imposible. En un gran ensayo con personas aparentemente sanas que tenían un valor de inflamación elevado, con una estatina murieron al año 1,00 en lugar de 1,25 de cada 100. Así que un fármaco conocido también podría frenar el envejecimiento sin que lo sepamos todavía."
+    sources: [ridker-2008, chou-2022]
 refute:
-  de: "Ein Versuch mit Zufallsgruppen bis Ende 2040, in dem gesunde Menschen mit einem Mittel nachweislich seltener sterben."
-  en: "A randomised trial by the end of 2040 in which healthy people taking a drug demonstrably die less often."
-  es: "Un ensayo aleatorizado antes de finales de 2040 en el que personas sanas mueran de forma demostrada con menos frecuencia gracias a un medicamento."
+  de: "Ein Versuch mit Zufallsgruppen bis Ende 2040, in dem ein Mittel gegen das Altern gesunde Menschen nachweislich seltener sterben lässt. Die Teilnehmenden dürfen nur nach dem Alter ausgewählt sein, nicht nach erhöhten Risikowerten, und Todesfälle müssen das Hauptziel sein."
+  en: "A randomised trial by the end of 2040 in which a drug against ageing demonstrably makes healthy people less likely to die. Participants must be chosen by age only, not by raised risk values, and deaths must be the main outcome."
+  es: "Un ensayo aleatorizado antes de finales de 2040 en el que un fármaco contra el envejecimiento haga que mueran menos personas sanas. Los participantes deben elegirse solo por la edad, no por valores de riesgo elevados, y las muertes deben ser el objetivo principal."
 action:
   de: "Warte nicht auf die Pille. Nicht rauchen, Blutdruck kennen und stark bleiben kannst du heute."
   en: "Do not wait for the pill. Not smoking, knowing your blood pressure and staying strong are things you can do today."
   es: "No esperes a la pastilla. No fumar, conocer tu tensión y mantenerte fuerte es algo que puedes hacer hoy."
 warning:
-  de: "Nimm keine Mittel gegen das Altern auf eigene Faust."
-  en: "Do not take drugs against ageing on your own."
-  es: "No tomes medicamentos contra el envejecimiento por tu cuenta."
+  de: "Nimm keine Mittel gegen das Altern auf eigene Faust. Verordnete Medikamente wie Statine oder Blutdruckmittel sind damit nicht gemeint: Setz sie nie allein ab."
+  en: "Do not take drugs against ageing on your own. This does not mean prescribed medicines such as statins or blood pressure tablets: never stop them on your own."
+  es: "No tomes fármacos contra el envejecimiento por tu cuenta. Esto no se refiere a medicamentos recetados como las estatinas o los de la tensión: nunca los dejes por tu cuenta."
 status: open
 published: "2026-12-26"
 history:
@@ -57,3 +57,9 @@ history:
       de: "Erste Einschätzung"
       en: "First assessment"
       es: "Primera valoración"
+  - date: "2026-12-27"
+    confidence: 80
+    reason:
+      de: "Unsere erste Fassung war zu weit. Statine haben in einem Versuch mit anscheinend gesunden Menschen die Zahl der Todesfälle schon gesenkt. Wir beschränken die These auf Mittel, die das Altern selbst bremsen sollen."
+      en: "Our first version went too far. Statins have already reduced deaths in a trial of apparently healthy people. We now limit the thesis to drugs meant to slow ageing itself."
+      es: "Nuestra primera versión iba demasiado lejos. Las estatinas ya redujeron las muertes en un ensayo con personas aparentemente sanas. Limitamos la tesis a los fármacos pensados para frenar el envejecimiento en sí."
