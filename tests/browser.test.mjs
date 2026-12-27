@@ -1,6 +1,6 @@
 // Prüft die gebaute Website in einem echten Browser: Darstellung, Umschalter, Weiterleitung, Datensparsamkeit.
 import assert from 'node:assert/strict';
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { after, before, test } from 'node:test';
 import { dist, launch, origin, visitor } from './visitor.mjs';
 
@@ -103,5 +103,23 @@ test('Symbole der Urteile sitzen in der Mitte und sind unterscheidbar', async ()
   assert.equal(symbols.length, 6);
   for (const s of symbols) assert.ok(s.off.every((o) => Math.abs(o) < 0.4), JSON.stringify(s));
   assert.equal(new Set(symbols.map((s) => s.color)).size, 6);
+  await context.close();
+});
+
+test('Forschungsteil ist zu, klappt per Klick und bei Links auf eine Aussage auf', async () => {
+  const { context, page } = await visitor(browser);
+  for (const path of paths.filter((p) => readFileSync(`${dist}${p}index.html`, 'utf8').includes('class="research"'))) {
+    await page.goto(origin + path);
+    const open = () => page.evaluate(() => document.querySelector('.research').open);
+    assert.equal(await open(), false, path);
+    assert.equal(await page.locator('.research .warn').count(), 0, path);
+    const id = await page.locator('.research .claim').first().getAttribute('id');
+    await page.click('.research > summary');
+    assert.ok(await page.isVisible(`#${id}`), path);
+    await page.goto('about:blank');
+    await page.goto(`${origin}${path}#${id}`);
+    assert.equal(await open(), true, `${path}#${id}`);
+    assert.ok(await page.locator(`#${id}`).evaluate((e) => Math.abs(e.getBoundingClientRect().top) < 200), `${path}#${id} nicht im Bild`);
+  }
   await context.close();
 });

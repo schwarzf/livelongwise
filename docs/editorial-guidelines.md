@@ -1,12 +1,16 @@
 # Redaktionsregeln
 
 ## Aufbau eines Artikels
-1. Kurzfassung in drei bis fünf Punkten: zuerst der belegte Nutzen, motivierend, dann das Ziel. Unsicherheiten kurz nennen, im Forschungsteil erklären
-2. Einstieg aus dem Alltag in drei bis fünf Sätzen, dann `<FirstStep minutes={…}>`: ein kleiner, ungefährlicher Schritt für heute
-3. Konkrete Tipps
-4. Für wen das nicht gilt und wann ärztlicher Rat nötig ist
-5. Studienlage mit Zahlen und Grenzen. Ein schlichter Satz darf zur nächsten Aussage führen, nötig ist er nicht. Keine Frage und kein Doppelpunkt als Aufhänger vor einem Kasten
-6. Quellen und Datum der letzten Prüfung
+Der Artikel ist in zwei bis drei Minuten gelesen, wer mehr will, klappt den Forschungsteil auf (gilt ab 2026-12-28, Wunsch des Betreibers).
+
+1. **Kurzfassung:** ein Kernsatz (`<p class="core">…</p>`), den man weitererzählen kann, dann genau drei kurze Punkte. Ist der Kern unsicher, sagt es der Kernsatz selbst oder der erste Punkt
+2. **Einstieg:** Szene oder überraschende Zahl in höchstens vier Sätzen, dann `<FirstStep minutes={…}>`: ein kleiner, ungefährlicher Schritt für heute
+3. **Tipps:** drei konkrete, höchstens fünf. Dazu, wo es passt, etwas zum Mitmachen
+4. **Für wen das nicht gilt und wann ärztlicher Rat nötig ist:** kurz, immer sichtbar, nie im aufklappbaren Teil
+5. **Forschung:** sichtbar nur die Überschrift und zwei bis drei Sätze, was gesichert und was offen ist. Alles andere steht in `<Research>…</Research>`: `<Overview />`, Aussagen, Diagramme, Gegenargumente und was wir nicht wissen
+6. Quellen und Datum stehen automatisch darunter
+
+Außerhalb von `<Research>` höchstens 750 Wörter. Eine Frage pro Artikel: Große Themen werden aufgeteilt („Anfangen mit 50“, „20 Minuten ohne Geräte“) und verlinken auf das Nachschlagewerk. Lange Nachschlagewerke wie „Die beste Ernährung“ bleiben die Ausnahme. Gründlich recherchiert wird weiterhin genauso, nur kürzer erzählt.
 
 ## Sprache
 - Du-Form im Deutschen, "you" im Englischen, "tú" im Spanischen (neutral, möglichst ohne grammatisches Geschlecht; „tensión arterial“, Dezimalkomma, „31 %“). Klar, ruhig, ohne Heilsversprechen.
@@ -38,7 +42,7 @@ Der Betreiber möchte viele Menschen erreichen (2026-12-27). Die Artikel dürfen
 - **Einstieg:** eine Szene, eine Person aus einer Studie oder eine Zahl, bei der man stutzt. In den ersten drei Sätzen muss klar sein, was der Leser davon hat.
 - **Einer pro Artikel:** ein Satz oder eine Zahl, die man beim Abendessen weitererzählt. Sie steht weit oben.
 - **Mitmachen:** wo es passt, ein kleines Quiz, ein Selbstversuch für heute oder eine Liste zum Nachkochen.
-- **Umfang:** Kurzfassung und Tipps sind in drei bis vier Minuten gelesen. Methodendetails gehören in den Forschungsteil.
+- **Umfang:** siehe „Aufbau eines Artikels“. Zahlen im sichtbaren Teil sparsam: eine, die hängen bleibt, statt fünf.
 
 ### Pflanzlich essen
 Wir empfehlen pflanzliche Ernährung offen und mit Begründung, bis hin zu gut geplanter veganer Kost.

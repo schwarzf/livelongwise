@@ -53,7 +53,7 @@ test('Lesezeit steht auf der Startseite und im Artikel gleich', () => {
     for (const card of parse(readFileSync(new URL(`${lang}/index.html`, root), 'utf8')).querySelectorAll('.feature')) {
       const time = card.querySelector('.small').text.split(' · ')[1];
       const minutes = parseInt(time, 10);
-      assert.ok(minutes >= 3 && minutes <= 30, time);
+      assert.ok(minutes >= 2 && minutes <= 30, time);
       const article = readFileSync(new URL(`.${card.querySelector('a').getAttribute('href')}index.html`, root), 'utf8');
       assert.ok(parse(article).querySelector('.meta p').text.endsWith(time), card.text);
     }

@@ -1,0 +1,22 @@
+---
+// Forschungsteil zum Aufklappen: Der Artikel bleibt kurz, Studien, Zahlen und Gegenargumente sind einen Klick entfernt.
+// Warnhinweise gehören nie hier hinein. Funktioniert ohne Skript; das Skript öffnet den Teil nur, wenn ein Link hineinführt.
+import { evidence } from '../i18n/evidence';
+import type { Lang } from '../i18n';
+const t = evidence[Astro.params.lang as Lang];
+---
+<details class="research">
+  <summary>{t.research}</summary>
+  <div><slot /></div>
+</details>
+<script>
+  const reveal = () => {
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const box = target?.closest<HTMLDetailsElement>('.research');
+    if (!box || box.open) return;
+    box.open = true;
+    target!.scrollIntoView();
+  };
+  window.addEventListener('hashchange', reveal);
+  reveal();
+</script>

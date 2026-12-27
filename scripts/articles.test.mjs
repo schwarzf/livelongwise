@@ -97,3 +97,18 @@ test('Titel dürfen zuspitzen, aber nicht täuschen oder Angst machen', () => {
 test('Artikel über vegane Ernährung nennen Vitamin B12', () => {
   for (const a of topics.filter((x) => /vegan/i.test(x.title))) assert.match(a.body, /B12/, a.name);
 });
+
+test('Neue Artikel sind kurz: Kernsatz, drei Punkte, Forschung zum Aufklappen, Warnungen sichtbar', () => {
+  for (const a of topics.filter((x) => x.published > '2026-12-28')) {
+    const parts = a.body.split(/<\/?Research>/);
+    assert.equal(parts.length, 3, `${a.name}: genau ein <Research>`);
+    const [before, research, rest] = parts;
+    const summary = before.slice(0, before.indexOf('</div>'));
+    assert.equal(summary.match(/<p class="core">/g)?.length, 1, `${a.name}: Kernsatz`);
+    assert.equal(summary.match(/^- .+$/gm)?.length, 3, `${a.name}: drei Punkte in der Kurzfassung`);
+    assert.doesNotMatch(research, /class="warn"|^## /m, `${a.name}: Warnung oder Hauptüberschrift im aufklappbaren Teil`);
+    assert.doesNotMatch(before + rest, /<Claim /, `${a.name}: Aussagen gehören in den Forschungsteil`);
+    const words = sentences(before + rest).reduce((x, y) => x + y, 0);
+    assert.ok(words <= 750, `${a.name}: ${words} Wörter im sichtbaren Teil`);
+  }
+});
