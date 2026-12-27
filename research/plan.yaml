@@ -34,22 +34,31 @@ queue:
   - { topic: risk-in-years, title: "20 % weniger Risiko: Wie viele Jahre sind das wirklich?" }
   - { topic: common-cold, title: "Was hilft wirklich gegen Erkältungen?" }
   - { topic: liver-detox, title: "Leber entgiften im Januar: Was hilft der Leber wirklich?" }
+  - { topic: country-gap, title: "Warum leben Menschen in Spanien länger als in Deutschland?" }
   - { topic: health-checkup, title: "Großer Check-up: Welche Werte lohnen sich?" }
   - { topic: back-pain, title: "Rückenschmerz: Was hilft, und was kann ich mir sparen?" }
+  - { topic: combination-response, title: "Ich trainiere, und nichts passiert: Spreche ich nicht darauf an?" }
   - { topic: blood-glucose, title: "Diabetes vorbeugen: Was hilft, und um wie viele Jahre?" }
   - { topic: leg-cramps, title: "Wadenkrämpfe: Was hilft, wenn Magnesium nicht hilft?" }
+  - { topic: sex-gap, title: "Warum leben Frauen länger, und was können Männer daraus machen?" }
   - { topic: exercise-weight-loss, title: "Warum nehme ich trotz Sport kaum ab?" }
   - { topic: cancer-screening, title: "Krebsfrüherkennung mit fairen Zahlen" }
+  - { topic: j-curves, title: "Zu viel des Guten: Wann stimmt das wirklich?" }
   - { topic: supplement-harms, title: "Welche Vitamine und Kräuterkapseln können krank machen?" }
   - { topic: sleep-apnea, title: "Schnarchen und Atemaussetzer: Was bringt die Behandlung?" }
+  - { topic: underrated, title: "Vor der großen Operation: Was eine halbe Stunde Atemtraining bringt" }
   - { topic: vaccination, title: "Grippe und Herz: der unterschätzte Schutz" }
   - { topic: coffee, title: "Ist Kaffee gesund, oder trinken Gesunde nur mehr Kaffee?" }
+  - { topic: infections-ageing, title: "Welche Infektionen machen Jahre später krank?" }
   - { topic: constant-tiredness, title: "Warum bin ich ständig müde, und welche Untersuchung lohnt sich?" }
   - { topic: knee-osteoarthritis, title: "Knie kaputt durch Joggen?" }
+  - { topic: critical-windows, title: "Mit 60 noch anfangen: Wofür ist es zu spät?" }
   - { topic: ai-health-advice, title: "Kann ich eine KI nach meinen Beschwerden fragen?" }
   - { topic: social-connection, title: "Einsamkeit: Was hilft, und warum regelmäßig wichtiger ist als viel" }
+  - { topic: natural-experiments, title: "Fit mit 18, länger leben? Was Zwillinge darüber verraten" }
   - { topic: silent-inflammation, title: "Stille Entzündungen: Muss ich meinen CRP-Wert senken?" }
   - { topic: healthy-eating-budget, title: "Ist gesund essen wirklich teurer?" }
+  - { topic: trial-registry, title: "Was Anti-Aging-Studien wirklich messen" }
   - { topic: blood-lipids, title: "Cholesterin verstehen" }
   - { topic: retirement, title: "Macht der Ruhestand krank oder gesund?" }
   - { topic: protein, title: "Mehr Eiweiß im Alter: Bringt das auch ohne Training etwas?" }

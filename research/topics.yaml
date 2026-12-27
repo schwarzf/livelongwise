@@ -544,3 +544,48 @@
   area: biology
   priority: 1
   status: synthesized
+- id: natural-experiments
+  title: { de: "Was Zwillinge und Zufälle verraten", en: "What twins and chance events reveal" }
+  area: biology
+  priority: 1
+  status: synthesized
+- id: sex-gap
+  title: { de: "Warum Frauen länger leben", en: "Why women live longer" }
+  area: biology
+  priority: 1
+  status: synthesized
+- id: country-gap
+  title: { de: "Lebenserwartung im Ländervergleich", en: "Life expectancy across countries" }
+  area: prevention
+  priority: 1
+  status: synthesized
+- id: infections-ageing
+  title: { de: "Infektionen und spätere Krankheiten", en: "Infections and later disease" }
+  area: prevention
+  priority: 1
+  status: synthesized
+- id: combination-response
+  title: { de: "Gewohnheiten kombinieren", en: "Combining habits" }
+  area: lifestyle
+  priority: 1
+  status: synthesized
+- id: critical-windows
+  title: { de: "Der richtige Zeitpunkt", en: "Timing across life" }
+  area: biology
+  priority: 1
+  status: synthesized
+- id: j-curves
+  title: { de: "Zu viel des Guten", en: "Too much of a good thing" }
+  area: biology
+  priority: 1
+  status: synthesized
+- id: underrated
+  title: { de: "Unterschätzte Maßnahmen", en: "Underrated measures" }
+  area: prevention
+  priority: 1
+  status: synthesized
+- id: trial-registry
+  title: { de: "Was Anti-Aging-Studien messen", en: "What anti-ageing trials measure" }
+  area: biology
+  priority: 1
+  status: synthesized

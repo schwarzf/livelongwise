@@ -1,0 +1,871 @@
+teil,land,jahr,geschlecht,mass,wert,einheit
+A1,Deutschland,1990,gesamt,LE Geburt,75.34,Jahre
+A1,Deutschland,1995,gesamt,LE Geburt,76.55,Jahre
+A1,Deutschland,2000,gesamt,LE Geburt,78.06,Jahre
+A1,Deutschland,2005,gesamt,LE Geburt,79.25,Jahre
+A1,Deutschland,2010,gesamt,LE Geburt,80.08,Jahre
+A1,Deutschland,2015,gesamt,LE Geburt,80.57,Jahre
+A1,Deutschland,2019,gesamt,LE Geburt,81.19,Jahre
+A1,Deutschland,2021,gesamt,LE Geburt,81.11,Jahre
+A1,Deutschland,2023,gesamt,LE Geburt,81.38,Jahre
+A1,Spanien,1990,gesamt,LE Geburt,77.0,Jahre
+A1,Spanien,1995,gesamt,LE Geburt,78.2,Jahre
+A1,Spanien,2000,gesamt,LE Geburt,79.41,Jahre
+A1,Spanien,2005,gesamt,LE Geburt,80.32,Jahre
+A1,Spanien,2010,gesamt,LE Geburt,82.01,Jahre
+A1,Spanien,2015,gesamt,LE Geburt,82.61,Jahre
+A1,Spanien,2019,gesamt,LE Geburt,83.48,Jahre
+A1,Spanien,2021,gesamt,LE Geburt,82.95,Jahre
+A1,Spanien,2023,gesamt,LE Geburt,83.67,Jahre
+A1,Schweiz,1990,gesamt,LE Geburt,77.39,Jahre
+A1,Schweiz,1995,gesamt,LE Geburt,78.56,Jahre
+A1,Schweiz,2000,gesamt,LE Geburt,79.83,Jahre
+A1,Schweiz,2005,gesamt,LE Geburt,81.24,Jahre
+A1,Schweiz,2010,gesamt,LE Geburt,82.29,Jahre
+A1,Schweiz,2015,gesamt,LE Geburt,82.85,Jahre
+A1,Schweiz,2019,gesamt,LE Geburt,83.78,Jahre
+A1,Schweiz,2021,gesamt,LE Geburt,83.65,Jahre
+A1,Schweiz,2023,gesamt,LE Geburt,83.95,Jahre
+A1,Italien,1990,gesamt,LE Geburt,76.99,Jahre
+A1,Italien,1995,gesamt,LE Geburt,78.13,Jahre
+A1,Italien,2000,gesamt,LE Geburt,79.61,Jahre
+A1,Italien,2005,gesamt,LE Geburt,81.02,Jahre
+A1,Italien,2010,gesamt,LE Geburt,82.13,Jahre
+A1,Italien,2015,gesamt,LE Geburt,82.52,Jahre
+A1,Italien,2019,gesamt,LE Geburt,83.34,Jahre
+A1,Italien,2021,gesamt,LE Geburt,82.87,Jahre
+A1,Italien,2023,gesamt,LE Geburt,83.72,Jahre
+A1,Frankreich,1990,gesamt,LE Geburt,76.84,Jahre
+A1,Frankreich,1995,gesamt,LE Geburt,77.87,Jahre
+A1,Frankreich,2000,gesamt,LE Geburt,79.04,Jahre
+A1,Frankreich,2005,gesamt,LE Geburt,80.34,Jahre
+A1,Frankreich,2010,gesamt,LE Geburt,81.4,Jahre
+A1,Frankreich,2015,gesamt,LE Geburt,82.15,Jahre
+A1,Frankreich,2019,gesamt,LE Geburt,82.73,Jahre
+A1,Frankreich,2021,gesamt,LE Geburt,82.32,Jahre
+A1,Frankreich,2023,gesamt,LE Geburt,83.33,Jahre
+A1,Japan,1990,gesamt,LE Geburt,78.99,Jahre
+A1,Japan,1995,gesamt,LE Geburt,79.68,Jahre
+A1,Japan,2000,gesamt,LE Geburt,81.18,Jahre
+A1,Japan,2005,gesamt,LE Geburt,82.01,Jahre
+A1,Japan,2010,gesamt,LE Geburt,82.92,Jahre
+A1,Japan,2015,gesamt,LE Geburt,83.88,Jahre
+A1,Japan,2019,gesamt,LE Geburt,84.42,Jahre
+A1,Japan,2021,gesamt,LE Geburt,84.55,Jahre
+A1,Japan,2023,gesamt,LE Geburt,84.71,Jahre
+A1,USA,1990,gesamt,LE Geburt,75.37,Jahre
+A1,USA,1995,gesamt,LE Geburt,75.85,Jahre
+A1,USA,2000,gesamt,LE Geburt,76.81,Jahre
+A1,USA,2005,gesamt,LE Geburt,77.53,Jahre
+A1,USA,2010,gesamt,LE Geburt,78.67,Jahre
+A1,USA,2015,gesamt,LE Geburt,78.72,Jahre
+A1,USA,2019,gesamt,LE Geburt,78.92,Jahre
+A1,USA,2021,gesamt,LE Geburt,76.38,Jahre
+A1,USA,2023,gesamt,LE Geburt,79.3,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1990,gesamt,Abstand LE Geburt,0.87,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1995,gesamt,Abstand LE Geburt,0.65,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2000,gesamt,Abstand LE Geburt,0.25,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2005,gesamt,Abstand LE Geburt,0.41,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2010,gesamt,Abstand LE Geburt,0.76,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2015,gesamt,Abstand LE Geburt,1.09,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2019,gesamt,Abstand LE Geburt,1.18,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2021,gesamt,Abstand LE Geburt,0.93,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2023,gesamt,Abstand LE Geburt,1.24,Jahre
+A1,Deutschland,1990,gesamt,LE 65,16.16,Jahre
+A1,Deutschland,1995,gesamt,LE 65,16.91,Jahre
+A1,Deutschland,2000,gesamt,LE 65,17.78,Jahre
+A1,Deutschland,2005,gesamt,LE 65,18.53,Jahre
+A1,Deutschland,2010,gesamt,LE 65,19.07,Jahre
+A1,Deutschland,2015,gesamt,LE 65,19.33,Jahre
+A1,Deutschland,2019,gesamt,LE 65,19.74,Jahre
+A1,Deutschland,2021,gesamt,LE 65,19.81,Jahre
+A1,Deutschland,2023,gesamt,LE 65,19.82,Jahre
+A1,Spanien,1990,gesamt,LE 65,17.52,Jahre
+A1,Spanien,1995,gesamt,LE 65,18.29,Jahre
+A1,Spanien,2000,gesamt,LE 65,18.82,Jahre
+A1,Spanien,2005,gesamt,LE 65,19.31,Jahre
+A1,Spanien,2010,gesamt,LE 65,20.48,Jahre
+A1,Spanien,2015,gesamt,LE 65,20.74,Jahre
+A1,Spanien,2019,gesamt,LE 65,21.47,Jahre
+A1,Spanien,2021,gesamt,LE 65,20.99,Jahre
+A1,Spanien,2023,gesamt,LE 65,21.54,Jahre
+A1,Schweiz,1990,gesamt,LE 65,17.54,Jahre
+A1,Schweiz,1995,gesamt,LE 65,18.34,Jahre
+A1,Schweiz,2000,gesamt,LE 65,19.02,Jahre
+A1,Schweiz,2005,gesamt,LE 65,19.89,Jahre
+A1,Schweiz,2010,gesamt,LE 65,20.51,Jahre
+A1,Schweiz,2015,gesamt,LE 65,20.81,Jahre
+A1,Schweiz,2019,gesamt,LE 65,21.43,Jahre
+A1,Schweiz,2021,gesamt,LE 65,21.36,Jahre
+A1,Schweiz,2023,gesamt,LE 65,21.51,Jahre
+A1,Italien,1990,gesamt,LE 65,17.16,Jahre
+A1,Italien,1995,gesamt,LE 65,17.92,Jahre
+A1,Italien,2000,gesamt,LE 65,18.7,Jahre
+A1,Italien,2005,gesamt,LE 65,19.54,Jahre
+A1,Italien,2010,gesamt,LE 65,20.28,Jahre
+A1,Italien,2015,gesamt,LE 65,20.47,Jahre
+A1,Italien,2019,gesamt,LE 65,21.09,Jahre
+A1,Italien,2021,gesamt,LE 65,20.76,Jahre
+A1,Italien,2023,gesamt,LE 65,21.31,Jahre
+A1,Frankreich,1990,gesamt,LE 65,17.96,Jahre
+A1,Frankreich,1995,gesamt,LE 65,18.58,Jahre
+A1,Frankreich,2000,gesamt,LE 65,19.15,Jahre
+A1,Frankreich,2005,gesamt,LE 65,20.01,Jahre
+A1,Frankreich,2010,gesamt,LE 65,20.82,Jahre
+A1,Frankreich,2015,gesamt,LE 65,21.24,Jahre
+A1,Frankreich,2019,gesamt,LE 65,21.63,Jahre
+A1,Frankreich,2021,gesamt,LE 65,21.2,Jahre
+A1,Frankreich,2023,gesamt,LE 65,22.03,Jahre
+A1,Japan,1990,gesamt,LE 65,18.33,Jahre
+A1,Japan,1995,gesamt,LE 65,18.91,Jahre
+A1,Japan,2000,gesamt,LE 65,20.14,Jahre
+A1,Japan,2005,gesamt,LE 65,20.77,Jahre
+A1,Japan,2010,gesamt,LE 65,21.38,Jahre
+A1,Japan,2015,gesamt,LE 65,21.94,Jahre
+A1,Japan,2019,gesamt,LE 65,22.3,Jahre
+A1,Japan,2021,gesamt,LE 65,22.41,Jahre
+A1,Japan,2023,gesamt,LE 65,22.49,Jahre
+A1,USA,1990,gesamt,LE 65,17.29,Jahre
+A1,USA,1995,gesamt,LE 65,17.49,Jahre
+A1,USA,2000,gesamt,LE 65,17.7,Jahre
+A1,USA,2005,gesamt,LE 65,18.39,Jahre
+A1,USA,2010,gesamt,LE 65,19.15,Jahre
+A1,USA,2015,gesamt,LE 65,19.38,Jahre
+A1,USA,2019,gesamt,LE 65,19.68,Jahre
+A1,USA,2021,gesamt,LE 65,18.49,Jahre
+A1,USA,2023,gesamt,LE 65,20.0,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1990,gesamt,Abstand LE 65,0.56,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1995,gesamt,Abstand LE 65,0.33,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2000,gesamt,Abstand LE 65,0.14,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2005,gesamt,Abstand LE 65,0.29,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2010,gesamt,Abstand LE 65,0.56,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2015,gesamt,Abstand LE 65,0.73,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2019,gesamt,Abstand LE 65,0.85,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2021,gesamt,Abstand LE 65,0.53,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2023,gesamt,Abstand LE 65,0.88,Jahre
+A1,Deutschland,1990,Männer,LE Geburt,71.91,Jahre
+A1,Deutschland,1995,Männer,LE Geburt,73.12,Jahre
+A1,Deutschland,2000,Männer,LE Geburt,74.86,Jahre
+A1,Deutschland,2005,Männer,LE Geburt,76.36,Jahre
+A1,Deutschland,2010,Männer,LE Geburt,77.43,Jahre
+A1,Deutschland,2015,Männer,LE Geburt,78.13,Jahre
+A1,Deutschland,2019,Männer,LE Geburt,78.83,Jahre
+A1,Deutschland,2021,Männer,LE Geburt,78.55,Jahre
+A1,Deutschland,2023,Männer,LE Geburt,79.02,Jahre
+A1,Spanien,1990,Männer,LE Geburt,73.43,Jahre
+A1,Spanien,1995,Männer,LE Geburt,74.56,Jahre
+A1,Spanien,2000,Männer,LE Geburt,75.96,Jahre
+A1,Spanien,2005,Männer,LE Geburt,77.02,Jahre
+A1,Spanien,2010,Männer,LE Geburt,78.97,Jahre
+A1,Spanien,2015,Männer,LE Geburt,79.82,Jahre
+A1,Spanien,2019,Männer,LE Geburt,80.74,Jahre
+A1,Spanien,2021,Männer,LE Geburt,80.14,Jahre
+A1,Spanien,2023,Männer,LE Geburt,80.96,Jahre
+A1,Schweiz,1990,Männer,LE Geburt,73.96,Jahre
+A1,Schweiz,1995,Männer,LE Geburt,75.29,Jahre
+A1,Schweiz,2000,Männer,LE Geburt,76.92,Jahre
+A1,Schweiz,2005,Männer,LE Geburt,78.58,Jahre
+A1,Schweiz,2010,Männer,LE Geburt,80.03,Jahre
+A1,Schweiz,2015,Männer,LE Geburt,80.69,Jahre
+A1,Schweiz,2019,Männer,LE Geburt,81.9,Jahre
+A1,Schweiz,2021,Männer,LE Geburt,81.62,Jahre
+A1,Schweiz,2023,Männer,LE Geburt,82.01,Jahre
+A1,Italien,1990,Männer,LE Geburt,73.63,Jahre
+A1,Italien,1995,Männer,LE Geburt,74.78,Jahre
+A1,Italien,2000,Männer,LE Geburt,76.53,Jahre
+A1,Italien,2005,Männer,LE Geburt,78.16,Jahre
+A1,Italien,2010,Männer,LE Geburt,79.54,Jahre
+A1,Italien,2015,Männer,LE Geburt,80.23,Jahre
+A1,Italien,2019,Männer,LE Geburt,81.14,Jahre
+A1,Italien,2021,Männer,LE Geburt,80.59,Jahre
+A1,Italien,2023,Männer,LE Geburt,81.57,Jahre
+A1,Frankreich,1990,Männer,LE Geburt,72.72,Jahre
+A1,Frankreich,1995,Männer,LE Geburt,73.83,Jahre
+A1,Frankreich,2000,Männer,LE Geburt,75.23,Jahre
+A1,Frankreich,2005,Männer,LE Geburt,76.72,Jahre
+A1,Frankreich,2010,Männer,LE Geburt,78.0,Jahre
+A1,Frankreich,2015,Männer,LE Geburt,78.99,Jahre
+A1,Frankreich,2019,Männer,LE Geburt,79.75,Jahre
+A1,Frankreich,2021,Männer,LE Geburt,79.26,Jahre
+A1,Frankreich,2023,Männer,LE Geburt,80.43,Jahre
+A1,Japan,1990,Männer,LE Geburt,75.94,Jahre
+A1,Japan,1995,Männer,LE Geburt,76.42,Jahre
+A1,Japan,2000,Männer,LE Geburt,77.68,Jahre
+A1,Japan,2005,Männer,LE Geburt,78.5,Jahre
+A1,Japan,2010,Männer,LE Geburt,79.51,Jahre
+A1,Japan,2015,Männer,LE Geburt,80.72,Jahre
+A1,Japan,2019,Männer,LE Geburt,81.36,Jahre
+A1,Japan,2021,Männer,LE Geburt,81.5,Jahre
+A1,Japan,2023,Männer,LE Geburt,81.69,Jahre
+A1,USA,1990,Männer,LE Geburt,71.85,Jahre
+A1,USA,1995,Männer,LE Geburt,72.58,Jahre
+A1,USA,2000,Männer,LE Geburt,74.12,Jahre
+A1,USA,2005,Männer,LE Geburt,74.95,Jahre
+A1,USA,2010,Männer,LE Geburt,76.24,Jahre
+A1,USA,2015,Männer,LE Geburt,76.33,Jahre
+A1,USA,2019,Männer,LE Geburt,76.45,Jahre
+A1,USA,2021,Männer,LE Geburt,73.62,Jahre
+A1,USA,2023,Männer,LE Geburt,76.86,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1990,Männer,Abstand LE Geburt,1.03,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1995,Männer,Abstand LE Geburt,0.88,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2000,Männer,Abstand LE Geburt,0.47,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2005,Männer,Abstand LE Geburt,0.52,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2010,Männer,Abstand LE Geburt,0.82,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2015,Männer,Abstand LE Geburt,1.17,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2019,Männer,Abstand LE Geburt,1.3,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2021,Männer,Abstand LE Geburt,1.18,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2023,Männer,Abstand LE Geburt,1.37,Jahre
+A1,Deutschland,1990,Männer,LE 65,13.93,Jahre
+A1,Deutschland,1995,Männer,LE 65,14.59,Jahre
+A1,Deutschland,2000,Männer,LE 65,15.57,Jahre
+A1,Deutschland,2005,Männer,LE 65,16.53,Jahre
+A1,Deutschland,2010,Männer,LE 65,17.26,Jahre
+A1,Deutschland,2015,Männer,LE 65,17.65,Jahre
+A1,Deutschland,2019,Männer,LE 65,18.08,Jahre
+A1,Deutschland,2021,Männer,LE 65,18.0,Jahre
+A1,Deutschland,2023,Männer,LE 65,18.18,Jahre
+A1,Spanien,1990,Männer,LE 65,15.48,Jahre
+A1,Spanien,1995,Männer,LE 65,16.13,Jahre
+A1,Spanien,2000,Männer,LE 65,16.64,Jahre
+A1,Spanien,2005,Männer,LE 65,17.14,Jahre
+A1,Spanien,2010,Männer,LE 65,18.32,Jahre
+A1,Spanien,2015,Männer,LE 65,18.68,Jahre
+A1,Spanien,2019,Männer,LE 65,19.39,Jahre
+A1,Spanien,2021,Männer,LE 65,18.86,Jahre
+A1,Spanien,2023,Männer,LE 65,19.48,Jahre
+A1,Schweiz,1990,Männer,LE 65,15.27,Jahre
+A1,Schweiz,1995,Männer,LE 65,16.09,Jahre
+A1,Schweiz,2000,Männer,LE 65,16.94,Jahre
+A1,Schweiz,2005,Männer,LE 65,17.97,Jahre
+A1,Schweiz,2010,Männer,LE 65,18.74,Jahre
+A1,Schweiz,2015,Männer,LE 65,19.24,Jahre
+A1,Schweiz,2019,Männer,LE 65,20.01,Jahre
+A1,Schweiz,2021,Männer,LE 65,19.87,Jahre
+A1,Schweiz,2023,Männer,LE 65,20.05,Jahre
+A1,Italien,1990,Männer,LE 65,15.06,Jahre
+A1,Italien,1995,Männer,LE 65,15.7,Jahre
+A1,Italien,2000,Männer,LE 65,16.52,Jahre
+A1,Italien,2005,Männer,LE 65,17.45,Jahre
+A1,Italien,2010,Männer,LE 65,18.33,Jahre
+A1,Italien,2015,Männer,LE 65,18.75,Jahre
+A1,Italien,2019,Männer,LE 65,19.42,Jahre
+A1,Italien,2021,Männer,LE 65,19.04,Jahre
+A1,Italien,2023,Männer,LE 65,19.67,Jahre
+A1,Frankreich,1990,Männer,LE 65,15.53,Jahre
+A1,Frankreich,1995,Männer,LE 65,16.06,Jahre
+A1,Frankreich,2000,Männer,LE 65,16.66,Jahre
+A1,Frankreich,2005,Männer,LE 65,17.59,Jahre
+A1,Frankreich,2010,Männer,LE 65,18.54,Jahre
+A1,Frankreich,2015,Männer,LE 65,19.1,Jahre
+A1,Frankreich,2019,Männer,LE 65,19.56,Jahre
+A1,Frankreich,2021,Männer,LE 65,19.06,Jahre
+A1,Frankreich,2023,Männer,LE 65,20.0,Jahre
+A1,Japan,1990,Männer,LE 65,16.25,Jahre
+A1,Japan,1995,Männer,LE 65,16.52,Jahre
+A1,Japan,2000,Männer,LE 65,17.49,Jahre
+A1,Japan,2005,Männer,LE 65,18.06,Jahre
+A1,Japan,2010,Männer,LE 65,18.7,Jahre
+A1,Japan,2015,Männer,LE 65,19.39,Jahre
+A1,Japan,2019,Männer,LE 65,19.78,Jahre
+A1,Japan,2021,Männer,LE 65,19.88,Jahre
+A1,Japan,2023,Männer,LE 65,19.98,Jahre
+A1,USA,1990,Männer,LE 65,15.13,Jahre
+A1,USA,1995,Männer,LE 65,15.54,Jahre
+A1,USA,2000,Männer,LE 65,16.05,Jahre
+A1,USA,2005,Männer,LE 65,16.92,Jahre
+A1,USA,2010,Männer,LE 65,17.75,Jahre
+A1,USA,2015,Männer,LE 65,18.05,Jahre
+A1,USA,2019,Männer,LE 65,18.34,Jahre
+A1,USA,2021,Männer,LE 65,17.1,Jahre
+A1,USA,2023,Männer,LE 65,18.67,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1990,Männer,Abstand LE 65,0.69,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1995,Männer,Abstand LE 65,0.54,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2000,Männer,Abstand LE 65,0.34,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2005,Männer,Abstand LE 65,0.36,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2010,Männer,Abstand LE 65,0.57,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2015,Männer,Abstand LE 65,0.76,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2019,Männer,Abstand LE 65,0.93,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2021,Männer,Abstand LE 65,0.7,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2023,Männer,Abstand LE 65,0.92,Jahre
+A1,Deutschland,1990,Frauen,LE Geburt,78.42,Jahre
+A1,Deutschland,1995,Frauen,LE Geburt,79.69,Jahre
+A1,Deutschland,2000,Frauen,LE Geburt,81.0,Jahre
+A1,Deutschland,2005,Frauen,LE Geburt,81.96,Jahre
+A1,Deutschland,2010,Frauen,LE Geburt,82.62,Jahre
+A1,Deutschland,2015,Frauen,LE Geburt,82.97,Jahre
+A1,Deutschland,2019,Frauen,LE Geburt,83.54,Jahre
+A1,Deutschland,2021,Frauen,LE Geburt,83.69,Jahre
+A1,Deutschland,2023,Frauen,LE Geburt,83.76,Jahre
+A1,Spanien,1990,Frauen,LE Geburt,80.56,Jahre
+A1,Spanien,1995,Frauen,LE Geburt,81.85,Jahre
+A1,Spanien,2000,Frauen,LE Geburt,82.84,Jahre
+A1,Spanien,2005,Frauen,LE Geburt,83.61,Jahre
+A1,Spanien,2010,Frauen,LE Geburt,84.98,Jahre
+A1,Spanien,2015,Frauen,LE Geburt,85.34,Jahre
+A1,Spanien,2019,Frauen,LE Geburt,86.14,Jahre
+A1,Spanien,2021,Frauen,LE Geburt,85.72,Jahre
+A1,Spanien,2023,Frauen,LE Geburt,86.31,Jahre
+A1,Schweiz,1990,Frauen,LE Geburt,80.71,Jahre
+A1,Schweiz,1995,Frauen,LE Geburt,81.68,Jahre
+A1,Schweiz,2000,Frauen,LE Geburt,82.56,Jahre
+A1,Schweiz,2005,Frauen,LE Geburt,83.7,Jahre
+A1,Schweiz,2010,Frauen,LE Geburt,84.36,Jahre
+A1,Schweiz,2015,Frauen,LE Geburt,84.88,Jahre
+A1,Schweiz,2019,Frauen,LE Geburt,85.56,Jahre
+A1,Schweiz,2021,Frauen,LE Geburt,85.61,Jahre
+A1,Schweiz,2023,Frauen,LE Geburt,85.83,Jahre
+A1,Italien,1990,Frauen,LE Geburt,80.25,Jahre
+A1,Italien,1995,Frauen,LE Geburt,81.33,Jahre
+A1,Italien,2000,Frauen,LE Geburt,82.49,Jahre
+A1,Italien,2005,Frauen,LE Geburt,83.67,Jahre
+A1,Italien,2010,Frauen,LE Geburt,84.52,Jahre
+A1,Italien,2015,Frauen,LE Geburt,84.65,Jahre
+A1,Italien,2019,Frauen,LE Geburt,85.4,Jahre
+A1,Italien,2021,Frauen,LE Geburt,85.05,Jahre
+A1,Italien,2023,Frauen,LE Geburt,85.75,Jahre
+A1,Frankreich,1990,Frauen,LE Geburt,80.96,Jahre
+A1,Frankreich,1995,Frauen,LE Geburt,81.9,Jahre
+A1,Frankreich,2000,Frauen,LE Geburt,82.79,Jahre
+A1,Frankreich,2005,Frauen,LE Geburt,83.83,Jahre
+A1,Frankreich,2010,Frauen,LE Geburt,84.66,Jahre
+A1,Frankreich,2015,Frauen,LE Geburt,85.17,Jahre
+A1,Frankreich,2019,Frauen,LE Geburt,85.57,Jahre
+A1,Frankreich,2021,Frauen,LE Geburt,85.3,Jahre
+A1,Frankreich,2023,Frauen,LE Geburt,86.09,Jahre
+A1,Japan,1990,Frauen,LE Geburt,81.86,Jahre
+A1,Japan,1995,Frauen,LE Geburt,82.78,Jahre
+A1,Japan,2000,Frauen,LE Geburt,84.52,Jahre
+A1,Japan,2005,Frauen,LE Geburt,85.41,Jahre
+A1,Japan,2010,Frauen,LE Geburt,86.23,Jahre
+A1,Japan,2015,Frauen,LE Geburt,86.96,Jahre
+A1,Japan,2019,Frauen,LE Geburt,87.43,Jahre
+A1,Japan,2021,Frauen,LE Geburt,87.59,Jahre
+A1,Japan,2023,Frauen,LE Geburt,87.74,Jahre
+A1,USA,1990,Frauen,LE Geburt,78.84,Jahre
+A1,USA,1995,Frauen,LE Geburt,79.08,Jahre
+A1,USA,2000,Frauen,LE Geburt,79.43,Jahre
+A1,USA,2005,Frauen,LE Geburt,80.07,Jahre
+A1,USA,2010,Frauen,LE Geburt,81.07,Jahre
+A1,USA,2015,Frauen,LE Geburt,81.15,Jahre
+A1,USA,2019,Frauen,LE Geburt,81.47,Jahre
+A1,USA,2021,Frauen,LE Geburt,79.36,Jahre
+A1,USA,2023,Frauen,LE Geburt,81.85,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1990,Frauen,Abstand LE Geburt,1.02,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1995,Frauen,Abstand LE Geburt,0.64,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2000,Frauen,Abstand LE Geburt,0.19,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2005,Frauen,Abstand LE Geburt,0.38,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2010,Frauen,Abstand LE Geburt,0.72,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2015,Frauen,Abstand LE Geburt,0.95,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2019,Frauen,Abstand LE Geburt,1.0,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2021,Frauen,Abstand LE Geburt,0.62,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2023,Frauen,Abstand LE Geburt,1.04,Jahre
+A1,Deutschland,1990,Frauen,LE 65,17.58,Jahre
+A1,Deutschland,1995,Frauen,LE 65,18.47,Jahre
+A1,Deutschland,2000,Frauen,LE 65,19.38,Jahre
+A1,Deutschland,2005,Frauen,LE 65,20.1,Jahre
+A1,Deutschland,2010,Frauen,LE 65,20.58,Jahre
+A1,Deutschland,2015,Frauen,LE 65,20.82,Jahre
+A1,Deutschland,2019,Frauen,LE 65,21.25,Jahre
+A1,Deutschland,2021,Frauen,LE 65,21.47,Jahre
+A1,Deutschland,2023,Frauen,LE 65,21.33,Jahre
+A1,Spanien,1990,Frauen,LE 65,19.21,Jahre
+A1,Spanien,1995,Frauen,LE 65,20.11,Jahre
+A1,Spanien,2000,Frauen,LE 65,20.68,Jahre
+A1,Spanien,2005,Frauen,LE 65,21.19,Jahre
+A1,Spanien,2010,Frauen,LE 65,22.36,Jahre
+A1,Spanien,2015,Frauen,LE 65,22.57,Jahre
+A1,Spanien,2019,Frauen,LE 65,23.32,Jahre
+A1,Spanien,2021,Frauen,LE 65,22.94,Jahre
+A1,Spanien,2023,Frauen,LE 65,23.4,Jahre
+A1,Schweiz,1990,Frauen,LE 65,19.42,Jahre
+A1,Schweiz,1995,Frauen,LE 65,20.17,Jahre
+A1,Schweiz,2000,Frauen,LE 65,20.7,Jahre
+A1,Schweiz,2005,Frauen,LE 65,21.46,Jahre
+A1,Schweiz,2010,Frauen,LE 65,21.98,Jahre
+A1,Schweiz,2015,Frauen,LE 65,22.16,Jahre
+A1,Schweiz,2019,Frauen,LE 65,22.66,Jahre
+A1,Schweiz,2021,Frauen,LE 65,22.7,Jahre
+A1,Schweiz,2023,Frauen,LE 65,22.83,Jahre
+A1,Italien,1990,Frauen,LE 65,18.89,Jahre
+A1,Italien,1995,Frauen,LE 65,19.73,Jahre
+A1,Italien,2000,Frauen,LE 65,20.47,Jahre
+A1,Italien,2005,Frauen,LE 65,21.25,Jahre
+A1,Italien,2010,Frauen,LE 65,21.9,Jahre
+A1,Italien,2015,Frauen,LE 65,21.93,Jahre
+A1,Italien,2019,Frauen,LE 65,22.53,Jahre
+A1,Italien,2021,Frauen,LE 65,22.28,Jahre
+A1,Italien,2023,Frauen,LE 65,22.76,Jahre
+A1,Frankreich,1990,Frauen,LE 65,19.94,Jahre
+A1,Frankreich,1995,Frauen,LE 65,20.65,Jahre
+A1,Frankreich,2000,Frauen,LE 65,21.22,Jahre
+A1,Frankreich,2005,Frauen,LE 65,22.01,Jahre
+A1,Frankreich,2010,Frauen,LE 65,22.72,Jahre
+A1,Frankreich,2015,Frauen,LE 65,23.06,Jahre
+A1,Frankreich,2019,Frauen,LE 65,23.41,Jahre
+A1,Frankreich,2021,Frauen,LE 65,23.09,Jahre
+A1,Frankreich,2023,Frauen,LE 65,23.78,Jahre
+A1,Japan,1990,Frauen,LE 65,19.98,Jahre
+A1,Japan,1995,Frauen,LE 65,20.86,Jahre
+A1,Japan,2000,Frauen,LE 65,22.34,Jahre
+A1,Japan,2005,Frauen,LE 65,23.08,Jahre
+A1,Japan,2010,Frauen,LE 65,23.73,Jahre
+A1,Japan,2015,Frauen,LE 65,24.22,Jahre
+A1,Japan,2019,Frauen,LE 65,24.61,Jahre
+A1,Japan,2021,Frauen,LE 65,24.76,Jahre
+A1,Japan,2023,Frauen,LE 65,24.85,Jahre
+A1,USA,1990,Frauen,LE 65,19.04,Jahre
+A1,USA,1995,Frauen,LE 65,19.07,Jahre
+A1,USA,2000,Frauen,LE 65,19.05,Jahre
+A1,USA,2005,Frauen,LE 65,19.61,Jahre
+A1,USA,2010,Frauen,LE 65,20.35,Jahre
+A1,USA,2015,Frauen,LE 65,20.56,Jahre
+A1,USA,2019,Frauen,LE 65,20.91,Jahre
+A1,USA,2021,Frauen,LE 65,19.8,Jahre
+A1,USA,2023,Frauen,LE 65,21.22,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1990,Frauen,Abstand LE 65,0.88,Jahre
+A1,Mittel 15 westeurop. Länder minus D,1995,Frauen,Abstand LE 65,0.52,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2000,Frauen,Abstand LE 65,0.21,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2005,Frauen,Abstand LE 65,0.34,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2010,Frauen,Abstand LE 65,0.58,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2015,Frauen,Abstand LE 65,0.69,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2019,Frauen,Abstand LE 65,0.76,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2021,Frauen,Abstand LE 65,0.36,Jahre
+A1,Mittel 15 westeurop. Länder minus D,2023,Frauen,Abstand LE 65,0.82,Jahre
+A2,Spanien minus Deutschland,1990,Männer,Beitrag unter 65,0.33,Jahre
+A2,Spanien minus Deutschland,1990,Männer,Beitrag ab 65,1.19,Jahre
+A2,Schweiz minus Deutschland,1990,Männer,Beitrag unter 65,1.01,Jahre
+A2,Schweiz minus Deutschland,1990,Männer,Beitrag ab 65,1.04,Jahre
+A2,Italien minus Deutschland,1990,Männer,Beitrag unter 65,0.86,Jahre
+A2,Italien minus Deutschland,1990,Männer,Beitrag ab 65,0.86,Jahre
+A2,Frankreich minus Deutschland,1990,Männer,Beitrag unter 65,-0.39,Jahre
+A2,Frankreich minus Deutschland,1990,Männer,Beitrag ab 65,1.2,Jahre
+A2,Japan minus Deutschland,1990,Männer,Beitrag unter 65,2.2,Jahre
+A2,Japan minus Deutschland,1990,Männer,Beitrag ab 65,1.83,Jahre
+A2,USA minus Deutschland,1990,Männer,Beitrag unter 65,-0.95,Jahre
+A2,USA minus Deutschland,1990,Männer,Beitrag ab 65,0.89,Jahre
+A2,Spanien minus Deutschland,1990,Frauen,Beitrag unter 65,0.69,Jahre
+A2,Spanien minus Deutschland,1990,Frauen,Beitrag ab 65,1.45,Jahre
+A2,Schweiz minus Deutschland,1990,Frauen,Beitrag unter 65,0.66,Jahre
+A2,Schweiz minus Deutschland,1990,Frauen,Beitrag ab 65,1.63,Jahre
+A2,Italien minus Deutschland,1990,Frauen,Beitrag unter 65,0.68,Jahre
+A2,Italien minus Deutschland,1990,Frauen,Beitrag ab 65,1.16,Jahre
+A2,Frankreich minus Deutschland,1990,Frauen,Beitrag unter 65,0.46,Jahre
+A2,Frankreich minus Deutschland,1990,Frauen,Beitrag ab 65,2.08,Jahre
+A2,Japan minus Deutschland,1990,Frauen,Beitrag unter 65,1.3,Jahre
+A2,Japan minus Deutschland,1990,Frauen,Beitrag ab 65,2.14,Jahre
+A2,USA minus Deutschland,1990,Frauen,Beitrag unter 65,-0.83,Jahre
+A2,USA minus Deutschland,1990,Frauen,Beitrag ab 65,1.26,Jahre
+A2,Spanien minus Deutschland,2005,Männer,Beitrag unter 65,0.16,Jahre
+A2,Spanien minus Deutschland,2005,Männer,Beitrag ab 65,0.5,Jahre
+A2,Schweiz minus Deutschland,2005,Männer,Beitrag unter 65,1.01,Jahre
+A2,Schweiz minus Deutschland,2005,Männer,Beitrag ab 65,1.21,Jahre
+A2,Italien minus Deutschland,2005,Männer,Beitrag unter 65,1.03,Jahre
+A2,Italien minus Deutschland,2005,Männer,Beitrag ab 65,0.78,Jahre
+A2,Frankreich minus Deutschland,2005,Männer,Beitrag unter 65,-0.51,Jahre
+A2,Frankreich minus Deutschland,2005,Männer,Beitrag ab 65,0.87,Jahre
+A2,Japan minus Deutschland,2005,Männer,Beitrag unter 65,0.85,Jahre
+A2,Japan minus Deutschland,2005,Männer,Beitrag ab 65,1.29,Jahre
+A2,USA minus Deutschland,2005,Männer,Beitrag unter 65,-1.72,Jahre
+A2,USA minus Deutschland,2005,Männer,Beitrag ab 65,0.31,Jahre
+A2,Spanien minus Deutschland,2005,Frauen,Beitrag unter 65,0.64,Jahre
+A2,Spanien minus Deutschland,2005,Frauen,Beitrag ab 65,1.01,Jahre
+A2,Schweiz minus Deutschland,2005,Frauen,Beitrag unter 65,0.49,Jahre
+A2,Schweiz minus Deutschland,2005,Frauen,Beitrag ab 65,1.25,Jahre
+A2,Italien minus Deutschland,2005,Frauen,Beitrag unter 65,0.65,Jahre
+A2,Italien minus Deutschland,2005,Frauen,Beitrag ab 65,1.06,Jahre
+A2,Frankreich minus Deutschland,2005,Frauen,Beitrag unter 65,0.12,Jahre
+A2,Frankreich minus Deutschland,2005,Frauen,Beitrag ab 65,1.75,Jahre
+A2,Japan minus Deutschland,2005,Frauen,Beitrag unter 65,0.7,Jahre
+A2,Japan minus Deutschland,2005,Frauen,Beitrag ab 65,2.75,Jahre
+A2,USA minus Deutschland,2005,Frauen,Beitrag unter 65,-1.46,Jahre
+A2,USA minus Deutschland,2005,Frauen,Beitrag ab 65,-0.43,Jahre
+A2,Spanien minus Deutschland,2019,Männer,Beitrag unter 65,0.77,Jahre
+A2,Spanien minus Deutschland,2019,Männer,Beitrag ab 65,1.14,Jahre
+A2,Schweiz minus Deutschland,2019,Männer,Beitrag unter 65,1.36,Jahre
+A2,Schweiz minus Deutschland,2019,Männer,Beitrag ab 65,1.71,Jahre
+A2,Italien minus Deutschland,2019,Männer,Beitrag unter 65,1.14,Jahre
+A2,Italien minus Deutschland,2019,Männer,Beitrag ab 65,1.17,Jahre
+A2,Frankreich minus Deutschland,2019,Männer,Beitrag unter 65,-0.34,Jahre
+A2,Frankreich minus Deutschland,2019,Männer,Beitrag ab 65,1.27,Jahre
+A2,Japan minus Deutschland,2019,Männer,Beitrag unter 65,1.04,Jahre
+A2,Japan minus Deutschland,2019,Männer,Beitrag ab 65,1.49,Jahre
+A2,USA minus Deutschland,2019,Männer,Beitrag unter 65,-2.58,Jahre
+A2,USA minus Deutschland,2019,Männer,Beitrag ab 65,0.21,Jahre
+A2,Spanien minus Deutschland,2019,Frauen,Beitrag unter 65,0.67,Jahre
+A2,Spanien minus Deutschland,2019,Frauen,Beitrag ab 65,1.93,Jahre
+A2,Schweiz minus Deutschland,2019,Frauen,Beitrag unter 65,0.7,Jahre
+A2,Schweiz minus Deutschland,2019,Frauen,Beitrag ab 65,1.32,Jahre
+A2,Italien minus Deutschland,2019,Frauen,Beitrag unter 65,0.67,Jahre
+A2,Italien minus Deutschland,2019,Frauen,Beitrag ab 65,1.19,Jahre
+A2,Frankreich minus Deutschland,2019,Frauen,Beitrag unter 65,0.04,Jahre
+A2,Frankreich minus Deutschland,2019,Frauen,Beitrag ab 65,1.99,Jahre
+A2,Japan minus Deutschland,2019,Frauen,Beitrag unter 65,0.76,Jahre
+A2,Japan minus Deutschland,2019,Frauen,Beitrag ab 65,3.13,Jahre
+A2,USA minus Deutschland,2019,Frauen,Beitrag unter 65,-1.76,Jahre
+A2,USA minus Deutschland,2019,Frauen,Beitrag ab 65,-0.31,Jahre
+A2,Spanien minus Deutschland,2023,Männer,Beitrag unter 65,0.81,Jahre
+A2,Spanien minus Deutschland,2023,Männer,Beitrag ab 65,1.14,Jahre
+A2,Schweiz minus Deutschland,2023,Männer,Beitrag unter 65,1.33,Jahre
+A2,Schweiz minus Deutschland,2023,Männer,Beitrag ab 65,1.66,Jahre
+A2,Italien minus Deutschland,2023,Männer,Beitrag unter 65,1.23,Jahre
+A2,Italien minus Deutschland,2023,Männer,Beitrag ab 65,1.32,Jahre
+A2,Frankreich minus Deutschland,2023,Männer,Beitrag unter 65,-0.16,Jahre
+A2,Frankreich minus Deutschland,2023,Männer,Beitrag ab 65,1.57,Jahre
+A2,Japan minus Deutschland,2023,Männer,Beitrag unter 65,1.08,Jahre
+A2,Japan minus Deutschland,2023,Männer,Beitrag ab 65,1.59,Jahre
+A2,USA minus Deutschland,2023,Männer,Beitrag unter 65,-2.57,Jahre
+A2,USA minus Deutschland,2023,Männer,Beitrag ab 65,0.41,Jahre
+A2,Spanien minus Deutschland,2023,Frauen,Beitrag unter 65,0.62,Jahre
+A2,Spanien minus Deutschland,2023,Frauen,Beitrag ab 65,1.93,Jahre
+A2,Schweiz minus Deutschland,2023,Frauen,Beitrag unter 65,0.68,Jahre
+A2,Schweiz minus Deutschland,2023,Frauen,Beitrag ab 65,1.4,Jahre
+A2,Italien minus Deutschland,2023,Frauen,Beitrag unter 65,0.66,Jahre
+A2,Italien minus Deutschland,2023,Frauen,Beitrag ab 65,1.33,Jahre
+A2,Frankreich minus Deutschland,2023,Frauen,Beitrag unter 65,0.07,Jahre
+A2,Frankreich minus Deutschland,2023,Frauen,Beitrag ab 65,2.26,Jahre
+A2,Japan minus Deutschland,2023,Frauen,Beitrag unter 65,0.7,Jahre
+A2,Japan minus Deutschland,2023,Frauen,Beitrag ab 65,3.29,Jahre
+A2,USA minus Deutschland,2023,Frauen,Beitrag unter 65,-1.8,Jahre
+A2,USA minus Deutschland,2023,Frauen,Beitrag ab 65,-0.1,Jahre
+A2,Deutschland minus USA,1990,Männer,Beitrag unter 65,0.95,Jahre
+A2,Deutschland minus USA,1990,Männer,Beitrag ab 65,-0.89,Jahre
+A2,Spanien minus USA,1990,Männer,Beitrag unter 65,1.31,Jahre
+A2,Spanien minus USA,1990,Männer,Beitrag ab 65,0.27,Jahre
+A2,Schweiz minus USA,1990,Männer,Beitrag unter 65,2.0,Jahre
+A2,Schweiz minus USA,1990,Männer,Beitrag ab 65,0.11,Jahre
+A2,Italien minus USA,1990,Männer,Beitrag unter 65,1.84,Jahre
+A2,Italien minus USA,1990,Männer,Beitrag ab 65,-0.06,Jahre
+A2,Frankreich minus USA,1990,Männer,Beitrag unter 65,0.57,Jahre
+A2,Frankreich minus USA,1990,Männer,Beitrag ab 65,0.3,Jahre
+A2,Japan minus USA,1990,Männer,Beitrag unter 65,3.22,Jahre
+A2,Japan minus USA,1990,Männer,Beitrag ab 65,0.88,Jahre
+A2,Deutschland minus USA,1990,Frauen,Beitrag unter 65,0.83,Jahre
+A2,Deutschland minus USA,1990,Frauen,Beitrag ab 65,-1.26,Jahre
+A2,Spanien minus USA,1990,Frauen,Beitrag unter 65,1.56,Jahre
+A2,Spanien minus USA,1990,Frauen,Beitrag ab 65,0.15,Jahre
+A2,Schweiz minus USA,1990,Frauen,Beitrag unter 65,1.53,Jahre
+A2,Schweiz minus USA,1990,Frauen,Beitrag ab 65,0.34,Jahre
+A2,Italien minus USA,1990,Frauen,Beitrag unter 65,1.54,Jahre
+A2,Italien minus USA,1990,Frauen,Beitrag ab 65,-0.13,Jahre
+A2,Frankreich minus USA,1990,Frauen,Beitrag unter 65,1.33,Jahre
+A2,Frankreich minus USA,1990,Frauen,Beitrag ab 65,0.79,Jahre
+A2,Japan minus USA,1990,Frauen,Beitrag unter 65,2.19,Jahre
+A2,Japan minus USA,1990,Frauen,Beitrag ab 65,0.83,Jahre
+A2,Deutschland minus USA,2005,Männer,Beitrag unter 65,1.72,Jahre
+A2,Deutschland minus USA,2005,Männer,Beitrag ab 65,-0.31,Jahre
+A2,Spanien minus USA,2005,Männer,Beitrag unter 65,1.89,Jahre
+A2,Spanien minus USA,2005,Männer,Beitrag ab 65,0.18,Jahre
+A2,Schweiz minus USA,2005,Männer,Beitrag unter 65,2.76,Jahre
+A2,Schweiz minus USA,2005,Männer,Beitrag ab 65,0.87,Jahre
+A2,Italien minus USA,2005,Männer,Beitrag unter 65,2.77,Jahre
+A2,Italien minus USA,2005,Männer,Beitrag ab 65,0.44,Jahre
+A2,Frankreich minus USA,2005,Männer,Beitrag unter 65,1.22,Jahre
+A2,Frankreich minus USA,2005,Männer,Beitrag ab 65,0.54,Jahre
+A2,Japan minus USA,2005,Männer,Beitrag unter 65,2.6,Jahre
+A2,Japan minus USA,2005,Männer,Beitrag ab 65,0.94,Jahre
+A2,Deutschland minus USA,2005,Frauen,Beitrag unter 65,1.46,Jahre
+A2,Deutschland minus USA,2005,Frauen,Beitrag ab 65,0.43,Jahre
+A2,Spanien minus USA,2005,Frauen,Beitrag unter 65,2.12,Jahre
+A2,Spanien minus USA,2005,Frauen,Beitrag ab 65,1.43,Jahre
+A2,Schweiz minus USA,2005,Frauen,Beitrag unter 65,1.97,Jahre
+A2,Schweiz minus USA,2005,Frauen,Beitrag ab 65,1.66,Jahre
+A2,Italien minus USA,2005,Frauen,Beitrag unter 65,2.13,Jahre
+A2,Italien minus USA,2005,Frauen,Beitrag ab 65,1.48,Jahre
+A2,Frankreich minus USA,2005,Frauen,Beitrag unter 65,1.62,Jahre
+A2,Frankreich minus USA,2005,Frauen,Beitrag ab 65,2.14,Jahre
+A2,Japan minus USA,2005,Frauen,Beitrag unter 65,2.21,Jahre
+A2,Japan minus USA,2005,Frauen,Beitrag ab 65,3.13,Jahre
+A2,Deutschland minus USA,2019,Männer,Beitrag unter 65,2.58,Jahre
+A2,Deutschland minus USA,2019,Männer,Beitrag ab 65,-0.21,Jahre
+A2,Spanien minus USA,2019,Männer,Beitrag unter 65,3.4,Jahre
+A2,Spanien minus USA,2019,Männer,Beitrag ab 65,0.89,Jahre
+A2,Schweiz minus USA,2019,Männer,Beitrag unter 65,4.01,Jahre
+A2,Schweiz minus USA,2019,Männer,Beitrag ab 65,1.43,Jahre
+A2,Italien minus USA,2019,Männer,Beitrag unter 65,3.77,Jahre
+A2,Italien minus USA,2019,Männer,Beitrag ab 65,0.92,Jahre
+A2,Frankreich minus USA,2019,Männer,Beitrag unter 65,2.28,Jahre
+A2,Frankreich minus USA,2019,Männer,Beitrag ab 65,1.01,Jahre
+A2,Japan minus USA,2019,Männer,Beitrag unter 65,3.68,Jahre
+A2,Japan minus USA,2019,Männer,Beitrag ab 65,1.23,Jahre
+A2,Deutschland minus USA,2019,Frauen,Beitrag unter 65,1.76,Jahre
+A2,Deutschland minus USA,2019,Frauen,Beitrag ab 65,0.31,Jahre
+A2,Spanien minus USA,2019,Frauen,Beitrag unter 65,2.47,Jahre
+A2,Spanien minus USA,2019,Frauen,Beitrag ab 65,2.2,Jahre
+A2,Schweiz minus USA,2019,Frauen,Beitrag unter 65,2.49,Jahre
+A2,Schweiz minus USA,2019,Frauen,Beitrag ab 65,1.6,Jahre
+A2,Italien minus USA,2019,Frauen,Beitrag unter 65,2.45,Jahre
+A2,Italien minus USA,2019,Frauen,Beitrag ab 65,1.48,Jahre
+A2,Frankreich minus USA,2019,Frauen,Beitrag unter 65,1.85,Jahre
+A2,Frankreich minus USA,2019,Frauen,Beitrag ab 65,2.26,Jahre
+A2,Japan minus USA,2019,Frauen,Beitrag unter 65,2.59,Jahre
+A2,Japan minus USA,2019,Frauen,Beitrag ab 65,3.37,Jahre
+A2,Deutschland minus USA,2023,Männer,Beitrag unter 65,2.57,Jahre
+A2,Deutschland minus USA,2023,Männer,Beitrag ab 65,-0.41,Jahre
+A2,Spanien minus USA,2023,Männer,Beitrag unter 65,3.42,Jahre
+A2,Spanien minus USA,2023,Männer,Beitrag ab 65,0.68,Jahre
+A2,Schweiz minus USA,2023,Männer,Beitrag unter 65,3.97,Jahre
+A2,Schweiz minus USA,2023,Männer,Beitrag ab 65,1.18,Jahre
+A2,Italien minus USA,2023,Männer,Beitrag unter 65,3.85,Jahre
+A2,Italien minus USA,2023,Männer,Beitrag ab 65,0.85,Jahre
+A2,Frankreich minus USA,2023,Männer,Beitrag unter 65,2.46,Jahre
+A2,Frankreich minus USA,2023,Männer,Beitrag ab 65,1.11,Jahre
+A2,Japan minus USA,2023,Männer,Beitrag unter 65,3.71,Jahre
+A2,Japan minus USA,2023,Männer,Beitrag ab 65,1.11,Jahre
+A2,Deutschland minus USA,2023,Frauen,Beitrag unter 65,1.8,Jahre
+A2,Deutschland minus USA,2023,Frauen,Beitrag ab 65,0.1,Jahre
+A2,Spanien minus USA,2023,Frauen,Beitrag unter 65,2.47,Jahre
+A2,Spanien minus USA,2023,Frauen,Beitrag ab 65,1.99,Jahre
+A2,Schweiz minus USA,2023,Frauen,Beitrag unter 65,2.52,Jahre
+A2,Schweiz minus USA,2023,Frauen,Beitrag ab 65,1.47,Jahre
+A2,Italien minus USA,2023,Frauen,Beitrag unter 65,2.5,Jahre
+A2,Italien minus USA,2023,Frauen,Beitrag ab 65,1.4,Jahre
+A2,Frankreich minus USA,2023,Frauen,Beitrag unter 65,1.92,Jahre
+A2,Frankreich minus USA,2023,Frauen,Beitrag ab 65,2.31,Jahre
+A2,Japan minus USA,2023,Frauen,Beitrag unter 65,2.57,Jahre
+A2,Japan minus USA,2023,Frauen,Beitrag ab 65,3.32,Jahre
+A3,Deutschland,2000,gesamt,Tabak % 15+,34.9,
+A3,Spanien,2000,gesamt,Tabak % 15+,34.7,
+A3,Schweiz,2000,gesamt,Tabak % 15+,30.4,
+A3,Italien,2000,gesamt,Tabak % 15+,25.9,
+A3,Frankreich,2000,gesamt,Tabak % 15+,34.5,
+A3,Japan,2000,gesamt,Tabak % 15+,33.4,
+A3,USA,2000,gesamt,Tabak % 15+,38.6,
+A3,Deutschland,2020,gesamt,Tabak % 15+,23.7,
+A3,Spanien,2020,gesamt,Tabak % 15+,28.5,
+A3,Schweiz,2020,gesamt,Tabak % 15+,24.1,
+A3,Italien,2020,gesamt,Tabak % 15+,23.0,
+A3,Frankreich,2020,gesamt,Tabak % 15+,33.8,
+A3,Japan,2020,gesamt,Tabak % 15+,19.5,
+A3,USA,2020,gesamt,Tabak % 15+,18.3,
+A3,Deutschland,1980,gesamt,Zigaretten/Tag/Erw.,6.85,
+A3,Spanien,1980,gesamt,Zigaretten/Tag/Erw.,6.9,
+A3,Schweiz,1980,gesamt,Zigaretten/Tag/Erw.,8.3,
+A3,Italien,1980,gesamt,Zigaretten/Tag/Erw.,6.1,
+A3,Frankreich,1980,gesamt,Zigaretten/Tag/Erw.,5.7,
+A3,Japan,1980,gesamt,Zigaretten/Tag/Erw.,9.4,
+A3,USA,1980,gesamt,Zigaretten/Tag/Erw.,9.8,
+A3,Deutschland,2000,gesamt,Zigaretten/Tag/Erw.,5.5,
+A3,Spanien,2000,gesamt,Zigaretten/Tag/Erw.,7.0,
+A3,Schweiz,2000,gesamt,Zigaretten/Tag/Erw.,6.7,
+A3,Italien,2000,gesamt,Zigaretten/Tag/Erw.,5.6,
+A3,Frankreich,2000,gesamt,Zigaretten/Tag/Erw.,4.7,
+A3,Japan,2000,gesamt,Zigaretten/Tag/Erw.,8.3,
+A3,USA,2000,gesamt,Zigaretten/Tag/Erw.,5.3,
+A3,Deutschland,2019,gesamt,Alkohol l/Kopf 15+,12.22,
+A3,Spanien,2019,gesamt,Alkohol l/Kopf 15+,10.91,
+A3,Schweiz,2019,gesamt,Alkohol l/Kopf 15+,10.4,
+A3,Italien,2019,gesamt,Alkohol l/Kopf 15+,7.97,
+A3,Frankreich,2019,gesamt,Alkohol l/Kopf 15+,11.3,
+A3,Japan,2019,gesamt,Alkohol l/Kopf 15+,6.68,
+A3,USA,2019,gesamt,Alkohol l/Kopf 15+,9.57,
+A3,Deutschland,2019,gesamt,Adipositas % (altersstand.),20.55,
+A3,Spanien,2019,gesamt,Adipositas % (altersstand.),17.38,
+A3,Schweiz,2019,gesamt,Adipositas % (altersstand.),10.68,
+A3,Italien,2019,gesamt,Adipositas % (altersstand.),14.9,
+A3,Frankreich,2019,gesamt,Adipositas % (altersstand.),11.96,
+A3,Japan,2019,gesamt,Adipositas % (altersstand.),4.91,
+A3,USA,2019,gesamt,Adipositas % (altersstand.),39.62,
+A3,Deutschland,2019,gesamt,Ausgaben KKP-$ 2020 OECD,6986.62,
+A3,Spanien,2019,gesamt,Ausgaben KKP-$ 2020 OECD,3818.96,
+A3,Schweiz,2019,gesamt,Ausgaben KKP-$ 2020 OECD,7481.35,
+A3,Italien,2019,gesamt,Ausgaben KKP-$ 2020 OECD,3931.6,
+A3,Frankreich,2019,gesamt,Ausgaben KKP-$ 2020 OECD,5755.07,
+A3,Japan,2019,gesamt,Ausgaben KKP-$ 2020 OECD,4826.32,
+A3,USA,2019,gesamt,Ausgaben KKP-$ 2020 OECD,11066.6,
+A3,Deutschland,2019,gesamt,Ausgaben % BIP,11.43,
+A3,Spanien,2019,gesamt,Ausgaben % BIP,9.22,
+A3,Schweiz,2019,gesamt,Ausgaben % BIP,11.43,
+A3,Italien,2019,gesamt,Ausgaben % BIP,8.62,
+A3,Frankreich,2019,gesamt,Ausgaben % BIP,11.17,
+A3,Japan,2019,gesamt,Ausgaben % BIP,10.97,
+A3,USA,2019,gesamt,Ausgaben % BIP,16.54,
+A3,Deutschland,1990,gesamt,HKK-Tod/100k WHO-MDB,295.75,
+A3,Spanien,1990,gesamt,HKK-Tod/100k WHO-MDB,212.91,
+A3,Schweiz,1990,gesamt,HKK-Tod/100k WHO-MDB,212.37,
+A3,Italien,1990,gesamt,HKK-Tod/100k WHO-MDB,223.9,
+A3,Frankreich,1990,gesamt,HKK-Tod/100k WHO-MDB,152.61,
+A3,Japan,1990,gesamt,HKK-Tod/100k WHO-MDB,168.37,
+A3,USA,1990,gesamt,HKK-Tod/100k WHO-MDB,245.42,
+A3,Deutschland,2019,gesamt,HKK-Tod/100k WHO-MDB,119.03,
+A3,Spanien,2019,gesamt,HKK-Tod/100k WHO-MDB,77.62,
+A3,Schweiz,2019,gesamt,HKK-Tod/100k WHO-MDB,76.25,
+A3,Italien,2019,gesamt,HKK-Tod/100k WHO-MDB,90.44,
+A3,Frankreich,2019,gesamt,HKK-Tod/100k WHO-MDB,63.41,
+A3,Japan,2019,gesamt,HKK-Tod/100k WHO-MDB,66.69,
+A3,USA,2019,gesamt,HKK-Tod/100k WHO-MDB,126.21,
+A3,Deutschland,2019,gesamt,HKK-Tod/100k GHE,122.84,
+A3,Spanien,2019,gesamt,HKK-Tod/100k GHE,77.6,
+A3,Schweiz,2019,gesamt,HKK-Tod/100k GHE,80.35,
+A3,Italien,2019,gesamt,HKK-Tod/100k GHE,91.73,
+A3,Frankreich,2019,gesamt,HKK-Tod/100k GHE,66.52,
+A3,Japan,2019,gesamt,HKK-Tod/100k GHE,71.37,
+A3,USA,2019,gesamt,HKK-Tod/100k GHE,128.6,
+A3,Deutschland,2019,gesamt,KHK-Tod/100k GHE,61.63,
+A3,Spanien,2019,gesamt,KHK-Tod/100k GHE,34.19,
+A3,Schweiz,2019,gesamt,KHK-Tod/100k GHE,38.93,
+A3,Italien,2019,gesamt,KHK-Tod/100k GHE,37.96,
+A3,Frankreich,2019,gesamt,KHK-Tod/100k GHE,28.46,
+A3,Japan,2019,gesamt,KHK-Tod/100k GHE,31.71,
+A3,USA,2019,gesamt,KHK-Tod/100k GHE,70.84,
+A3,Deutschland,2019,gesamt,Drogen-Tod/100k roh,1.96,
+A3,Spanien,2019,gesamt,Drogen-Tod/100k roh,1.76,
+A3,Schweiz,2019,gesamt,Drogen-Tod/100k roh,2.68,
+A3,Italien,2019,gesamt,Drogen-Tod/100k roh,0.87,
+A3,Frankreich,2019,gesamt,Drogen-Tod/100k roh,1.96,
+A3,Japan,2019,gesamt,Drogen-Tod/100k roh,0.19,
+A3,USA,2019,gesamt,Drogen-Tod/100k roh,20.25,
+A3,Deutschland,2019,gesamt,Tötungen/100k roh,0.92,
+A3,Spanien,2019,gesamt,Tötungen/100k roh,0.55,
+A3,Schweiz,2019,gesamt,Tötungen/100k roh,0.49,
+A3,Italien,2019,gesamt,Tötungen/100k roh,0.68,
+A3,Frankreich,2019,gesamt,Tötungen/100k roh,0.97,
+A3,Japan,2019,gesamt,Tötungen/100k roh,0.21,
+A3,USA,2019,gesamt,Tötungen/100k roh,5.68,
+A3,Deutschland,2019,gesamt,Verkehr-Tod/100k roh,3.88,
+A3,Spanien,2019,gesamt,Verkehr-Tod/100k roh,3.98,
+A3,Schweiz,2019,gesamt,Verkehr-Tod/100k roh,2.25,
+A3,Italien,2019,gesamt,Verkehr-Tod/100k roh,5.48,
+A3,Frankreich,2019,gesamt,Verkehr-Tod/100k roh,5.19,
+A3,Japan,2019,gesamt,Verkehr-Tod/100k roh,3.21,
+A3,USA,2019,gesamt,Verkehr-Tod/100k roh,12.08,
+A4,DEU,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.0,Verhältnis
+A4,DEU,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.0,Verhältnis
+A4,ESP,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.53,Verhältnis
+A4,ESP,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.39,Verhältnis
+A4,CHE,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.56,Verhältnis
+A4,CHE,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.39,Verhältnis
+A4,ITA,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.32,Verhältnis
+A4,ITA,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.32,Verhältnis
+A4,FRA,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.88,Verhältnis
+A4,FRA,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.94,Verhältnis
+A4,JPN,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.78,Verhältnis
+A4,JPN,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.76,Verhältnis
+A4,USA,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",0.94,Verhältnis
+A4,USA,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.21,Verhältnis
+A4,DNK,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.54,Verhältnis
+A4,DNK,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.1,Verhältnis
+A4,NLD,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.64,Verhältnis
+A4,NLD,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.36,Verhältnis
+A4,GBR,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.36,Verhältnis
+A4,GBR,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.09,Verhältnis
+A4,AUT,2019,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",0.98,Verhältnis
+A4,AUT,1990,gesamt,"Deutschland geteilt durch Land, HKK-Sterberate",1.02,Verhältnis
+A5,mit USA,2000,gesamt,Korrelation mit LE 2019: Tabak % 15+,-0.24,r
+A5,ohne USA,2000,gesamt,Korrelation mit LE 2019: Tabak % 15+,-0.24,r
+A5,ohne USA/JPN/KOR,2000,gesamt,Korrelation mit LE 2019: Tabak % 15+,-0.26,r
+A5,mit USA,2020,gesamt,Korrelation mit LE 2019: Tabak % 15+,0.05,r
+A5,ohne USA,2020,gesamt,Korrelation mit LE 2019: Tabak % 15+,-0.05,r
+A5,ohne USA/JPN/KOR,2020,gesamt,Korrelation mit LE 2019: Tabak % 15+,0.02,r
+A5,mit USA,1980,gesamt,Korrelation mit LE 2019: Zigaretten/Tag/Erw.,-0.09,r
+A5,ohne USA,1980,gesamt,Korrelation mit LE 2019: Zigaretten/Tag/Erw.,0.19,r
+A5,ohne USA/JPN/KOR,1980,gesamt,Korrelation mit LE 2019: Zigaretten/Tag/Erw.,0.02,r
+A5,mit USA,2000,gesamt,Korrelation mit LE 2019: Zigaretten/Tag/Erw.,0.12,r
+A5,ohne USA,2000,gesamt,Korrelation mit LE 2019: Zigaretten/Tag/Erw.,0.17,r
+A5,ohne USA/JPN/KOR,2000,gesamt,Korrelation mit LE 2019: Zigaretten/Tag/Erw.,-0.04,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: Alkohol l/Kopf 15+,-0.27,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: Alkohol l/Kopf 15+,-0.34,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: Alkohol l/Kopf 15+,-0.2,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: Adipositas % (altersstand.),-0.69,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: Adipositas % (altersstand.),-0.54,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: Adipositas % (altersstand.),-0.31,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: Ausgaben KKP-$ 2020 OECD,-0.47,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: Ausgaben KKP-$ 2020 OECD,-0.05,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: Ausgaben KKP-$ 2020 OECD,0.08,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: Ausgaben % BIP,-0.46,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: Ausgaben % BIP,0.0,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: Ausgaben % BIP,0.01,r
+A5,mit USA,1990,gesamt,Korrelation mit LE 2019: HKK-Tod/100k WHO-MDB,-0.48,r
+A5,ohne USA,1990,gesamt,Korrelation mit LE 2019: HKK-Tod/100k WHO-MDB,-0.63,r
+A5,ohne USA/JPN/KOR,1990,gesamt,Korrelation mit LE 2019: HKK-Tod/100k WHO-MDB,-0.52,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: HKK-Tod/100k WHO-MDB,-0.7,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: HKK-Tod/100k WHO-MDB,-0.62,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: HKK-Tod/100k WHO-MDB,-0.54,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: HKK-Tod/100k GHE,-0.69,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: HKK-Tod/100k GHE,-0.62,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: HKK-Tod/100k GHE,-0.56,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: KHK-Tod/100k GHE,-0.69,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: KHK-Tod/100k GHE,-0.59,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: KHK-Tod/100k GHE,-0.51,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: Drogen-Tod/100k roh,-0.62,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: Drogen-Tod/100k roh,-0.22,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: Drogen-Tod/100k roh,-0.04,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: Tötungen/100k roh,-0.74,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: Tötungen/100k roh,-0.55,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: Tötungen/100k roh,-0.42,r
+A5,mit USA,2019,gesamt,Korrelation mit LE 2019: Verkehr-Tod/100k roh,-0.54,r
+A5,ohne USA,2019,gesamt,Korrelation mit LE 2019: Verkehr-Tod/100k roh,-0.21,r
+A5,ohne USA/JPN/KOR,2019,gesamt,Korrelation mit LE 2019: Verkehr-Tod/100k roh,-0.33,r
+A6,mit USA,2019,gesamt,Korrelation Veränderung 2000-2019 tob mit LE-Gewinn,0.16,r
+A6,ohne USA,2019,gesamt,Korrelation Veränderung 2000-2019 tob mit LE-Gewinn,0.11,r
+A6,mit USA,2019,gesamt,Korrelation Veränderung 2000-2019 cvdghe mit LE-Gewinn,-0.64,r
+A6,ohne USA,2019,gesamt,Korrelation Veränderung 2000-2019 cvdghe mit LE-Gewinn,-0.63,r
+A6,mit USA,2019,gesamt,Korrelation Veränderung 2000-2019 obe mit LE-Gewinn,-0.25,r
+A6,ohne USA,2019,gesamt,Korrelation Veränderung 2000-2019 obe mit LE-Gewinn,-0.09,r
+A7,Deutschland,1990,Männer,Überleben bis 65,75.31,%
+A7,Spanien,1990,Männer,Überleben bis 65,78.16,%
+A7,Schweiz,1990,Männer,Überleben bis 65,80.01,%
+A7,Italien,1990,Männer,Überleben bis 65,78.79,%
+A7,Frankreich,1990,Männer,Überleben bis 65,75.17,%
+A7,Japan,1990,Männer,Überleben bis 65,82.59,%
+A7,USA,1990,Männer,Überleben bis 65,74.11,%
+A7,Deutschland,2019,Männer,Überleben bis 65,86.01,%
+A7,Spanien,2019,Männer,Überleben bis 65,88.41,%
+A7,Schweiz,2019,Männer,Überleben bis 65,90.81,%
+A7,Italien,2019,Männer,Überleben bis 65,89.95,%
+A7,Frankreich,2019,Männer,Überleben bis 65,85.57,%
+A7,Japan,2019,Männer,Überleben bis 65,89.61,%
+A7,USA,2019,Männer,Überleben bis 65,80.09,%
+A7,Deutschland,2021,Männer,Überleben bis 65,85.21,%
+A7,Spanien,2021,Männer,Überleben bis 65,87.74,%
+A7,Schweiz,2021,Männer,Überleben bis 65,90.37,%
+A7,Italien,2021,Männer,Überleben bis 65,89.09,%
+A7,Frankreich,2021,Männer,Überleben bis 65,85.29,%
+A7,Japan,2021,Männer,Überleben bis 65,89.76,%
+A7,USA,2021,Männer,Überleben bis 65,74.75,%
+A7,Deutschland,2023,Männer,Überleben bis 65,86.2,%
+A7,Spanien,2023,Männer,Überleben bis 65,88.69,%
+A7,Schweiz,2023,Männer,Überleben bis 65,91.02,%
+A7,Italien,2023,Männer,Überleben bis 65,90.48,%
+A7,Frankreich,2023,Männer,Überleben bis 65,86.36,%
+A7,Japan,2023,Männer,Überleben bis 65,90.04,%
+A7,USA,2023,Männer,Überleben bis 65,80.45,%
+A7,Deutschland,1990,Frauen,Überleben bis 65,87.31,%
+A7,Spanien,1990,Frauen,Überleben bis 65,90.14,%
+A7,Schweiz,1990,Frauen,Überleben bis 65,89.79,%
+A7,Italien,1990,Frauen,Überleben bis 65,89.63,%
+A7,Frankreich,1990,Frauen,Überleben bis 65,89.27,%
+A7,Japan,1990,Frauen,Überleben bis 65,91.33,%
+A7,USA,1990,Frauen,Überleben bis 65,85.15,%
+A7,Deutschland,2019,Frauen,Überleben bis 65,92.08,%
+A7,Spanien,2019,Frauen,Überleben bis 65,94.08,%
+A7,Schweiz,2019,Frauen,Überleben bis 65,94.33,%
+A7,Italien,2019,Frauen,Überleben bis 65,94.06,%
+A7,Frankreich,2019,Frauen,Überleben bis 65,92.48,%
+A7,Japan,2019,Frauen,Überleben bis 65,94.51,%
+A7,USA,2019,Frauen,Überleben bis 65,87.82,%
+A7,Deutschland,2021,Frauen,Überleben bis 65,91.88,%
+A7,Spanien,2021,Frauen,Überleben bis 65,93.83,%
+A7,Schweiz,2021,Frauen,Überleben bis 65,94.34,%
+A7,Italien,2021,Frauen,Überleben bis 65,93.7,%
+A7,Frankreich,2021,Frauen,Überleben bis 65,92.48,%
+A7,Japan,2021,Frauen,Überleben bis 65,94.57,%
+A7,USA,2021,Frauen,Überleben bis 65,84.59,%
+A7,Deutschland,2023,Frauen,Überleben bis 65,92.42,%
+A7,Spanien,2023,Frauen,Überleben bis 65,94.27,%
+A7,Schweiz,2023,Frauen,Überleben bis 65,94.64,%
+A7,Italien,2023,Frauen,Überleben bis 65,94.4,%
+A7,Frankreich,2023,Frauen,Überleben bis 65,92.9,%
+A7,Japan,2023,Frauen,Überleben bis 65,94.72,%
+A7,USA,2023,Frauen,Überleben bis 65,88.08,%
+A8,DNK,2019,gesamt,LE Geburt minus Deutschland,0.24,Jahre
+A8,DNK,2019,Männer,LE Geburt minus Deutschland,0.61,Jahre
+A8,DNK,2019,Frauen,LE Geburt minus Deutschland,-0.12,Jahre
+A8,NLD,2019,gesamt,LE Geburt minus Deutschland,0.86,Jahre
+A8,NLD,2019,Männer,LE Geburt minus Deutschland,1.64,Jahre
+A8,NLD,2019,Frauen,LE Geburt minus Deutschland,0.02,Jahre
+A8,AUT,2019,gesamt,LE Geburt minus Deutschland,0.72,Jahre
+A8,AUT,2019,Männer,LE Geburt minus Deutschland,0.71,Jahre
+A8,AUT,2019,Frauen,LE Geburt minus Deutschland,0.66,Jahre
+A8,GBR,2019,gesamt,LE Geburt minus Deutschland,0.25,Jahre
+A8,GBR,2019,Männer,LE Geburt minus Deutschland,0.73,Jahre
+A8,GBR,2019,Frauen,LE Geburt minus Deutschland,-0.26,Jahre

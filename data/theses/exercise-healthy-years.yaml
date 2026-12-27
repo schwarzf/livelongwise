@@ -8,7 +8,7 @@ summary:
   en: "Active people live longer. We suspect that exercise itself causes only a small part of this. It is still worth it, because you stay mobile, strong and independent."
   es: "Las personas activas viven más. Sospechamos que el ejercicio en sí solo causa una pequeña parte. Aun así merece la pena, porque sigues siendo ágil, fuerte e independiente."
 article: physical-activity
-confidence: 65
+confidence: 70
 pro:
   - text:
       de: "In randomisierten Studien mit zusammen rund 50.000 Menschen senkten Trainingsprogramme die Gesamtsterblichkeit nicht nachweisbar."
@@ -16,10 +16,15 @@ pro:
       es: "En ensayos aleatorizados con unas 50.000 personas en total, los programas de ejercicio no redujeron de forma medible la mortalidad general."
     sources: [ballin-2021]
   - text:
-      de: "Auch eine finnische Zwillingsstudie spricht dafür, dass andere Unterschiede einen Teil des Zusammenhangs erklären."
-      en: "A Finnish twin study also suggests that other differences explain part of the link."
-      es: "Un estudio finlandés con gemelos también indica que otras diferencias explican parte de la relación."
-    sources: [kankaanpaa-2025]
+      de: "Fitness scheint auch vor Unfällen zu schützen, und das ist verdächtig. Von 1,1 Millionen schwedischen Männern starben die mit 18 Fittesten später 53 % seltener früh, aber genauso viel seltener durch Unfälle. Vermutlich leben fitte Menschen auch sonst anders."
+      en: "Fitness also seems to protect against accidents, which is suspicious. Among 1.1 million Swedish men, those who were fittest at 18 were 53% less likely to die early, but just as much less likely to die in an accident. Fit people probably live differently in other ways too."
+      es: "Estar en forma también parece proteger de los accidentes, y eso es sospechoso. Entre 1,1 millones de hombres suecos, los que estaban más en forma a los 18 murieron un 53 % menos de forma prematura, pero también en igual medida menos por accidentes. Probablemente viven de otra manera también en lo demás."
+    sources: [ballin-2026]
+  - text:
+      de: "Unter 4.260 schwedischen Zwillingspaaren traf Herzkrankheit oder Tod den fitteren Zwilling genauso oft wie den anderen. Auch eine finnische Zwillingsstudie spricht dafür, dass andere Unterschiede einen Teil des Zusammenhangs erklären."
+      en: "Among 4,260 Swedish twin pairs, heart disease or death affected the fitter twin just as often as the other. A Finnish twin study also suggests that other differences explain part of the link."
+      es: "Entre 4.260 parejas de gemelos suecos, la enfermedad cardíaca o la muerte afectó al gemelo más en forma con la misma frecuencia que al otro. Un estudio finlandés con gemelos también indica que otras diferencias explican parte de la relación."
+    sources: [ballin-2020, kankaanpaa-2025]
   - text:
       de: "Bei Stürzen und beim Gehen ist der Nutzen dagegen in Versuchen gezeigt: rund 23 % weniger Stürze, und mehr Menschen bleiben gut zu Fuß."
       en: "For falls and walking, by contrast, trials have shown the benefit: about 23% fewer falls, and more people keep walking well."
@@ -36,6 +41,11 @@ contra:
       en: "The trials lasted only a few years, and the comparison groups were active too. They could miss a benefit that builds over decades."
       es: "Los ensayos duraron pocos años y los grupos de comparación también eran activos. Podrían pasar por alto un beneficio que crece durante décadas."
     sources: [stensvold-2020]
+  - text:
+      de: "In britischen Befragungen hing Bewegung stärker mit weniger Herztod zusammen als mit weniger tödlichen Unfällen. Die Forschenden halten deshalb einen kleineren, aber echten Schutz für wahrscheinlich."
+      en: "In British surveys, activity was linked more strongly to fewer heart deaths than to fewer fatal accidents. The researchers therefore think a smaller but real protective effect is likely."
+      es: "En encuestas británicas, la actividad se relacionaba más con menos muertes cardíacas que con menos accidentes mortales. Por eso los investigadores consideran probable una protección menor, pero real."
+    sources: [hamer-2019]
 refute:
   de: "Eine lange randomisierte Studie mit vorher inaktiven Menschen, in der die Trainingsgruppe deutlich seltener stirbt."
   en: "A long randomised trial in previously inactive people in which the exercise group dies clearly less often."
@@ -53,3 +63,9 @@ history:
       de: "Erste Einschätzung"
       en: "First assessment"
       es: "Primera valoración"
+  - date: "2026-12-27"
+    confidence: 70
+    reason:
+      de: "Neue Belege: Fitness hängt genauso stark mit weniger Unfalltoten zusammen, und unter Zwillingen verschwand der Vorteil."
+      en: "New evidence: fitness is linked just as strongly to fewer accident deaths, and among twins the advantage disappeared."
+      es: "Nuevas pruebas: estar en forma se relaciona igual de fuerte con menos muertes por accidente, y entre gemelos la ventaja desapareció."

@@ -9,17 +9,17 @@ question:
   en: "Does strength training extend life?"
   es: "¿Alarga la vida entrenar la fuerza?"
 statement:
-  de: "Menschen, die Krafttraining machen, sterben in Beobachtungsstudien seltener früh, rund 10 bis 17 % weniger. Am günstigsten waren etwa 30 bis 60 Minuten pro Woche."
-  en: "In observational studies, people who do strength training are less likely to die early, by about 10 to 17%. Around 30 to 60 minutes a week looked best."
-  es: "En estudios de observación, quienes entrenan la fuerza mueren menos de forma prematura, entre un 10 y un 17 % menos. Lo más favorable parecían ser entre 30 y 60 minutos por semana."
+  de: "Menschen, die Krafttraining machen, sterben in Beobachtungsstudien seltener früh, rund 10 bis 17 % weniger. Am günstigsten waren je nach Studie etwa 30 bis 60 oder 90 bis 120 Minuten pro Woche."
+  en: "In observational studies, people who do strength training are less likely to die early, by about 10 to 17%. Depending on the study, around 30 to 60 or 90 to 120 minutes a week looked best."
+  es: "En estudios de observación, quienes entrenan la fuerza mueren menos de forma prematura, entre un 10 y un 17 % menos. Según el estudio, lo más favorable eran entre 30 y 60 o entre 90 y 120 minutos por semana."
 certainty: low
 direction: benefit
 basis: association
-sources: [momma-2022, shailendra-2022]
+sources: [momma-2022, shailendra-2022, zhang-2026b]
 caveat:
-  de: "Gesündere Menschen trainieren eher. Ob mehr als eine Stunde zusätzlich nützt oder schadet, ist unklar."
-  en: "Healthier people are more likely to train. It is unclear whether more than an hour adds benefit or harm."
-  es: "Las personas más sanas entrenan más. No está claro si más de una hora aporta beneficio o daño."
-rationale: "momma-2022: 16 Kohorten, 10 bis 17 %, J-förmig. shailendra-2022: RR 0,85."
+  de: "Gesündere Menschen trainieren eher. Mehr als zwei Stunden brachten in einer großen US-Studie nichts zusätzlich."
+  en: "Healthier people are more likely to train. In a large US study, more than two hours added nothing."
+  es: "Las personas más sanas entrenan más. En un gran estudio de EE. UU., más de dos horas no aportaban nada adicional."
+rationale: "momma-2022: 16 Kohorten, 10 bis 17 %, J-förmig. shailendra-2022: RR 0,85. zhang-2026b (147.374 Menschen, wiederholt befragt, bis 30 Jahre): 90 bis 119 Minuten HR 0,87, ab 120 Minuten kein Zusatznutzen."
 status: reviewed
-updated: "2026-12-26"
+updated: "2026-12-27"

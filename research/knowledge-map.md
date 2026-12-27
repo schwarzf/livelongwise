@@ -1,14 +1,19 @@
 # Wissenskarte
 
-Stand 2026-12-26. Überblick für alle, die hier Artikel schreiben. Belege mit PMID und Zitat stehen im jeweiligen `dossier.md`. Zuversicht ist eine eigene Schätzung.
+Stand 2026-12-27. Überblick für alle, die hier Artikel schreiben. Belege mit PMID und Zitat stehen im jeweiligen `dossier.md`. Zuversicht ist eine eigene Schätzung.
 
-## Fünf Muster, die sich durch alle Themen ziehen
+## Zehn Muster, die sich durch alle Themen ziehen
 
-1. **Anzeiger sind keine Hebel.** HDL, Vitamin-D-Spiegel, Omega-3-Spiegel, biologische Uhren und Zuckerspitzen sagen Risiko voraus. Sie zu verändern half bisher wenig oder ist unbewiesen. Blutdruck und LDL sind die Ausnahmen.
+1. **Anzeiger sind oft nur Boten.** HDL, Vitamin-D-Spiegel, Omega-3-Spiegel, biologische Uhren und Zuckerspitzen sagen Risiko voraus. Sie zu verändern half bisher wenig oder ist unbewiesen. Blutdruck und LDL sind die Ausnahmen.
 2. **Wer mitmacht, ist gesünder.** Betrifft Kapseln, Impfungen, Früherkennung, CPAP und Ehrenamt. Immer nach einem Vergleich suchen, bei dem Los, Stichtag oder Gene entscheiden.
 3. **Krankheit kommt oft zuerst.** Untergewicht, Einsamkeit, Unglücklichsein, wenig Bewegung und niedriges LDL im Alter sind teils Folge und nicht Ursache.
 4. **Absolute Zahlen ernüchtern, aber sie überzeugen.** Relative Prozente nie allein nennen.
 5. **„Mehr gesunde Jahre“ ist nicht dasselbe wie „länger leben“.** US-DPP, STAREE und Look AHEAD zeigen das in verschiedene Richtungen.
+6. **Versuche bringen etwa ein Zehntel dessen, was Kohorten versprechen.** Fünf gute Gewohnheiten: 12 bis 14 Jahre in Kohorten, 1,4 Jahre im längsten Versuch (Da Qing). Kein fairer Vergleich, weil Versuche spät beginnen und wenig verändern, aber die Größenordnung zählt.
+7. **Der Schutz endet mit der Maßnahme.** Bei Blutdruck gibt es kaum Guthaben. In Lebensjahren gerechnet bringt Dranbleiben mehr als früh anfangen. Ausnahmen: Rauchen und Blutzucker direkt nach der Diagnose.
+8. **Schützt es auch vor Unfällen?** Fitness mit 18 „schützt“ gleich stark vor Unfalltod. Solche Gegenproben zeigen, wie viel nur an den Menschen liegt. Rauchen und viel Alkohol bestehen dagegen den Vergleich unter eineiigen Zwillingen.
+9. **Dieselbe Maßnahme hilft den einen und schadet den anderen.** Stolperfallen beseitigen, Einzelgläser und neue Brillen wirken je nach Zielgruppe verschieden. Immer dazuschreiben, für wen.
+10. **Studien gegen das Altern messen selten, worauf es ankommt.** Nur 5 von 472 zählen Tod oder Krankheit als Hauptziel.
 
 ## Stand je Thema
 
@@ -24,9 +29,19 @@ Stand 2026-12-26. Überblick für alle, die hier Artikel schreiben. Belege mit P
 | [Stress](topics/stress-mental-health/dossier.md) | Stressprogramme tun der Seele gut | Großbritannien und Dänemark widersprechen sich bei der Sterblichkeit | Stressabbau verbessert das Leben, verlängert es bei Gesunden aber nicht messbar (65 %) |
 | [Biologie des Alterns](topics/hallmarks-of-aging/dossier.md) | Uhren lassen sich leicht bewegen | Bedeutet das mehr Gesundheit? Bisher nicht gezeigt | Uhren taugen noch nicht zur Auswahl von Mitteln (70 %) |
 | [Umwelt](topics/environment/dossier.md) | Feinstaub kostet Lebenszeit. Feuerwerk verletzt Augen | Luftreiniger, Mikroplastik, Licht in der Nacht | Luftreiniger senken den Blutdruck nur bei erhöhten Werten (55 %) |
+| [Risiko in Lebensjahren](topics/risk-in-years/dossier.md) | eigene Rechnung: 20 % weniger Risiko ab 50 sind etwa 1 bis 2 Jahre | Wie stark Effekte im Alter nachlassen | Dranbleiben schlägt früh anfangen (80 %) |
+| [Zwillinge und Zufälle](topics/natural-experiments/dossier.md) | Rauchen und viel Alkohol schaden auch im Zwillingsvergleich | Freizeitsport und Lebensdauer. Zuckerrationierung | Was wir zuführen, besteht den Familientest, Lebenslage schrumpft (65 %) |
+| [Frauen und Männer](topics/sex-gap/dossier.md) | Abstand schwankt stark mit Bildung und Verhalten | Wie groß der biologische Kern ist | Mehr als die Hälfte ist veränderbar (70 %) |
+| [Der richtige Zeitpunkt](topics/critical-windows/dossier.md) | Blutdruck senken wirkt bis 84, Statin auch bei Beginn ab 70 | ab 85 und bei Gebrechlichkeit | Für Erwachsene fällt kein Fenster zu (70 %) |
+| [Zu viel des Guten](topics/j-curves/dossier.md) | Hochdosierte Vitamine schaden. Kein Schutz durch wenig Alkohol | BMI über 80, Eiweiß | „Zu niedrig“ ist oft der Bote einer Krankheit (70 %) |
+| [Kombinieren](topics/combination-response/dossier.md) | Bündel besser als Einzelteil, aber weniger als die Summe | Ob es echte Nicht-Ansprecher gibt | In der Lebensmitte bringt ein Bündel unter einem Drittel der versprochenen Jahre (80 %) |
+| [Infektionen](topics/infections-ageing/dossier.md) | Impfen und Behandeln verhindert Krebs | schwere Infektionen und Demenz | siehe Dossier |
+| [Unterschätzte Maßnahmen](topics/underrated/dossier.md) | Atemschulung vor großer Bauch-OP, Sturzhilfe für Gefährdete | Klinikernährung, OP-Checkliste | Auf Übergänge zielen statt auf alle (70 %) |
+| [Ländervergleich](topics/country-gap/dossier.md) | Deutscher Rückstand wächst seit 2000, vermeidbare Todesfälle über EU-Schnitt | Warum, trotz guter Blutdruckbehandlung | Es liegt nicht an schlechter Blutdruckbehandlung (75 %) |
+| [Anti-Aging-Studien](topics/trial-registry/dossier.md) | eigene Auswertung von 475 Studien im Register | Wie viele Ergebnisse nie erscheinen | siehe Dossier |
 | [Gehirn](topics/brain-health/synthesis.md) | Blutdruck behandeln | Gürtelrose-Impfung, Hörgeräte | veröffentlicht |
 
-Höchstens eine neue These pro Woche veröffentlichen, Regeln in `docs/editorial-guidelines.md`.
+Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Dranbleiben schlägt früh anfangen“. Höchstens eine neue These pro Woche veröffentlichen, Regeln in `docs/editorial-guidelines.md`.
 
 ## Neue Studien Ende 2026, die bestehende Artikel geändert haben
 
@@ -37,6 +52,8 @@ Höchstens eine neue These pro Woche veröffentlichen, Regeln in `docs/editorial
 | larsson-2026, Schweden | 25 bis 100 g Alkohol pro Woche mit niedrigerer Sterblichkeit als fast nichts, nie Trinkende aber ebenfalls | Alkohol, Aussage vorsichtiger formuliert |
 | wang-2026c, USA | Qualität der Kost zählt mehr als der Verarbeitungsgrad | Ernährung, These upf-overeating 65 auf 70 |
 | jeong-2026, Südkorea | Kraft plus Ausdauer mit 41 % weniger Hüftbrüchen verbunden | Krafttraining |
+| ballin-2026, Schweden | Fitness mit 18 hängt gleich stark mit weniger Unfalltoten zusammen wie mit weniger Todesfällen insgesamt | These exercise-healthy-years 65 auf 70 |
+| zhang-2026b, USA | Krafttraining: günstigster Bereich 90 bis 119 Minuten, ab 120 kein Zusatznutzen | Krafttraining |
 | nes-2026 (NEXAF), Norwegen | Training halbiert etwa die Zeit im Vorhofflimmern, Lebensqualität gleich | Bewegung |
 
 ## Fallen: diese Arbeiten nicht oder nur mit Hinweis verwenden
@@ -52,6 +69,8 @@ Höchstens eine neue These pro Woche veröffentlichen, Regeln in `docs/editorial
 | 39746208 | Mittel gegen Hitzewallungen, zurückgezogen im Dezember 2026 |
 | 39466236 | Vitamin K2 gegen Wadenkrämpfe, zurückgezogen und ersetzt (Hinweis: 40314950). Neue Fassung getrennt prüfen |
 | 41669119 | ACTIVE nach 20 Jahren: nur mit der Nachrechnung 42339399 zusammen verwenden |
+| 36282295 | Blutdruck und Demenz, Korrektur vom November 2026, Inhalt noch nicht gelesen |
+| 35440344, 17493950 | Zahlen in der Zusammenfassung passen nicht zusammen, nur mit Volltext verwenden |
 
 Diese Hinweise stammen aus den Dossiers. Vor jeder Nutzung einer Studie den aktuellen Stand in PubMed prüfen.
 
