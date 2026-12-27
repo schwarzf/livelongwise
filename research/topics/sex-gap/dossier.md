@@ -17,7 +17,7 @@ Der Abstand ist kein Naturgesetz fester Größe. Unter Nonnen und Mönchen mit s
 - Zitat 25505018: "The corresponding estimates range between 0.5 and 1.6 years and thus lie within the range of the above mentioned quantifications of the impact of biological factors."
 - Gelesen: Volltextteile (beide)
 
-### bildung-halbiert-den-abstand
+### bildung-und-abstand
 - Aussage: In Australien (2016 bis 2019) lebten Frauen ab 25 Jahren im Mittel 3,8 Jahre länger als Männer: 2,3 Jahre bei Hochschulabschluss, 4,7 Jahre bei niedriger Schulbildung. In den USA war das Muster 2022 (ebenfalls ab 25 Jahren) ähnlich: 3,2 Jahre mit und 5,8 Jahre ohne Hochschulabschluss.
 - Einschränkung: Bildung ist hier ein Stellvertreter für Beruf, Einkommen, Rauchen und Wohnumfeld. Die Daten zeigen nicht, dass ein Abschluss selbst das Leben verlängert. Der verbleibende Abstand bei Hochgebildeten ist kein Maß für reine Biologie.
 - Sicherheit: moderate
@@ -79,7 +79,7 @@ Der Abstand ist kein Naturgesetz fester Größe. Unter Nonnen und Mönchen mit s
 - Gelesen: Volltextteile
 
 ### hormone-und-kastration
-- Aussage: Beim Menschen ist unklar, ob weniger männliche Hormone das Leben verlängern. In China lebten Eunuchen der Tang-Zeit im Schnitt 3,0 Jahre länger als Beamte, in der Ming-Zeit gab es keinen Unterschied, und eine frühere Kastration brachte keinen erkennbaren Vorteil. Kastrierte Sänger lebten nicht länger als andere Sänger. In 11 Kohortenstudien hing der Testosteronspiegel nicht mit der Sterblichkeit zusammen.
+- Aussage: Beim Menschen ist unklar, ob weniger männliche Hormone das Leben verlängern. In China lebten Eunuchen der Tang-Zeit im Schnitt 3,0 Jahre länger als Beamte, in der Ming-Zeit gab es keinen Unterschied, und eine frühere Kastration brachte keinen erkennbaren Vorteil. Kastrierte Sänger lebten nicht länger als andere Sänger. In Kohorten hing der Testosteronspiegel über den üblichen Bereich hinweg nicht mit der Sterblichkeit zusammen. Männer mit sehr niedrigen Werten starben häufiger, was auch an Krankheiten liegen kann, die den Wert senken (PMID 38739921).
 - Einschränkung: Die historischen Gruppen unterscheiden sich in Stand, Versorgung und Auswahl. Wer den Eingriff nicht überlebte oder jung starb, fehlt in den Listen. Eine genetische Analyse (Mendelsche Randomisierung) deutet auf 0,74 Jahre kürzere Lebensdauer je Standardabweichung mehr Testosteron hin. Sie nutzt aber das erreichte Alter der Eltern als Ersatz und ist nicht unabhängig bestätigt. Bei Zoosäugetieren und anderen Wirbeltieren ist Sterilisation mit längerem Leben verbunden, bei Männchen nur die Kastration. Das ist nicht auf Menschen übertragbar und kein Behandlungsansatz.
 - Sicherheit: very-low
 - Richtung: mixed
@@ -162,11 +162,15 @@ Ein gemeinsamer Nenner: Bei 487.209 Erwachsenen in China war ein günstiger Lebe
 - Die Daten erfassen Geschlecht fast nur zweigeteilt. Für intergeschlechtliche und trans Personen lässt sich daraus nichts ableiten. Aussagen zu XXY und X0 beschreiben Gruppen mit weiteren gesundheitlichen Besonderheiten.
 
 ## Thesen-Kandidat
-**These:** In wohlhabenden Ländern ist mehr als die Hälfte des heutigen Abstands in der Lebenserwartung zwischen Frauen und Männern veränderbar. Der feste biologische Kern liegt bei höchstens etwa zwei Jahren.
-- Zuversicht: 70 %
-- Stärkstes Pro: Drei unabhängige Zugänge zeigen in dieselbe Richtung. Im Kloster bleibt höchstens etwa 1 Jahr (PMID 39540672), bei australischen Hochschulabsolventen 2,3 statt 4,7 Jahre (PMID 41888773), und in Deutschland schrumpfte der Abstand in 33 Jahren um rund 1,6 Jahre (PMID 41092927), obwohl sich die Biologie nicht geändert hat.
-- Stärkstes Contra: Nach Berücksichtigung von Rauchen und Herzkrankheit blieb in 12 Kohorten ein um 34 % höheres Sterberisiko (PMID 33722827). Das könnte mehr als zwei Jahren entsprechen. Und wenn ein Teil des Risikoverhaltens selbst biologisch mitbedingt ist, wird die Trennung „veränderbar oder biologisch“ unscharf.
-- Was sie widerlegen würde: (a) Ein reiches Land oder eine große Gruppe, in der Männer und Frauen über Jahrzehnte gleich wenig rauchen, trinken und ähnlich arbeiten, der Abstand aber dauerhaft über drei Jahren bleibt. (b) Eine neue Klosterauswertung mit Gesundheitsdaten beim Eintritt, die den kleinen Abstand als Auswahleffekt entlarvt. (c) Genetische Studien mit direkter Sterblichkeit statt Elternalter, die einen Hormon- oder Chromosomeneffekt von mehr als zwei Jahren zeigen.
+
+**These:** Ein großer Teil des Abstands zwischen Frauen und Männern ist veränderbar, vermutlich rund die Hälfte.
+- Zuversicht: 60 %
+- Stärkstes Pro: Rauchen entsprach in Europa rechnerisch 40 bis 60 % des Abstands, dazu kommt Alkohol (PMID 21228431). In Deutschland schrumpfte der Abstand in 33 Jahren um rund 1,6 Jahre (PMID 41092927), obwohl sich die Biologie nicht geändert hat.
+- Stärkstes Contra: Auch bei australischen Hochschulabsolventen bleiben 2,3 von sonst 3,8 Jahren (PMID 41888773). Nach Berücksichtigung von Rauchen und Herzkrankheit blieb in 12 Kohorten ein um 34 % höheres Sterberisiko (PMID 33722827), nach unserem Modell rund 1,0 bis 2,6 Jahre ab 50.
+- Vorsicht: Das Kloster (PMID 39540672) und die daraus gerechneten 0,5 bis 1,6 Jahre (PMID 25505018) sind ein Beleg, nicht zwei. Es sind ausgewählte Menschen.
+- Was sie widerlegen würde: ein reiches Land oder eine große Gruppe, in der Männer und Frauen über Jahrzehnte gleich wenig rauchen, trinken und ähnlich arbeiten, der Abstand aber dauerhaft über drei Jahren bleibt.
+
+Geändert nach eigener Prüfung am 2026-12-27, Gründe im [Prüfbericht](../../audits/2026-12-27-dossiers-und-thesen.md), Punkt 13 und 14.
 
 ## Offene Fragen und laufende Studien
 - Wie viel erklären Beruf und Arbeitsunfälle? Eine saubere Zerlegung mit Lebensjahren wurde in dieser Suche nicht gefunden. Bildung ist nur ein Ersatz.

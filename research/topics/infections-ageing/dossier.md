@@ -3,7 +3,7 @@
 Stand 2026-12-26. Nicht wiederholt werden Grippe- und RSV-Impfung, Infarkt in der Woche nach einer Grippe und CMV-Sterblichkeit (Thema vaccination) sowie Gürtelrose-Impfung und Demenz (Thema brain-health).
 
 ## Kernerkenntnis
-Bei Krebs passen Beobachtung und Versuch zusammen: Rund 12 % aller neuen Krebsfälle weltweit gehen auf Infektionen zurück, in Westeuropa etwa 5 %, und gegen die wichtigsten Erreger zeigen Studien, dass Impfen oder Behandeln wirkt. Bei Herz und Gehirn bricht dieselbe Geschichte im Versuch bisher ein: Antibiotika schützten Herzkranke nicht, bei Schlaganfall und Sterblichkeit gab es sogar Schadenssignale. Ein Herpesmittel, das in Registern mit rund 23 % weniger Demenz einherging, verschlechterte im doppelblinden Versuch das Denken bei früher Alzheimer-Krankheit. Zahnfleischbehandlung senkt bei Diabetes messbar den Langzeitzucker, weniger Infarkte sind dagegen nicht gezeigt. Und selbst beim Paradebeispiel Magenkeim gilt: weniger Magenkrebs ja, längeres Leben insgesamt bisher nicht nachgewiesen.
+Bei Krebs passen Beobachtung und Versuch zusammen: Rund 12 % aller neuen Krebsfälle weltweit gehen auf Infektionen zurück, in Westeuropa etwa 5 %, und gegen die wichtigsten Erreger zeigen Studien, dass Impfen oder Behandeln wirkt. Bei Herz und Gehirn bricht dieselbe Geschichte im Versuch bisher ein: Antibiotika schützten Herzkranke nicht, bei Schlaganfall und Sterblichkeit gab es sogar Schadenssignale. Menschen, die Herpesmittel bekamen, erkrankten in Registern je nach Vergleich 10 bis 23 % seltener an Demenz. Im einzigen Versuch bei früher Alzheimer-Krankheit half das Mittel nicht, das Denken wurde sogar schlechter. Ob es vorbeugen könnte, hat noch niemand im Versuch geprüft. Zahnfleischbehandlung senkt bei Diabetes messbar den Langzeitzucker, weniger Infarkte sind dagegen nicht gezeigt. Und selbst beim Paradebeispiel Magenkeim gilt: weniger Magenkrebs ja, längeres Leben insgesamt bisher nicht nachgewiesen.
 
 ## Aussagen
 
@@ -106,12 +106,14 @@ Bei Krebs passen Beobachtung und Versuch zusammen: Rund 12 % aller neuen Krebsf�
 - Art: causal
 - PMID: 33704780 (Cochrane-Review von RCTs) ; 15843666 (rct)
 - Zitat 33704780: "Little to no difference was observed when assessing the risk of myocardial infarction (RR 0.95; 95% CI 0.88 to 1.03; P = 0.23; I2 = 0%; 25,523 participants; 17 trials; high certainty of evidence)."
+- Zitat 33704780: "Meta-analyses at 24±6 months follow-up showed that antibiotics versus placebo or no intervention increased the risk of all-cause mortality (RR 1.25; 95% CI 1.06 to 1.48; P = 0.007; I2 = 0%; ARI 1.26%; NNTH 79"
+- Ergänzung: Nach etwa zwei Jahren starben mit Antibiotika gut einer von 100 mehr. Das betrifft die vorbeugende Gabe ohne Infektion. Verordnete Antibiotika gegen eine bakterielle Infektion bleiben wichtig.
 - Zitat 33704780: "stroke (RR 1.14; 95% CI 1.00 to 1.29; P = 0.04; I2 = 0%; ARI 0.73%; NNTH 138; 14,774 participants; 9 trials; high certainty of evidence)"
 - Zitat 15843666: "occurred in 446 of the participants who had been randomly assigned to receive azithromycin and 449 of those who had been randomly assigned to receive placebo"
 - Gelesen: Zusammenfassung
 
 ### pneumonia-long-shadow
-- Aussage: Nach einer Lungenentzündung mit Klinikaufenthalt bleibt das Herz jahrelang gefährdeter. Von 591 Betroffenen ab 65 hatten 54 in den ersten 30 Tagen einen Infarkt, Schlaganfall oder tödliche Herzkrankheit. Im ersten Jahr war das Risiko noch rund doppelt so hoch wie bei Vergleichspersonen, selbst im zehnten Jahr noch höher.
+- Aussage: Nach einer Lungenentzündung mit Klinikaufenthalt bleibt das Herz jahrelang gefährdeter. Von 591 Betroffenen ab 65 hatten 54 in den ersten 30 Tagen einen Infarkt, Schlaganfall oder tödliche Herzkrankheit, von etwa 1.180 ähnlichen Menschen ohne Lungenentzündung nur 6. Nach Ausgleich anderer Unterschiede war das Risiko rund viermal so hoch. Im ersten Jahr war das Risiko noch rund doppelt so hoch wie bei Vergleichspersonen, selbst im zehnten Jahr noch höher.
 - Einschränkung: Beobachtung: Wer eine schwere Lungenentzündung bekommt, ist oft schon vorher kränker. In der jüngeren Vergleichsgruppe (45 bis 64) war der Unterschied nach zwei Jahren nicht mehr gesichert, in Schweden bei jüngeren Männern dagegen noch nach fünf Jahren. Dass eine besondere Herzbehandlung nach Lungenentzündung hilft, ist nicht gezeigt.
 - Sicherheit: moderate (erstes Jahr), low (danach)
 - Richtung: harm
@@ -151,7 +153,7 @@ Bei Krebs passen Beobachtung und Versuch zusammen: Rund 12 % aller neuen Krebsf�
 | Schwere Infektion und Demenz | teils 1,2- bis 1,5-fach, teils 1,0 | keiner | offen |
 | Lungenentzündung und Herz | rund doppelt so hoch im ersten Jahr | keiner zur Nachsorge gefunden | offen |
 | CMV und Immunalterung | uneinheitlich | nur Mäuse | offen |
-| Herpesmittel und Alzheimer | 23 % weniger Demenz | Denken schlechter | nein |
+| Herpesmittel und Alzheimer | 10 bis 23 % weniger Demenz | Denken schlechter | nicht vergleichbar: Vorbeugung gegen Behandlung |
 | Chlamydien im Gefäß und Infarkt | Zusammenhang | kein Schutz | nein |
 | Virusmittel bei bestehendem Long COVID | Hoffnung durch Virusreste | kein Nutzen | nein |
 
@@ -198,11 +200,14 @@ Bei Krebs passen Beobachtung und Versuch zusammen: Rund 12 % aller neuen Krebsf�
 
 ## Thesen-Kandidat
 
-**These:** Bei Herz und Gehirn hilft es, akute Infektionen zu verhindern, nicht, schlummernde Keime zu bekämpfen. Eine gegen einen einzelnen Dauererreger gerichtete Behandlung wird bei bereits bestehender Alzheimer- oder Herzkrankheit keinen Nutzen für Patienten zeigen.
-- Zuversicht: 65 %
-- Stärkstes Pro: 38 Antibiotika-Studien ohne Infarktschutz (PMID 33704780), zwei erfolglose Herpesmittel-Studien (PMID 41405855, 42210804) und eine gescheiterte Antibiotika-Wiederholung bei Alzheimer (PMID 22718435). Auf der anderen Seite steht die Grippeimpfung nach Herzinfarkt mit weniger Todesfällen (PMID 34459211, Thema vaccination).
-- Stärkstes Contra: Gerade die Gürtelrose-Impfung bremst ein schlummerndes Virus und geht in natürlichen Experimenten mit weniger Demenz einher (Thema brain-health). Die Alzheimer-Studien waren mit 120 und 50 Menschen klein, kurz und vielleicht zu spät. Bei Krebs wirkt das Bekämpfen von Dauererregern auch spät. Und das Pro zur Grippeimpfung beruht im Kern auf einer vorzeitig beendeten Studie.
-- Was sie widerlegen würde: Ein doppelblindes RCT mit mindestens einigen hundert Menschen, in dem ein Mittel gegen einen einzelnen Dauererreger den geistigen Abbau bei Alzheimer oder Infarkte und Todesfälle bei Herzkranken gesichert verringert.
+**Derzeit nicht als eigene These veröffentlichen.** Mittel gegen einzelne Dauerkeime helfen Menschen mit bereits bestehender Alzheimer- oder Herzkrankheit nicht. Ob dieselben Keime Jahrzehnte früher eine Rolle spielen, ist eine andere Frage und offen.
+- Zuversicht: 75 % für das Herz (38 Studien, PMID 33704780), 60 % für Alzheimer (wenige kleine Studien, PMID 41405855, 42210804, 22718435)
+- Stärkstes Contra: Die Alzheimer-Studien waren klein, kurz und vielleicht zu spät. Bei Krebs wirkt das Bekämpfen von Dauererregern.
+- Was sie widerlegen würde: ein doppelblinder Versuch mit mindestens 300 Betroffenen und gesichertem Nutzen für Denken, Infarkte oder Todesfälle.
+
+Die frühere Fassung („akute Infektionen verhindern hilft, schlummernde Keime bekämpfen nicht“) widersprach unserer veröffentlichten These zur Gürtelrose-Impfung.
+
+Geändert nach eigener Prüfung am 2026-12-27, Gründe im [Prüfbericht](../../audits/2026-12-27-dossiers-und-thesen.md), Punkt 10 bis 12.
 
 ## Offene Fragen und laufende Studien
 

@@ -167,7 +167,7 @@ Die Spalten sind nicht streng gleich skaliert (andere Personen, Dosis, Endpunkte
 
 Sonderfall ist der Rauchstopp: Hier haben wir nur das Experiment geprüft, kein vollständiges Paar.
 
-Eigene Überschlagsrechnung zum Blutdruck: Doppeltes Risiko je 20 mmHg entspricht rechnerisch etwa 0,71 je −10 mmHg. Der RCT-Wert 0,83 für Herzkrankheit entspricht dann rund der Hälfte des Beobachteten (auf der Logarithmus-Skala), bei Schlaganfall fast allem. Auch ein „bestandener“ Effekt kann also schrumpfen.
+Beim Blutdruck lassen sich Beobachtung und Versuch nicht genau verrechnen, weil Alter und Endpunkte verschieden sind. Beide zeigen klar in dieselbe Richtung.
 
 ### Welche Muster sich zeigen
 1. **Anzeiger statt Ursache.** HDL, Vitamin-D-Spiegel und Omega-3-Spiegel sagen Risiko voraus, ihre Veränderung bringt wenig. LDL und Blutdruck sind ebenfalls Messwerte, bestehen aber. Der Unterschied: Bei ihnen zeigen Genetik und mehrere Behandlungswege in dieselbe Richtung.
@@ -258,11 +258,14 @@ Gegenprobe an unserer Tabelle: LDL, Blutdruck und Mittelmeerkost bei Risikopatie
 - Korrekturvermerke tragen 23796131, 40713949, 25119607, 12493255, 22607825, 37097356 und 38048800. Der Inhalt der Korrekturen war über das Werkzeug nicht einsehbar.
 
 ## Thesen-Kandidat
-**These:** Wenn ein Longevity-Versprechen allein darauf beruht, dass Menschen mit höherem Nährstoffspiegel im Blut länger leben, bleibt im späteren RCT mit einem Präparat weniger als ein Drittel des Effekts auf die Gesamtsterblichkeit übrig.
-- **Zuversicht:** 80 %
+
+**These:** Leben Menschen mit hohem Nährstoffspiegel länger, dann bringt ein Präparat im Versuch höchstens die Hälfte dieses Vorteils.
+- **Zuversicht:** 75 %
 - **Stärkstes Pro:** Präparat gegen Blutspiegel ist die am schlechtesten übereinstimmende Vergleichsart (1,29; 34526355). Omega-3: 15 bis 18 % weniger Todesfälle in Kohorten, 3 % und ungesichert in RCTs (33888689, 32114706), nach eigener Rechnung rund ein Sechstel.
-- **Stärkstes Contra:** Vitamin D3 senkte in Cochrane die Sterblichkeit leicht (0,94), und tägliche Einnahme die Krebssterblichkeit um rund 12 % (24414552, 37004841). Zudem behandeln RCTs oft Menschen ohne Mangel und nur wenige Jahre.
-- **Was sie widerlegt:** Zwei unabhängige RCTs mit zusammen mindestens 1.000 Todesfällen, in denen ein Nährstoffpräparat mindestens die Hälfte des zuvor beobachteten Effekts (Logarithmus-Skala) erreicht.
+- **Stärkstes Contra:** Bei Vitamin D3 blieben je nach Quelle 21 bis 39 % übrig (24414552, 24690623). Die Vergleiche sind ungleich: hohe gegen niedrige Spiegel über Jahre, dagegen eine feste Dosis über wenige Jahre.
+- **Was sie widerlegt:** Zwei unabhängige RCTs mit zusammen mindestens 1.000 Todesfällen, in denen ein Präparat mehr als die Hälfte des beobachteten Effekts (Logarithmus-Skala) erreicht. Einen festgestellten Mangel zu behandeln bleibt sinnvoll.
+
+Geändert nach eigener Prüfung am 2026-12-27, Gründe im [Prüfbericht](../../audits/2026-12-27-dossiers-und-thesen.md), Punkt 18 und 19.
 
 ## Offene Fragen und laufende Studien
 - Verlängert Bewegung bei gesunden Älteren das Leben? Nötig wären sehr große, lange RCTs mit wirklich inaktiver Kontrolle. Bisher am nächsten: Generation 100.

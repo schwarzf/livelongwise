@@ -13,13 +13,13 @@ Stand 2026-12-27. Überblick für alle, die hier Artikel schreiben. Belege mit P
 7. **Wie lange Schutz nachwirkt, hängt vom Faktor ab.** Beim Blutdruck schwand der Vorteil nach strenger Behandlung in SPRINT ganz, in ADVANCE teilweise. Rauchstopp, frühe Zuckerbehandlung, Statine in der Vorbeugung und das Programm von Da Qing wirkten nach. Nie schreiben, früh anfangen lohne sich weniger.
 8. **Schützt es auch vor Unfällen?** Männer, die mit 18 fit waren, starben auch seltener durch Unfälle, und zwar im gleichen Maß. Solche Gegenproben warnen, dass etwas anderes mitspielt. Wie viel, sagen sie nicht. Rauchen und viel Alkohol bestehen den Vergleich unter eineiigen Zwillingen.
 9. **Dieselbe Maßnahme hilft den einen und schadet den anderen.** Stolperfallen beseitigen, Einzelgläser und neue Brillen wirken je nach Zielgruppe verschieden. Immer dazuschreiben, für wen.
-10. **Studien gegen das Altern messen selten, worauf es ankommt.** Nur 5 von 472 zählen Tod oder Krankheit als Hauptziel.
+10. **Studien gegen das Altern messen selten, worauf es ankommt.** Nur 5 von 472 zählen Tod oder Krankheit als Hauptziel, auch weil die großen Studien nicht unter diesem Namen laufen.
 
 ## Stand je Thema
 
 | Thema | Gut belegt | Umstritten oder offen | Mögliche These (Zuversicht) |
 |---|---|---|---|
-| [Was dem Test standhält](topics/observation-vs-trial/dossier.md) | Blutdruck, LDL, Rauchstopp. Kein Nutzen durch HDL-Anhebung, Vitamin E | Bewegung und Lebensdauer bei Gesunden | Bei Nährstoffspiegeln bleibt im RCT weniger als ein Drittel übrig (80 %) |
+| [Was dem Test standhält](topics/observation-vs-trial/dossier.md) | Blutdruck, LDL, Rauchstopp. Kein Nutzen durch HDL-Anhebung, Vitamin E | Bewegung und Lebensdauer bei Gesunden | Bei Nährstoffspiegeln bringt das Präparat höchstens die Hälfte (75 %) |
 | [Blutzucker](topics/blood-glucose/dossier.md) | Lebensstil verzögert Typ-2-Diabetes um Jahre | Verlängert das das Leben? China ja, USA nein | Zuckerspitzen zu glätten senkt bei Menschen ohne Diabetes keine Herzinfarkte (70 %) |
 | [Blutfette](topics/blood-lipids/dossier.md) | LDL-Senkung, auch ab 70. Lp(a) als Risikoanzeiger | Lp(a) senken: erste große Studie ohne Nutzen | Auch die nächste Lp(a)-Studie enttäuscht (60 %) |
 | [Körpergewicht](topics/body-weight/dossier.md) | Taille sagt mehr als BMI | Abnehmen mit über 70 und BMI 25 bis 30 | Ab 70 zählt Taille und Kraft, nicht Abnehmen (75 %) |
@@ -29,14 +29,15 @@ Stand 2026-12-27. Überblick für alle, die hier Artikel schreiben. Belege mit P
 | [Stress](topics/stress-mental-health/dossier.md) | Stressprogramme tun der Seele gut | Großbritannien und Dänemark widersprechen sich bei der Sterblichkeit | Stressabbau verbessert das Leben, verlängert es bei Gesunden aber nicht messbar (65 %) |
 | [Biologie des Alterns](topics/hallmarks-of-aging/dossier.md) | Uhren lassen sich leicht bewegen | Bedeutet das mehr Gesundheit? Bisher nicht gezeigt | Uhren taugen noch nicht zur Auswahl von Mitteln (70 %) |
 | [Umwelt](topics/environment/dossier.md) | Feinstaub kostet Lebenszeit. Feuerwerk verletzt Augen | Luftreiniger, Mikroplastik, Licht in der Nacht | Luftreiniger senken den Blutdruck nur bei erhöhten Werten (55 %) |
+| [Rangliste Lebenszeit](topics/league-table/dossier.md) | Rauchstopp mit 50 liegt klar vorn (3 bis 6 Jahre), gut geprüfte Behandlungen bringen Monate | Reihenfolge von Platz 4 bis 18, Mittelmeerkost auf Platz 2 | Genaue Plätze sind erfunden, nur Stufen lassen sich trennen (80 %) |
 | [Risiko in Lebensjahren](topics/risk-in-years/dossier.md) | eigene Rechnung mit amtlicher Sterbetafel 2024: 20 % weniger Risiko ab 50 sind etwa 0,7 bis 1,9 Jahre | Wie viel Schutz nach dem Aufhören bleibt | Fast nie zu spät, aber beim Rauchen und LDL zählt früh mehr (75 %) |
 | [Zwillinge und Zufälle](topics/natural-experiments/dossier.md) | Rauchen und viel Alkohol schaden auch im Zwillingsvergleich | Freizeitsport und Lebensdauer. Zuckerrationierung | Schaden durch Rauchen und viel Alkohol liegt nicht an Herkunft (85 %, eher Aussage als These) |
-| [Frauen und Männer](topics/sex-gap/dossier.md) | Abstand schwankt stark mit Bildung und Verhalten | Wie groß der biologische Kern ist | Mehr als die Hälfte ist veränderbar (70 %) |
+| [Frauen und Männer](topics/sex-gap/dossier.md) | Abstand schwankt stark mit Bildung und Verhalten | Wie groß der biologische Kern ist | Rund die Hälfte ist veränderbar (60 %) |
 | [Der richtige Zeitpunkt](topics/critical-windows/dossier.md) | Blutdruck senken wirkt bis 84, Statin auch bei Beginn ab 70 | ab 85 und bei Gebrechlichkeit | Es ist fast nie zu spät, früher nützt mehr (80 %) |
 | [Zu viel des Guten](topics/j-curves/dossier.md) | Hochdosierte Vitamine schaden. Kein Schutz durch wenig Alkohol | BMI über 80, Eiweiß | „Zu niedrig“ ist oft der Bote einer Krankheit (70 %) |
 | [Kombinieren](topics/combination-response/dossier.md) | Bündel besser als Einzelteil, aber weniger als die Summe | Ob es echte Nicht-Ansprecher gibt | Ein Bündel ab der Lebensmitte bringt ohne Rauchstopp unter drei Jahre (70 %) |
 | [Infektionen](topics/infections-ageing/dossier.md) | Impfen und Behandeln verhindert Krebs | schwere Infektionen und Demenz | siehe Dossier |
-| [Unterschätzte Maßnahmen](topics/underrated/dossier.md) | Atemschulung vor großer Bauch-OP, Sturzhilfe für Gefährdete | Klinikernährung, OP-Checkliste | Auf Übergänge zielen statt auf alle (70 %) |
+| [Unterschätzte Maßnahmen](topics/underrated/dossier.md) | Atemschulung vor großer Bauch-OP, Sturzhilfe für Gefährdete | Klinikernährung, OP-Checkliste | Wohnung, Brille, Hüftschutz: auf Gefährdete zielen. Übungen für alle (65 %) |
 | [Ländervergleich](topics/country-gap/dossier.md) | Deutscher Rückstand wächst seit 2000, vermeidbare Todesfälle über EU-Schnitt | Warum, trotz guter Blutdruckbehandlung | Es liegt nicht an schlechter Blutdruckbehandlung (75 %) |
 | [Erkältung](topics/common-cold/dossier.md) | Vitamin C beugt nicht vor, Antibiotika helfen nicht. Händewaschen senkt gemeldete Infekte | Salzwasserspray: weniger kranke Tage gemeldet, aber offen getestet, ohne Scheinspray | noch keine |
 | [Leber und Präparate](topics/liver-detox/dossier.md) | Hoch dosierter Grüntee-Extrakt kann Leberwerte erhöhen. Abnehmen senkt Leberfett | Mariendistel, Kaffee, vier Wochen ohne Alkohol. Kein Versuch zeigt weniger Zirrhosen | siehe Dossier |
@@ -55,9 +56,9 @@ Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Es ist f
 | bidel-2026, 51 RCTs | Blutdrucksenkung hilft auch bei niedrigem Risiko, absolut aber wenig (0,4 gegen 2,6 Prozentpunkte in fünf Jahren) | Blutdruck |
 | wang-2026b (BPROAD), China | strenges Blutdruckziel ohne gesicherten Vorteil bei Demenz (HR 0,96) | Blutdruck, Demenz |
 | larsson-2026, Schweden | 25 bis 100 g Alkohol pro Woche mit niedrigerer Sterblichkeit als fast nichts, nie Trinkende aber ebenfalls | Alkohol, Aussage vorsichtiger formuliert |
-| wang-2026c, USA | Qualität der Kost zählt mehr als der Verarbeitungsgrad | Ernährung, These upf-overeating 65 auf 70 |
+| wang-2026c, USA | Qualität der Kost zählt mehr als der Verarbeitungsgrad | Ernährung, These upf-overeating 65 auf 70, am 2026-12-27 zurück auf 65 (Gegenversuch preston-2025) |
 | jeong-2026, Südkorea | Kraft plus Ausdauer mit 41 % weniger Hüftbrüchen verbunden | Krafttraining |
-| ballin-2026, Schweden | Fitness mit 18 hängt gleich stark mit weniger Unfalltoten zusammen wie mit weniger Todesfällen insgesamt | These exercise-healthy-years 65 auf 70 |
+| ballin-2026, Schweden | Fitness mit 18 hängt gleich stark mit weniger Unfalltoten zusammen wie mit weniger Todesfällen insgesamt | These exercise-healthy-years 65 auf 70, am 2026-12-27 zurück auf 65 (misst Fitness mit 18, nicht Training) |
 | zhang-2026b, USA | Krafttraining: günstigster Bereich 90 bis 119 Minuten, ab 120 kein Zusatznutzen | Krafttraining |
 | WHISH, USA (43197428) | Bewegungspost an 49.331 ältere Frauen ohne Wirkung auf Herz und Leben, weil sie sich kaum mehr bewegten | noch offen, siehe [Änderungsliste](pending-updates.md) |
 | NOPARK, Norwegen (42848371) | NAD-Vorläufer NR bei früher Parkinson-Krankheit etwas schlechter als Placebo | noch offen, siehe [Änderungsliste](pending-updates.md) |
@@ -80,7 +81,9 @@ Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Es ist f
 | 37062296 | Hörgerät und Demenz (UK Biobank), zurückgezogen im Januar 2024, wird noch oft zitiert |
 | 41629425 | Immuntherapie am Vormittag, zurückgezogen im Juli 2026 |
 | 42804222 | CHOICE, Hörgerät: Korrektur vom November 2026, Inhalt noch nicht gelesen |
-| 35440344, 17493950 | Zahlen in der Zusammenfassung passen nicht zusammen, nur mit Volltext verwenden |
+| 35440344 | Zahlen in der Zusammenfassung passen nicht zusammen, nur mit Volltext verwenden |
+| 17493950 | In der Zusammenfassung passen die Zahlen für Männer nicht zusammen (34 % gegen 0,64). Der Wert für eineiige Zwillinge (20 %) ist davon nicht betroffen und wird in der Sport-These verwendet |
+| 37639247 | „110 gewonnene Tage“ durch Darmspiegelung: Rechenweise fraglich, Volltext und Leserbriefe nicht gelesen. Nicht zitieren und den Autoren keinen Fehler unterstellen |
 
 Diese Hinweise stammen aus den Dossiers. Vor jeder Nutzung einer Studie den aktuellen Stand in PubMed prüfen.
 

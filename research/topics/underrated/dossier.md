@@ -3,7 +3,7 @@
 Stand 2026-12-26. "RCT" = Zufallsversuch. Wie selten eine Maßnahme genutzt wird, wurde hier nicht mit Zahlen belegt; "wenig bekannt" ist eine Einschätzung.
 
 ## Kernerkenntnis
-Die größten billigen Gewinne liegen nicht im Alltag gesunder Menschen, sondern in kurzen, verletzlichen Momenten: vor einer Operation, im Krankenhaus, im Pflegeheim, nach einem Sturz. Eine einzige halbe Stunde Atemschulung vor einer großen Bauchoperation senkte Lungenkomplikationen von 27 auf 12 Prozent, also bei etwa jedem siebten Behandelten. Dieselbe Maßnahme kann je nach Zielgruppe helfen, nichts bringen oder schaden: Stolperfallen beseitigen wirkt bei Sturzgefährdeten stark, bei nicht ausgewählten Älteren gar nicht; Einzelgläser helfen draußen aktiven Älteren und erhöhen bei wenig aktiven die Stürze im Freien. Gut klingende Ideen fielen im Versuch durch: verschenkte Rauchmelder, Sehtest mit neuer Brille bei Gebrechlichen (mehr Stürze) und Hüftprotektoren zu Hause. Weniger Stürze heißt außerdem nicht automatisch weniger Brüche.
+Einige der größten billigen Gewinne liegen in kurzen, verletzlichen Momenten: vor einer Operation, im Krankenhaus, im Pflegeheim, nach einem Sturz. Eine einzige halbe Stunde Atemschulung vor einer großen Bauchoperation senkte Lungenkomplikationen von 27 auf 12 Prozent, also bei etwa jedem siebten Behandelten. Dieselbe Maßnahme kann je nach Zielgruppe helfen, nichts bringen oder schaden: Stolperfallen beseitigen wirkt bei Sturzgefährdeten stark, bei nicht ausgewählten Älteren gar nicht; Einzelgläser helfen draußen aktiven Älteren und erhöhen bei wenig aktiven die Stürze im Freien. Gut klingende Ideen fielen im Versuch durch: verschenkte Rauchmelder, Sehtest mit neuer Brille bei Gebrechlichen (mehr Stürze) und Hüftprotektoren zu Hause. Weniger Stürze heißt außerdem nicht automatisch weniger Brüche.
 
 ## Rangliste
 
@@ -19,7 +19,7 @@ Die größten billigen Gewinne liegen nicht im Alltag gesunder Menschen, sondern
 | 2 | Stolperfallen beseitigen, nach Hausbesuch | Sturz im letzten Jahr, frisch entlassen, hilfebedürftig | 702 Stürze weniger je 1000 Personen und Jahr; Brüche: kein Effekt gezeigt | 1513 in 9 RCTs | 4×3÷2 | 6 |
 | 3 | Persönliche Sturzaufklärung auf der Station, plus Team | Reha-Patienten ohne deutliche Denkstörung | Gestürzte 8,38 statt 12,51 % | 3606, Australien | 3×3÷2 | 4,5 |
 | 4 | Waschen mit Chlorhexidin plus Jod-Nasensalbe im ganzen Heim | Pflegeheim | infektionsbedingte Klinikverlegungen 2,03 auf 1,61 je 1000 Bewohnertage; Kontrolle 2,11 auf 2,31 | 28.956, USA | 4×3÷3 | 4 |
-| 4 | Einzelgläser für draußen statt Gleitsicht | sturzgefährdet UND viel draußen | Zahl nötiger Behandlungen je verhindertem Verletzungssturz: 2,6 (nur Untergruppe) | 606, Australien | 4×2÷2 | 4 |
+| ohne | Einzelgläser für draußen statt Gleitsicht | sturzgefährdet UND viel draußen | ganzer Versuch ohne gesicherten Vorteil (−8 %), Nutzen nur in einer Untergruppe | 606, Australien | – | ohne Punktzahl |
 | 4 | Gleitschutz über den Schuhen bei Eis | über 65, sturzgefährdet | 6 Personen je verhindertem leichten Verletzungssturz und Winter | 109, USA | 2×2÷1 | 4 |
 | 7 | Gezielte Ernährung im Krankenhaus | Mangelernährte und Gefährdete | Todesfälle 8,3 statt 11,0 % | 27 RCTs, 6803 | 3×2÷2 | 3 |
 | 7 | Kompressionsstrümpfe gegen Wundrose | chronisch geschwollenes Bein plus wiederholte Wundrose | Rückfall 20 statt 47 %, Klinik 9 statt 18 % | 90, Australien | 3×2÷2 | 3 |
@@ -250,12 +250,16 @@ Ohne Punktzahl, weil die absolute Wirkung in den gelesenen Teilen fehlt:
 - Augenuntersuchungen sind weiter wichtig, auch gegen Glaukom. Die Vorsicht gilt dem abrupten Brillenwechsel bei Gebrechlichen.
 
 ## Thesen-Kandidat
-**These:** Wer Älteren mit wenig Geld möglichst viel Schaden ersparen will, sollte einfache Maßnahmen auf Menschen in gefährlichen Übergängen richten (vor OP, im Krankenhaus, nach Sturz, im Heim). Dieselben Maßnahmen für alle Älteren bringen kaum etwas.
 
-- **Zuversicht:** 70 Prozent (eigene Einschätzung).
-- **Stärkstes Pro:** Bei Wohnungsanpassung trennt Cochrane sauber: bei Gefährdeten minus 38 Prozent Stürze, bei nicht Ausgewählten nichts. "We found no evidence of a reduction in rate of falls when people were not selected for fall risk (RaR 1.05, 95% CI 0.96 to 1.16; 6 studies, 3780 participants; high-certainty evidence)." (PMID 36893804). Dasselbe Muster bei Hüftprotektoren (Heim ja, zu Hause nein) und Hausbesuchen.
-- **Stärkstes Contra:** Der neuseeländische Versuch wirkte in Haushalten jeden Alters ohne Auswahl nach Sturzrisiko. OTIS nahm Gefährdete auf und fand trotzdem nichts. Bei der Augenprüfung wurden gerade Gebrechliche geschädigt.
-- **Widerlegt wäre sie durch:** einen großen RCT, in dem eine billige Maßnahme bei nicht ausgewählten Älteren Brüche, Klinikaufenthalte oder Tod absolut ebenso stark senkt wie bei Gefährdeten.
+**These:** Bei der Wohnung, der Brille und beim Hüftschutz kommt es darauf an, wer sie bekommt: Gefährdeten hilft es eher, allen anderen kaum. Gleichgewichtsübungen sind die Ausnahme. Sie beugen Stürzen auch bei Älteren vor, die nicht als gefährdet gelten.
+
+- **Zuversicht:** 65 Prozent (eigene Einschätzung).
+- **Stärkstes Pro:** Wohnungsanpassung wirkte in Cochrane bei Gefährdeten (minus 38 Prozent Stürze), bei nicht Ausgewählten nicht (PMID 36893804). Übungen ergaben 195 Stürze weniger je 1.000 Menschen und Jahr, ohne erkennbaren Unterschied nach Risiko (PMID 30703272). Nach unserer Punkteregel wäre das Platz 3.
+- **Stärkstes Contra:** Der britische OTIS-Versuch nahm 1.331 Gefährdete auf und fand nichts (PMID 34254934). Ob er in der Cochrane-Gruppe der Gefährdeten fehlt, ist vor einer Veröffentlichung zu klären. Bei der Augenprüfung wurden gerade Gebrechliche geschädigt.
+- **Widerlegt wäre sie durch:** einen großen RCT, in dem eine dieser drei Maßnahmen bei nicht ausgewählten Älteren Brüche oder Klinikaufenthalte absolut ebenso stark senkt wie bei Gefährdeten.
+- **Grenze:** Verglichen wurden nur vorher ausgesuchte Maßnahmen, Rauchstopp oder Salzersatz standen nicht auf der Liste.
+
+Geändert nach eigener Prüfung am 2026-12-27, Gründe im [Prüfbericht](../../audits/2026-12-27-dossiers-und-thesen.md), Punkt 20 und 21.
 
 ## Offene Fragen und laufende Studien
 - **HeartRunner, Dänemark (NCT03835403):** prüft, ob per App gerufene Ersthelfer das 30-Tage-Überleben erhöhen. Aufnahme abgeschlossen: "was terminated February 28, 2026, when inclusion was completed" (PMID 42630735). Gefunden wurde nur die Methodenarbeit, kein Ergebnis.

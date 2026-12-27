@@ -549,6 +549,11 @@
   area: lifestyle
   priority: 1
   status: synthesized
+- id: league-table
+  title: { de: "Was bringt wie viel Lebenszeit?", en: "What adds how much lifetime?" }
+  area: biology
+  priority: 1
+  status: synthesized
 - id: risk-in-years
   title: { de: "Risiko in Lebensjahren", en: "Risk in years of life" }
   area: biology

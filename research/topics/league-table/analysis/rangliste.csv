@@ -1,0 +1,24 @@
+platz,id,name,fuer,art,rr,rr_von,rr_bis,rangwert,laesst_nach,bleibt,laesst_nach_halb,bleibt_halb,von,bis,platz_von,platz_bis,zieh_5,zieh_50,zieh_95,rangwert_basis1
+1,rauchstopp,Rauchstopp mit 50,täglich Rauchende,V,0.50,0.47,0.63,51.777,31.338,72.216,16.654,36.073,21.756,78.677,1,2,32.124,50.090,73.322,48.828
+2,mittelmeer,Mittelmeerkost-Programm,erhöhtes Herzrisiko,V,0.72,0.56,0.92,24.629,15.032,34.227,7.746,17.106,3.991,60.446,1,8,8.419,23.340,44.292,23.526
+3,alkohol,Sehr viel Alkohol (ab 65 g am Tag) aufgeben,etwa ab 5 Gläsern am Tag,N,0.74,0.68,0.81,22.179,13.072,31.286,6.726,15.638,9.179,40.172,2,5,12.922,21.428,33.006,21.523
+4,blutdruck,Blutdruck um 10 mmHg senken,Bluthochdruck,V,0.87,0.84,0.91,10.289,6.060,14.518,3.072,7.258,4.140,18.177,4,11,6.015,10.063,15.301,10.072
+5,isolation,Nicht sozial isoliert sein,sozial Isolierte,B,0.76,0.72,0.79,10.256,11.761,28.952,6.041,14.471,0.000,34.345,3,17,0.950,9.463,22.263,10.040
+6,glp1,GLP-1-Mittel („Abnehmspritze“),Diabetes oder Herzkrankheit,V,0.88,0.84,0.92,9.960,6.665,13.255,3.368,6.622,4.380,18.088,4,11,6.033,9.652,14.576,9.251
+7,salz,Kaliumsalz statt Kochsalz,"Schlaganfall oder Bluthochdruck, China, gesunde Nieren",V,0.88,0.82,0.93,9.869,6.454,13.284,3.263,6.639,3.700,20.633,4,12,5.205,9.541,15.556,9.251
+8,nuesse,"Nüsse, 28 g am Tag",alle ohne Nussallergie,B,0.78,0.72,0.84,8.992,9.795,25.937,5.022,12.962,0.000,34.307,3,17,0.851,8.129,20.230,8.992
+9,ldl-hoch,"LDL um 1 mmol/l senken, hohes Risiko",Herzkrankheit oder hohes Risiko,V,0.90,0.87,0.93,8.218,5.514,10.922,2.781,5.457,3.819,14.442,5,12,5.175,8.035,11.864,7.634
+10,ldl-niedrig,"LDL um 1 mmol/l senken, keine Gefäßkrankheit",ohne Gefäßkrankheit,V,0.91,0.85,0.97,6.663,3.465,9.860,1.750,4.928,1.134,17.001,5,15,2.351,6.228,12.225,6.837
+11,kraft,Krafttraining,bisher ohne Krafttraining,B,0.85,0.79,0.93,5.929,6.659,16.953,3.384,8.475,0.000,24.596,4,18,0.512,5.143,13.843,5.895
+12,bewegung,Trainingsprogramm,"Ältere, im Schnitt 74",V,0.93,0.83,1.04,5.382,3.200,7.565,1.611,3.782,-4.087,19.426,5,23,-1.505,5.035,13.298,5.268
+13,einsamkeit,Sich nicht einsam fühlen,Einsame,B,0.88,0.83,0.93,4.811,5.510,13.664,2.791,6.831,0.000,19.016,6,18,0.426,4.360,10.957,4.757
+14,schlaf,7 statt 5 Stunden Schlaf,Kurzschläfer,B,0.89,0.87,0.92,4.281,4.915,12.153,2.486,6.076,0.000,14.111,7,19,0.407,3.925,9.414,4.233
+15,feinstaub,"Feinstaub (PM2,5) um 5 µg/m³ senken",alle,N,0.95,0.92,0.98,3.753,2.119,5.387,1.065,2.693,0.858,8.510,10,17,1.611,3.567,6.446,3.753
+16,vitamin-d,Vitamin D als Kapsel,ohne Mangelkrankheit,V,0.96,0.91,1.02,2.968,1.678,4.258,0.843,2.129,-2.065,9.839,9,23,-0.567,2.750,6.967,2.968
+17,lunge,Lungenkrebs-Früherkennung (CT),stark Rauchende,V,0.79,0.72,0.87,2.401,1.821,2.981,0.942,1.572,1.106,3.987,13,17,1.525,2.383,3.376,3.344
+18,multivitamin,Multivitamin,alle,V,0.98,0.94,1.02,1.471,0.834,2.107,0.418,1.054,-2.065,6.454,12,23,-1.017,1.377,4.308,1.471
+19,darm,Darmspiegelung,alle ab 50,V,0.72,0.61,0.83,0.540,0.344,0.737,0.180,0.399,0.200,1.033,17,19,0.298,0.532,0.831,0.540
+20,grippe,Jährliche Grippeimpfung ab 60,alle ab 60,V,0.42,0.27,0.66,0.287,0.165,0.409,0.091,0.248,0.087,0.515,18,20,0.153,0.294,0.445,0.287
+21,gurt,Sicherheitsgurt,wer sich sonst nicht anschnallt,N,0.39,0.37,0.41,0.123,0.099,0.146,0.058,0.090,0.096,0.151,19,21,0.102,0.126,0.145,0.123
+22,rauchmelder,Rauchmelder,Wohnung ohne Melder,B,0.39,0.18,0.83,0.026,0.034,0.053,0.020,0.033,0.000,0.071,21,23,0.002,0.023,0.052,0.026
+23,helm,Fahrradhelm,Radfahrende ohne Helm,B,0.66,0.50,0.80,0.017,0.022,0.039,0.012,0.022,0.000,0.058,21,23,0.001,0.015,0.035,0.017

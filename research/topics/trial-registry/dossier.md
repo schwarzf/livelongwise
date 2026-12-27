@@ -3,7 +3,7 @@
 Eigene Auswertung des Registers ClinicalTrials.gov, Datenstand 2026-12-22, ausgewertet am 2026-12-26.
 
 ## Kernerkenntnis
-Von 472 registrierten Studien, die Altern bremsen oder Langlebigkeit fördern wollen und einen Hauptendpunkt nennen, prüfen 5 (1,1 %), ob weniger Menschen sterben oder krank werden. Nur 2 davon untersuchten ältere Menschen aus der Allgemeinbevölkerung (DO-HEALTH, Generation 100), und beide fanden keinen statistisch gesicherten Vorteil. Biologische Uhren sind dagegen in 89 Studien (18,9 %) Hauptendpunkt: bei Studienstart 2015 bis 2019 waren es 5 %, seit 2020 rund 24 %. Die typische Studie hat 60 Teilnehmende und misst über 13 Wochen. Die Studien, die Tod, Demenz oder Behinderung bei Älteren wirklich zählen, laufen unter anderen Namen (Statine, Gürtelrose-Impfung, Denktraining) und fallen durch das Suchraster "Langlebigkeit".
+Von 472 registrierten Studien, die Altern bremsen oder Langlebigkeit fördern wollen und einen Hauptendpunkt nennen, prüfen 5 (1,1 %), ob weniger Menschen sterben oder krank werden. Nur 2 davon untersuchten ältere Menschen aus der Allgemeinbevölkerung (DO-HEALTH, Generation 100), und beide fanden keinen statistisch gesicherten Vorteil. Biologische Uhren sind dagegen in 89 Studien Hauptendpunkt, je nach Suchregel 14 bis 19 %. Der Anteil stieg deutlich: von höchstens 5 % der Studien mit Start 2015 bis 2019 auf 18 bis 24 % seit 2020. Die typische Studie hat 60 Teilnehmende und misst über 13 Wochen. Die Studien, die Tod, Demenz oder Behinderung bei Älteren wirklich zählen, laufen unter anderen Namen (Statine, Gürtelrose-Impfung, Denktraining) und fallen durch das Suchraster "Langlebigkeit".
 
 ## Zahlen im Überblick
 | Merkmal | Kernauswahl | Weite Auswahl (auch Studien, die nur "Altern" als Thema eintragen) |
@@ -178,11 +178,15 @@ Gerade fertig: STAREE (NCT02099123), veröffentlicht 2026, siehe unten. Die viel
 - Medikamente wie Rapamycin oder Metformin sind keine zugelassene Behandlung gegen das Altern.
 
 ## Thesen-Kandidat
-**These:** Die erste gesicherte Antwort, ob ein Mittel gesunden Älteren mehr Jahre ohne Demenz und Behinderung bringt, kommt aus Studien, die sich nicht "Longevity" nennen, sondern aus Herz-, Impf- oder Demenzforschung.
-- Zuversicht: 85 %
-- Pro: 5 von 472 Kernstudien mit hartem Endpunkt, keine davon prüft ein Mittel gegen das Altern bei allgemein gesunden Älteren und läuft noch auf einen Hauptabschluss zu. Außerhalb laufen Studien mit 7600 bis 168.460 Teilnehmenden.
+
+**These:** Bis Ende 2032 zeigt keine der 472 Studien, die sich im Register Altern oder Langlebigkeit auf die Fahne schreiben, einen gesicherten Vorteil bei Tod, Demenz oder dauerhafter Behinderung als Hauptziel.
+- Zuversicht: 70 %
+- Pro: Nur 5 der 472 haben einen harten Endpunkt, und keine davon prüft noch ein Mittel gegen das Altern bei allgemein gesunden Älteren.
 - Contra: NCT07923630 zeigt, dass das Feld größere, längere Studien mit Funktionsendpunkt plant; weitere Register wurden nicht geprüft.
-- Widerlegt wäre sie, wenn bis Ende 2032 zuerst eine Studie aus der Kernauswahl einen gesicherten Vorteil bei Tod, Demenz oder dauerhafter Behinderung zeigt.
+- Widerlegt durch eine einzige solche Studie.
+- Hinweis: Dass große Studien wie ASPREE hier fehlen, liegt an unserer Suchregel, nicht am Fach.
+
+Geändert nach eigener Prüfung am 2026-12-27, Gründe im [Prüfbericht](../../audits/2026-12-27-dossiers-und-thesen.md), Punkt 22.
 
 ## Offene Fragen und laufende Studien
 - Sagt eine durch Behandlung veränderte Uhr weniger Krankheit voraus? 44 der 89 Uhrenstudien laufen noch oder sind geplant, keine misst harte Endpunkte als Hauptziel.
