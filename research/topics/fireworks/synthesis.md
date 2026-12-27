@@ -10,9 +10,9 @@
 | fireworks-smoke-deaths | In den Niederlanden stieg der Feinstaub in der ersten Stunde des Jahres auf ein Vielfaches. Ob deshalb mehr Menschen starben, blieb unklar. | greven-2019 | PM10 +277 µg/m³ landesweit, +598 in dicht besiedelten Gebieten. Lineare Regression ohne durchgängigen Zusammenhang, Case-crossover mit positivem Zusammenhang, der nach gemeinsamer Adjustierung schwächer wurde. |
 
 ## Was über das Übliche hinausgeht
-- Kinder kommen in deutschen Handzentren vor allem in den ersten Januartagen, Erwachsene in der Silvesternacht (Demmer 2024). Deutung „liegengebliebene Böller“ ist unsere Vermutung.
+- Kinder kommen in deutschen Handzentren vor allem in den ersten Januartagen, Erwachsene in der Silvesternacht (Demmer 2024). Die DOG zählt aufgelesene Böller zu den häufigsten Ursachen schwerer Verletzungen (Pressemitteilung 2025).
 - Der Sprung auf 838 Augenverletzte enthält mehr meldende Kliniken (41 auf 83). Je Einwohner in Jahren mit ausreichender Beteiligung: 0,6 auf 1,0 je 100.000.
-- Eigene Rechnung: (598 + 29) / 29 = 21,6. Eine Stunde im Freien nach Mitternacht entspricht rund 21 Stunden üblicher Feinstaubmenge. Annahme: gleiches Atemvolumen, Grundwert landesweit 29, Zuwachs in dicht besiedelten Gebieten.
+- Eigene Auswertung der Stundenwerte des Umweltbundesamts (`analysis/`): mittlere städtische Station 0 bis 1 Uhr 102 bis 327 µg/m³ in Jahren mit Verkauf, 38 und 29 ohne. Mittelwert 218 gegen 13,1 am Vortag, also rund 17 übliche Stunden in einer. Ab 2 Uhr meist unter 40, 2020 noch um 6 Uhr bei 62. Annahmen: gleiches Atemvolumen, Messstation gleich Aufenthaltsort. Werte für 2026 vom Amt als vorläufig bezeichnet.
 
 ## Nicht behaupten
 - Dass eine Schutzbrille nachweislich Augen rettet.

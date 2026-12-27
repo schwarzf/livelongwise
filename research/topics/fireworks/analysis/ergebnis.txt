@@ -1,0 +1,16 @@
+Jahr  Stationen  vorher | Median 0-1 1-2 2-3 3-4 5-6 8-9 12-13 Uhr | 90 % 0-1 Uhr  Höchstwert  Anteil>500
+2018 195 9.1 | 110 30 17 14 11 7 7 | 421 1331 7 % 
+2019 207 13.9 | 188 65 39 34 26 17 12 | 567 991 12 % 
+2020 197 24.4 | 327 216 126 87 62 46 32 | 768 1684 27 % 
+2021 219 9.8 | 38 33 27 25 23 22 20 | 82 254 0 % (kein Verkauf)
+2022 215 6.4 | 29 18 15 14 14 13 12 | 68 191 0 % (kein Verkauf)
+2023 203 4.5 | 125 45 27 23 19 14 12 | 548 1943 11 % 
+2024 204 8.1 | 110 31 17 13 11 9 7 | 346 936 5 % 
+2025 207 13.4 | 106 41 27 22 16 12 9 | 383 2248 7 % 
+2026 204 12.6 | 102 36 20 17 16 14 9 | 316 1458 4 % 
+
+Jahre mit Verkauf zusammen, Stationsnächte: 1417
+erste Stunde: Mittel 218 Median 136 | vorher Mittel 13.1 Median 10.9
+Verhältnis erste Stunde zu vorher: Median 12.6 Quartile 6.3 24.5 | Mittel/Mittel 16.6
+Letzte Stunde über dem Doppelten des Vortags : Median 7 Quartile 2 20 | noch nach 2 Uhr 73 % nach 4 Uhr 61 % nach 8 Uhr 47 %
+Letzte Stunde über 50 µg/m³ : Median 1 Quartile 1 3 | noch nach 2 Uhr 31 % nach 4 Uhr 21 % nach 8 Uhr 12 %

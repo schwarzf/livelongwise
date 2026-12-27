@@ -6,11 +6,11 @@
 | 2026-12-27 | Europe PMC | Schutzbrille Niederlande, Atembeschwerden |
 | 2026-12-27 | PubMed Central | Teile der Volltexte: Gabel-Pfisterer 2025 samt Korrektur, Flockerzi 2023, Greven 2019, Wegmann 2025, Gouder 2014, Turgut 2022 |
 | 2026-12-27 | Deutsches Ärzteblatt | Meldung 156348 mit Rat zu Schutz- oder Skibrille, im Original gelesen |
-| 2026-12-27 | Websuche | DOG, Umweltbundesamt, BAM. Seiten nicht erreichbar, nur Suchergebnisse |
+| 2026-12-27 | Websuche | BAM, nur Suchergebnisse |
+| 2026-12-27 | DOG | Pressemitteilungen Dezember 2024, 2025 und 2026 im Original gelesen |
+| 2026-12-27 | Umweltbundesamt | Themenseite und Verbrauchertipps im Original, dazu Stundenwerte aller Stationen für neun Jahreswechsel (CSV-Schnittstelle, `analysis/luft.py`) |
 
-## Nur aus Suchergebnissen, nicht im Artikel verwendet
-- DOG: 775 Augenverletzte 2025/26, 2024/25 je nach Quelle 881 oder 905.
-- Umweltbundesamt: rund 2.050 Tonnen Feinstaub im Jahr durch Feuerwerk, Stundenwerte um 1.000 Mikrogramm in Großstädten.
+Umweltbundesamt, aktueller Stand: rund 2.170 Tonnen Feinstaub im Jahr durch Feuerwerk, etwa 75 % davon in der Silvesternacht. Die Angabe von 8.000 Innenohrschäden pro Jahr steht dort ohne Quelle, deshalb nicht verwendet.
 
 Im Artikel als Suchergebnis gekennzeichnet: acht Meter Abstand bei Raketen. Wartezeit bei Blindgängern: Angaben schwanken zwischen 5 und 15 Minuten, wir nennen die längere.
 
