@@ -1,0 +1,21 @@
+id: fireworks-safety-glasses
+topic: fireworks
+short:
+  de: "Schutzbrille beim Feuerwerk"
+  en: "Safety glasses at fireworks"
+  es: "Gafas de protección"
+statement:
+  de: "Fachleute raten zur Schutzbrille, und plausibel ist der Schutz. Wir haben keine Studie gefunden, die Menschen mit und ohne Brille beim Feuerwerk vergleicht."
+  en: "Specialists recommend safety glasses, and it makes sense that they protect. We found no study comparing people with and without them at fireworks."
+  es: "Los especialistas aconsejan gafas de protección, y es lógico que protejan. No hemos encontrado ningún estudio que compare a personas con y sin ellas."
+certainty: very-low
+direction: benefit
+basis: association
+sources: [haavisto-2017, de-faber-2020]
+caveat:
+  de: "In Finnland und den Niederlanden halbierten sich die Verletzungen. Dort gab es aber gleichzeitig Aufklärung und strengere Regeln."
+  en: "Injuries halved in Finland and the Netherlands. But both countries also ran campaigns and tightened the rules at the same time."
+  es: "En Finlandia y los Países Bajos las lesiones se redujeron a la mitad. Pero allí hubo a la vez campañas y normas más estrictas."
+rationale: "Haavisto: Einschätzung der Behandelnden, dass eine Schutzbrille die meisten Feuerwerksverletzungen verhindert oder gemildert hätte. De Faber: Maßnahmenpaket ohne Trennung. Kein direkter Vergleich gefunden."
+status: reviewed
+updated: "2026-12-27"

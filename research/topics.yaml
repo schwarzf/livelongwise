@@ -604,3 +604,8 @@
   area: biology
   priority: 1
   status: synthesized
+- id: fireworks
+  title: { de: "Feuerwerk: Augen, Ohren, Lunge", en: "Fireworks: eyes, ears, lungs" }
+  area: environment
+  priority: 3
+  status: published

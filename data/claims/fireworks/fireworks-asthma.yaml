@@ -1,0 +1,25 @@
+id: fireworks-asthma
+topic: fireworks
+short:
+  de: "Rauch und Asthma"
+  en: "Smoke and asthma"
+  es: "Humo y asma"
+question:
+  de: "Löst Feuerwerksrauch Asthmaanfälle aus?"
+  en: "Does firework smoke trigger asthma attacks?"
+  es: "¿Provoca el humo de los fuegos artificiales ataques de asma?"
+statement:
+  de: "Zu Feuerwerk und Asthma gibt es kaum Forschung. Einzelne Berichte beschreiben schwere Anfälle wenige Stunden nach dem Rauch, einer endete tödlich."
+  en: "There is hardly any research on fireworks and asthma. A few reports describe severe attacks within hours of the smoke, one of them fatal."
+  es: "Apenas hay estudios sobre pirotecnia y asma. Algunos informes describen ataques graves pocas horas después del humo, uno de ellos mortal."
+certainty: very-low
+direction: harm
+basis: association
+sources: [gouder-2014]
+caveat:
+  de: "Einzelfälle zeigen, dass etwas vorkommt. Wie oft es passiert, zeigen sie nicht."
+  en: "Single cases show that something happens. They do not show how often."
+  es: "Los casos aislados muestran que algo ocurre. No muestran con qué frecuencia."
+rationale: "Übersicht von 2014: nur zwei Arbeiten zu Asthma, keine zu COPD. Fallbericht mit einem tödlichen und einem beinahe tödlichen Anfall. Eigene Suche 2026 ohne neuere kontrollierte Daten."
+status: reviewed
+updated: "2026-12-27"

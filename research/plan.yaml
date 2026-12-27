@@ -3,7 +3,7 @@
 # Nach der Veröffentlichung `done: "JJJJ-MM-TT"` am Eintrag ergänzen. checked: false = Termin vorher an amtlicher Quelle prüfen.
 # Winkel, Beleglage, PMIDs und Risiken je Thema: research/ideas/ (Vorprüfung, meist nur Zusammenfassungen) oder das Dossier unter research/topics/.
 dates:
-  - { from: "2026-12-27", until: "2026-12-31", topic: environment, title: "Feuerwerk: Wie schütze ich Augen und Lunge?", occasion: "Silvester", checked: true }
+  - { from: "2026-12-27", until: "2026-12-31", topic: fireworks, title: "Feuerwerk: Wie schütze ich Augen und Lunge?", occasion: "Silvester", checked: true, done: "2026-12-27" }
   - { from: "2026-12-30", until: "2027-01-10", topic: body-weight, title: "Taille statt Waage: der bessere Vorsatz fürs neue Jahr", occasion: "Neujahr", checked: true }
   - { from: "2027-01-15", until: "2027-01-25", topic: habit-building, title: "Vorsatz gebrochen: Wie fängt man wieder an?", occasion: "Vorsätze wackeln", checked: true }
   - { from: "2027-01-25", until: "2027-02-04", topic: eclipse-eyes, title: "Sonnenfinsternis 2027: Wie gefährlich ist der Blick in die Sonne?", occasion: "6. Februar, Chile, Argentinien, Uruguay", checked: true }

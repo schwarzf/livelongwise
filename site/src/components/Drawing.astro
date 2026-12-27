@@ -1,10 +1,29 @@
 ---
 // Eigens für Livelongwise gezeichnete Bilder, keine fremden Vorlagen. Farben passen sich hell und dunkel an.
-interface Props { name: 'fondue' | 'cookies' | 'birthday' | 'icebath' | 'birthdays' | 'pillboxes'; alt: string; caption?: string }
+interface Props { name: 'fondue' | 'cookies' | 'birthday' | 'icebath' | 'birthdays' | 'pillboxes' | 'fireworks'; alt: string; caption?: string }
 const { name, alt, caption } = Astro.props;
 ---
 <figure class="drawing">
-  {name === 'pillboxes' ? (
+  {name === 'fireworks' ? (
+    <svg viewBox="0 0 720 300" role="img" aria-label={alt}>
+      <rect width="720" height="300" rx="14" fill="#1d2747" />
+      <g fill="#fff" opacity=".5"><circle cx="60" cy="40" r="2" /><circle cx="196" cy="24" r="2" /><circle cx="300" cy="120" r="2" /><circle cx="440" cy="30" r="2" /><circle cx="40" cy="130" r="2" /></g>
+      <path d="M135 84 170 84M133 92 163 109M128 97 145 127M120 99 120 134M112 97 95 127M107 92 77 109M105 84 70 84M107 76 77 59M112 71 95 41M120 69 120 34M128 71 145 41M133 76 163 59" stroke="#f6cf62" stroke-width="4" stroke-linecap="round" /><g fill="#f6cf62"><circle cx="178" cy="84" r="3" /><circle cx="170" cy="113" r="3" /><circle cx="149" cy="134" r="3" /><circle cx="120" cy="142" r="3" /><circle cx="91" cy="134" r="3" /><circle cx="70" cy="113" r="3" /><circle cx="62" cy="84" r="3" /><circle cx="70" cy="55" r="3" /><circle cx="91" cy="34" r="3" /><circle cx="120" cy="26" r="3" /><circle cx="149" cy="34" r="3" /><circle cx="170" cy="55" r="3" /></g>
+      <path d="M281 62 308 62M280 68 303 81M276 72 289 95M270 73 270 100M264 72 251 95M260 68 237 81M259 62 232 62M260 56 237 43M264 52 251 29M270 51 270 24M276 52 289 29M280 56 303 43" stroke="#ef8f7a" stroke-width="4" stroke-linecap="round" /><g fill="#ef8f7a"><circle cx="314" cy="62" r="3" /><circle cx="308" cy="84" r="3" /><circle cx="292" cy="100" r="3" /><circle cx="270" cy="106" r="3" /><circle cx="248" cy="100" r="3" /><circle cx="232" cy="84" r="3" /><circle cx="226" cy="62" r="3" /><circle cx="232" cy="40" r="3" /><circle cx="248" cy="24" r="3" /><circle cx="270" cy="18" r="3" /><circle cx="292" cy="24" r="3" /><circle cx="308" cy="40" r="3" /></g>
+      <path d="M401 110 422 110M399 115 416 128M395 119 401 139M389 119 383 139M385 115 368 128M383 110 362 110M385 105 368 92M389 101 383 81M395 101 401 81M399 105 416 92" stroke="#8fd0c0" stroke-width="4" stroke-linecap="round" /><g fill="#8fd0c0"><circle cx="427" cy="110" r="3" /><circle cx="420" cy="130" r="3" /><circle cx="403" cy="143" r="3" /><circle cx="381" cy="143" r="3" /><circle cx="364" cy="130" r="3" /><circle cx="357" cy="110" r="3" /><circle cx="364" cy="90" r="3" /><circle cx="381" cy="77" r="3" /><circle cx="403" cy="77" r="3" /><circle cx="420" cy="90" r="3" /></g>
+      <path d="M0 246H720V286Q720 300 706 300H14Q0 300 0 286Z" fill="#e8edf2" />
+      <path d="M84 246V196H112V246Z" fill="#7d5230" /><path d="M84 212H112M84 228H112" stroke="#5a3a20" stroke-width="3" /><path d="M98 200V130" stroke="#d9b98a" stroke-width="4" /><path d="M89 158V122L98 106 107 122V158Z" fill="#b5383f" /><path d="M89 136H107" stroke="#fdf6e6" stroke-width="5" />
+      <path d="M136 268H318" stroke="#5b6c8c" stroke-width="4" stroke-dasharray="4 12" stroke-linecap="round" /><path d="M146 258 134 268 146 278M308 258 320 268 308 278" stroke="#5b6c8c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M342 212 340 262M366 212 370 262" stroke="#2b2b33" stroke-width="13" stroke-linecap="round" /><path d="M326 224Q324 156 354 156 384 156 382 224Z" fill="#2f7d62" /><path d="M332 176Q318 196 330 214M376 176Q392 196 380 214" stroke="#2f7d62" stroke-width="12" fill="none" stroke-linecap="round" />
+      <circle cx="354" cy="134" r="21" fill="#e2ab84" /><path d="M332 128Q332 106 354 106T376 128Z" fill="#b5383f" /><circle cx="354" cy="104" r="6" fill="#fdf6e6" />
+      <path d="M332 134H376" stroke="#2b2b33" stroke-width="5" /><rect x="334" y="126" width="38" height="16" rx="8" fill="#a9dcf0" stroke="#2b2b33" stroke-width="3" /><path d="M346 149Q352 153 358 149" stroke="#8a4b2d" stroke-width="3" fill="none" stroke-linecap="round" />
+      <rect x="470" y="70" width="220" height="180" fill="#8a4b3c" /><path d="M454 74 580 14 706 74Z" fill="#5a2f27" /><path d="M454 74 580 14 706 74 698 80 580 28 462 80Z" fill="#e8edf2" />
+      <rect x="500" y="102" width="118" height="100" rx="4" fill="#fdf6e6" /><rect x="508" y="110" width="102" height="84" fill="#f8d98a" />
+      <path d="M534 194Q532 162 559 162 586 162 584 194Z" fill="#4a7fb0" /><circle cx="559" cy="146" r="17" fill="#e2ab84" /><path d="M542 144Q542 126 559 126T576 144Q560 134 542 144Z" fill="#7d5230" /><g fill="#2b2b33"><circle cx="552" cy="147" r="2" /><circle cx="564" cy="147" r="2" /></g><path d="M552 154Q558 159 564 154" stroke="#8a4b2d" stroke-width="2.5" fill="none" stroke-linecap="round" />
+      <path d="M559 110V124M508 152H530M588 152H610" stroke="#fdf6e6" stroke-width="5" />
+      <rect x="638" y="148" width="38" height="102" rx="3" fill="#5a2f27" /><circle cx="668" cy="202" r="3" fill="#f6cf62" />
+    </svg>
+  ) : name === 'pillboxes' ? (
     <svg viewBox="0 0 720 300" role="img" aria-label={alt}>
       <rect width="720" height="300" rx="14" fill="var(--sky-2)" />
       <path d="M0 236H720V286Q720 300 706 300H14Q0 300 0 286Z" fill="var(--wood)" /><path d="M0 236H720V247H0Z" fill="var(--roof)" opacity=".45" />

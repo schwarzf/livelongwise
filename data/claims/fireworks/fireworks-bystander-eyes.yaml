@@ -1,0 +1,25 @@
+id: fireworks-bystander-eyes
+topic: fireworks
+short:
+  de: "Augenverletzungen beim Zuschauen"
+  en: "Eye injuries while watching"
+  es: "Lesiones oculares al mirar"
+question:
+  de: "Sind die Augen beim Feuerwerk sicher, solange man nur zuschaut?"
+  en: "Are your eyes safe at fireworks as long as you only watch?"
+  es: "¿Están a salvo los ojos si solo miras los fuegos artificiales?"
+statement:
+  de: "Fast die Hälfte der Menschen mit Augenverletzungen durch Feuerwerk hatte es nicht selbst gezündet. Etwa jede sechste Verletzung kostete den größten Teil der Sehkraft."
+  en: "Almost half of the people with eye injuries from fireworks had not lit them themselves. About one injury in six cost most of the sight in that eye."
+  es: "Casi la mitad de las personas con lesiones oculares por pirotecnia no la había encendido. Cerca de una de cada seis lesiones costó la mayor parte de la visión."
+certainty: moderate
+direction: harm
+basis: association
+sources: [wisse-2010, gabel-pfisterer-2025]
+caveat:
+  de: "Gezählt wurden nur Menschen, die in eine Klinik kamen. Leichte Verletzungen fehlen deshalb, und wie hoch das Risiko je Zuschauer ist, weiß man nicht."
+  en: "Only people who went to a hospital were counted. Mild injuries are therefore missing, and nobody knows the risk per spectator."
+  es: "Solo se contó a quienes acudieron a un hospital. Faltan por tanto las lesiones leves, y no se conoce el riesgo por espectador."
+rationale: "Systematische Übersicht mit 26 Arbeiten: 47 % Unbeteiligte, 16,4 % schwerer Sehverlust (<10/200), 3,9 % Verlust des Auges. Deutschland und Niederlande: 34 bis 53 % Unbeteiligte oder unklare Lage. Beschreibend, keine Vergleichsgruppe."
+status: reviewed
+updated: "2026-12-27"

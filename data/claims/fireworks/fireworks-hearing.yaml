@@ -1,0 +1,25 @@
+id: fireworks-hearing
+topic: fireworks
+short:
+  de: "Knalltrauma beim Zuschauen"
+  en: "Hearing damage while watching"
+  es: "Daño auditivo al mirar"
+question:
+  de: "Sind Böller für die Ohren harmlos, solange andere sie zünden?"
+  en: "Are firecrackers harmless for your ears as long as others light them?"
+  es: "¿Son inofensivos los petardos para el oído si los encienden otros?"
+statement:
+  de: "Unter 50 Menschen mit Knalltrauma an einem Jahreswechsel hatten 30 nur zugeschaut. Bei 28 der 50 war das Gehör beeinträchtigt."
+  en: "Of 50 people with acoustic trauma around one New Year, 30 had only been watching. Hearing was impaired in 28 of the 50."
+  es: "De 50 personas con trauma acústico en una Nochevieja, 30 solo estaban mirando. En 28 de las 50 el oído estaba afectado."
+certainty: low
+direction: harm
+basis: association
+sources: [flockerzi-2023, diederich-2023]
+caveat:
+  de: "Nur 37 von 171 angefragten Kliniken nahmen teil, und der Verkauf war in diesem Jahr verboten. Ob sich das Gehör erholte, wurde nicht erfasst."
+  en: "Only 37 of 171 hospitals took part, and sales were banned that year. Whether hearing recovered was not recorded."
+  es: "Solo participaron 37 de 171 hospitales, y ese año la venta estaba prohibida. No se registró si el oído se recuperó."
+rationale: "Querschnitt Deutschland 2021/22: 28 mit Hörminderung (davon 14 WHO-Grad 0), 32 mit Tinnitus. Charité 12 Jahre: Knalltrauma des Ohrs häufigste Feuerwerksverletzung in dieser HNO-Notaufnahme."
+status: reviewed
+updated: "2026-12-27"

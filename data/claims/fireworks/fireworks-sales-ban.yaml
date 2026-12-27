@@ -1,0 +1,21 @@
+id: fireworks-sales-ban
+topic: fireworks
+short:
+  de: "Zwei Jahreswechsel ohne Verkauf"
+  en: "Two New Years without sales"
+  es: "Dos Nocheviejas sin venta"
+statement:
+  de: "Als in Deutschland zweimal kein Silvesterfeuerwerk verkauft werden durfte, meldeten die Augenkliniken 79 und 193 Verletzte. In den Jahren davor waren es rund 500."
+  en: "When New Year fireworks could not be sold in Germany for two years, eye clinics reported 79 and 193 injured people. In the years before, there were about 500."
+  es: "Cuando en Alemania no se pudo vender pirotecnia en dos Nocheviejas, las clínicas oftalmológicas notificaron 79 y 193 heridos. En los años anteriores eran unos 500."
+certainty: moderate
+direction: benefit
+basis: association
+sources: [gabel-pfisterer-2022, demmer-2024, wisse-2010]
+caveat:
+  de: "Es war Pandemie, und viele blieben ohnehin zu Hause. Wie viel davon am Verkaufsverbot lag, lässt sich nicht trennen."
+  en: "This was during the pandemic, and many people stayed at home anyway. How much was due to the sales ban cannot be separated out."
+  es: "Era la pandemia y mucha gente se quedó en casa de todos modos. No se puede separar qué parte se debió a la prohibición."
+rationale: "Vorher-nachher-Vergleich mit gleichzeitigen Kontaktbeschränkungen. Fünf Handzentren mit gleichem Muster. Übersicht: 87 % weniger Augenverletzungen in Ländern mit strengen Regeln. Regierungen entscheiden nach vielen Gesichtspunkten, wir geben keine Empfehlung."
+status: reviewed
+updated: "2026-12-27"

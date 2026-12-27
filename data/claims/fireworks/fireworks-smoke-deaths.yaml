@@ -1,0 +1,25 @@
+id: fireworks-smoke-deaths
+topic: fireworks
+short:
+  de: "Rauch und Todesfälle"
+  en: "Smoke and deaths"
+  es: "Humo y muertes"
+question:
+  de: "Sterben an Neujahr mehr Menschen, weil die Luft voller Rauch ist?"
+  en: "Do more people die on New Year’s Day because the air is full of smoke?"
+  es: "¿Muere más gente en Año Nuevo porque el aire está lleno de humo?"
+statement:
+  de: "In den Niederlanden stieg der Feinstaub in der ersten Stunde des Jahres auf ein Vielfaches. Ob deshalb mehr Menschen starben, blieb unklar."
+  en: "In the Netherlands, particulate matter rose to many times its usual level in the first hour of the year. Whether more people died as a result remained unclear."
+  es: "En los Países Bajos, las partículas en el aire se multiplicaron en la primera hora del año. No quedó claro si por eso murió más gente."
+certainty: low
+direction: mixed
+basis: association
+sources: [greven-2019]
+caveat:
+  de: "Zwei Rechenwege kamen zu verschiedenen Ergebnissen. Mit nur 17 Jahreswechseln ist die Studie klein."
+  en: "Two ways of calculating gave different results. With only 17 New Years, the study is small."
+  es: "Dos formas de calcular dieron resultados distintos. Con solo 17 Nocheviejas, el estudio es pequeño."
+rationale: "PM10 +277 µg/m³ landesweit, +598 in dicht besiedelten Gebieten. Lineare Regression ohne durchgängigen Zusammenhang, Case-crossover mit positivem Zusammenhang, der nach gemeinsamer Adjustierung schwächer wurde."
+status: reviewed
+updated: "2026-12-27"
