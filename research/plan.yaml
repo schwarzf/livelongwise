@@ -34,6 +34,7 @@ queue:
   - { topic: risk-in-years, title: "20 % weniger Risiko: Wie viele Jahre sind das wirklich?" }
   - { topic: common-cold, title: "Was hilft wirklich gegen Erkältungen?" }
   - { topic: liver-detox, title: "Leber entgiften im Januar: Was hilft der Leber wirklich?" }
+  - { topic: frontier-2026, title: "Neun Jahre Bewegungspost: Warum ein guter Rat so wenig bringt" }
   - { topic: country-gap, title: "Warum leben Menschen in Spanien länger als in Deutschland?" }
   - { topic: health-checkup, title: "Großer Check-up: Welche Werte lohnen sich?" }
   - { topic: seasonal-mortality, title: "Warum sterben im milden Portugal mehr Menschen im Winter als in Finnland?" }

@@ -544,6 +544,11 @@
   area: prevention
   priority: 1
   status: synthesized
+- id: frontier-2026
+  title: { de: "Neue Forschung im zweiten Halbjahr 2026", en: "New research, second half of 2026" }
+  area: lifestyle
+  priority: 1
+  status: synthesized
 - id: risk-in-years
   title: { de: "Risiko in Lebensjahren", en: "Risk in years of life" }
   area: biology

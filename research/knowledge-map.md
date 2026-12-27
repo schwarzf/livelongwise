@@ -59,6 +59,8 @@ Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Es ist f
 | jeong-2026, Südkorea | Kraft plus Ausdauer mit 41 % weniger Hüftbrüchen verbunden | Krafttraining |
 | ballin-2026, Schweden | Fitness mit 18 hängt gleich stark mit weniger Unfalltoten zusammen wie mit weniger Todesfällen insgesamt | These exercise-healthy-years 65 auf 70 |
 | zhang-2026b, USA | Krafttraining: günstigster Bereich 90 bis 119 Minuten, ab 120 kein Zusatznutzen | Krafttraining |
+| WHISH, USA (43197428) | Bewegungspost an 49.331 ältere Frauen ohne Wirkung auf Herz und Leben, weil sie sich kaum mehr bewegten | noch offen, siehe [Änderungsliste](pending-updates.md) |
+| NOPARK, Norwegen (42848371) | NAD-Vorläufer NR bei früher Parkinson-Krankheit etwas schlechter als Placebo | noch offen, siehe [Änderungsliste](pending-updates.md) |
 | nes-2026 (NEXAF), Norwegen | Training halbiert etwa die Zeit im Vorhofflimmern, Lebensqualität gleich | Bewegung |
 
 ## Fallen: diese Arbeiten nicht oder nur mit Hinweis verwenden
@@ -75,6 +77,9 @@ Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Es ist f
 | 39466236 | Vitamin K2 gegen Wadenkrämpfe, zurückgezogen und ersetzt (Hinweis: 40314950). Neue Fassung getrennt prüfen |
 | 41669119 | ACTIVE nach 20 Jahren: nur mit der Nachrechnung 42339399 zusammen verwenden |
 | 36282295 | Blutdruck und Demenz, Korrektur vom November 2026, Inhalt noch nicht gelesen |
+| 37062296 | Hörgerät und Demenz (UK Biobank), zurückgezogen im Januar 2024, wird noch oft zitiert |
+| 41629425 | Immuntherapie am Vormittag, zurückgezogen im Juli 2026 |
+| 42804222 | CHOICE, Hörgerät: Korrektur vom November 2026, Inhalt noch nicht gelesen |
 | 35440344, 17493950 | Zahlen in der Zusammenfassung passen nicht zusammen, nur mit Volltext verwenden |
 
 Diese Hinweise stammen aus den Dossiers. Vor jeder Nutzung einer Studie den aktuellen Stand in PubMed prüfen.
