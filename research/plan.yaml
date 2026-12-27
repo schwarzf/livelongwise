@@ -36,6 +36,7 @@ queue:
   - { topic: liver-detox, title: "Leber entgiften im Januar: Was hilft der Leber wirklich?" }
   - { topic: country-gap, title: "Warum leben Menschen in Spanien länger als in Deutschland?" }
   - { topic: health-checkup, title: "Großer Check-up: Welche Werte lohnen sich?" }
+  - { topic: seasonal-mortality, title: "Warum sterben im milden Portugal mehr Menschen im Winter als in Finnland?" }
   - { topic: back-pain, title: "Rückenschmerz: Was hilft, und was kann ich mir sparen?" }
   - { topic: combination-response, title: "Ich trainiere, und nichts passiert: Spreche ich nicht darauf an?" }
   - { topic: blood-glucose, title: "Diabetes vorbeugen: Was hilft, und um wie viele Jahre?" }

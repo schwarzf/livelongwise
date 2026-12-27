@@ -539,6 +539,11 @@
   area: lifestyle
   priority: 2
   status: planned
+- id: seasonal-mortality
+  title: { de: "Wintertote und Hitzetote", en: "Winter and heat deaths" }
+  area: prevention
+  priority: 1
+  status: synthesized
 - id: risk-in-years
   title: { de: "Risiko in Lebensjahren", en: "Risk in years of life" }
   area: biology
