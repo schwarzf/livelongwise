@@ -23,8 +23,8 @@ const { lang, title, description, noindex, updated, published, category, citatio
 const t = ui[lang];
 const k = knowledge[lang];
 const seoTitle = Astro.props.seoTitle ?? title ?? t.homeTitle;
-// Beim Teilen zählt der packende Titel. Nur knappe wie „Schlaf“ sagen allein zu wenig, dann der sachliche.
-const shareTitle = title && title.length >= 30 ? title : seoTitle;
+// Beim Teilen zählt der packende Titel. Nur einzelne Stichwörter wie „Schlaf“ sagen allein zu wenig, dann der sachliche.
+const shareTitle = title && (/[!?]/.test(title) || title.length >= 30) ? title : seoTitle;
 const absolute = (path: string) => new URL(href(path), Astro.site).href;
 const url = absolute(paths[lang]);
 const image = absolute(`social-${lang}.png`);

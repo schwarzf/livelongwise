@@ -6,11 +6,11 @@
 # Winkel, Beleglage, PMIDs und Risiken je Thema: research/ideas/ (Vorprüfung, meist nur Zusammenfassungen) oder das Dossier unter research/topics/.
 dates:
   - { from: "2026-12-27", until: "2026-12-31", topic: fireworks, title: "Feuerwerk: Wie schütze ich Augen und Lunge?", occasion: "Silvester", checked: true, done: "2026-12-27" }
-  - { from: "2026-12-30", until: "2027-01-10", topic: body-weight, title: "Vergiss die Waage! Ein Maßband verrät dir mehr", occasion: "Neujahr", checked: true }
-  - { from: "2026-12-31", until: "2027-01-06", topic: vegan-month, title: "Ein Zwilling isst vegan, der andere nicht. Rate, wer gewinnt", occasion: "Januar, viele probieren Veganes aus", checked: true }
-  - { from: "2027-01-15", until: "2027-01-25", topic: habit-building, title: "Vorsatz gebrochen? Genau jetzt gewinnst du", occasion: "Vorsätze wackeln", checked: true }
+  - { from: "2026-12-30", until: "2027-01-10", topic: body-weight, title: "Waage weg, Maßband her!", occasion: "Neujahr", checked: true }
+  - { from: "2026-12-31", until: "2027-01-06", topic: vegan-month, title: "Ein Monat vegan: Trau dich!", occasion: "Januar, viele probieren Veganes aus", checked: true }
+  - { from: "2027-01-15", until: "2027-01-25", topic: habit-building, title: "Vorsatz gebrochen? Weiter geht’s!", occasion: "Vorsätze wackeln", checked: true }
   - { from: "2027-01-25", until: "2027-02-04", topic: eclipse-eyes, title: "Sonnenfinsternis 2027: Wie gefährlich ist der Blick in die Sonne?", occasion: "6. Februar, Chile, Argentinien, Uruguay", checked: true }
-  - { from: "2027-02-01", until: "2027-02-12", topic: smartphone-breaks, title: "Zwei Wochen ohne Handy-Internet: Das passierte mit 9 von 10", occasion: "Fastenzeit ab 10. Februar", checked: true }
+  - { from: "2027-02-01", until: "2027-02-12", topic: smartphone-breaks, title: "Handy weg, gute Laune an!", occasion: "Fastenzeit ab 10. Februar", checked: true }
   - { from: "2027-02-22", until: "2027-03-03", topic: hearing-vision, title: "Hörgerät früh oder spät: Was bringt es Ohr und Gehirn?", occasion: "Welttag des Hörens, 3. März", checked: true }
   - { from: "2027-03-01", until: "2027-03-11", topic: kidney-check, title: "Wie geht es meinen Nieren?", occasion: "Weltnierentag, 11. März", checked: true }
   - { from: "2027-03-11", until: "2027-03-22", topic: drinking-water, title: "Leitungswasser, Flasche oder Filter: Was ist wirklich sauberer?", occasion: "Weltwassertag, 22. März", checked: true }
@@ -34,34 +34,34 @@ dates:
   - { from: "2027-11-08", until: "2027-11-21", topic: grief, title: "Kann man an gebrochenem Herzen sterben?", occasion: "Trauermonat November", checked: false }
   - { from: "2027-12-10", until: "2027-12-24", topic: social-connection, title: "Allein an den Feiertagen: Was hilft gegen Einsamkeit?", occasion: "Weihnachten", checked: true }
 queue:
-  - { topic: exercise-enjoyment, title: "Kein Bock auf Sport? Dein Gehirn lügt dich an" }
-  - { topic: common-cold, title: "Erkältet? Lass die teuren Mittel stehen und probier das" }
-  - { topic: plant-protein-swap, title: "Du musst nicht vegan werden. Fang mit diesem einen Tausch an" }
-  - { topic: back-pain, title: "Fast doppelt so lange Ruhe im Rücken, ganz ohne Geräte" }
-  - { topic: liver-detox, title: "Deine Leber lacht über Detox-Tee. Das will sie wirklich" }
-  - { topic: exercise-mood, title: "Januartief? Zieh die Schuhe an, bevor du weiterliest" }
-  - { topic: vegan-myths, title: "Sechs Vegan-Sprüche im Test: Einer stimmt leider" }
-  - { topic: daily-steps, title: "Vergiss die 10.000 Schritte! So wenige bringen schon viel" }
-  - { topic: constant-tiredness, title: "Immer müde? Das steckt öfter dahinter, als du denkst" }
-  - { topic: climate-plate, title: "Dieser Teller rettet nicht die Welt, aber er hilft ihr. Und dir" }
-  - { topic: exercise-snacks, title: "Keine Zeit für Sport? Dann nimm die Treppe, und zwar so" }
-  - { topic: coffee, title: "Böser Kaffee? Dein Herz könnte das anders sehen" }
-  - { topic: combination-response, title: "Du trainierst und nichts passiert? Gib jetzt bloß nicht auf" }
-  - { topic: vegan-lifespan, title: "Leben Veganer länger? Zwei Länder, zwei verblüffende Antworten" }
-  - { topic: country-gap, title: "Spanier leben länger als wir. Das können wir ihnen klauen" }
-  - { topic: exercise-weight-loss, title: "Sport macht kaum schlank. Mach ihn trotzdem, und zwar deshalb" }
-  - { topic: plant-milk, title: "Haferdrink: Diese Zeile auf der Packung entscheidet" }
-  - { topic: water-intake, title: "Musst du wirklich zwei Liter trinken? Atme auf" }
-  - { topic: league-table, title: "Was schenkt dir die meisten Jahre? Die Rangliste" }
-  - { topic: knee-osteoarthritis, title: "Ruiniert Joggen deine Knie? Die Antwort freut Läufer" }
-  - { topic: sweeteners, title: "Cola light oder echte Cola? Es gibt einen Verlierer" }
-  - { topic: blood-glucose, title: "Diabetes in der Familie? Du hast mehr in der Hand, als du denkst" }
-  - { topic: health-checkup, title: "Großer Check-up? Diese Werte zählen, andere kannst du dir sparen" }
-  - { topic: critical-windows, title: "Mit 60 zu spät? Von wegen! Damit lohnt es sich noch" }
-  - { topic: risk-in-years, title: "„20 % weniger Risiko“ klingt toll. So viele Jahre sind es echt" }
-  - { topic: sex-gap, title: "Warum Frauen die Männer überleben, und wie ihr aufholt" }
-  - { topic: leg-cramps, title: "Wadenkrampf um drei Uhr nachts: Warum Magnesium oft enttäuscht" }
-  - { topic: healthy-eating-budget, title: "Das billigste Superfood steht längst im Supermarkt" } # Vorarbeit: topics/optimal-diet/dossier-practice.md
+  - { topic: exercise-enjoyment, title: "Kein Bock auf Sport? Geh trotzdem!" }
+  - { topic: common-cold, title: "Erkältet? Das hilft wirklich" }
+  - { topic: plant-protein-swap, title: "Wurst weg, Bohnen drauf!" }
+  - { topic: back-pain, title: "Rücken zwickt? Geh spazieren!" }
+  - { topic: liver-detox, title: "Vergiss Detox-Tee!" }
+  - { topic: exercise-mood, title: "Schlecht gelaunt? Raus mit dir!" }
+  - { topic: vegan-myths, title: "Vegan und stark? Klar geht das!" }
+  - { topic: daily-steps, title: "Vergiss die 10.000 Schritte!" }
+  - { topic: constant-tiredness, title: "Immer müde? Daran liegt es oft" }
+  - { topic: climate-plate, title: "Gut für dich, gut fürs Klima" }
+  - { topic: exercise-snacks, title: "Keine Zeit für Sport? Nimm die Treppe!" }
+  - { topic: coffee, title: "Kaffee ist besser als sein Ruf" }
+  - { topic: combination-response, title: "Kein Fortschritt? Bleib dran!" }
+  - { topic: vegan-lifespan, title: "Leben Veganer länger?" }
+  - { topic: country-gap, title: "Lebe wie ein Spanier!" }
+  - { topic: exercise-weight-loss, title: "Kilos egal: Beweg dich trotzdem!" }
+  - { topic: plant-milk, title: "Hafermilch? Schau auf diese Zeile!" }
+  - { topic: water-intake, title: "Zwei Liter Wasser? Muss nicht sein" }
+  - { topic: league-table, title: "Das bringt dir die meisten Jahre" }
+  - { topic: knee-osteoarthritis, title: "Joggen und Knie? Keine Angst!" }
+  - { topic: sweeteners, title: "Cola oder Cola light?" }
+  - { topic: blood-glucose, title: "So bremst du Diabetes aus" }
+  - { topic: health-checkup, title: "Diese Blutwerte zählen wirklich" }
+  - { topic: critical-windows, title: "Mit 60 anfangen? Unbedingt!" }
+  - { topic: risk-in-years, title: "So viele Jahre sind wirklich drin" }
+  - { topic: sex-gap, title: "Männer, so holt ihr auf!" }
+  - { topic: leg-cramps, title: "Wadenkrampf? Das hilft" }
+  - { topic: healthy-eating-budget, title: "Gesund essen für wenig Geld" } # Vorarbeit: topics/optimal-diet/dossier-practice.md
   - { topic: life-expectancy-gains, title: "Wie Irland und Südkorea in 20 Jahren über vier Lebensjahre gewannen" }
   - { topic: cancer-screening, title: "Krebsfrüherkennung mit fairen Zahlen" }
   - { topic: supplement-harms, title: "Welche Vitamine und Kräuterkapseln können krank machen?" }

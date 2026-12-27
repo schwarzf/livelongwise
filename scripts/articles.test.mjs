@@ -90,7 +90,7 @@ test('Titel dürfen zuspitzen, aber nicht täuschen oder Angst machen', () => {
   for (const a of topics) {
     assert.doesNotMatch(a.titles, bait, a.name);
     assert.doesNotMatch(a.titles, longerLife, a.name);
-    if (a.published > '2026-12-28') assert.ok(a.title.length <= 75, `${a.name}: Titel mit ${a.title.length} Zeichen`);
+    if (a.published > '2026-12-28') assert.ok(a.title.length <= 55, `${a.name}: Titel mit ${a.title.length} Zeichen`);
   }
 });
 

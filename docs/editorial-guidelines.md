@@ -37,12 +37,10 @@ Außerhalb von `<Research>` höchstens 750 Wörter. Eine Frage pro Artikel: Gro�
 
 Der Betreiber möchte viele Menschen erreichen (2026-12-27). Die Artikel dürfen packender und deutlicher sein als bisher, mit Haltung und Schwung. Die Belege bleiben die Grenze.
 
-- **Titel:** Er darf klingen wie Clickbait, muss aber halten, was er verspricht (Wunsch des Betreibers: eingängig bis reißerisch, dabei motivierend). Höchstens rund 65 Zeichen, direkt an den Leser, mit einem Rest Neugier. Schreib mindestens fünf und nimm den, den du selbst antippen würdest. Was funktioniert:
-  - Entlasten: „Kein Bock auf Sport? Dein Gehirn lügt dich an“
-  - Widersprechen: „Sport macht kaum schlank. Mach ihn trotzdem, und zwar deshalb“
-  - Raten lassen: „Ein Zwilling isst vegan, der andere nicht. Rate, wer gewinnt“
-  - Anstupsen: „Januartief? Zieh die Schuhe an, bevor du weiterliest“
-  - Ehrliche Überraschung: „Sechs Vegan-Sprüche im Test: Einer stimmt leider“
+- **Titel:** Kurz, laut, sofort klar, wie ein Zuruf unter Freunden. Reißerisch ist erwünscht, solange es stimmt und Mut macht. Drei bis sieben Wörter, höchstens rund 40 Zeichen, ein einziger Gedanke. Keine Erklärung, kein Nebensatz, kein Doppelsinn, keine Wörter wie „Gehirn“, „Studie“, „Bauchumfang“ oder „Risiko“. Wer kurz nachdenken muss, scrollt weiter.
+  - So: „Kein Bock auf Sport? Geh trotzdem!“, „Waage weg, Maßband her!“, „Vergiss Detox-Tee!“, „Mit 60 anfangen? Unbedingt!“
+  - Nicht so (vom Betreiber als verkopft abgelehnt): „Kein Bock auf Sport? Dein Gehirn lügt dich an“
+  - Probe: laut über den Tisch rufen. Klingt es komisch, neu schreiben.
 - **Neugier einlösen:** Der Kernsatz beantwortet den Titel sofort. Wer nur den Titel und den Kernsatz liest, geht mit etwas Richtigem nach Hause.
 - **Der Titel gibt Energie:** Er macht Lust auf den nächsten Schritt. Nie Angst, Scham oder Druck, kein „Schock“, kein „Ärzte verschweigen“, keine Wunder. Bei Krankheit, Medikamenten und Vorsorge ruhiger formulieren, und nie so, dass jemand eine Behandlung oder Untersuchung auslässt.
 - **Nur Belegtes:** Zeigen Studien einen Zusammenhang, behauptet auch der Titel keine Wirkung. Kein Titel aus einem Prozentwert ohne absolute Zahl.
