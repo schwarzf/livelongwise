@@ -46,7 +46,7 @@ Früh beginnen lohnt sich trotzdem, vor allem beim Rauchstopp: Im Modell vermeid
 - Gelesen: Zusammenfassung
 
 ### blutdruck-kein-guthaben
-- Aussage: Blutdrucksenkung wirkt schnell, sammelt aber kaum Guthaben an. In 51 Studien (358.642 Menschen) war das Risiko schon im ersten Jahr um 12 Prozent kleiner je 5 mmHg Senkung, und der relative Nutzen wuchs danach nicht. In SPRINT verschwand der Vorteil bei der Herz-Kreislauf-Sterblichkeit nach Studienende (HR 0,66 während der Behandlung, 1,02 nach 8,8 Jahren insgesamt), während der Blutdruck wieder stieg.
+- Aussage: Blutdrucksenkung wirkt schnell, und ihr relativer Nutzen wächst mit den Jahren nicht weiter. In absoluten Zahlen wächst er: je 5 mmHg Senkung nach einem Jahr 0,30 und nach fünf Jahren 1,25 Prozentpunkte weniger Herz-Kreislauf-Ereignisse. In 51 Studien (358.642 Menschen) war das Risiko schon im ersten Jahr um 12 Prozent kleiner je 5 mmHg Senkung, und der relative Nutzen wuchs danach nicht. In SPRINT verschwand der Vorteil bei der Herz-Kreislauf-Sterblichkeit nach Studienende (HR 0,66 während der Behandlung, 1,02 nach 8,8 Jahren insgesamt), während der Blutdruck wieder stieg.
 - Einschränkung: Mittlere Beobachtung in den 51 Studien nur 4,2 Jahre, deshalb kein Beleg gegen Vorteile über Jahrzehnte. In späteren Jahren bleiben nur ereignisfreie Personen übrig. Absolut summiert sich der Nutzen weiter, solange behandelt wird. ADVANCE-ON fand einen abgeschwächten Restvorteil (HR für Tod 0,91).
 - Sicherheit: moderate
 - Richtung: mixed
@@ -177,7 +177,7 @@ Früh beginnen lohnt sich trotzdem, vor allem beim Rauchstopp: Im Modell vermeid
 | Zählt früh | Blutzucker gleich nach der Diabetesdiagnose gut einstellen | belegt in einer Studie, andere bei längerer Krankheit ohne Nachwirkung |
 | Zählt früh | Gewicht und LDL in der Lebensmitte mit Blick auf Demenz | nur Beobachtung |
 | Zählt früh | Wenig Zucker in Schwangerschaft und Kleinkindalter | möglich, widersprüchlich |
-| Zählt laufend | Blutdruck: Schutz hält nur, solange der Wert unten bleibt | belegt, Zufallsstudien |
+| Zählt laufend | Blutdruck: Schutz am sichersten, solange der Wert unten bleibt. Nach Studienende schwand er ganz (SPRINT) oder teilweise (ADVANCE) | zwei Studien, uneinheitlich |
 | Im Alter anders herum | Ungewolltes Abnehmen und BMI unter etwa 23: hinschauen statt freuen | Beobachtung |
 | Im Alter anders herum | Plötzlich niedriger Blutdruck: oft Warnzeichen | Beobachtung |
 | Im Alter anders herum | Sehr strenge Zuckerziele bei langem Diabetes und Herzrisiko | belegt, eine Zufallsstudie |
@@ -185,7 +185,7 @@ Früh beginnen lohnt sich trotzdem, vor allem beim Rauchstopp: Im Modell vermeid
 ### Schritte
 1. Rauchen: den nächsten Versuch nicht vom Alter abhängig machen. Vor 40 ist der Gewinn am größten, aber auch mit 65 real. (belegt, Beobachtung)
 2. Mit 40 bis 60 Blutdruck, LDL, Blutzucker und Gewicht kennen. Das sind die Jahre, in denen erhöhte Werte am engsten mit späterer Demenz zusammenhängen. (übertragen: Beobachtung, kein Beweis für Demenzschutz)
-3. Gute Blutdruckwerte weiter messen, auch wenn sie lange gut waren. Der Schutz ist kein Sparbuch. (belegt)
+3. Gute Blutdruckwerte weiter messen, auch wenn sie lange gut waren. Verlass dich nicht darauf, dass alter Schutz anhält. (belegt für Blutdruck, uneinheitlich)
 4. Ab etwa 65 ungewolltes Abnehmen ernst nehmen und ärztlich abklären lassen, auch bei Übergewicht. (übertragen aus Beobachtung)
 5. Eine Trainingspause von einigen Wochen nicht dramatisieren, danach etwa so viele Wochen Aufbau einplanen. (belegt in kleinen Studien)
 6. Nach Krankheit oder Bettruhe im Alter früh und angeleitet wieder Kraft trainieren, nicht nur gehen. Im Krankenhaus nach Mobilisierung fragen. (belegt: Zufallsstudie mit im Mittel 87-Jährigen; die Betonung auf Kraft nach der Entlassung ist übertragen)
@@ -199,11 +199,11 @@ Früh beginnen lohnt sich trotzdem, vor allem beim Rauchstopp: Im Modell vermeid
 - Keine Schuldzuweisung: Wer "das Fenster verpasst" hat, hat laut diesen Daten bei fast allem weiter Spielraum.
 
 ## Thesen-Kandidat
-**These:** Bei Blutdruck, Cholesterin, Bewegung und Rauchen gibt es bei Erwachsenen kein Fenster, das zufällt. Der Vorteil des frühen Beginns entsteht durch mehr Jahre mit guten Werten, nicht durch eine bleibende Prägung, und die scheinbare Umkehr im hohen Alter ist überwiegend ein Zeichen beginnender Krankheit.
-- Zuversicht: 70 Prozent
-- Stärkstes Pro: In 51 Blutdruckstudien wuchs der relative Nutzen nicht mit der Dauer (42387214), der SPRINT-Vorteil verschwand mit steigendem Blutdruck (36223105), und STAREE zeigt Nutzen bei Beginn nach 70 (42670961). Beim Gewicht kippt das Vorzeichen genau mit dem Abstand zur Diagnose (29169013).
-- Stärkstes Contra: UKPDS zeigt einen Vorteil, der Jahrzehnte nach Angleichung der Behandlung bleibt (38772405); deshalb ist Blutzucker hier ausgenommen. ASCOT deutet Ähnliches für Statine an (40139683). Mittlere Laufzeiten von vier bis sechs Jahren können Prägung über Jahrzehnte kaum ausschließen.
-- Was sie widerlegen würde: Eine Zufallsstudie, in der früh gegenüber einige Jahre später begonnene Behandlung auch bei gleicher Gesamtdauer guter Werte einen klar größeren Schutz bringt; oder eine Studie, in der Senken erhöhter Werte nach 75 bei nicht gebrechlichen Menschen die Sterblichkeit erhöht.
+**These:** Für Erwachsene ist es bei Rauchen, Blutdruck und LDL fast nie zu spät. Später Beginn nützt noch, früher Beginn nützt mehr.
+- Zuversicht: 80 Prozent
+- Offen: ob gute Jahre über ihre Dauer hinaus nachwirken. Beim LDL spricht einiges dafür (32972526, 26864092, 30287603). Deshalb ist der frühere Zusatz „nicht durch eine bleibende Prägung“ am 2026-12-27 entfallen, siehe [Prüfbericht](../../audits/2026-12-27-eigene-schluesse.md), Punkt 13.
+- Bewegung nur als Zusammenhang nennen, nicht als belegten Nutzen für die Lebensdauer.
+- Widerlegung: ein großer Versuch, in dem ein später Beginn trotz guter Werte über mehrere Jahre nichts bringt.
 
 **Zweite, kleinere These:** "Alterungsschübe mit 44 und 60" sind als persönlicher Vorsorgetermin unbrauchbar. Zuversicht 85 Prozent, dass sich der Gipfel bei 44 in einer großen Studie, die dieselben Menschen über mindestens zehn Jahre misst, nicht auf wenige Jahre genau bestätigt. Widerlegt wäre sie durch genau eine solche Studie mit einem Gipfel zwischen 42 und 46.
 

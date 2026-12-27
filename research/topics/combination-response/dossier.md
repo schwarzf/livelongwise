@@ -1,7 +1,7 @@
 # Addieren sich gesunde Gewohnheiten, und gibt es echte Nicht-Ansprecher?
 
 ## Kernerkenntnis
-Beobachtungsstudien rechnen Menschen mit fünf gesunden Gewohnheiten 12 bis 14 zusätzliche Lebensjahre zu. Das am längsten beobachtete Lebensstilprogramm im Zufallsversuch (Da Qing, 30 Jahre) kam auf 1,44 Jahre, also rund ein Zehntel; der Abstand misst aber nicht nur Verzerrung, weil Kohorten lebenslange Gegensätze vergleichen und Versuche eine Änderung ab der Lebensmitte. Wo Kombinationen sauber gegen Einzelteile getestet wurden, war das Bündel meist besser als ein Teil, aber oft kleiner als die Summe: Beim Blutdruck halbiert eine gemüsereiche Kost den Zusatznutzen von weniger Salz. „Nicht-Ansprecher“ auf Training sind nach einer einzelnen Messung kaum erkennbar, denn die Werte schwanken in der Kontrollgruppe fast genauso stark. Eine Ausnahme mit gutem Beleg sind Blutdruckmedikamente: Dort zeigte ein Versuch mit wiederholter Gabe echte persönliche Unterschiede.
+Beobachtungsstudien rechnen Menschen mit fünf gesunden Gewohnheiten 12 bis 14 zusätzliche Lebensjahre zu. Das am längsten beobachtete Lebensstilprogramm im Zufallsversuch (Da Qing) brachte innerhalb von 30 Jahren im Mittel 1,44 Jahre. Die beiden Zahlen lassen sich nicht verrechnen: Die Kohorte schätzt das ganze restliche Leben und vergleicht Extreme samt Rauchen, der Versuch zählt nur 30 Jahre und prüft ein sechsjähriges Programm. Wo Kombinationen sauber gegen Einzelteile getestet wurden, war das Bündel meist besser als ein Teil, aber oft kleiner als die Summe: Beim Blutdruck halbiert eine gemüsereiche Kost den Zusatznutzen von weniger Salz. „Nicht-Ansprecher“ auf Training sind nach einer einzelnen Messung kaum erkennbar, denn die Werte schwanken in der Kontrollgruppe fast genauso stark. Eine Ausnahme mit gutem Beleg sind Blutdruckmedikamente: Dort zeigte ein Versuch mit wiederholter Gabe echte persönliche Unterschiede.
 
 ## Aussagen
 
@@ -170,12 +170,13 @@ Beobachtungsstudien rechnen Menschen mit fünf gesunden Gewohnheiten 12 bis 14 z
 - Wer trotz Training auffällig schlechter belastbar wird oder Brustschmerz oder Atemnot bekommt, sollte das ärztlich klären und nicht als „Nicht-Ansprechen“ abhaken.
 
 ## Thesen-Kandidat
-**These:** Menschen, die in der Lebensmitte ein Bündel aus besserer Ernährung, Bewegung und Gewichtsabnahme beginnen (ohne Rauchstopp und ohne Medikamente), gewinnen im Mittel weniger als ein Drittel der 12 bis 14 Jahre, die Kohorten dem Fünfer-Bündel zuschreiben.
+**These:** Wer in der Lebensmitte Ernährung, Bewegung und Gewicht verbessert, ohne Rauchstopp und ohne Medikamente, gewinnt im Mittel weniger als drei Lebensjahre.
 
-- **Zuversicht:** 80 %. Eigene Einschätzung, kein Studienwert.
-- **Stärkstes Pro:** Da Qing fand 1,44 Jahre bei 30 Jahren Beobachtung (obere Grenze 2,68). DPP (HR 1,02) und Look AHEAD (HR 0,91, nicht gesichert) zeigen keinen großen Überlebensvorteil. In der finnischen Studie waren schon die Kontrollteilnehmer viel gesünder als die Bevölkerung.
-- **Stärkstes Contra:** Versuche starten spät, dauern kurz und verändern das Verhalten nur wenig. Da Qing gewann im Median 4,82 Jahre; am Median gemessen wäre die Grenze von einem Drittel bereits überschritten. Die Teilnehmer hatten zudem alle erhöhtes Diabetesrisiko.
-- **Was sie widerlegen würde:** ein großer Zufallsversuch oder ein gleichwertiges natürliches Experiment, in dem ein solches Bündel die mittlere Lebenserwartung um mehr als vier bis fünf Jahre erhöht, ohne dass Medikamente oder Rauchstopp den Unterschied erklären.
+- **Zuversicht:** 70 %. Eigene Einschätzung, kein Studienwert.
+- **Stärkstes Pro:** DPP (HR 1,02) und Look AHEAD (HR 0,91, nicht gesichert) zeigen keinen gesicherten Überlebensvorteil.
+- **Stärkstes Contra:** Da Qing kommt, auf das ganze Leben hochgerechnet, auf etwa 1 bis gut 4 Jahre (eigene Rechnung im [Prüfbericht](../../audits/2026-12-27-eigene-schluesse.md), Punkte 7 und 14).
+- **Widerlegung:** ein großer Versuch mit mindestens 30 % weniger Todesfällen über 15 Jahre.
+- **Geändert am 2026-12-27:** Die frühere Schwelle „ein Drittel der 12 bis 14 Jahre“ verglich ungleiche Zeiträume und enthielt den Rauchstopp.
 
 ## Offene Fragen und laufende Studien
 - Verhindern Mehrfach-Programme Demenz oder nur schwächere Testwerte? US POINTER wird weiter beobachtet. SINGER in Singapur prüft ein ähnliches Programm (Basisdaten 2026: PMID 41943481; Protokoll: PMID 35098972). MET-FINGER kombiniert Lebensstil mit einem Medikament (Protokoll: PMID 38297399). LatAm-FINGERS: PMID 37204054. Ergebnisse dieser drei fand ich nicht.

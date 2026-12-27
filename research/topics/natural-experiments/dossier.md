@@ -3,7 +3,7 @@
 Stand 2026-12-26. Ergänzt `observation-vs-trial` (dort: Kohorte gegen RCT) um den dritten Blickwinkel. Überschneidungen sind mit „schon dort“ markiert.
 
 ## Kernerkenntnis
-Rauchen und viel Alkohol bestehen den strengsten Familientest: Auch unter eineiigen Zwillingen stirbt der Raucher oder starke Trinker früher. Anders bei Merkmalen, die zugleich Herkunft und Lebenslage anzeigen: Bei Fitness mit 18, Lottogeld und Rentenbeginn bleibt vom üblichen Zusammenhang wenig oder nichts Gesichertes übrig, bei Schulbildung meist weniger. Am deutlichsten zeigt es ein Kontrolltest an 1,1 Millionen schwedischen Männern: Die Fittesten starben 53 % seltener vorzeitig, aber ebenso 53 % seltener durch Unfälle, die Ausdauer kaum verhindern kann. Natürliche Experimente sind trotzdem kein Schiedsrichter. Dieselbe britische Schulreform ergab je nach Datensatz fast keinen oder einen riesigen Effekt, und die gefeierten Studien zur Zuckerrationierung beruhen fast alle auf einer einzigen Freiwilligen-Datenbank.
+Rauchen und viel Alkohol bestehen den strengsten Familientest: Auch unter eineiigen Zwillingen stirbt der Raucher oder starke Trinker früher. Anders bei Merkmalen, die zugleich Herkunft und Lebenslage anzeigen: Bei Lottogeld und Rentenbeginn bleibt vom üblichen Zusammenhang wenig oder nichts Gesichertes übrig. Bei Fitness mit 18 ist das Bild gemischt: Unter Zwillingen fand sich kein Unterschied, unter Brüdern ein kleinerer. Ein Warnsignal liefert eine Gegenprobe an 1,1 Millionen schwedischen Männern: Das fitteste Fünftel starb 53 % seltener vorzeitig als das am wenigsten fitte, aber ebenso 53 % seltener durch Unfälle. Wie groß der Anteil anderer Unterschiede ist, zeigt das nicht. Natürliche Experimente sind trotzdem kein Schiedsrichter. Dieselbe britische Schulreform ergab je nach Datensatz fast keinen oder einen riesigen Effekt, und die gefeierten Studien zur Zuckerrationierung beruhen fast alle auf einer einzigen Freiwilligen-Datenbank.
 
 ## Aussagen
 
@@ -66,7 +66,7 @@ Rauchen und viel Alkohol bestehen den strengsten Familientest: Auch unter eineii
 - Gelesen: Zusammenfassung
 
 ### pflichtschuljahr-kleiner-gewinn
-- Aussage: Wer länger zur Schule geht, lebt länger, aber ein vom Gesetz erzwungenes Schuljahr bringt viel weniger. Eine Metaanalyse europäischer Reformen fand 2,1 % geringere Sterblichkeit bei Männern unter 40. Der gewöhnliche Vergleich ergab 41 % je Schuljahr, etwa 20-mal so viel. In 18 Reformen gewannen Männer wenig und Frauen nichts.
+- Aussage: Ein vom Gesetz erzwungenes Schuljahr ging in europäischen Reformen mit 2,1 % geringerer Sterblichkeit bei Männern unter 40 einher. Das liegt nahe an dem, was Beobachtungsstudien weltweit je Schuljahr finden (1,9 %, bei 18- bis 49-Jährigen 2,9 %, PMID 38278172). In 18 Reformen gewannen Männer wenig und Frauen nichts.
 - Einschränkung: Die Reformen betrafen nur das untere Ende (ein Jahr mehr Pflichtschule), nicht Ausbildung oder Studium. Die beiden Prozentwerte stammen aus nicht ganz gleichen Altersgruppen. Andere Reformen und Datensätze zeigen größere Effekte (siehe Widersprüche).
 - Sicherheit: low
 - Richtung: mixed
@@ -160,9 +160,9 @@ HR, OR und RR unter 1 bedeuten weniger Todesfälle oder Krankheiten. Die Zeilen 
 | Verkürzt viel Alkohol das Leben? | HR 1,63 (26359785) | Eineiige: HR 2,24 (26359785) | Nicht gezielt gesucht | Der Schaden bleibt |
 | Schützt wenig Alkohol vor Schlaganfall? | Ja, U-Kurve (30955975) | Genetisch keine U-Kurve (30955975) | Nicht gezielt gesucht | Kein Schutz |
 | Verlängert Freizeitsport das Leben? | HR 0,57 (9466636) | Eineiige: 0,80 gesichert (17493950), 0,74 ungesichert (38768019) | RR 0,93, ungesichert (32020543) | Weniger als gedacht, Größe offen. Stürze: Nutzen belegt |
-| Verlängert Fitness mit 18 das Leben? | HR 0,47 (40368403), unverwandte Paare 0,83 (32286630) | Zwillinge 1,00 (32286630), Unfalltod ebenso 0,47 (40368403) | Keiner | Überwiegend Herkunft und Lebenslage |
+| Verlängert Fitness mit 18 das Leben? | HR 0,47 (40368403), unverwandte Paare 0,83 (32286630) | Zwillinge 1,00 (32286630), Brüder abgeschwächt (Krebstod 0,78 statt 0,71, 40338834), Unfalltod ebenso 0,47 (40368403) | Keiner | Ein Teil sind Herkunft und Lebenslage, wie groß, ist offen |
 | Erhöht höheres Gewicht die Sterblichkeit? | Ja, bei Adipositas | Eineiige: nein, aber im Schnitt nur BMI 26 gegen 24 (27479111) | Abnehmen: RR 0,82 (29138133) | Versuch wiegt hier mehr. Diabetes in beiden Blickwinkeln ein Thema |
-| Verlängert ein Schuljahr das Leben? | 41 % weniger (25618830) | Pflichtjahr: 2,1 % weniger (25618830) | Unmöglich | Kleiner Teil, Höhe umstritten |
+| Verlängert ein Schuljahr das Leben? | 1,9 % weniger je Jahr (38278172) | Pflichtjahr: 2,1 % weniger (25618830) | Unmöglich | Etwa gleich viel, Ergebnisse der Reformen uneinheitlich |
 | Macht Geld gesünder? | Ärmere sind häufiger krank | Lotto: kein Zusammenhang (32191328) | Umzugsgutschein: Diabeteswert 4,31 Prozentpunkte seltener (22010917) | Umgebung eher als Kontostand |
 | Verkürzt Rente das Leben? | HR 1,56 (32079605) | Norwegen, Frankreich: kein Effekt (23542020, 33711207) | Keiner | Im Mittel nichts, je Beruf verschieden |
 | Verkürzt Wehrdienst das Leben? | Veteranen sterben früher | US-Losverfahren: anfangs 4 % mehr Todesfälle, langfristig kein Effekt (3945247, 22544704) | Das Los selbst | Frühe Suizide und Unfälle, kein Dauerschaden im Mittel |
@@ -231,12 +231,9 @@ Das Stillen ist der Lehrbuchfall: Beobachtung, Geschwister und Zufallsversuch li
 - Zwei Zusammenfassungen enthalten Zahlen, die nicht zusammenpassen, und wurden dort nicht verwendet: 35440344 (HR 0,54 liegt außerhalb des angegebenen Bereichs 0,65 bis 0,83) und 17493950 (34 % bei Männern gegen RR 0,64).
 
 ## Thesen-Kandidat
-**These:** Was wir dem Körper zuführen, besteht den Familientest. Was wir sind oder haben, schrumpft dort. Genauer: Vergleicht man eineiige Zwillinge, bleibt der Schaden durch Rauchen und viel Alkohol fast vollständig bestehen, während von den Überlebensvorteilen durch Fitness, Bildung und Wohlstand im Mittel weniger als die Hälfte übrig bleibt.
-- **Zuversicht:** 65 % (eigene Einschätzung)
-- **Stärkstes Pro:** Rauchen RR 2,5 und Alkohol HR 2,24 unter Eineiigen (8671556, 26359785). Dagegen Fitness 1,00 unter Zwillingen (32286630), Lottogewinne ohne Zusammenhang (32191328), Pflichtschuljahr 2,1 statt 41 % (25618830).
-- **Stärkstes Contra:** Amerikanische Zwillinge zeigten beim Bildungseffekt nur wenig Schwund (32696150), und die britische Schulreform ergab in der UK Biobank sogar mehr als die Beobachtung (37463867). Außerdem werden Rauchen und Trinken genauer erinnert als etwa Aktivität, das kann den Unterschied teilweise vortäuschen. Die Studien zu Fitness und Lotto umfassen nicht nur Eineiige oder gar keine Zwillinge.
-- **Was sie widerlegt:** Eine vorab geplante gemeinsame Auswertung mehrerer Zwillingsregister mit mindestens 1.000 Todesfällen in ungleichen eineiigen Paaren, in der Bildung oder gemessene Fitness mindestens die Hälfte ihres Zusammenhangs (Logarithmus-Skala) behält, oder in der Rauchen mehr als die Hälfte verliert.
-- **Abgrenzung:** Eine These zu Sport und gesunden Jahren gibt es schon (`exercise-healthy-years`). Diese hier ist breiter. Das Ergebnis zu Unfalltoten (40368403) wäre auch dort ein neues starkes Argument.
+**These:** Der Schaden durch Rauchen und viel Alkohol liegt nicht an Herkunft oder Genen, er zeigt sich fast unvermindert auch unter eineiigen Zwillingen. Bei Fitness, Bildung und Geld ist das Bild gemischt.
+- **Zuversicht:** 85 % (eigene Einschätzung). Wenig streitbar, eher eine Aussage für einen Artikel als eine These.
+- **Zurückgezogen am 2026-12-27:** die frühere Fassung, nach der von den Vorteilen durch Fitness, Bildung und Wohlstand unter Zwillingen weniger als die Hälfte bleibt. Mehrere Studien dieses Dossiers sprechen dagegen (40338834, 32696150, 17493950). Siehe [Prüfbericht](../../audits/2026-12-27-eigene-schluesse.md), Punkte 8 bis 10.
 
 ## Offene Fragen und laufende Studien
 - Hält die Zuckerrationierung außerhalb der UK Biobank? Einzelne Arbeiten prüften zwei weitere Kohorten (41125420). Nötig wären vollständige Register mit Geburtsmonat statt Freiwilliger.

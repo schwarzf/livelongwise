@@ -5,7 +5,7 @@
 dates:
   - { from: "2026-12-27", until: "2026-12-31", topic: environment, title: "Feuerwerk: Wie schütze ich Augen und Lunge?", occasion: "Silvester", checked: true }
   - { from: "2026-12-30", until: "2027-01-10", topic: body-weight, title: "Taille statt Waage: der bessere Vorsatz fürs neue Jahr", occasion: "Neujahr", checked: true }
-  - { from: "2027-01-15", until: "2027-01-25", topic: habit-building, title: "Wie lange dauert es, bis eine Gewohnheit sitzt?", occasion: "Vorsätze wackeln", checked: true }
+  - { from: "2027-01-15", until: "2027-01-25", topic: habit-building, title: "Vorsatz gebrochen: Wie fängt man wieder an?", occasion: "Vorsätze wackeln", checked: true }
   - { from: "2027-01-25", until: "2027-02-04", topic: eclipse-eyes, title: "Sonnenfinsternis 2027: Wie gefährlich ist der Blick in die Sonne?", occasion: "6. Februar, Chile, Argentinien, Uruguay", checked: true }
   - { from: "2027-02-01", until: "2027-02-12", topic: smartphone-breaks, title: "Weniger Handy: Was passiert nach zwei Wochen?", occasion: "Fastenzeit ab 10. Februar", checked: true }
   - { from: "2027-02-22", until: "2027-03-03", topic: hearing-vision, title: "Hörgerät früh oder spät: Was bringt es Ohr und Gehirn?", occasion: "Welttag des Hörens, 3. März", checked: true }

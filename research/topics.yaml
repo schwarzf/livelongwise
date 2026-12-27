@@ -218,7 +218,7 @@
   title: { de: "Erkältung", en: "Common cold" }
   area: prevention
   priority: 1
-  status: planned
+  status: synthesized
 - id: leg-cramps
   title: { de: "Wadenkrämpfe und Magnesium", en: "Leg cramps and magnesium" }
   area: lifestyle
@@ -293,7 +293,7 @@
   title: { de: "Gewohnheiten aufbauen", en: "Building habits" }
   area: mind-social
   priority: 1
-  status: planned
+  status: synthesized
 - id: napping
   title: { de: "Mittagsschlaf", en: "Napping" }
   area: lifestyle
@@ -333,7 +333,7 @@
   title: { de: "Check-up und Laborwerte", en: "Check-ups and lab tests" }
   area: prevention
   priority: 1
-  status: planned
+  status: synthesized
 - id: whole-body-mri
   title: { de: "Ganzkörper-MRT", en: "Whole-body MRI" }
   area: prevention
@@ -368,7 +368,7 @@
   title: { de: "Leber und Entgiften", en: "Liver and detox" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: synthesized
 - id: kidney-check
   title: { de: "Nieren-Check", en: "Kidney check" }
   area: prevention

@@ -1,41 +1,42 @@
 # Was „20 % weniger Sterberisiko“ in Lebensjahren bedeutet
 
-Eigene Rechnung vom 2026-12-26 mit einer deutschen Sterbetafel. Skripte und Daten: [analysis/](analysis/), Aufruf im Ordner mit `python3 lebenszeit.py` und `python3 zusatz.py`.
+Eigene Rechnung mit der amtlichen deutschen Sterbetafel 2024 (Eurostat). Neu gerechnet am 2026-12-27 nach einer Prüfung der eigenen Schlüsse, siehe [Prüfbericht](../../audits/2026-12-27-eigene-schluesse.md). Skripte und Daten: [analysis/](analysis/), Aufruf im Ordner mit `python3 lebenszeit.py`.
 
 ## Kernerkenntnis
 
-20 % weniger Sterberisiko klingt nach einem Fünftel mehr Leben. Für einen 50-jährigen Menschen in Deutschland sind es rechnerisch etwa ein bis zwei Jahre, und das nur, wenn die Wirkung bis ans Lebensende anhält. Hört man nach zehn Jahren auf, bleiben rund drei Monate. Dranbleiben zählt also viel mehr als früh anfangen: Wer erst mit 60 beginnt, behält etwa drei Viertel bis neun Zehntel des Gewinns. Und der Zufall bleibt groß: Mit 20 % weniger Risiko überlebt man einen sonst gleichen, gleich alten Menschen in 56 von 100 Fällen, nicht in 80.
+20 % weniger Sterberisiko klingt nach einem Fünftel mehr Leben. Für einen 50-jährigen Menschen in Deutschland sind es rechnerisch rund ein bis zwei Jahre: 1,9, wenn die Wirkung bis ans Lebensende gleich stark bleibt, und 0,7, wenn sie im Alter allmählich nachlässt. Beruht der Zusammenhang zur Hälfte auf Verzerrung, halbiert sich auch das. Und der Zufall bleibt groß: Mit 20 % weniger Risiko überlebt man einen sonst gleichen, gleich alten Menschen in höchstens 56 von 100 Fällen, nicht in 80. Lässt die Wirkung im Alter nach, sind es nur etwa 52.
+
+Wie viel nach dem Aufhören bleibt, beantwortet die Rechnung nicht, sie setzt es voraus. Beim Rauchstopp und wohl auch beim LDL wirkt gute Zeit nach. Beim Blutdruck schwand der Vorteil nach dem Ende strenger Behandlung in einer Studie ganz, in einer anderen teilweise.
 
 ## Methode
 
-- Sterbewahrscheinlichkeit je Altersgruppe, Deutschland 2021, beide Geschlechter zusammen (WHO Global Health Observatory über Our World in Data). Neuere Werte je Altersgruppe gab es dort nicht. 2021 war ein Pandemiejahr.
-- Ab 83 steigt das Risiko so, dass die amtliche Lebenserwartung mit 80 getroffen wird.
-- Unabhängige Gegenprobe: Lebenserwartung mit 45 im Modell 82,18, laut Quelle (HMD und UN) 82,23. Mit 65: 84,76 gegenüber 84,81. Für Spanien und die USA höchstens 0,06 Jahre daneben.
-- Obergrenze: Das Risikoverhältnis gilt unverändert bis zum Tod. Untergrenze: Die Wirkung lässt ab 50 gleichmäßig nach und ist mit 90 verschwunden. Diese Untergrenze ist eine eigene Annahme.
+- Sterbewahrscheinlichkeit für jedes Lebensjahr bis 94, Deutschland 2024, beide Geschlechter zusammen, Eurostat `demo_mlifetable`. Über 94 steigt das Risiko so, dass die amtliche Restlebenszeit mit 94 getroffen wird.
+- Kontrolle: Das Modell gibt die amtliche Restlebenszeit mit 50, 65 und 80 für Deutschland, Spanien, Schweden und Frankreich auf 0,1 Jahre genau wieder. Das prüft den Rechenweg, nicht die Annahmen, denn die Werte stammen aus derselben Tafel.
+- Zwei Szenarien, keine Grenzen. „Bleibt“: Das Risikoverhältnis gilt unverändert bis zum Tod. „Lässt nach“: Die Wirkung nimmt vom Startalter an gleichmäßig ab und ist mit 90 verschwunden.
+- In Studien schrumpft der Zusammenhang mit der Sterblichkeit im Alter bei Rauchen, Blutdruck und Cholesterin, bei Bewegung nicht (Belege im Prüfbericht, Punkt 11).
 
 ## Ergebnisse (eigene Rechnung)
 
-| Risiko sinkt um | gewonnene Jahre ab 50, Wirkung bleibt | ab 50, Wirkung lässt nach | ab 65, bleibt | ab 65, lässt nach | nur 10 Jahre lang, ab 50 |
+| Risiko sinkt um | gewonnene Jahre ab 50, bleibt | ab 50, lässt nach | ab 65, bleibt | ab 65, lässt nach | nur 10 Jahre lang ab 50, danach sofort vorbei |
 |---|---|---|---|---|---|
-| 10 % | 1,0 | 0,4 | 0,8 | 0,2 | 1,4 Monate |
-| 20 % | 2,1 | 0,8 | 1,8 | 0,5 | 2,9 Monate |
-| 30 % | 3,4 | 1,2 | 2,9 | 0,8 | 4,4 Monate |
-| 50 % | 6,6 | 2,3 | 5,7 | 1,4 | 7,3 Monate |
+| 10 % | 0,9 | 0,4 | 0,8 | 0,3 | 1,3 Monate |
+| 20 % | 1,9 | 0,7 | 1,7 | 0,7 | 2,6 Monate |
+| 30 % | 3,1 | 1,1 | 2,7 | 1,1 | 3,9 Monate |
+| 50 % | 6,1 | 2,1 | 5,3 | 2,0 | 6,5 Monate |
 
 | Tote je 1000 Menschen in zehn Jahren | mit 30 | mit 50 | mit 65 | mit 80 |
 |---|---|---|---|---|
-| ohne Maßnahme | 6 | 44 | 168 | 551 |
-| 20 % weniger Risiko | 5 | 35 | 137 | 473 |
+| ohne Maßnahme | 6 | 39 | 160 | 574 |
+| 20 % weniger Risiko | 5 | 32 | 130 | 494 |
 
-- **Später Start, Risiko 20 % niedriger, gerechnet für heute 50-Jährige:** ab 50 sind es 2,1 Jahre, ab 60 noch 1,8, ab 70 noch 1,4, ab 80 noch 0,8. Lässt die Wirkung im Alter nach, bleiben beim Start mit 60 noch 73 %, mit 70 noch 38 %.
-- **Früh aufhören:** Wirkung nur von 50 bis 60: 0,2 Jahre. Bis 70: 0,7. Bis 80: 1,2.
-- **Wer lebt länger?** Bei gleichbleibendem Risikoverhältnis RR ist die Chance, einen sonst gleichen Menschen zu überleben, 1/(1+RR). Bei 20 % weniger Risiko 56 %, bei halbem Risiko 67 %, für Nichtraucher gegenüber Rauchern (RR 2,7) 73 %.
-- **Zufall:** Zwei gleich alte 50-Jährige mit genau demselben Risiko sterben im Schnitt 12,8 Jahre auseinander.
-- **Altersregel geprüft:** Das Sterberisiko steigt von 40 bis 82 um 10,1 % je Jahr und verdoppelt sich etwa alle 7 Jahre. Die Umrechnung im Alterstest der Website (10 mal ln RR) passt dazu. „Risiko wie jemand, der drei Jahre älter ist“ heißt aber nur mit 50 ungefähr drei verlorene Jahre. Mit 70 sind es rund zwei.
+- **Wer lebt länger?** Bei gleichbleibendem Hazard Ratio HR ist die Chance, einen sonst gleichen Menschen zu überleben, 1/(1+HR) (bekannte Umformung, PMID 30623465). Bei 20 % weniger Risiko 56 von 100, bei nachlassender Wirkung 52, bei nur zehn Jahren Wirkung 50,4.
+- **Zufall:** Zwei gleich alte 50-Jährige mit genau demselben Risiko sterben im Schnitt 12 Jahre auseinander.
+- **Altersregel geprüft:** Das Sterberisiko steigt von 40 bis 84 um 10,2 % je Jahr und verdoppelt sich etwa alle 7 Jahre. Die Umrechnung im Alterstest der Website (10 mal ln RR) passt dazu. „Risiko wie jemand, der drei Jahre älter ist“ heißt aber mit 50 rund 2,6 verlorene Jahre und mit 70 rund 1,9.
+- **Früh oder spät?** Kein Ergebnis, nur ein Beispiel für die Macht der Annahme (RR 0,8, gerechnet ab 40): Nur von 40 bis 60 bringt 0,3 Jahre, wenn der Schutz sofort endet, und 0,9, wenn er sich alle zehn Jahre halbiert. Ab 60 bis zum Ende bringt 1,7, wenn er sofort voll wirkt. Sammelt sich Schutz an wie beim Nichtrauchen, gewinnt der frühe Start.
 
 ## Aufgelöster Widerspruch: „Statine verlängern das Leben nur um Tage“
 
-Auswertungen von Zufallsversuchen berichten wenige Tage. Diese Zahl misst nur den Gewinn, der während der Studie entsteht, und Studien enden nach wenigen Jahren. Im Modell ergibt 10 % weniger Risiko bei 65-Jährigen während fünf Jahren 6 Tage, lebenslang aber bis zu 0,8 Jahre. Beide Zahlen können also gleichzeitig stimmen. „Nur ein paar Tage“ ist daher kein Argument gegen eine Behandlung, und die lebenslange Zahl ist eine Hochrechnung, die kein Versuch belegt.
+Auswertungen von Zufallsversuchen berichten wenige Tage. Diese Zahl misst nur den Gewinn, der während der Studie entsteht, und Studien enden nach wenigen Jahren. Im Modell ergibt 10 % weniger Risiko bei 65-Jährigen während fünf Jahren 6 Tage, lebenslang aber bis zu 0,8 Jahre (günstiges Szenario). Beide Zahlen können also gleichzeitig stimmen. „Nur ein paar Tage“ ist daher kein Argument gegen eine Behandlung, und die lebenslange Zahl ist eine Hochrechnung, die kein Versuch belegt.
 
 ## Aussagen
 
@@ -77,7 +78,9 @@ Auswertungen von Zufallsversuchen berichten wenige Tage. Diese Zahl misst nur de
 
 ## Thesen-Kandidat
 
-„Dranbleiben schlägt früh anfangen“: Eine Gewohnheit, die man von 60 bis zum Lebensende behält, bringt mehr Lebenszeit als dieselbe Gewohnheit von 40 bis 60. Zuversicht 80 %. Dafür spricht die Rechnung (nachprüfbar mit `life()` in `lebenszeit.py`), denn die meisten Todesfälle liegen jenseits der 75. Dagegen spricht, dass frühe Schäden (Gefäße, Rauchen) nachwirken. Widerlegt wäre sie durch lange Nachbeobachtung von Versuchen, in denen eine frühe, beendete Maßnahme mehr bringt als eine späte, dauerhafte.
+Zurückgezogen am 2026-12-27: „Dranbleiben schlägt früh anfangen“. Das Modell setzte voraus, was es zeigen sollte. Beim Rauchen ist der Satz falsch und könnte zum Aufschieben verleiten.
+
+Neuer Vorschlag: **Es ist fast nie zu spät, aber beim Rauchen und beim LDL zählt früh mehr.** Beim Blutdruck lohnt vor allem, gute Werte dauerhaft zu halten. Zuversicht 75 %. Widerlegt wäre das, wenn lange Nachbeobachtungen von Blutdruckstudien eine ebenso starke Nachwirkung zeigten wie ein Rauchstopp in jungen Jahren. Belege im Prüfbericht, Punkt 5.
 
 ## Was daraus werden kann
 
@@ -86,4 +89,4 @@ Auswertungen von Zufallsversuchen berichten wenige Tage. Diese Zahl misst nur de
 
 ## Suchprotokoll
 
-2026-12-26, PubMed: „postponement of death statin trials“, „average postponement of death preventive drugs randomised trials“. Offen: Quelle zur Formel 1/(1+RR), Belege zum Nachlassen relativer Risiken mit dem Alter.
+2026-12-26, PubMed: „postponement of death statin trials“, „average postponement of death preventive drugs randomised trials“. Ergänzt am 2026-12-27: Quelle zur Formel (30623465) und zum Nachlassen relativer Risiken (39570587, 12493255, 34461040, 18061058).

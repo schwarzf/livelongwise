@@ -9,9 +9,9 @@ Stand 2026-12-27. Überblick für alle, die hier Artikel schreiben. Belege mit P
 3. **Krankheit kommt oft zuerst.** Untergewicht, Einsamkeit, Unglücklichsein, wenig Bewegung und niedriges LDL im Alter sind teils Folge und nicht Ursache.
 4. **Absolute Zahlen ernüchtern, aber sie überzeugen.** Relative Prozente nie allein nennen.
 5. **„Mehr gesunde Jahre“ ist nicht dasselbe wie „länger leben“.** US-DPP, STAREE und Look AHEAD zeigen das in verschiedene Richtungen.
-6. **Versuche bringen etwa ein Zehntel dessen, was Kohorten versprechen.** Fünf gute Gewohnheiten: 12 bis 14 Jahre in Kohorten, 1,4 Jahre im längsten Versuch (Da Qing). Kein fairer Vergleich, weil Versuche spät beginnen und wenig verändern, aber die Größenordnung zählt.
-7. **Der Schutz endet mit der Maßnahme.** Bei Blutdruck gibt es kaum Guthaben. In Lebensjahren gerechnet bringt Dranbleiben mehr als früh anfangen. Ausnahmen: Rauchen und Blutzucker direkt nach der Diagnose.
-8. **Schützt es auch vor Unfällen?** Fitness mit 18 „schützt“ gleich stark vor Unfalltod. Solche Gegenproben zeigen, wie viel nur an den Menschen liegt. Rauchen und viel Alkohol bestehen dagegen den Vergleich unter eineiigen Zwillingen.
+6. **Kohorten und Versuche messen oft Verschiedenes.** Fünf gesunde Gewohnheiten gegen keine einzige: 12 bis 14 Jahre Unterschied, samt Rauchen. Sechs Jahre Programm zu Kost und Bewegung in China: 1,4 Jahre innerhalb von 30 Jahren. Das größere US-Programm fand nichts. Solche Zahlen nie als Quote gegenüberstellen. Bei gleicher Frage stimmen beide im Mittel recht gut überein, bei Nährstoffspiegeln oft nicht.
+7. **Wie lange Schutz nachwirkt, hängt vom Faktor ab.** Beim Blutdruck schwand der Vorteil nach strenger Behandlung in SPRINT ganz, in ADVANCE teilweise. Rauchstopp, frühe Zuckerbehandlung, Statine in der Vorbeugung und das Programm von Da Qing wirkten nach. Nie schreiben, früh anfangen lohne sich weniger.
+8. **Schützt es auch vor Unfällen?** Männer, die mit 18 fit waren, starben auch seltener durch Unfälle, und zwar im gleichen Maß. Solche Gegenproben warnen, dass etwas anderes mitspielt. Wie viel, sagen sie nicht. Rauchen und viel Alkohol bestehen den Vergleich unter eineiigen Zwillingen.
 9. **Dieselbe Maßnahme hilft den einen und schadet den anderen.** Stolperfallen beseitigen, Einzelgläser und neue Brillen wirken je nach Zielgruppe verschieden. Immer dazuschreiben, für wen.
 10. **Studien gegen das Altern messen selten, worauf es ankommt.** Nur 5 von 472 zählen Tod oder Krankheit als Hauptziel.
 
@@ -29,19 +29,23 @@ Stand 2026-12-27. Überblick für alle, die hier Artikel schreiben. Belege mit P
 | [Stress](topics/stress-mental-health/dossier.md) | Stressprogramme tun der Seele gut | Großbritannien und Dänemark widersprechen sich bei der Sterblichkeit | Stressabbau verbessert das Leben, verlängert es bei Gesunden aber nicht messbar (65 %) |
 | [Biologie des Alterns](topics/hallmarks-of-aging/dossier.md) | Uhren lassen sich leicht bewegen | Bedeutet das mehr Gesundheit? Bisher nicht gezeigt | Uhren taugen noch nicht zur Auswahl von Mitteln (70 %) |
 | [Umwelt](topics/environment/dossier.md) | Feinstaub kostet Lebenszeit. Feuerwerk verletzt Augen | Luftreiniger, Mikroplastik, Licht in der Nacht | Luftreiniger senken den Blutdruck nur bei erhöhten Werten (55 %) |
-| [Risiko in Lebensjahren](topics/risk-in-years/dossier.md) | eigene Rechnung: 20 % weniger Risiko ab 50 sind etwa 1 bis 2 Jahre | Wie stark Effekte im Alter nachlassen | Dranbleiben schlägt früh anfangen (80 %) |
-| [Zwillinge und Zufälle](topics/natural-experiments/dossier.md) | Rauchen und viel Alkohol schaden auch im Zwillingsvergleich | Freizeitsport und Lebensdauer. Zuckerrationierung | Was wir zuführen, besteht den Familientest, Lebenslage schrumpft (65 %) |
+| [Risiko in Lebensjahren](topics/risk-in-years/dossier.md) | eigene Rechnung mit amtlicher Sterbetafel 2024: 20 % weniger Risiko ab 50 sind etwa 0,7 bis 1,9 Jahre | Wie viel Schutz nach dem Aufhören bleibt | Fast nie zu spät, aber beim Rauchen und LDL zählt früh mehr (75 %) |
+| [Zwillinge und Zufälle](topics/natural-experiments/dossier.md) | Rauchen und viel Alkohol schaden auch im Zwillingsvergleich | Freizeitsport und Lebensdauer. Zuckerrationierung | Schaden durch Rauchen und viel Alkohol liegt nicht an Herkunft (85 %, eher Aussage als These) |
 | [Frauen und Männer](topics/sex-gap/dossier.md) | Abstand schwankt stark mit Bildung und Verhalten | Wie groß der biologische Kern ist | Mehr als die Hälfte ist veränderbar (70 %) |
-| [Der richtige Zeitpunkt](topics/critical-windows/dossier.md) | Blutdruck senken wirkt bis 84, Statin auch bei Beginn ab 70 | ab 85 und bei Gebrechlichkeit | Für Erwachsene fällt kein Fenster zu (70 %) |
+| [Der richtige Zeitpunkt](topics/critical-windows/dossier.md) | Blutdruck senken wirkt bis 84, Statin auch bei Beginn ab 70 | ab 85 und bei Gebrechlichkeit | Es ist fast nie zu spät, früher nützt mehr (80 %) |
 | [Zu viel des Guten](topics/j-curves/dossier.md) | Hochdosierte Vitamine schaden. Kein Schutz durch wenig Alkohol | BMI über 80, Eiweiß | „Zu niedrig“ ist oft der Bote einer Krankheit (70 %) |
-| [Kombinieren](topics/combination-response/dossier.md) | Bündel besser als Einzelteil, aber weniger als die Summe | Ob es echte Nicht-Ansprecher gibt | In der Lebensmitte bringt ein Bündel unter einem Drittel der versprochenen Jahre (80 %) |
+| [Kombinieren](topics/combination-response/dossier.md) | Bündel besser als Einzelteil, aber weniger als die Summe | Ob es echte Nicht-Ansprecher gibt | Ein Bündel ab der Lebensmitte bringt ohne Rauchstopp unter drei Jahre (70 %) |
 | [Infektionen](topics/infections-ageing/dossier.md) | Impfen und Behandeln verhindert Krebs | schwere Infektionen und Demenz | siehe Dossier |
 | [Unterschätzte Maßnahmen](topics/underrated/dossier.md) | Atemschulung vor großer Bauch-OP, Sturzhilfe für Gefährdete | Klinikernährung, OP-Checkliste | Auf Übergänge zielen statt auf alle (70 %) |
 | [Ländervergleich](topics/country-gap/dossier.md) | Deutscher Rückstand wächst seit 2000, vermeidbare Todesfälle über EU-Schnitt | Warum, trotz guter Blutdruckbehandlung | Es liegt nicht an schlechter Blutdruckbehandlung (75 %) |
+| [Erkältung](topics/common-cold/dossier.md) | Vitamin C beugt nicht vor, Antibiotika helfen nicht. Händewaschen senkt gemeldete Infekte | Salzwasserspray: weniger kranke Tage gemeldet, aber offen getestet, ohne Scheinspray | noch keine |
+| [Leber und Präparate](topics/liver-detox/dossier.md) | Hoch dosierter Grüntee-Extrakt kann Leberwerte erhöhen. Abnehmen senkt Leberfett | Mariendistel, Kaffee, vier Wochen ohne Alkohol. Kein Versuch zeigt weniger Zirrhosen | siehe Dossier |
+| [Dranbleiben](topics/habit-building/dossier.md) | Ein Rest der Wirkung bleibt oft über Jahre | Ob Wiederanfangen das Entscheidende ist, nur vier Wochen geprüft | Wiederanfangen zählt mehr als nie aussetzen (60 %) |
+| [Check-up](topics/health-checkup/dossier.md) | Allgemeine Check-ups senken die Sterblichkeit nicht | Gezieltes Herz-Screening bei Männern ab 60 | Nicht die Zahl der Werte zählt, sondern die Behandlung danach (65 %) |
 | [Anti-Aging-Studien](topics/trial-registry/dossier.md) | eigene Auswertung von 475 Studien im Register | Wie viele Ergebnisse nie erscheinen | siehe Dossier |
 | [Gehirn](topics/brain-health/synthesis.md) | Blutdruck behandeln | Gürtelrose-Impfung, Hörgeräte | veröffentlicht |
 
-Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Dranbleiben schlägt früh anfangen“. Höchstens eine neue These pro Woche veröffentlichen, Regeln in `docs/editorial-guidelines.md`.
+Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Es ist fast nie zu spät, aber beim Rauchen und beim LDL zählt früh mehr“. Die frühere Idee „Dranbleiben schlägt früh anfangen“ ist zurückgezogen, siehe [Prüfbericht](audits/2026-12-27-eigene-schluesse.md). Höchstens eine neue These pro Woche veröffentlichen, Regeln in `docs/editorial-guidelines.md`.
 
 ## Neue Studien Ende 2026, die bestehende Artikel geändert haben
 

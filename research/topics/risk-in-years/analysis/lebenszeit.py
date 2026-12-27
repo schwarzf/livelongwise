@@ -1,63 +1,48 @@
-"""Was relative Sterberisiken in Lebensjahren bedeuten. Eigene Rechnung mit einer Sterbetafel.
-Daten: WHO Global Health Observatory (Sterbewahrscheinlichkeit je Altersgruppe) und HMD/UN (Lebenserwartung), beide über Our World in Data.
-Annahmen: Geschlechter zusammen, Risiko je Altersgruppe konstant, ab 85 steigt es exponentiell so, dass die Lebenserwartung mit 80 stimmt.
-Ein Risikoverhältnis gilt ab dem Startalter unverändert (Obergrenze: In Studien schrumpfen Effekte mit dem Alter meist)."""
-import csv, math, re, sys
-def rows(name): return list(csv.reader(open(name)))
-def table(country='Germany', year='2021'):
-    q=rows('probability-of-dying-by-age.csv'); r=next(x for x in q if x[0]==country and x[2]==year)
-    h=[0.0]*121
-    for label,p in zip(q[0][3:],r[3:]):
-        a=[int(n) for n in re.findall(r'\d+',label)]; lo,hi=(0,0) if '<' in label else a
-        n=hi-lo+1
-        for x in range(lo,hi+1): h[x]=-math.log(1-float(p))/n
-    # innerhalb der Gruppen glätten: log-linear zwischen den Gruppenmitten ab 30
-    mids=[(lo+2.5,h[lo]) for lo in range(30,85,5)]
-    raw=h[:]
-    for x in range(33,83):
-        i=max(j for j,(m,_) in enumerate(mids) if m<=x+.5); (a,b),(c,d)=mids[i],mids[min(i+1,len(mids)-1)]
-        h[x]=b if c==a else math.exp(math.log(b)+(x+.5-a)/(c-a)*(math.log(d)-math.log(b)))
-    e=rows('life-expectancy-at-different-ages.csv'); r2=next(x for x in e if x[0]==country and x[2]==year)
-    known={45:float(r2[6]),65:float(r2[7]),80:float(r2[8])}
-    lo,hi=0.02,0.25
+"""Was relative Sterberisiken in Lebensjahren bedeuten. Eigene Rechnung mit der amtlichen Sterbetafel 2024 (Eurostat, siehe sterbetafel.py).
+Zwei Szenarien, keine Grenzen: „bleibt“ = das Risikoverhältnis gilt unverändert bis zum Tod. „lässt nach“ = log(RR) sinkt vom Startalter bis 90 gleichmäßig auf null.
+Über dem höchsten Tafelalter steigt das Risiko exponentiell so, dass die dort angegebene Restlebenszeit getroffen wird."""
+import csv, math
+END=121
+def life(h,age,f=lambda x:1.0,upto=END):
+    S,t=1.0,0.0
+    for x in range(age,upto):
+        m=h[x]*f(x); t+=S*(1-math.exp(-m))/m; S*=math.exp(-m)
+    return t
+def table(geo='DE'):
+    r=[x for x in csv.DictReader(open('sterbetafel.csv')) if x['land']==geo and float(x['sterbewahrscheinlichkeit'])<1]
+    q={int(x['alter']):float(x['sterbewahrscheinlichkeit']) for x in r}; e={int(x['alter']):float(x['restlebenszeit']) for x in r}; top=max(q)
+    h=[-math.log(1-q[a]) if a in q else 0.0 for a in range(END)]; lo,hi=0.0,0.3
     for _ in range(60):
         s=(lo+hi)/2
-        for x in range(83,121): h[x]=h[82]*math.exp(s*(x-82))
-        if 80+life(h,80)>known[80]: lo=s
+        for x in range(top+1,END): h[x]=h[top]*math.exp(s*(x-top))
+        if life(h,top)>e[top]: lo=s
         else: hi=s
-    return h,known,s
-def life(h,age,rr=1.0,until=999,start=None):
-    start=age if start is None else start; S,t=1.0,0.0
-    for x in range(age,121):
-        m=h[x]*(rr if start<=x<until else 1); t+=S*(1-math.exp(-m))/m if m else S; S*=math.exp(-m)
-    return t
-def dead(h,age,n,rr=1.0): return 1-math.exp(-sum(h[age:age+n])*rr)
+    return h,e,top
+keep=lambda rr,start=0,until=END:(lambda x:rr if start<=x<until else 1)
+fade=lambda rr,start,zero=90,begin=0:(lambda x:rr**max(0,min(1,(zero-x)/(zero-start))) if x>=begin else 1)
+def outlive(h,age,f):
+    """Chance, einen sonst gleichen, gleich alten Menschen ohne die Maßnahme zu überleben."""
+    A=B=1.0; p=0.0
+    for x in range(age,END):
+        a,b=h[x]*f(x),h[x]; p+=A*B*b/(a+b)*(1-math.exp(-a-b)); A*=math.exp(-a); B*=math.exp(-b)
+    return p
 if __name__=='__main__':
-    for c in ('Germany','Spain','United States'):
-        h,k,s=table(c); print(c,'Prüfung: Modell/Quelle',{a:(round(a+life(h,a),2),round(v,2)) for a,v in k.items()},'Anstieg ab 82:',round(s,3))
-    h,k,s=table()
-    xs=range(40,83); ys=[math.log(h[x]) for x in xs]; mx=sum(xs)/len(xs); my=sum(ys)/len(ys)
-    b=sum((x-mx)*(y-my) for x,y in zip(xs,ys))/sum((x-mx)**2 for x in xs)
-    print('Anstieg des Risikos je Jahr, 40 bis 82: %.1f %%, Verdopplung alle %.1f Jahre'%((math.exp(b)-1)*100,math.log(2)/b))
-    print('\nGewonnene Jahre, Wirkung lebenslang ab Alter'); print('RR',*(30,50,65,80),sep='\t')
-    for rr in (.95,.9,.8,.7,.5): print(rr,*(round(life(h,a,rr)-life(h,a),1) for a in(30,50,65,80)),sep='\t')
-    print('\nWirkung nur 10 Jahre lang, danach wieder wie vorher, in Monaten')
-    for rr in (.9,.8,.7,.5): print(rr,*(round(12*(life(h,a,rr,a+10)-life(h,a)),1) for a in(30,50,65,80)),sep='\t')
-    print('\nTote je 1000 in 10 Jahren ohne/mit'); 
-    for rr in (.9,.8,.7): print(rr,*(f'{1000*dead(h,a,10):.0f}/{1000*dead(h,a,10,rr):.0f}' for a in(30,50,65,80)),sep='\t')
-    print('\nSpäter Start: RR 0,8 ab 50, 60, 70, 80, gerechnet für heute 50-Jährige:',[round(life(h,50,.8,start=s0)-life(h,50),2) for s0 in(50,60,70,80)])
-    print('Bis 60, 70, 80 durchgehalten, ab 50:',[round(life(h,50,.8,until=u)-life(h,50),2) for u in(60,70,80,999)])
-    print('Wer lebt länger? Chance gegenüber gleich altem Zwilling 1/(1+RR):',{rr:round(100/(1+rr),1) for rr in(.9,.8,.7,.5,1/2.7)})
-    # Streuung des Sterbealters
-    for a in(50,65):
-        S=1;q=[]
-        for x in range(a,121):
-            d=S*(1-math.exp(-h[x]));q.append((x+.5,d));S-=d
-        cum=0;out={}
-        for x,d in q:
-            for p in(.1,.25,.5,.75,.9):
-                if cum<p<=cum+d: out[p]=x
-            cum+=d
-        print('Sterbealter ab',a,out)
-    print('Risikoalter gegen verlorene Jahre mit 50: RR',{rr:(round(math.log(rr)/b,1),round(10*math.log(rr),1),round(life(h,50)-life(h,50,rr),1)) for rr in(1.1,1.2,1.35,1.5,2,2.7)})
-    print('dasselbe mit 70',{rr:(round(math.log(rr)/b,1),round(life(h,70)-life(h,70,rr),1)) for rr in(1.35,2,2.7)})
+    for g in('DE','ES','SE','FR'):
+        h,e,top=table(g); print(g,'höchstes Tafelalter',top,'Restlebenszeit Modell/amtlich',{a:(round(life(h,a),1),e[a]) for a in(50,65,80)})
+    h,e,top=table(); G=lambda a,f:life(h,a,f)-life(h,a)
+    print('\nRR | ab 50 bleibt | ab 50 lässt nach | ab 65 bleibt | ab 65 lässt nach | nur 10 Jahre ab 50 (Monate)')
+    for rr in(.9,.8,.7,.5): print(rr,*(round(v,1) for v in(G(50,keep(rr)),G(50,fade(rr,50)),G(65,keep(rr)),G(65,fade(rr,65)),12*G(50,keep(rr,until=60)))),sep=' | ')
+    print('\nTote je 1000 in zehn Jahren, ohne / RR 0,8:',{a:tuple(round(1000*(1-math.exp(-sum(h[a:a+10])*r))) for r in(1,.8)) for a in(30,50,65,80)})
+    print('Start später, heute 50, RR 0,8, bleibt:',{s:round(G(50,keep(.8,s)),1) for s in(50,60,70,80)},'lässt nach:',{s:round(G(50,fade(.8,50,begin=s)),2) for s in(50,60,70)})
+    print('Halbe Verzerrung (RR 0,8 wird 0,89): bleibt',round(G(50,keep(.8**.5)),1),'lässt nach',round(G(50,fade(.8**.5,50)),1))
+    print('Überlebt den gleichen Menschen, von 100, RR 0,8 ab 50: bleibt',round(100*outlive(h,50,keep(.8)),1),'lässt nach',round(100*outlive(h,50,fade(.8,50)),1),'nur zehn Jahre',round(100*outlive(h,50,keep(.8,until=60)),1))
+    d=[];S=1.0
+    for x in range(50,END): p=S*(1-math.exp(-h[x])); d.append((x+.5,p)); S-=p
+    T=sum(p for _,p in d); print('Mittlerer Abstand zweier gleicher 50-Jähriger: %.1f Jahre'%(sum(p*q*abs(a-b) for a,p in d for b,q in d)/T/T))
+    xs=list(range(40,85)); ys=[math.log(h[x]) for x in xs]; mx,my=sum(xs)/len(xs),sum(ys)/len(ys); b=sum((x-mx)*(y-my) for x,y in zip(xs,ys))/sum((x-mx)**2 for x in xs)
+    print('Anstieg des Risikos je Lebensjahr %.1f %%, Verdopplung alle %.1f Jahre'%(100*(math.exp(b)-1),math.log(2)/b))
+    print('Risiko 35 % höher: mit 50',round(-G(50,keep(1.35)),1),'mit 70',round(-G(70,keep(1.35)),1),'verlorene Jahre')
+    print('\nStudie gegen Leben, RR 0,9 ab 65: Tage innerhalb von fünf Jahren',round(365.25*(life(h,65,keep(.9),70)-life(h,65,upto=70)),1),'lebenslang Jahre',round(G(65,keep(.9)),1))
+    # Reste nach dem Aufhören: Schutz halbiert sich alle zehn Jahre. Zeigt, wie stark „früh gegen spät“ von der Annahme abhängt.
+    rest=lambda x:.8 if 40<=x<60 else .8**(.5**((x-60)/10)) if x>=60 else 1
+    print('RR 0,8, gerechnet ab 40: nur 40 bis 60, Wirkung endet sofort',round(G(40,keep(.8,40,60)),1),'Rest halbiert sich alle 10 Jahre',round(G(40,rest),1),'ab 60 bis zum Ende',round(G(40,keep(.8,60)),1))
