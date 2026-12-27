@@ -1,0 +1,23 @@
+id: jumping-hip-bone
+topic: optimal-training
+short:
+  de: Hüpfen für die Hüfte
+  en: Jumping for the hip
+  es: Saltar para la cadera
+statement:
+  de: Kleine Sprünge stärken bei Frauen vor den Wechseljahren den Hüftknochen etwas. Im direkten Vergleich half dieselbe Übung Frauen nach den Wechseljahren nicht.
+  en: Small jumps slightly strengthen the hip bone in women before menopause. In a direct comparison, the same exercise did not help women after menopause.
+  es: Los saltos pequeños refuerzan un poco el hueso de la cadera en mujeres antes de la menopausia. En una comparación directa, el mismo ejercicio no ayudó a mujeres después de la menopausia.
+certainty: low
+direction: mixed
+basis: causal
+sources:
+- zhao-2014
+- bassey-1998
+caveat:
+  de: Gemessen wurde die Knochendichte, keine Brüche. Neuere Versuche nach den Wechseljahren kommen zu gemischten Ergebnissen.
+  en: Bone density was measured, not fractures. Newer trials after menopause give mixed results.
+  es: Se midió la densidad ósea, no las fracturas. Los ensayos más recientes después de la menopausia dan resultados dispares.
+rationale: '24981245: Schenkelhals +0,017 g/cm², 6 Studien. 9844097: prämenopausal +2,8 % nach 5 Monaten, postmenopausal kein Unterschied (n = 123). 31498922 und 42578477 teils positiv.'
+status: reviewed
+updated: '2026-12-27'

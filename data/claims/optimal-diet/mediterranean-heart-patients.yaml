@@ -1,0 +1,23 @@
+id: mediterranean-heart-patients
+topic: optimal-diet
+short:
+  de: Mittelmeerkost gegen fettarme Kost
+  en: Mediterranean versus low-fat diet
+  es: Dieta mediterránea frente a baja en grasa
+statement:
+  de: In einem spanischen Versuch mit 1.002 Herzkranken hatten in sieben Jahren 17 von 100 mit Mittelmeerkost ein weiteres schweres Herz-Kreislauf-Ereignis, mit fettarmer Kost 22 von 100.
+  en: In a Spanish trial of 1,002 people with heart disease, 17 in 100 on a Mediterranean diet had another major cardiovascular event within seven years, compared with 22 in 100 on a low-fat diet.
+  es: En un ensayo español con 1002 personas con enfermedad cardíaca, 17 de cada 100 con dieta mediterránea tuvieron otro episodio cardiovascular grave en siete años, frente a 22 de cada 100 con dieta baja en grasa.
+certainty: moderate
+direction: benefit
+basis: causal
+sources:
+- delgado-lista-2022
+- estruch-2018
+caveat:
+  de: Eine einzige Klinik, über 80 % Männer. Bei den 175 Frauen fand sich kein Unterschied. Stiftungen der Olivenölbranche zahlten mit.
+  en: A single clinic, more than 80% men. Among the 175 women there was no difference. Olive oil foundations co-funded the study.
+  es: Un solo centro y más del 80 % hombres. Entre las 175 mujeres no hubo diferencia. Fundaciones del aceite de oliva cofinanciaron el estudio.
+rationale: 'CORDIOPREV: 87/502 gegen 111/500, HR 0,72 bis 0,75. PREDIMED (Neufassung 2018) in derselben Richtung bei hohem Risiko: 3,4 bis 3,8 gegen 4,4 %.'
+status: reviewed
+updated: '2026-12-27'

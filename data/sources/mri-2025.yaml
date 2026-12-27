@@ -1,0 +1,11 @@
+id: mri-2025
+title: Bundeslebensmittelschlüssel, Version 4.0
+authors: Max Rubner-Institut
+year: 2025
+type: other-human
+doi: 10.25826/Data20251217-134202-0
+url: https://blsdb.de/download
+checked:
+  level: fulltext
+  date: '2026-12-27'
+note: Nährwertdatenbank, Lizenz CC BY 4.0. Eigene Berechnung in research/topics/optimal-diet/analysis.

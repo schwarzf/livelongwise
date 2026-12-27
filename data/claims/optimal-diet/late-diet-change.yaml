@@ -1,0 +1,22 @@
+id: late-diet-change
+topic: optimal-diet
+short:
+  de: Später umstellen
+  en: Changing your diet later
+  es: Cambiar la alimentación más tarde
+statement:
+  de: Wer seine Ernährung über zwölf Jahre deutlich verbesserte, starb in den Jahren danach seltener als Menschen, die alles beim Alten ließen, je nach Bewertung um 9 bis 16 %.
+  en: People who clearly improved their diet over twelve years were less likely to die in the years that followed than people who changed nothing, by 9 to 16% depending on the score used.
+  es: Quienes mejoraron claramente su alimentación durante doce años murieron menos en los años siguientes que quienes no cambiaron nada, entre un 9 y un 16 % según la escala utilizada.
+certainty: low
+direction: benefit
+basis: association
+sources:
+- sotos-prieto-2017
+caveat:
+  de: Beobachtung an US-Fachkräften im Gesundheitswesen. Wer sich besser ernährt, ändert oft auch anderes. Lebensjahre nennt die Studie nicht.
+  en: Observational data from US health professionals. People who eat better often change other things too. The study gives no figure in years of life.
+  es: Observación en profesionales sanitarios de EE. UU. Quien come mejor suele cambiar también otras cosas. El estudio no da cifras en años de vida.
+rationale: HR 0,91 (0,85 bis 0,97) AHEI, 0,84 (0,78 bis 0,91) aMED, 0,89 DASH, größte Verbesserung gegen stabil.
+status: reviewed
+updated: '2026-12-27'

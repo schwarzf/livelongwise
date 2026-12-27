@@ -614,3 +614,13 @@
   area: prevention
   priority: 1
   status: synthesized
+- id: optimal-diet
+  title: { de: "Die beste Ernährung auf Dauer", en: "The best diet for life" }
+  area: lifestyle
+  priority: 1
+  status: published
+- id: optimal-training
+  title: { de: "Der beste Trainingsplan nach Alter", en: "The best training plan by age" }
+  area: lifestyle
+  priority: 1
+  status: published

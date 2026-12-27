@@ -1,0 +1,22 @@
+id: fasting-versus-less-food
+topic: optimal-diet
+short:
+  de: Intervallfasten beim Abnehmen
+  en: Intermittent fasting for weight loss
+  es: Ayuno intermitente para adelgazar
+statement:
+  de: Mit Intervallfasten nehmen Menschen mit Übergewicht im Schnitt etwa genauso viel ab wie mit üblicher Ernährungsberatung.
+  en: On average, people with overweight lose about as much with intermittent fasting as with standard dietary advice.
+  es: De media, las personas con sobrepeso adelgazan con el ayuno intermitente más o menos lo mismo que con el consejo dietético habitual.
+certainty: low
+direction: mixed
+basis: causal
+sources:
+- garegnani-2026
+caveat:
+  de: Die 21 Versuche waren kurz und klein, und einzelne sahen einen Vorteil. Nichts für Menschen mit einer Essstörung, in der Schwangerschaft oder mit Diabetesmedikamenten ohne ärztliche Begleitung.
+  en: The 21 trials were short and small, and some saw an advantage. Not for people with an eating disorder, during pregnancy, or on diabetes medication without medical supervision.
+  es: Los 21 ensayos fueron cortos y pequeños, y algunos vieron una ventaja. No es adecuado con un trastorno alimentario, en el embarazo ni con medicación para la diabetes sin supervisión médica.
+rationale: 'Cochrane: MD −0,33 Prozentpunkte (−0,92 bis 0,26), niedrige Sicherheit. Gegenbeispiel 40163873: 2,9 kg Vorteil für 4:3 nach zwölf Monaten.'
+status: reviewed
+updated: '2026-12-27'

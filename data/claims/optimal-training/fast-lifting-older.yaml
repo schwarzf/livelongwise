@@ -1,0 +1,22 @@
+id: fast-lifting-older
+topic: optimal-training
+short:
+  de: Zügig heben ab 65
+  en: Lifting quickly after 65
+  es: Levantar con rapidez desde los 65
+statement:
+  de: Wer Gewichte zügig hebt und langsam senkt, verbessert im Alter Aufstehen, Gehen und Treppensteigen etwas mehr als mit langsamem Krafttraining.
+  en: Older people who lift weights quickly and lower them slowly improve getting up, walking and climbing stairs a little more than with slow strength training.
+  es: Las personas mayores que levantan el peso con rapidez y lo bajan despacio mejoran algo más al levantarse, caminar y subir escaleras que con la fuerza lenta.
+certainty: low
+direction: benefit
+basis: causal
+sources:
+- balachandran-2022
+caveat:
+  de: 20 kleine Versuche mit 566 Menschen, niedrige Sicherheit. Erst nach einer Lernphase und mit mittlerem Gewicht, zügig, aber nicht ruckartig.
+  en: 20 small trials with 566 people, low certainty. Only after a learning phase and with a medium weight, quickly but without jerking.
+  es: 20 ensayos pequeños con 566 personas, certeza baja. Solo tras una fase de aprendizaje y con peso medio, rápido pero sin tirones.
+rationale: SMD 0,30 (0,05 bis 0,54), 13 RCTs, niedrige Sicherheit.
+status: reviewed
+updated: '2026-12-27'

@@ -1,0 +1,22 @@
+id: weight-loss-over-70
+topic: optimal-diet
+short:
+  de: Viel Gewicht verlieren ab 70
+  en: Losing a lot of weight after 70
+  es: Perder mucho peso a partir de los 70
+statement:
+  de: Unter anfangs gesunden Menschen um 75 starben in gut vier Jahren 30 von 100 Männern, die über 10 % ihres Gewichts verloren hatten. Bei stabilem Gewicht waren es 8. Bei Frauen war der Unterschied kleiner.
+  en: Among initially healthy people aged around 75, 30 in 100 men who had lost more than 10% of their weight died within just over four years. With stable weight it was 8. In women the gap was smaller.
+  es: Entre personas inicialmente sanas de unos 75 años, 30 de cada 100 hombres que habían perdido más del 10 % de su peso murieron en algo más de cuatro años. Con peso estable fueron 8. En las mujeres la diferencia fue menor.
+certainty: low
+direction: harm
+basis: association
+sources:
+- hussain-2023
+caveat:
+  de: Beobachtung. Die Studie unterscheidet nicht zwischen gewolltem und ungewolltem Verlust. Oft steckt eine Krankheit dahinter, die auch das Gewicht kostet.
+  en: Observational. The study does not separate intended from unintended loss. Often an illness is behind it that also causes the weight loss.
+  es: Observación. El estudio no distingue entre pérdida voluntaria e involuntaria. A menudo hay detrás una enfermedad que también causa la pérdida de peso.
+rationale: 16.523 Teilnehmende, Mittel 75 Jahre. Männer 55/183 (30,1 %) gegen 484/5750 (8,4 %), HR 3,89. Frauen HR 2,14.
+status: reviewed
+updated: '2026-12-27'

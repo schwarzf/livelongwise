@@ -1,0 +1,22 @@
+id: long-run-spike
+topic: optimal-training
+short:
+  de: Ein viel zu langer Lauf
+  en: One run that is far too long
+  es: Una carrera demasiado larga
+statement:
+  de: Läufe, die mehr als 10 % länger waren als der längste der letzten 30 Tage, gingen mit deutlich mehr Verletzungen einher. Beim Verdoppeln war das Risiko gut zweimal so hoch.
+  en: Runs more than 10% longer than the longest of the past 30 days came with clearly more injuries. When the distance was more than doubled, the risk was over twice as high.
+  es: Las carreras más de un 10 % más largas que la más larga de los últimos 30 días se asociaron con bastantes más lesiones. Al superar el doble de distancia, el riesgo fue más de dos veces mayor.
+certainty: low
+direction: harm
+basis: association
+sources:
+- schuster-brandt-frandsen-2025
+caveat:
+  de: Beobachtung an 5.205 Läuferinnen und Läufern mit Sportuhr. Der Vergleich von Woche zu Woche sagte dagegen nichts über Verletzungen aus.
+  en: Observational data from 5,205 runners with sports watches. Comparing week to week, by contrast, said nothing about injuries.
+  es: Observación de 5205 corredores con reloj deportivo. En cambio, comparar una semana con otra no decía nada sobre las lesiones.
+rationale: '40623829: HRR 1,64 (kleine), 1,52 (mittlere), 2,28 (große Sprünge, über 100 %).'
+status: reviewed
+updated: '2026-12-27'

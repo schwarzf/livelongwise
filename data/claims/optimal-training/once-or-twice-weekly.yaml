@@ -1,0 +1,27 @@
+id: once-or-twice-weekly
+topic: optimal-training
+short:
+  de: Einmal oder zweimal Kraft ab 65
+  en: Strength once or twice a week after 65
+  es: Fuerza una o dos veces por semana desde los 65
+question:
+  de: Macht Krafttraining auch mit nur einem Termin pro Woche stärker?
+  en: Does strength training just once a week make you stronger?
+  es: ¿Entrenar fuerza solo una vez por semana aumenta la fuerza?
+statement:
+  de: In einem kleinen Versuch mit 65- bis 79-Jährigen brachte Krafttraining einmal pro Woche nach 24 Wochen 37 % mehr Kraft, zweimal 42 % und dreimal 40 %. Der Unterschied war nicht gesichert.
+  en: In a small trial of people aged 65 to 79, strength training once a week added 37% more strength after 24 weeks, twice 42% and three times 40%. The difference was not statistically reliable.
+  es: En un pequeño ensayo con personas de 65 a 79 años, entrenar fuerza una vez por semana dio un 37 % más de fuerza tras 24 semanas, dos veces un 42 % y tres veces un 40 %. La diferencia no fue concluyente.
+certainty: low
+direction: benefit
+basis: causal
+sources:
+- taaffe-1999
+- currier-2026
+caveat:
+  de: Nur 46 Menschen und schwere Gewichte an Geräten. Leitlinien raten zu mindestens zwei Einheiten, vor allem für den Muskelerhalt im Alter.
+  en: Only 46 people, using heavy weights on machines. Guidelines advise at least two sessions, above all to keep muscle in later life.
+  es: Solo 46 personas, con pesos altos en máquinas. Las guías aconsejan al menos dos sesiones, sobre todo para conservar músculo en la vejez.
+rationale: '10522954: 37,0/41,9/39,7 % gegen 3,9 % Kontrolle. 17062657 (18 Personen) gleiche Richtung. ACSM 2026: mindestens zwei Einheiten.'
+status: reviewed
+updated: '2026-12-27'

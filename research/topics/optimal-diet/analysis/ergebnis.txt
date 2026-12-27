@@ -1,0 +1,52 @@
+Haferflocken            C133000 Hafer Flocken
+Vollkornbrot            B101000 Vollkornbrot
+Vollkornnudeln          E510000 Vollkornteigwaren eifrei, roh
+Naturreis               C351000 Reis unpoliert, roh
+Kartoffeln              K110100 Kartoffel geschält, roh
+Linsen, trocken         H725100 Linse reif
+Kichererbsen, gekocht   G770432 Kichererbse reif, gekocht
+Erbsen, Tiefkühl        G760200 Erbse grün, tiefgefroren
+Tofu                    H861000 Tofu
+Walnüsse                H120100 Walnuss
+Mandeln                 H210100 Mandel süß
+Sonnenblumenkerne       H430100 Sonnenblumenkern
+Leinsamen, geschrotet   H410400 Leinsamen geschrotet
+Äpfel                   F110100 Apfel roh
+Birnen                  F130100 Birne roh
+Himbeeren               F302100 Himbeere roh
+Bananen                 F503100 Banane roh
+Orangen                 F603100 Orange roh
+Karotten                G620100 Karotte/Möhre, roh
+Paprika                 G543100 Gemüsepaprika rot, roh
+Tomaten                 G561100 Tomate roh
+Zwiebeln                G480100 Speisezwiebel roh
+Brokkoli                G312100 Broccoli roh
+Spinat, Tiefkühl        G211200 Spinat tiefgefroren
+Grünkohl, Tiefkühl      G322200 Grünkohl tiefgefroren
+Champignons             K701100 Champignon roh
+Rapsöl                  Q180000 Rapsöl/Rüböl
+Olivenöl                Q120000 Olivenöl
+Margarine               Q400000 Pflanzenmargarine Vollfett, angereichert mit Vitaminen
+Milch 1,5 %             M113200 H-Milch fettarm, 1,5 % Fett, ultrahocherhitzt
+Joghurt                 M141300 Joghurt mild, mind. 3,5 % Fett
+Magerquark              M713200 Speisequark Viertelfettstufe, 10 % Fett i. Tr.
+Emmentaler              M304600 Emmentaler mind. 45 % Fett i. Tr.
+Sojadrink               H841100 Sojadrink ungesüßt
+Kabeljau                T204100 Dorsch/Kabeljau, roh
+Hering                  T102100 Hering roh
+Eier                    E111100 Hühnerei roh
+Hähnchen                V416100 Hähnchen Brustfilet, roh
+Zartbitterschokolade    S560000 Zartbitter-/Halbbitterschokolade
+Jodsalz                 R114000 Speisesalz jodiert/Jodsalz
+fleischarm {'ENERCC': 1994.7, 'PROT625': 82.0, 'FAT': 76.5, 'FASAT': 18.4, 'CHO': 216.5, 'FIBT': 49.4, 'CA': 949.6, 'MG': 511.6, 'FE': 15.4, 'ZN': 13.2, 'ID': 151.1, 'VITB12': 5.5, 'RIBF': 1.4, 'FOL': 434.6, 'VITC': 234.0, 'NACL': 4.2, 'F18:3CN3': 4.4, 'F20:5CN3': 0.2, 'F22:6CN3': 0.3, 'VITD': 3.8, 'K': 3719.6}
+  % Energie: Eiweiß 16 Fett 35 gesättigt 8.3 KH 43
+  Obst+Gemüse g/Tag 534
+   Jod [(40.4, 'Jodsalz'), (38.4, 'Kabeljau'), (20.8, 'Milch 1,5 %'), (11.2, 'Eier'), (8.4, 'Hering'), (5.7, 'Magerquark')]
+   Kalzium [(290.8, 'Milch 1,5 %'), (248.4, 'Emmentaler'), (71.0, 'Joghurt'), (42.9, 'Magerquark'), (32.1, 'Spinat, Tiefkühl'), (30.2, 'Vollkornbrot')]
+   Eisen [(2.7, 'Haferflocken'), (2.2, 'Vollkornbrot'), (1.4, 'Linsen, trocken'), (1.2, 'Vollkornnudeln'), (0.9, 'Zartbitterschokolade'), (0.7, 'Naturreis')]
+pflanzlich {'ENERCC': 2042.4, 'PROT625': 82.0, 'FAT': 78.1, 'FASAT': 11.1, 'CHO': 217.1, 'FIBT': 67.7, 'CA': 1054.7, 'MG': 642.6, 'FE': 21.0, 'ZN': 14.1, 'ID': 73.0, 'VITB12': 0.0, 'RIBF': 1.0, 'FOL': 523.0, 'VITC': 269.1, 'NACL': 3.9, 'F18:3CN3': 6.2, 'F20:5CN3': 0.0, 'F22:6CN3': 0.0, 'VITD': 0.5, 'K': 4052.9}
+  % Energie: Eiweiß 16 Fett 34 gesättigt 4.9 KH 43
+  Obst+Gemüse g/Tag 563
+   Jod [(40.4, 'Jodsalz'), (3.9, 'Tofu'), (3.3, 'Sojadrink'), (2.4, 'Kartoffeln'), (2.3, 'Linsen, trocken'), (2.3, 'Himbeeren')]
+   Kalzium [(118.9, 'Tofu'), (90.0, 'Grünkohl, Tiefkühl'), (65.5, 'Sojadrink'), (32.1, 'Spinat, Tiefkühl'), (30.2, 'Vollkornbrot'), (26.4, 'Haferflocken')]
+   Eisen [(2.8, 'Linsen, trocken'), (2.7, 'Haferflocken'), (2.2, 'Vollkornbrot'), (1.9, 'Sojadrink'), (1.8, 'Tofu'), (1.2, 'Vollkornnudeln')]

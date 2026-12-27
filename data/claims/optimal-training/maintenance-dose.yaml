@@ -1,0 +1,22 @@
+id: maintenance-dose
+topic: optimal-training
+short:
+  de: Weniger reicht zum Halten
+  en: Less is enough to maintain
+  es: Para mantener basta menos
+statement:
+  de: 'In vollen Wochen reicht wenig: Einmal Kraft pro Woche mit gewohntem Gewicht hielt bei Jüngeren die Kraft bis zu 32 Wochen, zwei kurze Ausdauereinheiten hielten die Ausdauer bis zu 15 Wochen.'
+  en: In busy weeks a little is enough. One strength session a week at the usual weight kept younger people's strength for up to 32 weeks, and two short endurance sessions kept endurance for up to 15 weeks.
+  es: En semanas llenas basta con poco. Una sesión semanal de fuerza con el peso habitual mantuvo la fuerza de personas jóvenes hasta 32 semanas, y dos sesiones cortas de resistencia mantuvieron la resistencia hasta 15 semanas.
+certainty: low
+direction: benefit
+basis: causal
+sources:
+- spiering-2021
+caveat:
+  de: Eine erzählende Übersicht, keine systematische. Es klappt nur, wenn du dich so anstrengst wie sonst. Ab 60 brauchst du für die Muskelmasse eher zwei Krafttermine.
+  en: A narrative review, not a systematic one. It only works if you train as hard as usual. From 60 you probably need two strength sessions to keep muscle mass.
+  es: Una revisión narrativa, no sistemática. Solo funciona si te esfuerzas como siempre. Desde los 60 probablemente hacen falta dos sesiones de fuerza para conservar la masa muscular.
+rationale: '33629972, narrative Übersicht. 21131862: bei Älteren hielt ein Drittel die Muskelgröße nicht.'
+status: reviewed
+updated: '2026-12-27'

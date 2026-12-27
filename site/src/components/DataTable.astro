@@ -1,0 +1,10 @@
+---
+// Schlichte Tabelle mit Zeilenkopf. Höchstens drei Spalten, damit sie ohne Scrollen aufs Handy passt.
+interface Props { title: string; head: string[]; rows: string[][] }
+const { title, head, rows } = Astro.props;
+---
+<table class="data">
+  <caption>{title}</caption>
+  <thead><tr>{head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+  <tbody>{rows.map(([first, ...rest]) => <tr><th scope="row">{first}</th>{rest.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+</table>

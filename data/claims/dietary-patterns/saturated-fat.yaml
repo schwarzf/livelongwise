@@ -15,11 +15,11 @@ statement:
 certainty: moderate
 direction: benefit
 basis: causal
-sources: [hooper-2020]
+sources: [hooper-2020, steen-2026]
 caveat:
-  de: "Auf die Sterblichkeit zeigte sich kaum eine Wirkung. Gezeigt ist der Nutzen vor allem beim Ersatz durch mehrfach ungesättigte Fette oder Kohlenhydrate."
-  en: "There was little or no effect on deaths. The benefit is mainly shown when saturated fat is replaced with polyunsaturated fat or carbohydrate."
-  es: "En las muertes se vio poco o ningún efecto. El beneficio se ha demostrado sobre todo al sustituirla por grasas poliinsaturadas o hidratos de carbono."
-rationale: "Cochrane, 15 RCTs, RR 0,83 (0,70 bis 0,98), GRADE moderat; Mortalität RR 0,96, nicht signifikant."
+  de: "Auf die Sterblichkeit zeigte sich kaum eine Wirkung. Gezeigt ist der Nutzen vor allem beim Ersatz durch mehrfach ungesättigte Fette oder Kohlenhydrate. Bei niedrigem Herzrisiko war er in fünf Jahren laut einer Auswertung von 2026 kaum messbar."
+  en: "There was little or no effect on deaths. The benefit is mainly shown when saturated fat is replaced with polyunsaturated fat or carbohydrate. At low cardiovascular risk it was barely measurable within five years, according to a 2026 analysis."
+  es: "En las muertes se vio poco o ningún efecto. El beneficio se ha demostrado sobre todo al sustituirla por grasas poliinsaturadas o hidratos de carbono. Con riesgo cardíaco bajo apenas fue medible en cinco años, según un análisis de 2026."
+rationale: "Cochrane, 15 RCTs, RR 0,83 (0,70 bis 0,98), GRADE moderat; Mortalität RR 0,96, nicht signifikant. steen-2026 (17 RCTs, 66.337): bei niedrigem Risiko unter der Relevanzschwelle, bei hohem darüber; Ersatz durch PUFA: nicht tödlicher Infarkt RR 0,75."
 status: reviewed
-updated: "2026-12-26"
+updated: "2026-12-27"

@@ -1,0 +1,22 @@
+id: intervals-versus-steady
+topic: optimal-training
+short:
+  de: Intervalle oder gleichmäßiges Tempo
+  en: Intervals or a steady pace
+  es: Intervalos o ritmo constante
+statement:
+  de: Anstrengende Intervalle verbessern die Ausdauer vermutlich etwas stärker als gleichmäßiges, mittleres Tempo. Der Vorsprung ist klein.
+  en: Hard intervals probably improve endurance slightly more than a steady, moderate pace. The advantage is small.
+  es: Los intervalos intensos probablemente mejoran la resistencia algo más que un ritmo constante y moderado. La ventaja es pequeña.
+certainty: low
+direction: benefit
+basis: causal
+sources:
+- strauss-2026
+caveat:
+  de: Alle 58 Versuche liefen unter Aufsicht und mit Menschen bis 64. Todesfälle und Nebenwirkungen wurden nicht berichtet.
+  en: All 58 trials were supervised and included people up to 64. They did not report deaths or side effects.
+  es: Los 58 ensayos fueron supervisados y con personas de hasta 64 años. No informaron de muertes ni de efectos adversos.
+rationale: 'Cochrane 2026: VO2max MD 1,39 ml/min/kg (0,44 bis 2,34), 37 Studien, niedrige Sicherheit.'
+status: reviewed
+updated: '2026-12-27'

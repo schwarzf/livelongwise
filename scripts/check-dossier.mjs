@@ -1,7 +1,7 @@
 // Prüft Dossiers: Steht jedes wörtliche Zitat wirklich in der genannten Studie? Liest nur.
 // npm run dossier:check                       alle Dossiers in research/topics
 // npm run dossier:check -- pfad/dossier.md    einzelne Dateien
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const base = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi';
@@ -40,7 +40,7 @@ const load = async (db, ids) => {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const topics = new URL('../research/topics/', import.meta.url);
   const files = process.argv.slice(2);
-  if (!files.length) files.push(...readdirSync(topics).map((t) => new URL(`${t}/dossier.md`, topics)).filter((f) => existsSync(f)));
+  if (!files.length) files.push(...readdirSync(topics).flatMap((t) => readdirSync(new URL(`${t}/`, topics)).filter((f) => /^dossier.*\.md$/.test(f)).map((f) => new URL(`${t}/${f}`, topics))));
   const all = files.flatMap((file) => quotes(readFileSync(file, 'utf8')).map((q) => ({ ...q, file: String(file).split('/').slice(-2).join('/') })));
   const ids = [...new Set(all.map((q) => q.pmid))];
   const abstracts = new Map(); const pmc = new Map(); const alerts = [];

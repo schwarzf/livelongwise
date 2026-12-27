@@ -1,0 +1,22 @@
+id: strength-plus-endurance
+topic: optimal-training
+short:
+  de: Kraft und Ausdauer mischen
+  en: Mixing strength and endurance
+  es: Combinar fuerza y resistencia
+statement:
+  de: Wer die Trainingszeit halb auf Kraft und halb auf Ausdauer verteilte, verbesserte einen Herz-Risikowert in einem Jahr genauso wie mit reiner Ausdauer. Krafttraining allein veränderte ihn nicht erkennbar.
+  en: People who split their training time evenly between strength and endurance improved a heart risk score in one year as much as with endurance alone. Strength training on its own did not change it noticeably.
+  es: Quienes repartieron el tiempo a medias entre fuerza y resistencia mejoraron en un año un índice de riesgo cardíaco igual que con solo resistencia. El entrenamiento de fuerza por sí solo no lo cambió de forma apreciable.
+certainty: moderate
+direction: benefit
+basis: causal
+sources:
+- lee-2024b
+caveat:
+  de: 406 Menschen mit Übergewicht und erhöhtem Blutdruck, dreimal pro Woche 60 Minuten unter Aufsicht. Vor allem das Körperfett sank, Blutdruck und LDL nicht nachweisbar.
+  en: 406 people with overweight and raised blood pressure, 60 supervised minutes three times a week. Mainly body fat fell. Blood pressure and LDL did not change measurably.
+  es: 406 personas con sobrepeso y tensión elevada, 60 minutos supervisados tres veces por semana. Bajó sobre todo la grasa corporal. La tensión y el LDL no cambiaron de forma demostrable.
+rationale: 'CardioRACE (38233024): z-Wert −0,16 (−0,27 bis −0,04) kombiniert, −0,15 Ausdauer, −0,02 Kraft. Einzelstudie, Surrogat.'
+status: reviewed
+updated: '2026-12-27'

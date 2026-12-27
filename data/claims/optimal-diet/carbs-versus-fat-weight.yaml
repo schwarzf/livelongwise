@@ -1,0 +1,26 @@
+id: carbs-versus-fat-weight
+topic: optimal-diet
+short:
+  de: Low-Carb oder Low-Fat beim Abnehmen
+  en: Low-carb or low-fat for weight loss
+  es: Pocos carbohidratos o poca grasa para adelgazar
+question:
+  de: Nimmt man mit Low-Carb deutlich mehr ab als mit Low-Fat?
+  en: Do you lose much more weight on low-carb than on low-fat?
+  es: ¿Se adelgaza mucho más con pocos carbohidratos que con poca grasa?
+statement:
+  de: Fürs Abnehmen ist es ziemlich egal, ob du Kohlenhydrate oder Fett einsparst. Nach einem Jahr waren es im Versuch 6,0 gegen 5,3 Kilogramm, ein Unterschied, der auch Zufall sein kann.
+  en: For losing weight it makes little difference whether you cut carbohydrates or fat. After one year the trial found 6.0 versus 5.3 kilograms, a difference that could be chance.
+  es: Para adelgazar da bastante igual reducir los carbohidratos o la grasa. Al cabo de un año, el ensayo encontró 6,0 frente a 5,3 kilos, una diferencia que puede deberse al azar.
+certainty: moderate
+direction: none
+basis: causal
+sources:
+- gardner-2018
+caveat:
+  de: 609 Menschen mit Übergewicht, die beide Male viel Gemüse und wenig Zucker und Weißmehl essen sollten. Über Herzinfarkte oder Lebensdauer sagt der Versuch nichts.
+  en: 609 people with overweight, both groups told to eat plenty of vegetables and little sugar or refined flour. The trial says nothing about heart attacks or lifespan.
+  es: 609 personas con sobrepeso; ambos grupos debían comer mucha verdura y poco azúcar y harina refinada. El ensayo no dice nada sobre infartos ni duración de la vida.
+rationale: DIETFITS, RCT, Differenz 0,7 kg (−0,2 bis 1,6).
+status: reviewed
+updated: '2026-12-27'

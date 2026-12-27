@@ -1,0 +1,22 @@
+id: first-vegetables
+topic: optimal-diet
+short:
+  de: Die ersten 100 Gramm Gemüse
+  en: The first 100 grams of vegetables
+  es: Los primeros 100 gramos de verdura
+statement:
+  de: Wer täglich 100 Gramm Gemüse isst statt gar keins, hat ein rund 20 % niedrigeres Risiko für einen Schlaganfall durch ein verstopftes Gefäß. Die nächsten 100 Gramm gehen nur noch mit knapp 3 % weniger einher.
+  en: People who eat 100 grams of vegetables a day rather than none have a roughly 20% lower risk of a stroke caused by a blocked vessel. The next 100 grams come with only about 3% less.
+  es: Quienes comen 100 gramos de verdura al día en lugar de nada tienen un riesgo alrededor de un 20 % menor de ictus por obstrucción de un vaso. Los siguientes 100 gramos se asocian con apenas un 3 % menos.
+certainty: moderate
+direction: benefit
+basis: association
+sources:
+- stanaway-2022
+caveat:
+  de: Beobachtung. Menschen, die viel Gemüse essen, leben oft auch sonst gesünder. Am günstigsten lag der Bereich um 300 bis 370 Gramm am Tag.
+  en: Observational. People who eat a lot of vegetables often live more healthily in other ways too. The most favourable range was around 300 to 370 grams a day.
+  es: Observación. Quienes comen mucha verdura suelen llevar una vida más sana también en lo demás. El rango más favorable fue de unos 300 a 370 gramos al día.
+rationale: Burden of Proof, drei von fünf Sternen für ischämischen Schlaganfall. 19,8 % bei 100 g gegen 0 g, weitere 2,8 % bei 200 g (Volltext, geprüftes Zitat im Dossier).
+status: reviewed
+updated: '2026-12-27'

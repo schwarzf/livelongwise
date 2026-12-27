@@ -1,0 +1,22 @@
+id: wholegrain-90-grams
+topic: optimal-diet
+short:
+  de: 90 Gramm Vollkorn am Tag
+  en: 90 grams of whole grains a day
+  es: 90 gramos de cereales integrales al día
+statement:
+  de: Je 90 Gramm Vollkorn am Tag, etwa zwei Scheiben Brot und eine Schale Haferflocken, ist das Sterberisiko in Beobachtungsstudien rund 17 % niedriger.
+  en: For every 90 grams of whole grains a day, about two slices of bread and a bowl of oats, the risk of dying is roughly 17% lower in observational studies.
+  es: Por cada 90 gramos de cereales integrales al día, unas dos rebanadas de pan y un bol de avena, el riesgo de muerte es alrededor de un 17 % menor en estudios de observación.
+certainty: moderate
+direction: benefit
+basis: association
+sources:
+- aune-2016b
+caveat:
+  de: Beobachtung. Ein Versuch, der Vollkorn an Herzinfarkten oder Todesfällen gemessen hätte, fehlt.
+  en: Observational. There is no trial that measured whole grains against heart attacks or deaths.
+  es: Observación. Falta un ensayo que haya medido el efecto de los cereales integrales sobre infartos o muertes.
+rationale: RR 0,83 (0,77 bis 0,90), 11 Studien, I² 83 %. Rückgang bis 210 bis 225 g. Burden of Proof 2024 (38741117) nur zwei Sterne.
+status: reviewed
+updated: '2026-12-27'

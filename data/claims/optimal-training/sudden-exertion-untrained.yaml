@@ -1,0 +1,23 @@
+id: sudden-exertion-untrained
+topic: optimal-training
+short:
+  de: Aus dem Stand voll belasten
+  en: Going all out from a standing start
+  es: Esfuerzo máximo sin preparación
+statement:
+  de: Während und kurz nach harter Anstrengung ist das Risiko für einen plötzlichen Herztod vorübergehend erhöht, am stärksten bei Untrainierten. Für den einzelnen Termin bleibt es sehr klein, in einer Studie mit US-Ärzten etwa 1 Fall auf 1,5 Millionen.
+  en: During and shortly after hard exertion the risk of sudden cardiac death is raised for a while, most of all in untrained people. For any single session it stays very small, about 1 case in 1.5 million in a study of US doctors.
+  es: Durante un esfuerzo intenso y poco después, el riesgo de muerte súbita cardíaca aumenta por un tiempo, sobre todo en personas sin entrenar. En cada sesión sigue siendo muy bajo, cerca de 1 caso por 1,5 millones en un estudio con médicos de EE. UU.
+certainty: low
+direction: harm
+basis: association
+sources:
+- vikstrom-2026
+- albert-2000
+caveat:
+  de: Untersucht wurden nur Männer. Wer regelmäßig trainiert, hat bei Anstrengung ein deutlich kleineres Risiko, deshalb der langsame Einstieg.
+  en: Only men were studied. People who train regularly have a much smaller risk during exertion, which is why we suggest a slow start.
+  es: Solo se estudió a hombres. Quien entrena con regularidad tiene un riesgo mucho menor al esforzarse, por eso proponemos empezar despacio.
+rationale: '41704676: RR 43,6, Untrainierte 107,7. 11070099: RR 16,9, absolut 1 je 1,51 Mio. Episoden, Trend mit Gewohnheit p = 0,006.'
+status: reviewed
+updated: '2026-12-27'

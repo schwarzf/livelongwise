@@ -17,7 +17,7 @@ const outline = (body) => [...body.matchAll(/^#{2,3} |<([A-Z]\w+)(?:\s+(?:id|nam
 
 /** Fließtext ohne Bausteine, Tabellen und Verweise, als Liste von Sätzen. */
 const sentences = (body) => body
-  .replace(/<(Bars|Scale|TypeTest|MythQuiz|Drawing)\b[\s\S]*?\/>/g, '')
+  .replace(/<(Bars|DataTable|Scale|TypeTest|MythQuiz|Drawing)\b[\s\S]*?\/>/g, '')
   .replace(/<[^>]+>/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_]/g, '')
   .split(/\n+/).filter((line) => line && !line.startsWith('#'))
   .flatMap((line) => line.split(/(?<=[.!?:])\s+(?=[\p{Lu}„“"«¿¡])/u))
@@ -29,6 +29,21 @@ test('Jeder Artikel hat in allen Sprachen denselben Aufbau, dieselben Aussagen u
     assert.equal(versions.length, languages.length, `${key} fehlt in einer Sprache`);
     for (const v of versions) assert.deepEqual(outline(v.body), outline(versions[0].body), `${v.name} weicht von ${versions[0].name} ab`);
   }
+});
+
+/** Tabellen als Zeilen mit den Ziffern jeder Zelle, ohne Tausender- und Dezimalzeichen. */
+const tables = (body) => [...body.matchAll(/<DataTable[\s\S]*?rows=\{\[([\s\S]*?)\n\]\} \/>/g)]
+  .map((m) => m[1].trim().split('\n').map((row) => row.split("', '").map((cell) => cell.replace(/(\d)[.,](?=\d)/g, '$1').match(/\d+/g)?.join(' ') ?? '')));
+
+test('Tabellen nennen in allen Sprachen dieselben Zahlen', () => {
+  let found = 0;
+  for (const key of new Set(topics.map((a) => a.key))) {
+    const [first, ...others] = topics.filter((a) => a.key === key);
+    found += tables(first.body).length;
+    assert.equal(tables(first.body).length, first.body.match(/<DataTable /g)?.length ?? 0, `${first.name}: Tabelle nicht lesbar`);
+    for (const v of others) assert.deepEqual(tables(v.body), tables(first.body), `${v.name} weicht von ${first.name} ab`);
+  }
+  assert.ok(found > 0);
 });
 
 test('Jeder Artikel hat genau einen ersten Schritt, und er steht vor den Tipps', () => {

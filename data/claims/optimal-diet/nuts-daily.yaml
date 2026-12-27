@@ -1,0 +1,22 @@
+id: nuts-daily
+topic: optimal-diet
+short:
+  de: Eine Handvoll Nüsse am Tag
+  en: A handful of nuts a day
+  es: Un puñado de frutos secos al día
+statement:
+  de: Menschen, die täglich etwa 28 Gramm Nüsse essen, sterben in Beobachtungsstudien rund 22 % seltener früh. Bei Herz und Gefäßen flacht die Kurve schon ab etwa 15 Gramm ab.
+  en: In observational studies, people who eat about 28 grams of nuts a day have a roughly 22% lower risk of dying early. For heart and blood vessels the curve flattens from about 15 grams.
+  es: En estudios de observación, quienes comen unos 28 gramos de frutos secos al día tienen alrededor de un 22 % menos de riesgo de muerte prematura. Para el corazón y los vasos, la curva se aplana ya desde unos 15 gramos.
+certainty: moderate
+direction: benefit
+basis: association
+sources:
+- aune-2016
+caveat:
+  de: Zusammenhang, keine bewiesene Ursache. Erdnüsse schnitten ähnlich ab. Neuere Auswertungen sehen den Knick nicht alle.
+  en: An association, not a proven cause. Peanuts did similarly well. Not all newer analyses see the curve flattening.
+  es: Asociación, no causa demostrada. Los cacahuetes dieron resultados parecidos. No todos los análisis más recientes ven ese aplanamiento.
+rationale: RR 0,78 (0,72 bis 0,84) je 28 g/Tag, 15 Studien. Abflachung bei 15 g laut Volltext; 41350177 sieht linearen Verlauf.
+status: reviewed
+updated: '2026-12-27'

@@ -61,18 +61,18 @@ queue:
   - { topic: social-connection, title: "Einsamkeit: Was hilft, und warum regelmäßig wichtiger ist als viel" }
   - { topic: natural-experiments, title: "Fit mit 18, länger leben? Was Zwillinge darüber verraten" }
   - { topic: silent-inflammation, title: "Stille Entzündungen: Muss ich meinen CRP-Wert senken?" }
-  - { topic: healthy-eating-budget, title: "Ist gesund essen wirklich teurer?" }
+  - { topic: healthy-eating-budget, title: "Ist gesund essen wirklich teurer?" } # Vorarbeit: topics/optimal-diet/dossier-practice.md
   - { topic: trial-registry, title: "Was Anti-Aging-Studien wirklich messen" }
   - { topic: blood-lipids, title: "Cholesterin verstehen" }
   - { topic: retirement, title: "Macht der Ruhestand krank oder gesund?" }
-  - { topic: protein, title: "Mehr Eiweiß im Alter: Bringt das auch ohne Training etwas?" }
+  - { topic: protein, title: "Mehr Eiweiß im Alter: Bringt das auch ohne Training etwas?" } # Vorarbeit: topics/optimal-diet/dossier-macros.md
   - { topic: whole-body-mri, title: "Ganzkörper-MRT für Gesunde: Was findet man, und was passiert danach?" }
-  - { topic: balance-falls, title: "Stürze verhindern: Was wirklich schützt" }
+  - { topic: balance-falls, title: "Stürze verhindern: Was wirklich schützt" } # Vorarbeit: topics/optimal-training/dossier-age.md
   - { topic: caregiver-health, title: "Macht Pflegen krank, oder leben pflegende Angehörige länger?" }
   - { topic: mouse-to-human, title: "„Forscher drehen das Altern zurück“: Fünf Fragen für die nächste Schlagzeile" }
   - { topic: sweeteners, title: "Süßstoffe: besser oder schlechter als Zucker?" }
   - { topic: stress-mental-health, title: "Stress: Was hilft, und lebt man dann länger?" }
-  - { topic: zone2-vs-intervals, title: "Zone 2 oder Intervalle: Was bringt mehr, wenn die Zeit knapp ist?" }
+  - { topic: zone2-vs-intervals, title: "Zone 2 oder Intervalle: Was bringt mehr, wenn die Zeit knapp ist?" } # Vorarbeit: topics/optimal-training/dossier-endurance.md
   - { topic: oral-health, title: "Professionelle Zahnreinigung: Bringt sie etwas?" }
   - { topic: water-intake, title: "Muss ich wirklich zwei Liter am Tag trinken?" }
   - { topic: bone-health, title: "Starke Knochen: Warum Kalziumtabletten wenig bringen" }

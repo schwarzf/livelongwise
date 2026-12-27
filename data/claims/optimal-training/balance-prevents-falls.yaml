@@ -1,0 +1,27 @@
+id: balance-prevents-falls
+topic: optimal-training
+short:
+  de: Gleichgewicht gegen Stürze
+  en: Balance against falls
+  es: Equilibrio contra las caídas
+question:
+  de: Können Gleichgewichtsübungen Stürze verhindern?
+  en: Can balance exercises prevent falls?
+  es: ¿Pueden los ejercicios de equilibrio evitar caídas?
+statement:
+  de: Ab 65 senken Gleichgewichts- und Alltagsübungen die Zahl der Stürze um etwa ein Viertel. Für Spazierengehen, Tanzen oder Krafttraining allein ist das nicht gezeigt.
+  en: From 65, balance and everyday-movement exercises cut the number of falls by about a quarter. For walking, dancing or strength training alone this has not been shown.
+  es: A partir de los 65, los ejercicios de equilibrio y de movimientos cotidianos reducen las caídas en alrededor de una cuarta parte. Con caminar, bailar o la fuerza por sí solos no está demostrado.
+certainty: high
+direction: benefit
+basis: causal
+sources:
+- sherrington-2020
+- sherrington-2019
+caveat:
+  de: Es wirkt, solange man dabeibleibt. Programme mit mindestens drei Stunden pro Woche schnitten besser ab.
+  en: It works as long as you keep going. Programmes with at least three hours a week did better.
+  es: Funciona mientras se mantiene. Los programas de al menos tres horas semanales dieron mejores resultados.
+rationale: RaR 0,76 (0,70 bis 0,82), 39 Studien, hohe Sicherheit. Ab 3 h/Woche mit Gleichgewicht IRR 0,58.
+status: reviewed
+updated: '2026-12-27'
