@@ -1,5 +1,7 @@
-// Neue Forschung und Trends aus China, den USA und weltweit. Liest nur, ändert nichts.
-// npm run radar -- 14   (Zeitraum in Tagen)
+// Neue Forschung und Trends aus China, den USA und weltweit.
+// npm run radar -- 14          Zeitraum in Tagen, liest nur
+// npm run radar -- 14 --save   merkt sich die gezeigten Studien, damit am nächsten Tag nur neue erscheinen
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
 const base = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
@@ -7,7 +9,15 @@ const subject = '(longevity[ti] OR lifespan[ti] OR healthspan[ti] OR aging[ti] O
 // PubMed vergibt die Studienart [pt] oft erst Wochen später. Deshalb zusätzlich Wörter aus Titel und Zusammenfassung.
 const strong = '(meta-analysis[pt] OR systematic review[pt] OR randomized controlled trial[pt] OR cohort[ti] OR randomi*[tiab] OR trial[ti] OR meta-analysis[tiab])';
 const journals = (names) => `(${names.map((name) => `"${name}"[ta]`).join(' OR ')})`;
+// Für die Themen unserer Artikel zählen nur starke Studienarten, ohne Kinder, Tiere und bloße Studienpläne.
+const firm = '(meta-analysis[pt] OR meta-analysis[ti] OR systematic review[ti] OR randomized[ti] OR randomised[ti] OR guideline[pt]) NOT (child*[ti] OR adolescen*[ti] OR rats[ti] OR mice[ti] OR protocol[ti])';
+const own = (words) => `(${words.map((word) => `"${word}"[ti]`).join(' OR ')}) AND ${firm}`;
 export const searches = [
+  { name: 'Unsere Themen: Bewegung und Kraft', term: own(['physical activity', 'exercise', 'resistance training', 'strength training', 'walking', 'sedentary', 'falls', 'sarcopenia']) },
+  { name: 'Unsere Themen: Ernährung und Gewicht', term: own(['diet', 'dietary', 'vegan', 'vegetarian', 'plant-based', 'ultra-processed', 'fasting', 'protein intake', 'waist circumference', 'weight loss']) },
+  { name: 'Unsere Themen: Schlaf, Alkohol, Rauchen', term: own(['sleep', 'insomnia', 'alcohol', 'smoking', 'nicotine', 'vaping']) },
+  { name: 'Unsere Themen: Herz und Stoffwechsel', term: own(['blood pressure', 'hypertension', 'cholesterol', 'cardiovascular prevention', 'prediabetes', 'salt', 'sodium', 'potassium']) },
+  { name: 'Unsere Themen: Gehirn und Seele', term: own(['dementia', 'cognitive decline', 'loneliness', 'social isolation', 'stress', 'mindfulness', 'hearing aids', 'depressive symptoms']) },
   { name: 'Große Fachzeitschriften', term: `${journals(['N Engl J Med', 'Lancet', 'JAMA', 'BMJ', 'Nat Med', 'Ann Intern Med', 'JAMA Intern Med', 'Circulation', 'Eur Heart J', 'PLoS Med', 'JAMA Neurol', 'Lancet Neurol', 'Lancet Public Health', 'Br J Sports Med'])} AND (${subject} OR vaccin*[ti] OR cholesterol[ti] OR statin*[ti] OR obesity[ti] OR screening[ti]) AND (${strong} OR guideline[pt])` },
   { name: 'Alternsforschung, Fachzeitschriften', term: `${journals(['Nat Aging', 'Lancet Healthy Longev', 'Geroscience', 'Aging Cell', 'Age Ageing'])} AND ${strong}` },
   { name: 'Cochrane', term: `"Cochrane Database Syst Rev"[ta] AND (older[tiab] OR ageing[tiab] OR exercise[tiab] OR prevention[ti] OR mortality[tiab])` },
@@ -61,6 +71,14 @@ export const apis = [
   },
 ];
 
+/** Merkliste: je Zeile PMID und Tag. Nach 60 Tagen fällt ein Eintrag heraus, dann liegt er außerhalb jedes Zeitraums. */
+export const remember = (list, ids, today) => {
+  const oldest = new Date(Date.parse(today) - 60 * 864e5).toISOString().slice(0, 10);
+  const kept = new Map(list.split('\n').filter(Boolean).map((line) => line.split(' ')));
+  for (const id of ids) if (!kept.has(id)) kept.set(id, today);
+  return [...kept].filter(([, day]) => day >= oldest).map((entry) => `${entry.join(' ')}\n`).join('');
+};
+
 const plain = (s) => s.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 
 /** Titel eines RSS-Feeds, ohne den Titel des Feeds selbst. */
@@ -77,20 +95,31 @@ const get = async (url) => {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const days = Number(process.argv[2] ?? 14);
   if (!Number.isInteger(days) || days < 1) throw new Error('Zeitraum in Tagen angeben, zum Beispiel 14');
+  const file = new URL('../research/radar/seen.txt', import.meta.url);
+  const list = existsSync(file) ? readFileSync(file, 'utf8') : '';
+  const seen = new Set(list.split('\n').map((line) => line.split(' ')[0]));
+  const shown = [];
   for (const { name, term } of searches) {
     console.log(`\n## PubMed: ${name}, letzte ${days} Tage`);
     try {
-      const query = new URLSearchParams({ db: 'pubmed', retmode: 'json', retmax: '12', sort: 'relevance', datetype: 'edat', reldate: String(days), term });
+      const query = new URLSearchParams({ db: 'pubmed', retmode: 'json', retmax: '200', sort: 'relevance', datetype: 'edat', reldate: String(days), term });
       const found = (await (await get(`${base}/esearch.fcgi?${query}`)).json()).esearchresult;
       await wait(400);
-      console.log(`${found.count} Treffer`);
-      if (found.idlist.length) {
-        const { result } = await (await get(`${base}/esummary.fcgi?db=pubmed&retmode=json&id=${found.idlist.join(',')}`)).json();
-        for (const id of result.uids) console.log(`- ${id} ${result[id].source}: ${plain(result[id].title)}`);
+      const fresh = found.idlist.filter((id) => !seen.has(id));
+      const next = fresh.slice(0, 10);
+      console.log(`${found.count} Treffer, ${fresh.length} noch nicht gezeigt`);
+      if (next.length) {
+        const { result } = await (await get(`${base}/esummary.fcgi?db=pubmed&retmode=json&id=${next.join(',')}`)).json();
+        for (const id of result.uids) {
+          console.log(`- ${id} ${result[id].source}: ${plain(result[id].title)}`);
+          seen.add(id);
+          shown.push(id);
+        }
         await wait(400);
       }
     } catch (error) { console.log(`Nicht erreichbar: ${error.message}`); }
   }
+  if (process.argv.includes('--save')) writeFileSync(file, remember(list, shown, new Date().toISOString().slice(0, 10)));
   const attempt = async (name, load) => {
     try { return { name, list: await load() }; } catch (error) { return { name, error: error.message }; }
   };

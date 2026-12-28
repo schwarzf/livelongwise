@@ -11,3 +11,5 @@ Was die Forschung an Artikeln, Aussagen oder Thesen ändern würde, aber noch ni
 | klein | Demenz, Aussage `structured-lifestyle-cognition` | LatAm-FINGERS, zu spät registriert | 42442374 |
 | klein | Schlaf | 78 Minuten weniger Schlaf, 0,45 kg mehr in sechs Wochen | 42407080 |
 | klein | Krafttraining, Aussage `strength-training-bone` | auch zügiges Gehen könnte dem Knochen helfen, niedrige Sicherheit | 42716561 |
+| Thema | geplanter Artikel `blood-glucose` | Jede Trainingsart senkte bei Typ-2-Diabetes den Langzeitzucker, Sicherheit sehr niedrig | 43227232 |
+| Thema | geplanter Artikel `social-connection`, These zur Einsamkeit | kreative Gruppen verringern Einsamkeit etwas, Vorhersagebereich schließt null ein | 43227872 |

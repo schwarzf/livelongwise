@@ -9,17 +9,17 @@ question:
   en: "Does creatine give women extra muscle after menopause?"
   es: "¿Da la creatina más músculo a las mujeres tras la menopausia?"
 statement:
-  de: "Zusammen mit Krafttraining bringt Kreatin Frauen nach den Wechseljahren etwas mehr Muskelmasse, im Schnitt rund 0,4 Kilogramm."
-  en: "Combined with strength training, creatine gives women after menopause slightly more lean mass, about 0.4 kilograms on average."
-  es: "Junto con el entrenamiento de fuerza, la creatina aporta a las mujeres tras la menopausia algo más de masa magra, unos 0,4 kilos de media."
+  de: "Zusammen mit Krafttraining bringt Kreatin Frauen nach den Wechseljahren etwas mehr Muskelmasse, im Schnitt rund 0,4 Kilogramm. In fünf kleinen Studien kamen Menschen im mittleren und höheren Alter damit auch etwas besser vom Stuhl hoch."
+  en: "Combined with strength training, creatine gives women after menopause slightly more lean mass, about 0.4 kilograms on average. In five small trials, middle-aged and older people also got up from a chair a little better with it."
+  es: "Junto con el entrenamiento de fuerza, la creatina aporta a las mujeres tras la menopausia algo más de masa magra, unos 0,4 kilos de media. En cinco ensayos pequeños, personas de mediana edad y mayores también se levantaban algo mejor de la silla."
 certainty: low
 direction: benefit
 basis: causal
-sources: [naddafha-2026]
+sources: [naddafha-2026, yao-2026]
 caveat:
-  de: "Es gibt nur wenige Studien, und die Übersicht war nicht vorab angemeldet. Auf die Knochendichte wirkte Kreatin nicht."
-  en: "There are only a few trials, and the review was not registered in advance. Creatine had no effect on bone density."
-  es: "Hay pocos ensayos y la revisión no se registró previamente. La creatina no tuvo efecto en la densidad ósea."
-rationale: "7 RCTs, 608 Frauen, fettfreie Masse +0,37 kg, Vorhersageintervall schließt null ein."
+  de: "Es gibt nur wenige Studien, und die Übersicht war nicht vorab angemeldet. Auf die Knochendichte wirkte Kreatin nicht, und ob es Stürze verhindert, ist offen."
+  en: "There are only a few trials, and the review was not registered in advance. Creatine had no effect on bone density, and whether it prevents falls is unknown."
+  es: "Hay pocos ensayos y la revisión no se registró previamente. La creatina no tuvo efecto en la densidad ósea, y no se sabe si evita caídas."
+rationale: "7 RCTs, 608 Frauen, fettfreie Masse +0,37 kg, Vorhersageintervall schließt null ein. Yao 2026: Aufstehen vom Stuhl g 0,50 (0,09 bis 0,91), fünf RCTs, Gehen, Gleichgewicht und Stürze uneinheitlich."
 status: reviewed
-updated: "2026-12-26"
+updated: "2026-12-28"
