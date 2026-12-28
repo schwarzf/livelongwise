@@ -1,0 +1,10 @@
+---
+// Zusätzliches zum Aufklappen, zum Beispiel ein ganzer Wochenplan. Warnhinweise gehören nie hier hinein.
+// Geöffnet wird der Teil bei Links ins Innere vom Skript in Research.astro.
+interface Props { title: string }
+const { title } = Astro.props;
+---
+<details class="fold">
+  <summary>{title}</summary>
+  <div><slot /></div>
+</details>

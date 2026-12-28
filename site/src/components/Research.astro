@@ -12,7 +12,7 @@ const t = evidence[Astro.params.lang as Lang];
 <script>
   const reveal = () => {
     const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    const box = target?.closest<HTMLDetailsElement>('.research');
+    const box = target?.closest<HTMLDetailsElement>('.research, .fold');
     if (!box || box.open) return;
     box.open = true;
     target!.scrollIntoView();

@@ -123,3 +123,21 @@ test('Forschungsteil ist zu, klappt per Klick und bei Links auf eine Aussage auf
   }
   await context.close();
 });
+
+test('Pläne zum Aufklappen sind zu, enthalten keine Warnung und öffnen sich bei Links ins Innere', async () => {
+  const { context, page } = await visitor(browser);
+  const found = paths.filter((p) => readFileSync(`${dist}${p}index.html`, 'utf8').includes('class="fold"'));
+  assert.ok(found.length > 0);
+  for (const path of found) {
+    await page.goto(origin + path);
+    assert.equal(await page.locator('.fold[open]').count(), 0, path);
+    assert.equal(await page.locator('.fold .warn').count(), 0, path);
+    assert.ok(await page.locator('.content .warn').first().isVisible(), `${path}: Warnung nicht sichtbar`);
+    const id = await page.locator('.fold h3').first().getAttribute('id');
+    await page.goto('about:blank');
+    await page.goto(`${origin}${path}#${id}`);
+    assert.equal(await page.locator('.fold[open]').count(), 1, `${path}#${id}`);
+    assert.ok(await page.locator(`[id="${id}"]`).isVisible(), `${path}#${id}`);
+  }
+  await context.close();
+});

@@ -60,8 +60,8 @@ export const findings = once(async (lang) => {
 
 /** Geschätzte Lesezeit in Minuten: Fließtext und Aussagen, 200 Wörter pro Minute, ohne Code und Quellenliste. */
 export const readingTime = async (article: CollectionEntry<'articles'>, lang: Lang) => {
-  // Der aufklappbare Forschungsteil zählt nicht mit.
-  const body = (article.body ?? '').replace(/<Research>[\s\S]*?<\/Research>/g, '');
+  // Aufklappbare Teile zählen nicht mit.
+  const body = (article.body ?? '').replace(/<(Research|Fold)\b[\s\S]*?<\/\1>/g, '');
   const claims = (await getEntries(refs(body, 'Claim').map((id) => ({ collection: 'claims' as const, id })))).map((c) => `${c.data.short[lang]} ${c.data.statement[lang]} ${c.data.caveat[lang]}`);
   const text = [body.replace(/<[^>]*>/g, ' '), ...claims].join(' ');
   return Math.max(1, Math.round((text.match(/[\p{L}\p{N}]+/gu) ?? []).length / 200));

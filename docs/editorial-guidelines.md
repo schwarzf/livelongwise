@@ -10,7 +10,9 @@ Der Artikel ist in zwei bis drei Minuten gelesen, wer mehr will, klappt den Fors
 5. **Forschung:** sichtbar nur die Überschrift und zwei bis drei Sätze, was gesichert und was offen ist. Alles andere steht in `<Research>…</Research>`: `<Overview />`, Aussagen, Diagramme, Gegenargumente und was wir nicht wissen
 6. Quellen und Datum stehen automatisch darunter
 
-Außerhalb von `<Research>` höchstens 750 Wörter. Eine Frage pro Artikel: Große Themen werden aufgeteilt („Anfangen mit 50“, „20 Minuten ohne Geräte“) und verlinken auf das Nachschlagewerk. Lange Nachschlagewerke wie „Die beste Ernährung“ bleiben die Ausnahme. Gründlich recherchiert wird weiterhin genauso, nur kürzer erzählt.
+Lange Pläne und Tabellen kommen in `<Fold title="…">…</Fold>` vor dem ärztlichen Rat. Auch dort stehen nie Warnhinweise. Was für die Sicherheit zählt (zum Beispiel B12 bei veganer Kost), steht zusätzlich sichtbar im Text.
+
+Außerhalb von `<Research>` und `<Fold>` höchstens 750 Wörter. Eine Frage pro Artikel: Große Themen werden aufgeteilt („Anfangen mit 50“, „20 Minuten ohne Geräte“) und verlinken auf das Nachschlagewerk. Nachschlagewerke wie „Die beste Ernährung“ haben denselben kurzen Aufbau, ihre Pläne stehen in `<Fold>`. Gründlich recherchiert wird weiterhin genauso, nur kürzer erzählt.
 
 ## Sprache
 - Du-Form im Deutschen, "you" im Englischen, "tú" im Spanischen (neutral, möglichst ohne grammatisches Geschlecht; „tensión arterial“, Dezimalkomma, „31 %“). Klar, ruhig, ohne Heilsversprechen.
