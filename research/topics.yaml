@@ -653,7 +653,7 @@
   title: { de: "Freude an Bewegung", en: "Enjoying exercise" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: published
 - id: exercise-mood
   title: { de: "Bewegung und Stimmung", en: "Exercise and mood" }
   area: lifestyle

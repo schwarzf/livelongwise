@@ -1,0 +1,21 @@
+id: exercise-better-than-expected
+topic: exercise-enjoyment
+short:
+  de: "Bewegung fühlt sich besser an als erwartet"
+  en: "Exercise feels better than expected"
+  es: "El ejercicio sienta mejor de lo esperado"
+statement:
+  de: "Erwachsene unterschätzten in zwei Untersuchungen, wie angenehm Sport für sie ist. Das galt für Yoga und Krafttraining ebenso wie für das Laufband."
+  en: "In two investigations, adults underestimated how pleasant exercise would be for them. This held for yoga and weight training as well as for the treadmill."
+  es: "En dos investigaciones, personas adultas subestimaron lo agradable que les resultaría el ejercicio. Ocurrió tanto con el yoga y la fuerza como en la cinta de correr."
+certainty: low
+direction: benefit
+basis: causal
+sources: [ruby-2011, kwan-2017]
+caveat:
+  de: "Es waren nur 279 und 98 Freiwillige. Wer sich für eine Sportstudie meldet, mag Bewegung oft ohnehin."
+  en: "Only 279 and 98 volunteers took part. People who sign up for an exercise study often like being active anyway."
+  es: "Solo participaron 279 y 98 personas voluntarias. A quien se apunta a un estudio sobre ejercicio suele gustarle moverse de todos modos."
+rationale: "Zwei unabhängige Arbeitsgruppen, gleiche Richtung. Vergleich von Erwartung und Erleben, kein Vergleich gegen eine Kontrollgruppe ohne Sport; Skalen, Freiwillige, Kwan im Mittel 25 Jahre. Deshalb niedrig."
+status: reviewed
+updated: "2026-12-28"

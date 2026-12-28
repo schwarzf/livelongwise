@@ -1,0 +1,25 @@
+id: music-makes-exercise-nicer
+topic: exercise-enjoyment
+short:
+  de: "Musik macht Sport angenehmer"
+  en: "Music makes exercise more pleasant"
+  es: "La música hace más agradable el ejercicio"
+question:
+  de: "Macht Musik beim Sport das Training angenehmer?"
+  en: "Does music make a workout more pleasant?"
+  es: "¿Hace la música más agradable el entrenamiento?"
+statement:
+  de: "Mit Musik fühlt sich Sport etwas angenehmer und weniger anstrengend an. Das zeigt eine Auswertung von 139 Studien."
+  en: "With music, exercise feels a little more pleasant and less strenuous. That is the result of an analysis of 139 studies."
+  es: "Con música, el ejercicio resulta algo más agradable y menos cansado. Lo muestra un análisis de 139 estudios."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [terry-2020]
+caveat:
+  de: "Der Effekt ist klein bis mittelgroß. Ob Menschen mit Musik über Monate mehr trainieren, ist damit nicht gezeigt."
+  en: "The effect is small to medium. It does not show that people exercise more over months with music."
+  es: "El efecto es de pequeño a mediano. No demuestra que con música la gente entrene más durante meses."
+rationale: "Mehrebenen-Meta-Analyse, 139 Studien, 3.599 Teilnehmende: Stimmung g 0,48 (0,39 bis 0,56), empfundene Anstrengung g 0,22 (0,14 bis 0,30)."
+status: reviewed
+updated: "2026-12-28"

@@ -1,0 +1,25 @@
+id: looking-forward-more-exercise
+topic: exercise-enjoyment
+short:
+  de: "Mehr Vorfreude, mehr Bewegung?"
+  en: "Looking forward to it, moving more?"
+  es: "¿Más ganas, más movimiento?"
+question:
+  de: "Bewegt man sich mehr, wenn man sich mehr auf Sport freut?"
+  en: "Do people move more when they look forward to exercise more?"
+  es: "¿Nos movemos más cuando nos apetece más hacer ejercicio?"
+statement:
+  de: "Ob Menschen sich mehr bewegen, wenn sie sich mehr darauf freuen, ist unklar. In einem Versuch änderte sich in einer Woche nichts, eine Auswertung älterer Studien fand einen Zusammenhang."
+  en: "It is unclear whether people move more when they look forward to it more. In one trial nothing changed within a week, while an analysis of older studies found a link."
+  es: "No está claro si la gente se mueve más cuando le apetece más. En un ensayo no cambió nada en una semana, mientras que un análisis de estudios anteriores encontró una relación."
+certainty: low
+direction: mixed
+basis: causal
+sources: [kwan-2017, rhodes-2019]
+caveat:
+  de: "Der Versuch war klein und kurz. Die Auswertung fällt nach Angaben ihrer Autoren wahrscheinlich zu günstig aus."
+  en: "The trial was small and short. According to its authors, the analysis probably paints too rosy a picture."
+  es: "El ensayo fue pequeño y breve. Según sus autores, el análisis probablemente da una imagen demasiado favorable."
+rationale: "Kwan: 5,72, 5,86 und 5,68 Trainingstage in einer Woche, kein Unterschied. Rhodes 2019: 14 Studien mit Verhaltensdaten, g 0,38 (0,16 bis 0,60), Hinweise auf Publikationsbias."
+status: reviewed
+updated: "2026-12-28"

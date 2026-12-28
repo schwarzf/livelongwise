@@ -1,0 +1,21 @@
+id: return-after-missed-workout
+topic: exercise-enjoyment
+short:
+  de: "Nach einer Pause schnell zurück"
+  en: "Getting back quickly after a miss"
+  es: "Volver pronto tras una pausa"
+statement:
+  de: "Mitglieder einer US-Fitnesskette kamen öfter, wenn sie nach einem verpassten Training fürs Wiederkommen eine winzige Belohnung erhielten. Es waren etwa 0,4 Besuche pro Woche mehr als die 1,5 in der Vergleichsgruppe."
+  en: "Members of a US gym chain came more often when they got a tiny reward for returning after a missed workout. It was about 0.4 visits a week more than the 1.5 in the comparison group."
+  es: "Los socios de una cadena de gimnasios de EE. UU. iban más si recibían una recompensa mínima por volver tras faltar un día. Fueron unas 0,4 visitas semanales más que las 1,5 del grupo de comparación."
+certainty: low
+direction: benefit
+basis: causal
+sources: [milkman-2021]
+caveat:
+  de: "Es war das beste von 53 Programmen, deshalb ist der Wert vermutlich zu hoch. Nach den vier Wochen wirkten nur wenige Programme messbar weiter."
+  en: "It was the best of 53 programmes, so the figure is probably too high. After the four weeks, only a few programmes still had a measurable effect."
+  es: "Fue el mejor de 53 programas, así que la cifra probablemente es demasiado alta. Pasadas las cuatro semanas, pocos programas seguían teniendo un efecto medible."
+rationale: "Megastudie, 61.293 Mitglieder, 54 Bedingungen: +0,40 Besuche pro Woche gegen Placebo (1,48), 125 Punkte = 0,09 US-Dollar. Auswahl der besten Bedingung überschätzt den Effekt (laut Autoren). 8 % der Programme danach noch wirksam. Belohnung, nicht bloßer Vorsatz."
+status: reviewed
+updated: "2026-12-28"

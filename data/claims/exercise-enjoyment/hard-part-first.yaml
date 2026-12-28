@@ -1,0 +1,21 @@
+id: hard-part-first
+topic: exercise-enjoyment
+short:
+  de: "Das Anstrengende zuerst"
+  en: "Hard part first"
+  es: "Lo más duro, al principio"
+statement:
+  de: "Wird eine Einheit zum Ende hin leichter, bleibt sie oft angenehmer in Erinnerung. Eine von vier Studien fand diesen Vorteil nicht."
+  en: "When a session gets easier towards the end, it is often remembered as more pleasant. One of four studies did not find this advantage."
+  es: "Si una sesión se vuelve más fácil hacia el final, suele recordarse como más agradable. Uno de cuatro estudios no encontró esa ventaja."
+certainty: low
+direction: mixed
+basis: causal
+sources: [zenko-2016, hutchinson-2020, hutchinson-2023, kilpatrick-2024]
+caveat:
+  de: "Die Studien waren klein, drei davon hatten 35 bis 46 Teilnehmende. Aufwärmen gehört trotzdem an den Anfang."
+  en: "The studies were small, three of them with 35 to 46 participants. A warm-up still belongs at the start."
+  es: "Los estudios eran pequeños, tres de ellos con entre 35 y 46 participantes. Aun así, el calentamiento va al principio."
+rationale: "Zenko n=46 (Rad), Hutchinson n=40 und n=35 (Kraft): fallende Belastung günstiger. Kilpatrick 2024: kein Unterschied bei gleicher Gesamtarbeit."
+status: reviewed
+updated: "2026-12-28"

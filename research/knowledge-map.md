@@ -1,6 +1,6 @@
 # Wissenskarte
 
-Stand 2026-12-27. Überblick für alle, die hier Artikel schreiben. Belege mit PMID und Zitat stehen im jeweiligen `dossier.md`. Zuversicht ist eine eigene Schätzung.
+Stand 2026-12-28. Überblick für alle, die hier Artikel schreiben. Belege mit PMID und Zitat stehen im jeweiligen `dossier.md`. Zuversicht ist eine eigene Schätzung.
 
 ## Zehn Muster, die sich durch alle Themen ziehen
 
@@ -21,6 +21,7 @@ Stand 2026-12-27. Überblick für alle, die hier Artikel schreiben. Belege mit P
 |---|---|---|---|
 | [Beste Ernährung](topics/optimal-diet/synthesis.md) | Öl statt Butter senkt LDL, weniger Salz den Blutdruck, B12 bei pflanzlicher Kost. Mittelmeerkost bei hohem Risiko (wahrscheinlich) | Lebensjahre für Gesunde. Schützt das Gemüse selbst? | Zwischen guten Ernährungsformen sind die Unterschiede klein (75 %) |
 | [Bester Trainingsplan](topics/optimal-training/synthesis.md) | Kraft bis ins hohe Alter, Gleichgewicht gegen Stürze, Training bei Herzkranken | Lebensverlängerung bei Gesunden, Knochenbrüche, Sprünge nach den Wechseljahren | Training nach Können statt nach Geburtstag (75 %) |
+| [Freude an Bewegung](topics/exercise-enjoyment/synthesis.md) | Lockeres Tempo und Musik machen Sport angenehmer | Führt mehr Freude zu mehr Bewegung über Monate? | Das Gefühl unterwegs zählt mehr als das Hochgefühl danach (60 %) |
 | [Was dem Test standhält](topics/observation-vs-trial/dossier.md) | Blutdruck, LDL, Rauchstopp. Kein Nutzen durch HDL-Anhebung, Vitamin E | Bewegung und Lebensdauer bei Gesunden | Bei Nährstoffspiegeln bringt das Präparat höchstens die Hälfte (75 %) |
 | [Blutzucker](topics/blood-glucose/dossier.md) | Lebensstil verzögert Typ-2-Diabetes um Jahre | Verlängert das das Leben? China ja, USA nein | Zuckerspitzen zu glätten senkt bei Menschen ohne Diabetes keine Herzinfarkte (70 %) |
 | [Blutfette](topics/blood-lipids/dossier.md) | LDL-Senkung, auch ab 70. Lp(a) als Risikoanzeiger | Lp(a) senken: erste große Studie ohne Nutzen | Auch die nächste Lp(a)-Studie enttäuscht (60 %) |

@@ -1,0 +1,25 @@
+id: easy-pace-feels-better
+topic: exercise-enjoyment
+short:
+  de: "Lockeres Tempo fühlt sich besser an"
+  en: "An easy pace feels better"
+  es: "Un ritmo suave sienta mejor"
+question:
+  de: "Fühlt sich lockeres Tempo beim Sport besser an als sehr hartes?"
+  en: "Does an easy pace feel better during exercise than a very hard one?"
+  es: "¿Sienta mejor hacer ejercicio a un ritmo suave que a uno muy duro?"
+statement:
+  de: "Solange das Tempo locker bleibt, fühlen sich die meisten beim Sport wohler als vorher. Wird es so hart, dass man kaum noch sprechen kann, sinkt die Stimmung bei fast allen."
+  en: "As long as the pace stays easy, most people feel better during exercise than before it. Once it gets so hard that they can barely talk, almost everyone feels worse."
+  es: "Mientras el ritmo es suave, la mayoría se siente mejor durante el ejercicio que antes. Cuando es tan duro que apenas se puede hablar, casi todo el mundo se siente peor."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [ekkekakis-2011, oliveira-2015]
+caveat:
+  de: "Gemessen wurde das Gefühl während einzelner Einheiten. Nahe der Grenze zum harten Tempo reagieren Menschen sehr verschieden."
+  en: "What was measured is how people felt during single sessions. Close to the limit of hard effort, people react very differently."
+  es: "Se midió cómo se sentía la gente durante sesiones sueltas. Cerca del límite del esfuerzo intenso, las reacciones son muy distintas."
+rationale: "Übersicht mit 33 Arbeiten: oberhalb der ventilatorischen Schwelle einheitlich negativ, darunter meist positiv. Meta-Analyse mit 10 Studien: vorgegebenes Tempo oberhalb der Schwelle SMD -1,30 gegenüber selbst gewähltem. „Kaum noch sprechen“ ist unsere Umschreibung der Schwelle."
+status: reviewed
+updated: "2026-12-28"
