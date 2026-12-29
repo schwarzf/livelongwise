@@ -1,0 +1,25 @@
+id: zinc-cold-treatment
+topic: common-cold
+short:
+  de: "Zink bei Erkältung"
+  en: "Zinc for colds"
+  es: "Zinc contra el resfriado"
+question:
+  de: "Verkürzt Zink eine Erkältung?"
+  en: "Does zinc shorten a cold?"
+  es: "¿Acorta el zinc un resfriado?"
+statement:
+  de: "Zink ab den ersten Beschwerden verkürzte Erkältungen im Schnitt um gut zwei Tage. Die Studien widersprechen sich aber stark."
+  en: "Zinc taken from the first symptoms shortened colds by a little over two days on average. But the studies strongly disagree."
+  es: "El zinc desde las primeras molestias acortó los resfriados algo más de dos días de media. Pero los estudios se contradicen mucho."
+certainty: low
+direction: mixed
+basis: causal
+sources: [nault-2024]
+caveat:
+  de: "Mit Zink kamen häufiger Nebenwirkungen vor, zum Beispiel ein schlechter Geschmack oder Magenbeschwerden."
+  en: "Side effects were more common with zinc, such as a bad taste or an upset stomach."
+  es: "Con zinc hubo más efectos secundarios, como mal sabor o molestias de estómago."
+rationale: "Cochrane 2024: −2,37 Tage (−4,21 bis −0,53), I² 97 %, acht Studien, 972 Teilnehmende, niedrige Sicherheit. Leichte Nebenwirkungen RR 1,34 (1,15 bis 1,55), moderate Sicherheit. Vorbeugung RR 0,93 (0,85 bis 1,01)."
+status: reviewed
+updated: "2026-12-29"

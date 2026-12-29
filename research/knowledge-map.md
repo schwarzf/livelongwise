@@ -1,6 +1,6 @@
 # Wissenskarte
 
-Stand 2026-12-28. Überblick für alle, die hier Artikel schreiben. Belege mit PMID und Zitat stehen im jeweiligen `dossier.md`. Zuversicht ist eine eigene Schätzung.
+Stand 2026-12-29. Überblick für alle, die hier Artikel schreiben. Belege mit PMID und Zitat stehen im jeweiligen `dossier.md`. Zuversicht ist eine eigene Schätzung.
 
 ## Zehn Muster, die sich durch alle Themen ziehen
 
@@ -43,7 +43,7 @@ Stand 2026-12-28. Überblick für alle, die hier Artikel schreiben. Belege mit P
 | [Infektionen](topics/infections-ageing/dossier.md) | Impfen und Behandeln verhindert Krebs | schwere Infektionen und Demenz | siehe Dossier |
 | [Unterschätzte Maßnahmen](topics/underrated/dossier.md) | Atemschulung vor großer Bauch-OP, Sturzhilfe für Gefährdete | Klinikernährung, OP-Checkliste | Wohnung, Brille, Hüftschutz: auf Gefährdete zielen. Übungen für alle (65 %) |
 | [Ländervergleich](topics/country-gap/dossier.md) | Deutscher Rückstand wächst seit 2000, vermeidbare Todesfälle über EU-Schnitt | Warum, trotz guter Blutdruckbehandlung | Es liegt nicht an schlechter Blutdruckbehandlung (75 %) |
-| [Erkältung](topics/common-cold/dossier.md) | Vitamin C beugt nicht vor, Antibiotika helfen nicht. Händewaschen senkt gemeldete Infekte | Salzwasserspray: weniger kranke Tage gemeldet, aber offen getestet, ohne Scheinspray | noch keine |
+| [Erkältung](topics/common-cold/synthesis.md) | Vitamin C beugt nicht vor, Antibiotika helfen nicht. Händewaschen senkt gemeldete Infekte | Salzwasserspray: weniger kranke Tage gemeldet, aber offen getestet, ohne Scheinspray | noch keine |
 | [Leber und Präparate](topics/liver-detox/dossier.md) | Hoch dosierter Grüntee-Extrakt kann Leberwerte erhöhen. Abnehmen senkt Leberfett | Mariendistel, Kaffee, vier Wochen ohne Alkohol. Kein Versuch zeigt weniger Zirrhosen | siehe Dossier |
 | [Winter und Hitze](topics/seasonal-mortality/dossier.md) | eigene Auswertung: im Winter sterben in Portugal 29 %, in Deutschland 15 %, in Finnland 12 % mehr Menschen je Woche. Kein Weihnachtsgipfel in Deutschland | Ob schlecht gedämmte Wohnungen der Grund sind. Anteil der Grippe | siehe Dossier |
 | [Dranbleiben](topics/habit-building/dossier.md) | Ein Rest der Wirkung bleibt oft über Jahre | Ob Wiederanfangen das Entscheidende ist, nur vier Wochen geprüft | Wiederanfangen zählt mehr als nie aussetzen (60 %) |

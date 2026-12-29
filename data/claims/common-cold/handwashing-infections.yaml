@@ -1,0 +1,25 @@
+id: handwashing-infections
+topic: common-cold
+short:
+  de: "Händewaschen gegen Infekte"
+  en: "Handwashing against infections"
+  es: "Lavarse las manos contra las infecciones"
+question:
+  de: "Schützt Händewaschen wirklich vor Atemwegsinfekten?"
+  en: "Does handwashing really protect against respiratory infections?"
+  es: "¿Protege de verdad lavarse las manos de las infecciones respiratorias?"
+statement:
+  de: "Mit gründlicher Händehygiene bekamen etwa 327 statt 380 von 1.000 Menschen einen Atemwegsinfekt."
+  en: "With careful hand hygiene, about 327 instead of 380 in 1,000 people caught a respiratory infection."
+  es: "Con una buena higiene de manos, unas 327 en lugar de 380 de cada 1.000 personas tuvieron una infección respiratoria."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [jefferson-2023, little-2015]
+caveat:
+  de: "Die Infekte wurden meist selbst berichtet. Bei im Labor bestätigter Grippe war der Nutzen nicht gesichert."
+  en: "Most infections were self-reported. For laboratory-confirmed flu, the benefit was not certain."
+  es: "La mayoría de las infecciones las declararon los propios participantes. En la gripe confirmada en laboratorio, el beneficio no quedó claro."
+rationale: "Cochrane 2023: 380 gegen 327 von 1.000 (308 bis 342), neun Studien, moderate Sicherheit. PRIMIT, 20.066 Erwachsene: 51 gegen 59 % mit mindestens einem Infekt in 16 Wochen, offen."
+status: reviewed
+updated: "2026-12-29"

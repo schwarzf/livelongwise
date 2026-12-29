@@ -1,0 +1,25 @@
+id: honey-cough-children
+topic: common-cold
+short:
+  de: "Honig gegen Husten bei Kindern"
+  en: "Honey for children's coughs"
+  es: "Miel para la tos infantil"
+question:
+  de: "Lindert Honig den Husten bei Kindern?"
+  en: "Does honey ease children's coughs?"
+  es: "¿Alivia la miel la tos de los niños?"
+statement:
+  de: "Honig lindert Husten bei Kindern ab einem Jahr wahrscheinlich etwas besser als ein Scheinmittel, für bis zu drei Tage."
+  en: "In children aged one and over, honey probably eases a cough a little better than a placebo, for up to three days."
+  es: "En niños a partir de un año, la miel probablemente alivia la tos algo mejor que un placebo, hasta tres días."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [oduwole-2018]
+caveat:
+  de: "Die meisten Kinder bekamen ihn nur eine Nacht lang. Babys unter einem Jahr dürfen keinen Honig essen."
+  en: "Most children were given it for only one night. Babies under one must not eat honey."
+  es: "La mayoría de los niños la tomó una sola noche. Los bebés menores de un año no deben tomar miel."
+rationale: "Cochrane 2018, sechs Studien mit 899 Kindern von 1 bis 18 Jahren. Hustenhäufigkeit gegen Scheinmittel −1,62 auf einer Skala mit sieben Punkten (−3,02 bis −0,22), moderate Sicherheit laut Autoren."
+status: reviewed
+updated: "2026-12-29"

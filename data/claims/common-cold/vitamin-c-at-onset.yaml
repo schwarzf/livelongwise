@@ -1,0 +1,25 @@
+id: vitamin-c-at-onset
+topic: common-cold
+short:
+  de: "Vitamin C erst beim ersten Kratzen"
+  en: "Vitamin C at the first tickle"
+  es: "Vitamina C con el primer picor"
+question:
+  de: "Hilft Vitamin C, wenn die Erkältung schon da ist?"
+  en: "Does vitamin C help once you already have a cold?"
+  es: "¿Sirve la vitamina C cuando ya tienes el resfriado?"
+statement:
+  de: "Wer Vitamin C erst mit den ersten Beschwerden nahm, war in den Studien nicht verlässlich schneller gesund."
+  en: "People who took vitamin C only once symptoms began did not reliably recover faster in the studies."
+  es: "Quienes tomaron vitamina C solo al empezar las molestias no se curaron antes de forma fiable en los estudios."
+certainty: low
+direction: mixed
+basis: causal
+sources: [hemila-2013]
+caveat:
+  de: "Wer es schon vorher jeden Tag nahm, war bei einer Erkältung etwa 8 % kürzer krank. Seltener wurde die Erkältung dadurch nicht."
+  en: "People who had been taking it every day beforehand had colds that were about 8% shorter. They did not catch fewer of them."
+  es: "Quienes ya la tomaban a diario tuvieron resfriados cerca de un 8 % más cortos. Pero no tuvieron menos."
+rationale: "Cochrane 2013: sieben Vergleiche zur Behandlung mit 3.249 Episoden, kein einheitlicher Effekt. Dauerhafte Einnahme: RR 0,97 (0,94 bis 1,00) für das Auftreten, Dauer bei Erwachsenen −8 % (3 bis 12). Wenige und ältere Behandlungsstudien, daher niedrige Sicherheit."
+status: reviewed
+updated: "2026-12-29"

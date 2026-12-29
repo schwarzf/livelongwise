@@ -1,0 +1,25 @@
+id: antibiotics-common-cold
+topic: common-cold
+short:
+  de: "Antibiotika bei Erkältung"
+  en: "Antibiotics for colds"
+  es: "Antibióticos contra el resfriado"
+question:
+  de: "Helfen Antibiotika gegen eine Erkältung?"
+  en: "Do antibiotics help against a cold?"
+  es: "¿Sirven los antibióticos contra un resfriado?"
+statement:
+  de: "Mit Antibiotika wurden Menschen mit einer Erkältung nicht nachweisbar häufiger gesund als mit einem Scheinmittel. Erwachsene hatten aber mehr als doppelt so oft Nebenwirkungen."
+  en: "People with a cold did not measurably recover more often with antibiotics than with a placebo. Adults did have side effects more than twice as often."
+  es: "Con antibióticos, las personas resfriadas no se curaron de forma medible más a menudo que con placebo. Los adultos sí tuvieron efectos secundarios más del doble de veces."
+certainty: moderate
+direction: none
+basis: causal
+sources: [kenealy-2025]
+caveat:
+  de: "Das gilt für gewöhnliche Erkältungen. Bei einer bakteriellen Lungenentzündung können Antibiotika lebenswichtig sein."
+  en: "This applies to ordinary colds. For bacterial pneumonia, antibiotics can be vital."
+  es: "Vale para los resfriados corrientes. En una neumonía bacteriana, los antibióticos pueden ser vitales."
+rationale: "Cochrane: RR 0,83 (0,60 bis 1,14) für anhaltende Beschwerden, sechs Studien, 1.147 Teilnehmende. Nebenwirkungen bei Erwachsenen RR 2,62 (1,32 bis 5,18). Literatursuche von 2013, moderates Verzerrungsrisiko."
+status: reviewed
+updated: "2026-12-29"

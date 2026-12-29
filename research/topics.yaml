@@ -218,7 +218,7 @@
   title: { de: "Erkältung", en: "Common cold" }
   area: prevention
   priority: 1
-  status: synthesized
+  status: published
 - id: leg-cramps
   title: { de: "Wadenkrämpfe und Magnesium", en: "Leg cramps and magnesium" }
   area: lifestyle

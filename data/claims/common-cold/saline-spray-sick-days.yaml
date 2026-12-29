@@ -1,0 +1,25 @@
+id: saline-spray-sick-days
+topic: common-cold
+short:
+  de: "Salzwasserspray bei Erkältung"
+  en: "Salt water spray for colds"
+  es: "Espray de agua salada contra el resfriado"
+question:
+  de: "Verkürzt einfaches Salzwasserspray eine Erkältung?"
+  en: "Does plain salt water spray shorten a cold?"
+  es: "¿Acorta un resfriado un simple espray de agua salada?"
+statement:
+  de: "Erwachsene mit Salzwasserspray meldeten in einem Jahr im Schnitt 17,7 kranke Tage, ohne Spray waren es 21,8. Infekte verhindert hat es nicht."
+  en: "Adults given a salt water spray reported 17.7 sick days a year on average, compared with 21.8 without it. It did not prevent infections."
+  es: "Los adultos con espray de agua salada declararon de media 17,7 días de enfermedad al año, frente a 21,8 sin espray. No evitó las infecciones."
+certainty: low
+direction: benefit
+basis: causal
+sources: [little-2026, little-2024]
+caveat:
+  de: "Alle wussten, ob sie ein Spray hatten, und gaben ihre kranken Tage selbst an. Teilgenommen haben Menschen ab 65, mit Vorerkrankung oder mit häufigen Infekten."
+  en: "Everyone knew whether they had a spray, and they reported their own sick days. Those taking part were 65 or older, had a health condition or often caught infections."
+  es: "Todos sabían si tenían espray y anotaban ellos mismos sus días de enfermedad. Participaron personas de 65 años o más, con alguna enfermedad o con infecciones frecuentes."
+rationale: "Immune Defence, 13.799 Erwachsene, offen gegen übliche Versorgung: IRR 0,83 (99-%-KI 0,78 bis 0,89) nach zwölf Monaten, 0,81 nach sechs. Mindestens ein Infekt 75,7 gegen 73,6 %. Herabgestuft wegen fehlendem Scheinspray, Selbstauskunft, Median nur 14 gegen 15 Tage bei vollständigen Daten und auffällig weniger gemeldeten Stürzen (17,0 gegen 23,1 %)."
+status: reviewed
+updated: "2026-12-29"

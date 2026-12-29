@@ -1,0 +1,25 @@
+id: short-sleep-colds
+topic: common-cold
+short:
+  de: "Wenig Schlaf und Erkältungen"
+  en: "Short sleep and colds"
+  es: "Dormir poco y resfriarse"
+question:
+  de: "Wirst du mit zu wenig Schlaf leichter krank?"
+  en: "Do you fall ill more easily when you sleep too little?"
+  es: "¿Enfermas con más facilidad si duermes poco?"
+statement:
+  de: "Wer wenig schlief, bekam nach Kontakt mit Schnupfenviren häufiger eine Erkältung als Menschen mit viel Schlaf."
+  en: "After exposure to cold viruses, people who slept little were more likely to develop a cold than those who slept a lot."
+  es: "Tras el contacto con virus del resfriado, quienes dormían poco se resfriaron más que quienes dormían mucho."
+certainty: low
+direction: benefit
+basis: association
+sources: [cohen-2009, prather-2015]
+caveat:
+  de: "Die Versuche waren klein, und niemand wurde zu kurzem Schlaf eingeteilt. Wie groß der Unterschied wirklich ist, bleibt sehr unsicher."
+  en: "The experiments were small, and nobody was assigned to short sleep. How big the difference really is remains very uncertain."
+  es: "Los experimentos eran pequeños y a nadie se le asignó dormir poco. El tamaño real de la diferencia sigue siendo muy incierto."
+rationale: "Zwei Ansteckungsversuche mit 153 und 164 gesunden Erwachsenen bis 55. Unter 7 gegen mindestens 8 Stunden: 2,94 (1,18 bis 7,30). Mit Messung am Handgelenk unter 5 gegen über 7 Stunden: 4,50 (1,08 bis 18,69), bei 6 bis 7 Stunden kein klarer Unterschied. Schlaf wurde beobachtet."
+status: reviewed
+updated: "2026-12-29"

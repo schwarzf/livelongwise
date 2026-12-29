@@ -6,6 +6,11 @@ Folgen: **eingearbeitet** (Artikel nennen), **vorgemerkt** (Zeile in `pending-up
 
 | Datum | PMID | Was ist neu? | Wie belastbar? | Folge |
 |---|---|---|---|---|
+| 2026-12-29 | 43197428 | USA, WHISH: Tipps zur Bewegung per Post, E-Mail und Telefon senkten Herzereignisse bei älteren Frauen nicht (2,88 gegen 2,92 % im Jahr) | 49.331 Frauen, gelost, median 8,7 Jahre. Die Bewegung stieg aber nur um rund 3 % | eingearbeitet: Bewegung. These `exercise-healthy-years` bleibt bei 65, weil der Versuch Briefe prüft und kaum Bewegung |
+| 2026-12-29 | 43241925 | Nur am Wochenende aktiv: Sterberisiko ähnlich wie bei verteilter Bewegung (1,07; 0,96 bis 1,18) | Sieben Kohorten aus USA, Großbritannien und Mexiko, niedrige Sicherheit | eingearbeitet: Bewegung, Aussage `weekend-pattern` |
+| 2026-12-29 | 43227759 | Ab etwa 70: Mehr Eiweiß und ein Teil aus Milch steigerten den Muskelaufbau gegenüber rein veganer Kost | 40 Gesunde, je 17 Tage, Laborwert statt Muskelmasse | vorgemerkt: `vegan-month`, `vegan-myths` |
+| 2026-12-29 | 43245211 | China: Dorfärzte senkten mit einem Programm Stürze (OR 0,41), Verletzungen nicht nachweisbar | 320 Menschen in acht Dörfern, offen, Stürze selbst berichtet | vorgemerkt: `balance-falls` |
+| 2026-12-29 | 43234824 | China: Unter 7 und über 9 Stunden Schlaf gingen mit mehr Gebrechlichkeit einher | 18.282 Menschen, 8,9 Jahre, beobachtet, Schlaf selbst berichtet | beobachten: bestätigt den Schlaf-Artikel, ändert den Rat nicht |
 | 2026-12-28 | 43225244 | Mit Kreatin zum Krafttraining standen Menschen im mittleren und höheren Alter etwas besser vom Stuhl auf (g 0,50; 0,09 bis 0,91) | Fünf kleine Versuche. Gehen, Gleichgewicht und Stürze ohne klares Bild | eingearbeitet: Krafttraining, Aussage `creatine` |
 | 2026-12-28 | 43227232 | Bei Typ-2-Diabetes sank der Langzeitzucker mit jeder Trainingsart um rund 0,5 bis 0,6 Prozentpunkte, keine war klar besser | 153 Versuche, Sicherheit laut Autoren sehr niedrig | vorgemerkt: Thema Diabetes vorbeugen (`blood-glucose`) |
 | 2026-12-28 | 43227872 | Malen, Singen und andere kreative Gruppen verringerten Einsamkeit bei Älteren etwas (g −0,39) | Neun Versuche, 1.085 Menschen, Vorhersagebereich schließt null ein | vorgemerkt: Thema `social-connection` und These zur Einsamkeit |
