@@ -36,6 +36,7 @@ dates:
 queue:
   - { topic: exercise-enjoyment, title: "Der erste Schritt ist der schwerste!", done: "2026-12-28" } # Titel vom Nutzer gewählt (2026-12-27), beibehalten
   - { topic: common-cold, title: "Erkältet? Das hilft wirklich", done: "2026-12-29" }
+  - { topic: late-life-learning, title: "Gehirnjogging? Das bringt es wirklich" } # Vom Nutzer gewünscht (2026-12-29), Brücke vom IQ-Test zur Gesundheit
   - { topic: plant-protein-swap, title: "Wurst weg, Bohnen drauf!" }
   - { topic: back-pain, title: "Rücken zwickt? Geh spazieren!" }
   - { topic: liver-detox, title: "Vergiss Detox-Tee!" }
@@ -102,7 +103,6 @@ queue:
   - { topic: stretching, title: "Muss ich mich dehnen?" }
   - { topic: napping, title: "Mittagsschlaf: Jungbrunnen oder Warnzeichen?" }
   - { topic: ovarian-ultrasound, title: "Ultraschall der Eierstöcke: Warum früher finden hier nicht reichte" }
-  - { topic: late-life-learning, title: "Sprache, Klavier oder Gehirntraining: Was hält den Kopf fit?" }
   - { topic: psyllium, title: "Flohsamenschalen: Was kann der günstige Ballaststoff?" }
   - { topic: exercise-after-cancer, title: "Kann Bewegung nach einer Krebsbehandlung das Leben verlängern?" }
   - { topic: dog-ownership, title: "Leben Menschen mit Hund länger?" }

@@ -29,6 +29,6 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   if (!first) { console.log('Der Plan ist abgearbeitet. Bitte neue Themen suchen.'); process.exit(); }
   const { ideas, dossier } = background(first.topic);
   console.log(`# ${day}: ${first.title}\nThema: ${first.topic}${first.occasion ? `\nAnlass: ${first.occasion} (Fenster ${first.from} bis ${first.until})${first.checked ? '' : ' TERMIN VORHER AMTLICH PRÜFEN'}` : ''}\nDossier: ${dossier ?? 'noch keins'}`);
-  for (const { title_de: title, angle, practical, evidence, pmids, tool, risk } of ideas) console.log('\n' + Object.entries({ 'Vorprüfung zu': title, Blickwinkel: angle, Praktisch: practical, Beleglage: evidence, PMIDs: pmids?.join(', '), 'Interaktive Idee': tool, Risiken: risk }).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n'));
+  for (const { title_de: title, angle, practical, evidence, pmids, tool, risk, reach } of ideas) console.log('\n' + Object.entries({ 'Vorprüfung zu': title, Blickwinkel: angle, Praktisch: practical, Beleglage: evidence, PMIDs: pmids?.join(', '), 'Interaktive Idee': tool, Risiken: risk, Hinweise: reach }).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n'));
   console.log(`\nDanach: ${later.map((e) => e.title).join(' | ')}`);
 }
