@@ -15,9 +15,12 @@ const newest = Object.values(updated).filter(Boolean).sort().at(-1);
 // Thesen haben ein eigenes Datum: der letzte Eintrag in ihrem Verlauf.
 const thesesRoot = new URL('../data/theses/', import.meta.url);
 const thesesDate = readdirSync(thesesRoot).flatMap((f) => [...readFileSync(new URL(f, thesesRoot), 'utf8').matchAll(/^ {2}- date: "(.+)"$/gm)].map((m) => m[1])).sort().at(-1);
-// Übersichten ändern sich mit jedem Artikel. Die beiden Tests und die Sprachweiche haben kein eigenes Datum.
-const undated = /^\/$|\/(iq-test|test-de-ci|biologisches-alter-test|biological-age-test|test-edad-biologica)\/$/;
-const lastChange = (path) => updated[path] ?? (undated.test(path) ? undefined : /^\/[a-z]{2}\/(thesen|theses|tesis)\/$/.test(path) ? thesesDate : newest);
+// Übersichten ändern sich mit jedem Artikel. Der Alterstest und die Sprachweiche haben kein eigenes Datum.
+const undated = /^\/$|\/(biologisches-alter-test|biological-age-test|test-edad-biologica)\/$/;
+// IQ-Test und Übungsseiten: Datum von Hand anpassen, wenn sich ihr Inhalt ändert.
+const iqDate = '2026-12-29';
+const iqPages = /\/(iq-test|test-de-ci|zahlenreihen-ueben|number-series-practice|series-numericas|iq-muster-ueben|matrix-reasoning-practice|matrices-logicas)\/$/;
+const lastChange = (path) => updated[path] ?? (iqPages.test(path) ? iqDate : undefined) ?? (undated.test(path) ? undefined : /^\/[a-z]{2}\/(thesen|theses|tesis)\/$/.test(path) ? thesesDate : newest);
 
 export default defineConfig({
   site: 'https://livelongwise.com',

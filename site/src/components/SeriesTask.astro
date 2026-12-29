@@ -1,0 +1,17 @@
+---
+// Zahlenreihe mit Rechenweg. Die letzte Zahl ist die gesuchte.
+import type { Lang } from '../i18n';
+import type { series } from '../iq/practice.mjs';
+import Exercise from './Exercise.astro';
+interface Props { lang: Lang; title: string; task: (typeof series)[number]; why: string }
+const { lang, title, task: { series: numbers, steps, lag = 1 }, why } = Astro.props;
+// Stecken zwei Reihen ineinander, bekommt jede ihre eigene Zeile.
+const rows = steps ? Array.from({ length: lag }, (_, row) => numbers.map((n, i) => ({ n, i })).filter(({ i }) => i % lag === row).map(({ n, i }) => ({ n, step: i >= lag ? steps[i - lag] : '' }))) : [];
+---
+<Exercise lang={lang} title={title} answer={String(numbers.at(-1))}>
+  <p class="series">{numbers.slice(0, -1).join(', ')}, ?</p>
+  <Fragment slot="why">
+    {rows.map((row) => <p class="path">{row.map(({ n, step }) => <Fragment>{step && <span>{lang === 'en' ? step.replace(':', '÷') : step}</span>} <b>{n}</b> </Fragment>)}</p>)}
+    <p>{why.replaceAll(' × ', '\u00a0×\u00a0')}</p>
+  </Fragment>
+</Exercise>

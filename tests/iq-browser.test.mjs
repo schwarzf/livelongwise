@@ -217,3 +217,20 @@ test('„Zum Inhalt springen“ verwirft weder einen laufenden Test noch ein Erg
   assert.ok(await page.isVisible('[data-option="0"]'));
   await context.close();
 });
+
+test('Beispiele und Fragen stören den laufenden Test nicht, Schwächen führen zur passenden Übung', async () => {
+  const { context, page } = await visitor(browser);
+  await page.goto(url.de);
+  assert.ok(await page.isVisible('.faq') && await page.isVisible('.examples'));
+  await page.selectOption('#iq-age', '30');
+  await page.click('#iq-start');
+  assert.equal(await page.locator('.faq:visible, .examples:visible, .refs:visible').count(), 0);
+  // Nur Logik richtig: Zahlen und Muster sind Schwächen.
+  for (let i = 0; i < 24; i++) {
+    if (i % 4 === 2) await page.click('[data-option="0"]');
+    await page.click('[data-go=next]');
+  }
+  assert.ok(await page.isVisible('.faq'));
+  assert.deepEqual(await page.locator('.profile a').evaluateAll((l) => l.map((a) => a.getAttribute('href'))), ['/de/iq-muster-ueben/', '/de/zahlenreihen-ueben/']);
+  await context.close();
+});

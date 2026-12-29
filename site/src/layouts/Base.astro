@@ -26,6 +26,8 @@ interface Props {
   /** Erste Veröffentlichung, steht auch sichtbar auf der Seite. */
   published?: string;
   category?: Category;
+  /** Übergeordnete Seite im Navigationspfad, falls es keine Themenseite ist. */
+  parent?: { name: string; path: string };
   /** Geschätzte Lesezeit in Minuten. */
   minutes?: number;
   /** IDs der verwendeten Quellen, für die strukturierten Daten. */
@@ -33,7 +35,7 @@ interface Props {
   /** Pfad derselben Seite in jeder Sprache, z. B. { de: 'de/schlaf/', en: 'en/sleep/' } */
   paths: Record<Lang, string>;
 }
-const { lang, title, seoTitle, paths, notice, heading, lead, scene = 'walk', noindex = false, updated, published, category, minutes, citations = [] } = Astro.props;
+const { lang, title, seoTitle, paths, notice, heading, lead, scene = 'walk', noindex = false, updated, published, category, parent, minutes, citations = [] } = Astro.props;
 const t = ui[lang];
 const description = Astro.props.description ?? t.description;
 const countUrl = `https://hit.trackboxx.info/visit-handler?${new URLSearchParams({ p: href(paths[lang]), h: Astro.site!.origin, sid: 'TB-61828899' })}`;
@@ -42,6 +44,7 @@ const k = knowledge[lang];
 const crumbs = title ? [
   { name: t.home, path: `${lang}/` },
   ...(category && (await hubs(lang)).includes(category) ? [{ name: categories[lang][category], path: hubPath(lang, category) }] : []),
+  ...(parent ? [parent] : []),
   { name: title, path: paths[lang] },
 ] : [];
 ---

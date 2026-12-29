@@ -4,7 +4,7 @@ import { $, clearError, clearHash, fill, focusOn, keepsView, markSteps, required
 import { cell, net, shape } from './draw.mjs';
 import { areas, decode, encode, estimate, items, optionCount, profile, score, youth } from './quiz.mjs';
 
-type Texts = (typeof iq)['de'] & { why: Record<(typeof areas)[number], string[]>; sleepUrl: string; studyUrl: string; minutes: number };
+type Texts = (typeof iq)['de'] & { why: Record<(typeof areas)[number], string[]>; sleepUrl: string; studyUrl: string; minutes: number; practice: Record<string, { url: string; name: string } | undefined> };
 type Details = { age: string; sleep?: string; focus?: string; native?: string };
 const t = JSON.parse($('#iq-texts').textContent!) as Texts;
 const lang = document.documentElement.lang as 'de' | 'en' | 'es';
@@ -108,7 +108,7 @@ function render(d: Details, scores: number[], { own = false, timeUp = false, few
   const value = estimate(scores);
   const { strengths, weaknesses } = profile(scores);
   const link = `${location.origin}${location.pathname}${encode(d.age, scores)}`;
-  const list = (title: string, keys: readonly (typeof areas)[number][], texts: Record<string, string>) => `<div><h3>${title}</h3><ul>${keys.map((k) => `<li><strong>${t.areas[k]}</strong><br>${texts[k]}</li>`).join('')}</ul></div>`;
+  const list = (title: string, keys: readonly (typeof areas)[number][], texts: Record<string, string>) => `<div><h3>${title}</h3><ul>${keys.map((k) => `<li><strong>${t.areas[k]}</strong><br>${texts[k]}${own && texts === t.weak && t.practice[k] ? ` <a href="${t.practice[k].url}">${t.practice[k].name}</a>` : ''}</li>`).join('')}</ul></div>`;
   const ageHint = `${t.ageHint} <a href="${t.studyUrl}" target="_blank" rel="noopener">${t.ageHintLink}</a>`;
   // Unter 18 passt weder die Umrechnung noch der Hinweis zum Altern.
   const young = youth.includes(d.age);

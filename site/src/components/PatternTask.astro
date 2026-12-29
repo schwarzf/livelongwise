@@ -1,0 +1,17 @@
+---
+// Matrix mit fünf Antworten.
+import type { Lang } from '../i18n';
+import { iq } from '../i18n/iq';
+import { cell } from '../iq/draw.mjs';
+import { layout, type patterns } from '../iq/practice.mjs';
+import Choices from './Choices.astro';
+import Exercise from './Exercise.astro';
+interface Props { lang: Lang; title: string; task: (typeof patterns)[number]; why: string }
+const { lang, title, task, why } = Astro.props;
+const { cells, options } = layout(task);
+---
+<Exercise lang={lang} title={title} answer={'ABCDE'[task.place]}>
+  <div class="matrix" role="img" aria-label={iq[lang].pictures.patterns}>{cells.map((c) => <span set:html={cell(c)} />)}<span class="gap">?</span></div>
+  <Choices pictures={options.map(cell)} />
+  <p slot="why">{why}</p>
+</Exercise>

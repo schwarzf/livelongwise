@@ -1,0 +1,52 @@
+---
+// Beispiele und häufige Fragen unter dem IQ-Test.
+import { href, type Lang } from '../i18n';
+import { iq } from '../i18n/iq';
+import { practice, practicePaths } from '../i18n/practice';
+import { shape } from '../iq/draw.mjs';
+import { distribution, patterns, rotation, series } from '../iq/practice.mjs';
+import Bars from './Bars.astro';
+import Choices from './Choices.astro';
+import Cite from './Cite.astro';
+import Exercise from './Exercise.astro';
+import PatternTask from './PatternTask.astro';
+import References from './References.astro';
+import SeriesTask from './SeriesTask.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const all = practice[lang];
+const t = all.test;
+const s = t.scale;
+const label = (from: number, to: number) => (!from ? s.under.replace('{n}', String(to)) : !to ? s.over.replace('{n}', String(from)) : s.to.replace('{a}', String(from)).replace('{b}', String(to - 1)));
+const sources = t.questions.flatMap((q) => q.a).flatMap((a) => a.source ?? []);
+---
+<section class="examples">
+  <h2>{t.examples}</h2>
+  <p>{t.examplesText}</p>
+  <ol class="exercises">
+    <PatternTask lang={lang} title={t.areas[0]} task={patterns[0]} why={all.patterns.why[0]} />
+    <SeriesTask lang={lang} title={t.areas[1]} task={series[6]} why={all.numbers.why[6]} />
+    <Exercise lang={lang} title={t.areas[2]} answer={t.logic.answer}><p>{t.logic.text}</p><p slot="why">{t.logic.why}</p></Exercise>
+    <Exercise lang={lang} title={t.areas[3]} answer={'ABCDE'[rotation.place]}>
+      <div class="figure" role="img" aria-label={iq[lang].pictures.shape} set:html={shape(rotation.base)} />
+      <Choices pictures={rotation.options.map(shape)} />
+      <p slot="why">{t.turnWhy}</p>
+    </Exercise>
+  </ol>
+  <p>{t.more}</p>
+  <p class="more"><a class="button" href={href(practicePaths.numbers[lang])}>{all.numbers.title}</a> <a class="button" href={href(practicePaths.patterns[lang])}>{all.patterns.title}</a></p>
+</section>
+<section class="faq">
+  <h2>{t.faq}</h2>
+  <h3>{s.q}</h3>
+  <p>{s.a}</p>
+  <Bars title={s.chart} rows={distribution.map(([from, to, value]) => ({ label: label(from, to), value, text: String(value), strong: value > 30 }))} />
+  <p>{s.after}</p>
+  {t.questions.map(({ q, a }) => (
+    <Fragment>
+      <h3>{q}</h3>
+      {a.map(({ text, source }) => <p>{text}{source && <Fragment> <Cite id={source} />.</Fragment>}</p>)}
+    </Fragment>
+  ))}
+</section>
+<References sources={sources} lang={lang} />

@@ -1,0 +1,5 @@
+---
+// Bilder zur Auswahl, mit Buchstaben beschriftet.
+interface Props { pictures: string[] }
+---
+<ul class="choices">{Astro.props.pictures.map((p, i) => <li><Fragment set:html={p} /><b>{'ABCDE'[i]}</b></li>)}</ul>

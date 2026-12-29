@@ -45,6 +45,7 @@ Texte und Adressen stehen in `site/src/i18n/knowledge.ts`, die Auswahl in `site/
 
 - Kein Speicher, keine Anfragen. Das Ergebnis steht nur hinter dem `#` im geteilten Link. Datenschutzerklärung und `tests/iq-browser.test.mjs` hängen daran.
 - Der IQ-Wert ist nicht geeicht: angenommen sind im Schnitt 13 von 24 Punkten. Der Hinweis dazu bleibt direkt beim Ergebnis stehen.
+- Übungsseiten (Zahlenreihen, Muster) und die Beispiele unter dem Test: Aufgaben in `iq/practice.mjs`, Texte in `i18n/practice.ts`, Bausteine `Exercise`, `SeriesTask`, `PatternTask` und `IqGuide`. Sie kommen ohne Skript aus und dürfen keine Aufgabe des Tests zeigen, `tests/practice.test.mjs` prüft das und rechnet alles nach. Ändert sich ihr Inhalt, `iqDate` in `astro.config.mjs` anpassen. Keine weiteren fast gleichen Testseiten anlegen, Google kann das als Spam werten.
 - `options[0]` ist immer richtig. Neue Aufgaben brauchen eine nachgerechnete Lösung in `tests/iq.test.mjs`. Wer Anzahl, Reihenfolge oder Formel ändert, verändert auch alte geteilte Links.
 
 ## Test „Biologisches Alter“

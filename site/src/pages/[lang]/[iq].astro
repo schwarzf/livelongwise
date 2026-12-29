@@ -1,8 +1,10 @@
 ---
 import { getEntry } from 'astro:content';
+import IqGuide from '../../components/IqGuide.astro';
 import Base from '../../layouts/Base.astro';
 import { href, langs, type Lang } from '../../i18n';
 import { iq, iqPaths } from '../../i18n/iq';
+import { practice, practicePaths } from '../../i18n/practice';
 import { solutions } from '../../i18n/iq-solutions';
 import { ages, minutes } from '../../iq/quiz.mjs';
 
@@ -10,10 +12,10 @@ export const getStaticPaths = () => langs.map((lang) => ({ params: { lang, iq: i
 const { lang } = Astro.props as { lang: Lang };
 const t = iq[lang];
 const study = (await getEntry('sources', 'hartshorne-2015'))!.data;
-const texts = { ...t, about: undefined, why: solutions[lang], sleepUrl: href(t.sleepPath), studyUrl: `https://doi.org/${study.doi}`, minutes };
+const texts = { ...t, about: undefined, why: solutions[lang], sleepUrl: href(t.sleepPath), studyUrl: `https://doi.org/${study.doi}`, minutes, practice: { numbers: { url: href(practicePaths.numbers[lang]), name: practice[lang].numbers.title }, patterns: { url: href(practicePaths.patterns[lang]), name: practice[lang].patterns.title } } };
 const extras = [['sleep', t.sleep, t.sleepOptions], ['focus', t.focus, t.focusOptions], ['native', t.native, t.nativeOptions]] as const;
 ---
-<Base lang={lang} title={t.link} heading={t.link} lead={t.lead} seoTitle={t.seoTitle} description={t.description} paths={iqPaths}>
+<Base lang={lang} title={t.link} heading={t.heading} lead={t.lead} seoTitle={t.seoTitle} description={t.description} paths={iqPaths}>
   <div class="wrap iq">
     <noscript><p class="warn">{t.noscript}</p></noscript>
     <div id="iq" hidden>
@@ -41,6 +43,7 @@ const extras = [['sleep', t.sleep, t.sleepOptions], ['focus', t.focus, t.focusOp
     {/* Sofort zeigen, nicht erst mit dem Skript des Tests: Sonst springt der Text darunter. */}
     <script is:inline>if (!location.hash) document.getElementById('iq').hidden = false;</script>
     <section class="about"><h2>{t.aboutTitle}</h2>{t.about.map((p) => <p>{p}</p>)}</section>
+    <IqGuide lang={lang} />
   </div>
   <script type="application/json" id="iq-texts" set:html={JSON.stringify(texts).replace(/</g, '\\u003c')} />
   <script>import '../../iq/app';</script>

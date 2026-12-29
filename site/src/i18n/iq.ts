@@ -4,9 +4,10 @@ export const iqPaths: Record<Lang, string> = { de: 'de/iq-test/', en: 'en/iq-tes
 
 const de = {
   link: 'IQ-Test',
-  seoTitle: 'IQ-Test in 10 Minuten: kostenlos, ohne Anmeldung',
-  description: 'Teste dein Denken mit 24 Aufgaben in 10 Minuten. Du siehst sofort deinen geschätzten IQ mit Stärken und Schwächen. Nichts wird gespeichert.',
-  lead: '24 Aufgaben, 10 Minuten, sofort ein Ergebnis mit deinen Stärken und Schwächen.',
+  heading: 'Kurzer IQ-Test für Erwachsene',
+  seoTitle: 'Kurzer IQ-Test für Erwachsene: kostenlos in 10 Minuten',
+  description: 'Kostenloser IQ-Test ohne Anmeldung: 24 Aufgaben in 10 Minuten. Du siehst sofort deinen geschätzten IQ, deine Stärken und die Lösungen.',
+  lead: '24 Aufgaben in 10 Minuten, kostenlos und ohne Anmeldung. Dein Ergebnis siehst du sofort, mit Stärken, Schwächen und Lösungen.',
   promoTitle: 'Wie fit ist dein Kopf?',
   promoText: 'Mach den IQ-Test: 24 Aufgaben in 10 Minuten, Ergebnis sofort, nichts wird gespeichert.',
   promoButton: 'IQ-Test starten',
@@ -95,9 +96,10 @@ const de = {
 };
 const en: typeof de = {
   link: 'IQ test',
-  seoTitle: 'Free 10-minute IQ test, no sign-up needed',
-  description: 'Test your thinking with 24 tasks in 10 minutes. See your estimated IQ with strengths and weaknesses right away. Nothing is stored.',
-  lead: '24 tasks, 10 minutes and an instant result with your strengths and weaknesses.',
+  heading: 'Short IQ test for adults',
+  seoTitle: 'Short free IQ test for adults: 10 minutes, no sign-up',
+  description: 'Free IQ test without signing up: 24 tasks in 10 minutes. See your estimated IQ, your strengths and the solutions right away.',
+  lead: '24 tasks in 10 minutes, free and without signing up. You see your result right away, with strengths, weaknesses and solutions.',
   promoTitle: 'How sharp is your mind?',
   promoText: 'Take the IQ test: 24 tasks in 10 minutes, an instant result, and nothing is stored.',
   promoButton: 'Start the IQ test',
@@ -186,9 +188,10 @@ const en: typeof de = {
 };
 const es: typeof de = {
   link: 'Test de CI',
-  seoTitle: 'Test de CI gratis en 10 minutos, sin registro',
-  description: 'Pon a prueba tu mente con 24 ejercicios en 10 minutos. Al terminar ves tu CI estimado con tus puntos fuertes y débiles. No se guarda nada.',
-  lead: '24 ejercicios, 10 minutos y un resultado inmediato con tus puntos fuertes y débiles.',
+  heading: 'Test de CI corto para adultos',
+  seoTitle: 'Test de CI corto y gratis para adultos en 10 minutos',
+  description: 'Test de CI gratis y sin registro: 24 ejercicios en 10 minutos. Al terminar ves tu CI estimado, tus puntos fuertes y las soluciones.',
+  lead: '24 ejercicios en 10 minutos, gratis y sin registro. Ves el resultado enseguida, con puntos fuertes, puntos débiles y soluciones.',
   promoTitle: '¿Está en forma tu mente?',
   promoText: 'Haz el test de CI: 24 ejercicios en 10 minutos, resultado inmediato y no se guarda nada.',
   promoButton: 'Empezar el test de CI',

@@ -1,0 +1,45 @@
+---
+// Übungsseiten zum IQ-Test: Zahlenreihen und Muster. Kommt ohne Skript aus.
+import DataTable from '../../components/DataTable.astro';
+import PatternTask from '../../components/PatternTask.astro';
+import SeriesTask from '../../components/SeriesTask.astro';
+import { href, langs } from '../../i18n';
+import { iq, iqPaths } from '../../i18n/iq';
+import { practice, practicePaths, type Kind } from '../../i18n/practice';
+import { levels, patterns, series } from '../../iq/practice.mjs';
+import Base from '../../layouts/Base.astro';
+
+export const getStaticPaths = () => (Object.keys(practicePaths) as Kind[]).flatMap((kind) => langs.map((lang) => ({ params: { lang, practice: practicePaths[kind][lang].split('/')[1] }, props: { lang, kind } })));
+const { lang, kind } = Astro.props;
+const all = practice[lang];
+const t = all[kind];
+const other = kind === 'numbers' ? 'patterns' : 'numbers';
+const title = (i: number) => all.task.replace('{n}', String(i + 1));
+---
+<Base lang={lang} title={t.title} heading={t.title} seoTitle={t.seoTitle} lead={t.lead} description={t.description} paths={practicePaths[kind]} parent={{ name: iq[lang].link, path: iqPaths[lang] }}>
+  <div class="wrap iq practice">
+    <p class="private">{all.first} <a href={href(iqPaths[lang])}>{all.firstLink}</a></p>
+    <section>
+      <h2>{t.stepsTitle}</h2>
+      <ol>{t.steps.map((s) => <li>{s}</li>)}</ol>
+      <p>{t.note}</p>
+    </section>
+    {levels.map((level) => (
+      <section>
+        <h2>{all.levels[level]}</h2>
+        <ol class="exercises">
+          {kind === 'numbers'
+            ? series.map((task, i) => task.level === level && <SeriesTask lang={lang} title={title(i)} task={task} why={t.why[i]} />)
+            : patterns.map((task, i) => task.level === level && <PatternTask lang={lang} title={title(i)} task={task} why={t.why[i]} />)}
+        </ol>
+      </section>
+    ))}
+    <section><h2>{t.rulesTitle}</h2><DataTable title={t.rulesTitle} head={t.rulesHead} rows={t.rules} /><p>{all.origin}</p></section>
+    <section>
+      <h2>{all.after}</h2>
+      <p>{all.afterText}</p>
+      <p class="more"><a class="button" href={href(iqPaths[lang])}>{all.toTest}</a></p>
+      <p><a href={href(practicePaths[other][lang])}>{all.other[other]}</a></p>
+    </section>
+  </div>
+</Base>
