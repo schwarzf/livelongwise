@@ -1,0 +1,25 @@
+id: waist-at-same-weight
+topic: body-weight
+short:
+  de: "Viel Bauch bei gleichem BMI"
+  en: "A bigger waist at the same BMI"
+  es: "Más barriga con el mismo IMC"
+question:
+  de: "Reicht ein normales Gewicht, auch wenn der Bauch wächst?"
+  en: "Is a normal weight enough even if your belly grows?"
+  es: "¿Basta un peso normal aunque crezca la barriga?"
+statement:
+  de: "Unter 17,3 Millionen Erwachsenen in Südkorea ging ein größerer Bauchumfang bei gleichem BMI mit mehr Todesfällen einher. Je 5 Zentimeter waren es etwa 16 % mehr bei Männern und 14 % mehr bei Frauen."
+  en: "Among 17.3 million adults in South Korea, a bigger waist at the same BMI went along with more deaths. For every 5 centimetres it was about 16% more in men and 14% more in women."
+  es: "Entre 17,3 millones de adultos de Corea del Sur, una cintura mayor con el mismo IMC se asoció a más muertes. Por cada 5 centímetros fueron alrededor de un 16 % más en hombres y un 14 % más en mujeres."
+certainty: moderate
+direction: harm
+basis: association
+sources: [yi-2026, de-hollander-2012, dardari-2026, pan-2026]
+caveat:
+  de: "Das ist eine Beobachtung und kein Beweis für die Ursache. Die Werte gelten ab dem mittleren Umfang der jeweiligen Gruppe. Auch ein sehr schmaler Bauch ging mit mehr Todesfällen einher."
+  en: "This is an observation, not proof of cause. The figures apply from the middle waist size of each group upwards. A very small waist also went along with more deaths."
+  es: "Es una observación, no prueba la causa. Las cifras valen a partir de la cintura mediana de cada grupo. Una cintura muy pequeña también se asoció a más muertes."
+rationale: "Yi 2026: 17,25 Mio., 13,9 Jahre, HR je 5 cm 1,16 (1,16 bis 1,17) und 1,14 (1,14 bis 1,15), J-förmig. Bestätigt in 15 Kohorten (Dardari 2026, 15 bis 50 % höheres Risiko bei Normal- und Übergewicht mit großer Taille) und in Pan 2026. Moderat statt hoch, weil nur Beobachtung und Umkehr der Ursache möglich."
+status: reviewed
+updated: "2026-12-30"

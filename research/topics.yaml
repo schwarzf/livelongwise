@@ -43,7 +43,7 @@
   title: { de: "Körpergewicht und Bauchfett", en: "Body weight and abdominal fat" }
   area: lifestyle
   priority: 1
-  status: synthesized
+  status: published
 - id: blood-pressure
   title: { de: "Blutdruck", en: "Blood pressure" }
   area: prevention

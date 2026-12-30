@@ -1,0 +1,25 @@
+id: weight-loss-mortality
+topic: body-weight
+short:
+  de: "Abnehmen und Lebenszeit"
+  en: "Weight loss and lifespan"
+  es: "Adelgazar y duración de la vida"
+question:
+  de: "Verlängert Abnehmen bei starkem Übergewicht das Leben?"
+  en: "Does losing weight with obesity prolong life?"
+  es: "¿Alarga la vida adelgazar cuando hay obesidad?"
+statement:
+  de: "In 34 Versuchen mit Menschen mit Adipositas gab es mit Abnehmprogramm etwa 6 Todesfälle weniger je 1.000 Teilnehmende. Im größten Einzelversuch war nach fast 17 Jahren kein sicherer Unterschied zu sehen."
+  en: "In 34 trials in people with obesity, weight loss programmes went along with about 6 fewer deaths per 1,000 people. In the largest single trial no certain difference was seen after almost 17 years."
+  es: "En 34 ensayos con personas con obesidad, los programas para adelgazar supusieron unas 6 muertes menos por cada 1.000 participantes. En el mayor ensayo individual no se vio una diferencia segura tras casi 17 años."
+certainty: moderate
+direction: mixed
+basis: causal
+sources: [ma-2017, look-ahead-research-group-2022]
+caveat:
+  de: "Der größte Versuch schloss nur Menschen mit Typ-2-Diabetes ein. Für leichtes Übergewicht lässt sich daraus nichts ableiten."
+  en: "The largest trial included only people with type 2 diabetes. Nothing can be concluded from this for slight overweight."
+  es: "El ensayo más grande solo incluyó a personas con diabetes tipo 2. De ahí no se puede deducir nada para un sobrepeso leve."
+rationale: "Ma 2017: 34 RCTs, 685 Todesfälle, RR 0,82 (0,71 bis 0,95), Look AHEAD mit über der Hälfte des Gewichts. Look AHEAD nach 16,7 Jahren 549 gegen 589 Todesfälle, HR 0,91 (0,81 bis 1,02). Als gemischt eingestuft, weil der größte Versuch den Nutzen nicht sichert."
+status: reviewed
+updated: "2026-12-30"

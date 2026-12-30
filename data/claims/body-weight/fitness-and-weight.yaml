@@ -1,0 +1,25 @@
+id: fitness-and-weight
+topic: body-weight
+short:
+  de: "Fitness und Gewicht"
+  en: "Fitness and weight"
+  es: "Forma física y peso"
+question:
+  de: "Schützt gute Fitness auch bei hohem Gewicht?"
+  en: "Does being fit protect you even at a high weight?"
+  es: "¿Protege estar en forma aunque se pese mucho?"
+statement:
+  de: "Fitte Menschen mit Adipositas starben in 20 Studien nicht nachweisbar häufiger als fitte mit Normalgewicht. Unfitte mit Normalgewicht hatten dagegen ein fast doppelt so hohes Sterberisiko."
+  en: "Across 20 studies, fit people with obesity did not die measurably more often than fit people of normal weight. Unfit people of normal weight, by contrast, had almost twice the risk of death."
+  es: "En 20 estudios, las personas en forma con obesidad no murieron de forma demostrable más que las que estaban en forma y tenían peso normal. En cambio, quienes tenían peso normal y mala forma física tuvieron casi el doble de riesgo de morir."
+certainty: moderate
+direction: benefit
+basis: association
+sources: [weeldreyer-2025]
+caveat:
+  de: "Das ist eine Beobachtung, und Krankheit kann unfit machen. Bei Herztod sind die Spannen so breit, dass ein höheres Risiko möglich bleibt."
+  en: "This is an observation, and illness can make people unfit. For deaths from heart disease the ranges are so wide that a higher risk remains possible."
+  es: "Es una observación, y la enfermedad puede empeorar la forma física. En las muertes por causa cardíaca los márgenes son tan amplios que sigue siendo posible un riesgo mayor."
+rationale: "Weeldreyer 2025, 398.716 Beobachtungen, gemessene Ausdauer. Fit mit Adipositas HR 1,11 (0,88 bis 1,40), unfit mit Normalgewicht 1,92 (1,43 bis 2,57). Herz-Kreislauf-Tod fit mit Adipositas 1,62 (0,87 bis 3,01)."
+status: reviewed
+updated: "2026-12-30"

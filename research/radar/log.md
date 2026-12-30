@@ -6,6 +6,12 @@ Folgen: **eingearbeitet** (Artikel nennen), **vorgemerkt** (Zeile in `pending-up
 
 | Datum | PMID | Was ist neu? | Wie belastbar? | Folge |
 |---|---|---|---|---|
+| 2026-12-30 | 43250412 | Computertraining fürs Gedächtnis: bei leichten Gedächtnisproblemen etwas besser (SMD 0,44), bei Demenz nicht sicher | 17 Metaanalysen zusammengefasst, starke Hinweise auf fehlende ungünstige Studien | vorgemerkt: `late-life-learning` |
+| 2026-12-30 | 43250506 | „Vegan“ auf der Packung heißt oft hochverarbeitet und wenig günstig | 26 Studien aus wenigen Ländern, vor allem Nährwertangaben | vorgemerkt: `vegan-month` |
+| 2026-12-30 | 43236098 | Italien: Wer Abnehmspritzen bei Diabetes absetzte, starb häufiger (HR 4,8) | 80.302 Menschen, nur beobachtet. Der Abstand ist so groß, dass wohl vor allem Kränkere absetzten (unsere Deutung) | beobachten: Medikament, kein Beleg für eine Wirkung |
+| 2026-12-30 | 43252550 | China: Höherer BMI ging bei Älteren mit weniger geistigem Abbau einher, aber nur ohne Muskelschwund | Beobachtung in CHARLS, Bildungsfragen und Umkehr der Ursache offen | beobachten: passt zu „Kraft und Taille statt Waage“ |
+| 2026-12-30 | 43224371 | Krafttraining in den Wechseljahren verbesserte je nach Phase Gedächtnis oder Umschalten | Pilotstudie mit 35 Frauen, Ergebnis nur in Untergruppen | beobachten: zu klein für einen Rat |
+| 2026-12-30 | 43045504 | Südkorea: Je 5 cm mehr Bauch bei gleichem BMI 14 bis 16 % mehr Todesfälle | 17,3 Millionen Menschen, 13,9 Jahre, beobachtet. Bei der Artikelsuche gefunden | eingearbeitet: Bauchumfang |
 | 2026-12-29 | 43197428 | USA, WHISH: Tipps zur Bewegung per Post, E-Mail und Telefon senkten Herzereignisse bei älteren Frauen nicht (2,88 gegen 2,92 % im Jahr) | 49.331 Frauen, gelost, median 8,7 Jahre. Die Bewegung stieg aber nur um rund 3 % | eingearbeitet: Bewegung. These `exercise-healthy-years` bleibt bei 65, weil der Versuch Briefe prüft und kaum Bewegung |
 | 2026-12-29 | 43241925 | Nur am Wochenende aktiv: Sterberisiko ähnlich wie bei verteilter Bewegung (1,07; 0,96 bis 1,18) | Sieben Kohorten aus USA, Großbritannien und Mexiko, niedrige Sicherheit | eingearbeitet: Bewegung, Aussage `weekend-pattern` |
 | 2026-12-29 | 43227759 | Ab etwa 70: Mehr Eiweiß und ein Teil aus Milch steigerten den Muskelaufbau gegenüber rein veganer Kost | 40 Gesunde, je 17 Tage, Laborwert statt Muskelmasse | vorgemerkt: `vegan-month`, `vegan-myths` |

@@ -1,0 +1,25 @@
+id: short-sleep-weight
+topic: sleep
+short:
+  de: "Zu wenig Schlaf und Gewicht"
+  en: "Too little sleep and weight"
+  es: "Dormir poco y el peso"
+question:
+  de: "Bleibt dein Gewicht gleich, wenn du wochenlang zu wenig schläfst?"
+  en: "Does your weight stay the same if you sleep too little for weeks?"
+  es: "¿Se mantiene tu peso si duermes poco durante semanas?"
+statement:
+  de: "Nach sechs Wochen mit knapp 80 Minuten weniger Schlaf pro Nacht wogen Erwachsene im Schnitt 0,45 Kilogramm mehr als nach sechs Wochen mit genug Schlaf. Der Bauch war einen halben Zentimeter dicker."
+  en: "After six weeks with almost 80 minutes less sleep a night, adults weighed 0.45 kilograms more on average than after six weeks with enough sleep. Their waist was half a centimetre bigger."
+  es: "Tras seis semanas durmiendo casi 80 minutos menos por noche, los adultos pesaban de media 0,45 kilos más que tras seis semanas durmiendo lo suficiente. La cintura medía medio centímetro más."
+certainty: low
+direction: harm
+basis: causal
+sources: [zuraikat-2026]
+caveat:
+  de: "Zwei Versuche mit zusammen 95 Menschen mit erhöhtem Risiko für Herz und Stoffwechsel. Ob die Zunahme über Monate weitergeht, ist offen."
+  en: "Two trials with 95 people in total, all at raised cardiometabolic risk. Whether the gain continues over months is unknown."
+  es: "Dos ensayos con 95 personas en total, todas con mayor riesgo cardiometabólico. No se sabe si el aumento continúa durante meses."
+rationale: "Gepoolte Auswertung von zwei randomisierten Wechselversuchen: −78,4 Minuten, +0,45 kg (0,33 bis 0,57), Taille +0,52 cm (0,25 bis 0,79). Niedrig wegen kleiner Zahl, kurzer Dauer und ausgewählter Gruppe."
+status: reviewed
+updated: "2026-12-30"

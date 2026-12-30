@@ -1,0 +1,25 @@
+id: belly-fat-without-weight-loss
+topic: body-weight
+short:
+  de: "Weniger Bauchfett bei gleichem Gewicht"
+  en: "Less belly fat at the same weight"
+  es: "Menos grasa abdominal con el mismo peso"
+question:
+  de: "Schrumpft Bauchfett durch Sport, auch wenn die Waage stehen bleibt?"
+  en: "Does exercise shrink belly fat even if the scales do not move?"
+  es: "¿Reduce el ejercicio la grasa abdominal aunque la báscula no se mueva?"
+statement:
+  de: "Training verringerte das Fett im Bauchraum rechnerisch um etwa 6 %, auch ohne Gewichtsverlust. Bei Diäten war es ohne Gewichtsverlust nur rund 1 %."
+  en: "By calculation, exercise reduced the fat inside the abdomen by about 6% even without weight loss. With diets it was only about 1% without weight loss."
+  es: "Según el cálculo, el ejercicio redujo la grasa dentro del abdomen alrededor de un 6 % incluso sin perder peso. Con dietas fue solo de un 1 % si no se perdía peso."
+certainty: low
+direction: benefit
+basis: causal
+sources: [verheggen-2016, ross-2020]
+caveat:
+  de: "Die Werte sind aus 117 Studien hochgerechnet, nicht direkt verglichen. Der Unterschied zwischen Training und Diät war statistisch nicht gesichert."
+  en: "The figures are estimated from 117 studies, not compared directly. The difference between exercise and diet was not statistically certain."
+  es: "Las cifras se estimaron a partir de 117 estudios, sin comparación directa. La diferencia entre ejercicio y dieta no fue estadísticamente segura."
+rationale: "Verheggen 2016, 117 Studien, 4.815 Personen, Bildgebung. 6,1 gegen 1,1 % sind Achsenabschnitte einer Regression, Vergleich Training gegen Diät p = 0,08. Konsenspapier Ross 2020 beschreibt schmalere Taillen mit und ohne Gewichtsverlust."
+status: reviewed
+updated: "2026-12-30"
