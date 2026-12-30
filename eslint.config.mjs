@@ -21,7 +21,7 @@ export default defineConfig([
       '@typescript-eslint/no-non-null-assertion': 'off',
     },
   },
-  { files: ['scripts/**', 'tests/**', '*.mjs', 'site/*.mjs'], languageOptions: { globals: { ...globals.node, ...globals.browser } } },
+  { files: ['counter/**', 'scripts/**', 'tests/**', '*.mjs', 'site/*.mjs'], languageOptions: { globals: { ...globals.node, ...globals.browser } } },
   {
     files: ['site/src/**'],
     languageOptions: { globals: globals.browser },
