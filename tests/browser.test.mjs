@@ -23,7 +23,7 @@ test('Alle Seiten laden fehlerfrei, passen aufs Handy und speichern nichts', asy
   }
   assert.deepEqual(errors, []);
   assert.deepEqual(await context.cookies(), []);
-  assert.deepEqual([...new Set(external.map((u) => u.host))], ['hit.trackboxx.info']);
+  assert.deepEqual([...new Set(external.map((u) => u.host))], ['livelongwise-zaehler.florian-schwarz2.workers.dev']);
   await context.close();
 });
 

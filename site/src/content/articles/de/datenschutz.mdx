@@ -12,7 +12,7 @@ updated: "2026-12-30"
 - Ich zähle, wie oft Artikel aufgerufen werden. Dabei entstehen keine Profile einzelner Personen.
 - Es gibt keine Konten und keine Kommentarfunktion.
 - Der IQ-Test, der Test zum biologischen Alter und die Quizfragen in Artikeln laufen nur in deinem Browser. Deine Angaben, Antworten und dein Ergebnis werden weder gespeichert noch an mich oder andere übertragen.
-- Schriften, Bilder und Skripte kommen vom selben Server wie die Website, nicht von Drittanbietern. Nur die Zählung läuft über den Dienst Trackboxx.
+- Schriften, Bilder und Skripte kommen vom selben Server wie die Website, nicht von Drittanbietern. Nur mein eigener Besucherzähler läuft beim Anbieter Cloudflare.
 - Beim Aufruf verarbeitet der Hoster GitHub technische Daten, vor allem deine IP-Adresse.
 
 ## Verantwortlicher
@@ -40,21 +40,23 @@ Diese Website liegt bei GitHub Pages. Anbieter sind GitHub, Inc. (USA) und GitHu
 
 Mehr dazu steht in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
-## Besucherzählung mit Trackboxx
+## Besucherzählung mit eigenem Zähler
 
-Ich möchte wissen, welche Artikel gelesen werden. Dafür nutze ich Trackboxx von Christian Pust, Dorfstr. 12, 22956 Grönwohld. Mit ihm besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Er verarbeitet die Daten nur in meinem Auftrag und nur in der EU oder im Europäischen Wirtschaftsraum. Die Server stehen in Frankfurt am Main und werden von TK Enterprises Ltd (Zypern) bereitgestellt.
+Ich möchte wissen, welche Artikel gelesen werden. Dafür nutze ich ein eigenes kleines Programm. Es läuft bei Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, USA. Mit Cloudflare besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO, Cloudflare verarbeitet die Daten in meinem Auftrag.
 
-**Welche Daten:** Wenn du die Startseite, einen Artikel, einen Test oder die Seite „So bewerten wir Studien“ öffnest, lädt dein Browser ein unsichtbares, ein Pixel großes Bild von Trackboxx. Dabei wird die Adresse der Seite übertragen. Wie bei jedem Aufruf im Internet werden auch deine IP-Adresse und Angaben zu Browser, Gerät und Sprache übertragen. Von welcher Website du kommst, wird nicht übertragen.
+**Welche Daten:** Wenn du die Startseite, einen Artikel, einen Test oder die Seite „So bewerten wir Studien“ öffnest, lädt dein Browser ein unsichtbares, ein Pixel großes Bild von meinem Zähler. Dabei wird die Adresse der Seite übertragen. Wie bei jedem Aufruf im Internet werden auch deine IP-Adresse, der Zeitpunkt und Angaben zu Browser, Gerät und Sprache an Cloudflare übertragen. Von welcher Website du kommst, wird nicht übertragen.
 
-**Was damit geschieht:** Nach Angaben von Trackboxx wird deine IP-Adresse nicht gespeichert. Sie dient nur kurz dazu, zusammen mit der Browserkennung und einem täglich wechselnden Schlüssel eine zufällig wirkende Kennung zu bilden. Damit zählen wiederholte Aufrufe nicht doppelt. Die Kennung wird spätestens nach 24 Stunden gelöscht, am nächsten Tag kann dich der Dienst nicht wiedererkennen. In der Statistik stehen danach zum Beispiel die Seite, der Zeitpunkt, das Land, der Browser und die Art des Geräts.
+**Was damit geschieht:** Gespeichert wird nur eine Summe: Tag, Seite und Anzahl der Aufrufe. Deine IP-Adresse und die Angaben zu deinem Browser wertet mein Zähler nicht aus und speichert sie nicht. Er kann dich deshalb auch nicht wiedererkennen.
 
-**Wie lange:** Die Statistik bleibt gespeichert, solange ich Trackboxx nutze. Danach wird sie spätestens nach 90 Tagen gelöscht, in Sicherungskopien etwas später.
+**Wie lange:** Aus den Summen lässt sich nicht auf einzelne Personen schließen. Ich bewahre sie ohne feste Frist auf.
+
+**Übertragung in die USA:** Cloudflare kann Daten auch in den USA verarbeiten. Cloudflare beruft sich im Vertrag auf das EU-U.S. Data Privacy Framework (Art. 45 DSGVO). Sollte es wegfallen, gelten die Standardvertragsklauseln der EU-Kommission (Art. 46 DSGVO). Mehr dazu steht in der [Datenschutzerklärung von Cloudflare](https://www.cloudflare.com/privacypolicy/).
 
 **Keine Cookies, kein Skript:** Auf deinem Gerät wird dafür nichts gespeichert und nichts ausgelesen.
 
 **Zweck und Rechtsgrundlage:** Ich will die Inhalte verbessern und sehen, was gebraucht wird. Das ist mein berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO.
 
-**So verhinderst du die Zählung:** Ein Werbeblocker kann das Zählbild blockieren, zum Beispiel über eine Regel für `trackboxx.info`. Du kannst der Zählung auch per E-Mail an mich widersprechen.
+**So verhinderst du die Zählung:** Ein Werbeblocker kann das Zählbild blockieren, zum Beispiel über eine Regel für `livelongwise-zaehler.florian-schwarz2.workers.dev`. Du kannst der Zählung auch per E-Mail an mich widersprechen.
 
 ## Helle oder dunkle Darstellung
 

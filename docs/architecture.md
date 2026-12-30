@@ -79,7 +79,7 @@ Noch nicht umgesetzt: Suche, weitere Rechner, KI-Assistent.
 
 ## Besucherzählung
 
-Trackboxx, Website-ID `TB-61828899`, Vertrag zur Auftragsverarbeitung vom 27.10.2026 (liegt beim Betreiber). Statt `tracker.js` lädt `Base.astro` dessen Zählbild direkt und ohne JavaScript. Das Originalskript würde Bildschirmgröße, Zeitzone, Herkunft und Klicks auf fremde Links übertragen und `localStorage` lesen. Der direkte Aufruf ist vom Anbieter nicht dokumentiert: Bleiben die Zahlen aus, zuerst hier nachsehen. Seiten mit `noindex` werden nicht gezählt. Änderungen immer zuerst in der Datenschutzerklärung nachziehen.
+Eigener Zähler in `counter/`, läuft als Worker `livelongwise-zaehler` bei Cloudflare (Tarif „Workers Free“, der Vertrag zur Auftragsverarbeitung ist Teil der Nutzungsbedingungen). Einrichtung und Auswertung: `counter/README.md`. `Base.astro` lädt das Zählbild ohne JavaScript und überträgt nur die Seite. Die Website, von der jemand kommt, wird nicht übertragen. Seiten mit `noindex` werden nicht gezählt. Änderungen immer zuerst in der Datenschutzerklärung nachziehen.
 
 ## Darstellung und Suchmaschinen
 

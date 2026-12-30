@@ -114,9 +114,9 @@ check('Impressum und Datenschutz enthalten die Pflichtangaben', function* () {
     [legal.de.imprint]: [...operator, '§ 5 DDG', '§ 18 Abs. 2 MStV'],
     [legal.en.imprint]: operator,
     [legal.es.imprint]: operator,
-    [legal.de.privacy]: [...operator, 'GitHub', 'Trackboxx', 'Art. 28', 'Art. 6 Abs. 1 lit. f', 'Art. 15', 'Art. 16', 'Art. 17', 'Art. 18', 'Art. 20', 'Art. 21', 'Art. 77', 'Landesamt für Datenschutzaufsicht'],
-    [legal.en.privacy]: [...operator, 'GitHub', 'Trackboxx', 'Art. 28', 'Art. 6(1)(f)', 'Art. 21', 'Art. 77'],
-    [legal.es.privacy]: [...operator, 'GitHub', 'Trackboxx', 'art. 28', 'art. 6.1.f', 'art. 15', 'art. 16', 'art. 17', 'art. 18', 'art. 20', 'art. 21', 'art. 77'],
+    [legal.de.privacy]: [...operator, 'GitHub', 'Cloudflare, Inc.', 'Art. 28', 'Art. 6 Abs. 1 lit. f', 'Art. 15', 'Art. 16', 'Art. 17', 'Art. 18', 'Art. 20', 'Art. 21', 'Art. 77', 'Landesamt für Datenschutzaufsicht'],
+    [legal.en.privacy]: [...operator, 'GitHub', 'Cloudflare, Inc.', 'Art. 28', 'Art. 6(1)(f)', 'Art. 21', 'Art. 77'],
+    [legal.es.privacy]: [...operator, 'GitHub', 'Cloudflare, Inc.', 'art. 28', 'art. 6.1.f', 'art. 15', 'art. 16', 'art. 17', 'art. 18', 'art. 20', 'art. 21', 'art. 77'],
   };
   for (const [path, texts] of Object.entries(needed)) {
     const text = byPath.get(path)?.root.querySelector('main').text.replace(/\s+/g, ' ') ?? '';
@@ -131,9 +131,9 @@ check('Nur das beschriebene Zählbild kommt von einem fremden Server', function*
       .filter(({ src }) => /^(https?:)?\/\//.test(src) && !src.startsWith(origin));
     for (const { el, src } of external) {
       const url = new URL(src, origin);
-      if (url.origin !== 'https://hit.trackboxx.info') yield `${p.path}: lädt ${src}`;
-      else if ([...url.searchParams.keys()].sort().join() !== 'h,p,sid' || url.searchParams.get('p') !== p.path) yield `${p.path}: Zählbild überträgt andere Daten`;
-      else if (el.getAttribute('referrerpolicy') !== 'no-referrer') yield `${p.path}: Zählbild überträgt die Herkunft`;
+      if (url.origin !== 'https://livelongwise-zaehler.florian-schwarz2.workers.dev') yield `${p.path}: lädt ${src}`;
+      else if ([...url.searchParams.keys()].sort().join() !== 'p' || url.searchParams.get('p') !== p.path) yield `${p.path}: Zählbild überträgt andere Daten`;
+      else if (el.getAttribute('referrerpolicy') !== 'origin') yield `${p.path}: Zählbild muss genau den Namen dieser Website übertragen`;
     }
     const expected = p.path !== '/' && !isNoindex(p) ? 1 : 0;
     if (external.length !== expected) yield `${p.path}: ${external.length} statt ${expected} externe Inhalte`;
@@ -171,7 +171,7 @@ check('Artikel nennen KI, fehlende Prüfung, Quellen und Grenzen', function* () 
 });
 
 check('Keine Heilversprechen, Werbung oder entfernten Dienste', function* () {
-  const banned = /garantiert (gesund|länger|wirksam)|wundermittel|100 ?% (sicher|wirksam)|miracle cure|guaranteed to|amzn\.to|[?&](tag|aff|ref)=|goatcounter|google-analytics|googletagmanager/i;
+  const banned = /garantiert (gesund|länger|wirksam)|wundermittel|100 ?% (sicher|wirksam)|miracle cure|guaranteed to|amzn\.to|[?&](tag|aff|ref)=|goatcounter|trackboxx|google-analytics|googletagmanager/i;
   for (const p of pages) { const m = p.html.match(banned); if (m) yield `${p.path}: „${m[0]}“`; }
 });
 

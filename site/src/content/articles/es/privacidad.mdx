@@ -12,7 +12,7 @@ updated: "2026-12-30"
 - Cuento cuántas veces se abren los artículos. Con ello no se crean perfiles de personas concretas.
 - No hay cuentas de usuario ni comentarios.
 - El test de CI, el test de edad biológica y los cuestionarios de los artículos funcionan solo en tu navegador. Tus datos, respuestas y resultado no se guardan ni se me envían a mí ni a nadie más.
-- Las fuentes, las imágenes y los scripts vienen del mismo servidor que el sitio, no de terceros. Solo el recuento se hace con el servicio Trackboxx.
+- Las fuentes, las imágenes y los scripts vienen del mismo servidor que el sitio, no de terceros. Solo mi propio contador de visitas funciona en el proveedor Cloudflare.
 - Cuando abres una página, el proveedor GitHub trata datos técnicos, sobre todo tu dirección IP.
 
 ## Responsable
@@ -40,21 +40,23 @@ Este sitio está alojado en GitHub Pages. Los proveedores son GitHub, Inc. (EE. 
 
 Encontrarás más información en la [declaración de privacidad de GitHub](https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement).
 
-## Recuento de visitas con Trackboxx
+## Recuento de visitas con un contador propio
 
-Quiero saber qué artículos se leen. Para ello uso Trackboxx, de Christian Pust, Dorfstr. 12, 22956 Grönwohld, Alemania. Existe un contrato de encargo del tratamiento según el art. 28 del RGPD. Trata los datos solo por encargo mío y solo en la UE o en el Espacio Económico Europeo. Los servidores están en Fráncfort del Meno, Alemania, y los proporciona TK Enterprises Ltd (Chipre).
+Quiero saber qué artículos se leen. Para ello uso un pequeño programa propio. Funciona en Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, EE. UU. Existe con Cloudflare un contrato de encargo del tratamiento según el art. 28 del RGPD, y Cloudflare trata los datos por encargo mío.
 
-**Qué datos:** Cuando abres la página de inicio, un artículo, un test o la página «Cómo valoramos los estudios», tu navegador carga de Trackboxx una imagen invisible de un píxel. Con ella se transmite la dirección de la página. Como en cualquier petición en internet, se transmiten también tu dirección IP y datos sobre tu navegador, dispositivo e idioma. No se transmite desde qué sitio has llegado.
+**Qué datos:** Cuando abres la página de inicio, un artículo, un test o la página «Cómo valoramos los estudios», tu navegador carga de mi contador una imagen invisible de un píxel. Con ella se transmite la dirección de la página. Como en cualquier petición en internet, se transmiten también a Cloudflare tu dirección IP, la hora y datos sobre tu navegador, dispositivo e idioma. No se transmite desde qué sitio has llegado.
 
-**Qué ocurre con ellos:** Según Trackboxx, tu dirección IP no se guarda. Solo se usa un momento, junto con el identificador del navegador y una clave que cambia cada día, para crear un código de apariencia aleatoria. Así no se cuentan dos veces las visitas repetidas. El código se borra como máximo a las 24 horas, y al día siguiente el servicio no puede reconocerte. En las estadísticas quedan, por ejemplo, la página, la hora, el país, el navegador y el tipo de dispositivo.
+**Qué ocurre con ellos:** Solo se guarda un total: el día, la página y el número de veces que se ha abierto. Mi contador no analiza ni guarda tu dirección IP ni los datos de tu navegador. Por eso tampoco puede reconocerte.
 
-**Cuánto tiempo:** Las estadísticas se conservan mientras use Trackboxx. Después se borran en un plazo de 90 días, y algo más tarde en las copias de seguridad.
+**Cuánto tiempo:** Los totales no permiten identificar a nadie. Los conservo sin un plazo fijo.
+
+**Transferencia a EE. UU.:** Cloudflare también puede tratar datos en EE. UU. En el contrato, Cloudflare se basa en el Marco de Privacidad de Datos UE-EE. UU. (art. 45 del RGPD). Si dejara de aplicarse, se aplicarían las cláusulas contractuales tipo de la Comisión Europea (art. 46 del RGPD). Encontrarás más información en la [política de privacidad de Cloudflare](https://www.cloudflare.com/privacypolicy/) (en inglés).
 
 **Sin cookies y sin script:** Para esto no se guarda ni se lee nada en tu dispositivo.
 
 **Finalidad y base jurídica:** Quiero mejorar los contenidos y ver qué hace falta. Ese es mi interés legítimo según el art. 6.1.f del RGPD.
 
-**Cómo impedir el recuento:** Un bloqueador de anuncios puede bloquear la imagen, por ejemplo con una regla para `trackboxx.info`. También puedes oponerte al recuento por correo electrónico.
+**Cómo impedir el recuento:** Un bloqueador de anuncios puede bloquear la imagen, por ejemplo con una regla para `livelongwise-zaehler.florian-schwarz2.workers.dev`. También puedes oponerte al recuento por correo electrónico.
 
 ## Modo claro u oscuro
 

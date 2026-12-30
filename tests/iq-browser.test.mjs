@@ -79,7 +79,7 @@ for (const lang of ['de', 'en', 'es']) test(`Ganzer Durchlauf (${lang}): Ergebni
   assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length), 0);
   assert.deepEqual(await page.evaluate(() => indexedDB.databases()), []);
   assert.deepEqual(await context.cookies(), []);
-  assert.ok(external.every((u) => u.host === 'hit.trackboxx.info' && !u.href.includes('e%3D')));
+  assert.ok(external.every((u) => u.host === 'livelongwise-zaehler.florian-schwarz2.workers.dev' && !u.href.includes('e%3D')));
   assert.deepEqual(errors, []);
   await page.reload();
   assert.equal(await page.isVisible('.result'), false);

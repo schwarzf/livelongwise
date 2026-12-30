@@ -38,7 +38,8 @@ interface Props {
 const { lang, title, seoTitle, paths, notice, heading, lead, scene = 'walk', noindex = false, updated, published, category, parent, minutes, citations = [] } = Astro.props;
 const t = ui[lang];
 const description = Astro.props.description ?? t.description;
-const countUrl = `https://hit.trackboxx.info/visit-handler?${new URLSearchParams({ p: href(paths[lang]), h: Astro.site!.origin, sid: 'TB-61828899' })}`;
+// Eigener Zähler (counter/). Er nimmt nur Aufrufe an, die von dieser Website kommen, deshalb „origin“: übertragen wird nur ihr Name.
+const countUrl = `https://livelongwise-zaehler.florian-schwarz2.workers.dev/besuch.gif?${new URLSearchParams({ p: href(paths[lang]) })}`;
 const k = knowledge[lang];
 // Brotkrumen: Startseite, Themenseite (falls es sie gibt), diese Seite. Sichtbar und in den strukturierten Daten gleich.
 const crumbs = title ? [
@@ -73,6 +74,6 @@ const crumbs = title ? [
     </main>
     <Footer lang={lang} />
     {/* Besucherzählung ohne Skript, siehe Datenschutzerklärung. Seiten mit noindex werden nicht gezählt. */}
-    {!noindex && <img class="count" src={countUrl} alt="" width="1" height="1" referrerpolicy="no-referrer" />}
+    {!noindex && <img class="count" src={countUrl} alt="" width="1" height="1" referrerpolicy="origin" />}
   </body>
 </html>
