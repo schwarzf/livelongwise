@@ -1,0 +1,39 @@
+---
+// Grafik, die andere Websites übernehmen dürfen: Bild, Nutzungsregel, Download und Code zum Einbetten.
+import { href, type Lang } from '../i18n';
+import { graphicTexts } from '../i18n/graphics';
+import * as antiAgingTrials from '../graphics/anti-aging-trials.mjs';
+const graphics = { 'anti-aging-trials': antiAgingTrials };
+interface Props { name: keyof typeof graphics }
+const { name } = Astro.props;
+const lang = Astro.params.lang as Lang;
+const t = graphicTexts[lang];
+const { alt } = graphics[name].texts[lang];
+const file = href(`graphics/${name}-${lang}.png`);
+const page = new URL(Astro.url.pathname, Astro.site).href;
+const code = `<figure><a href="${page}"><img src="${new URL(file, Astro.site).href}" alt="${alt}" width="1200" height="1200" loading="lazy" style="max-width:100%;height:auto"></a><figcaption>${t.credit}: <a href="${page}">Livelongwise</a></figcaption></figure>`;
+---
+<figure class="graphic">
+  <img src={file} alt={alt} width="1200" height="1200" loading="lazy" decoding="async" />
+  <figcaption>
+    <p><a class="button" href={file} download={`livelongwise-${name}-${lang}.png`}>{t.download}</a> <button type="button" class="quiet" hidden>{t.copy}</button></p>
+    <p class="done" role="status"></p>
+    <p class="code" role="group" hidden aria-label={t.code} data-copied={t.copied} data-failed={t.failed}>{code}</p>
+    <p class="small">{t.terms} {t.tip}</p>
+  </figcaption>
+</figure>
+<script>
+  for (const figure of document.querySelectorAll<HTMLElement>('.graphic')) {
+    const button = figure.querySelector('button')!;
+    const code = figure.querySelector<HTMLElement>('.code')!;
+    const status = figure.querySelector('.done')!;
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      const ok = await Promise.resolve().then(() => navigator.clipboard.writeText(code.textContent!)).then(() => true, () => false);
+      status.textContent = (ok ? code.dataset.copied : code.dataset.failed)!;
+      if (ok) return;
+      code.hidden = false;
+      getSelection()?.selectAllChildren(code);
+    });
+  }
+</script>

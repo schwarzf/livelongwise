@@ -302,7 +302,7 @@ main:has(> .method) + footer { margin-top: 0; }
 .ask .why { margin-top: .75rem; }
 .picks { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .75rem; }
 .picks.stack:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
-.picks button, .play .quiet { font: inherit; font-weight: 650; color: var(--ink); background: var(--bg); border: 1px solid var(--muted); border-radius: .5rem; cursor: pointer; }
+.picks button, .play .quiet, .graphic .quiet { font: inherit; font-weight: 650; color: var(--ink); background: var(--bg); border: 1px solid var(--muted); border-radius: .5rem; cursor: pointer; }
 .picks button { min-height: 2.9rem; padding: .5rem 1.1rem; text-align: left; }
 .picks button:hover:not([aria-disabled]) { background: var(--tint); }
 .picks button[aria-disabled] { cursor: default; opacity: .65; }
@@ -459,3 +459,12 @@ h2 > .verdict { font-size: 1.35rem; }
 .choices li { border: 1px solid var(--line); border-radius: .3rem; padding: .25rem; text-align: center; }
 .choices svg { display: block; width: 100%; aspect-ratio: 1; }
 .more { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* Grafik zum Übernehmen */
+.graphic { margin: 1.5rem 0; max-width: 40rem; }
+.graphic img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .75rem; }
+.graphic figcaption { font-weight: 400; }
+.graphic figcaption p { margin: .75rem 0 0; }
+.graphic figcaption p:first-child { display: flex; flex-wrap: wrap; gap: .6rem; }
+.graphic .done:empty { display: none; }
+.graphic .code { overflow-wrap: anywhere; user-select: all; padding: .7rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--bg); color: inherit; font: .85rem/1.45 ui-monospace, monospace; }

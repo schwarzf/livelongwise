@@ -1,0 +1,11 @@
+id: mcneil-2018
+title: Effect of Aspirin on All-Cause Mortality in the Healthy Elderly
+authors: McNeil JJ, Nelson MR, Woods RL, et al.
+year: 2018
+journal: The New England journal of medicine
+type: rct
+doi: 10.1056/NEJMoa1803955
+pmid: "30221595"
+checked:
+  level: abstract
+  date: "2026-12-30"

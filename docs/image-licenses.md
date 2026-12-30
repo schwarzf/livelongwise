@@ -17,6 +17,9 @@ Jedes Bild auf der Website steht hier. `tests/images.test.mjs` prüft das.
 | `site/public/social-de.png` | eigens erstellt | wie oben |
 | `site/public/social-en.png` | eigens erstellt | wie oben |
 | `site/public/social-es.png` | eigens erstellt | wie oben |
+| `site/public/graphics/anti-aging-trials-de.png` | eigens erstellt mit `npm run graphics`, Zahlen aus eigener Auswertung | darf mit Nennung und Link unverändert gezeigt werden, siehe `LICENSE` |
+| `site/public/graphics/anti-aging-trials-en.png` | eigens erstellt mit `npm run graphics`, Zahlen aus eigener Auswertung | darf mit Nennung und Link unverändert gezeigt werden, siehe `LICENSE` |
+| `site/public/graphics/anti-aging-trials-es.png` | eigens erstellt mit `npm run graphics`, Zahlen aus eigener Auswertung | darf mit Nennung und Link unverändert gezeigt werden, siehe `LICENSE` |
 | `site/src/components/Landscape.astro` | eigens gezeichnet | wie oben |
 | `site/src/components/Drawing.astro` (Fondue, Plätzchenteller, Geburtstagstorte) | eigens gezeichnet, keine fremden Vorlagen | wie oben |
 

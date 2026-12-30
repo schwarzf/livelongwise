@@ -1,0 +1,21 @@
+id: aspirin-healthy-older
+topic: trial-registry
+short:
+  de: "Tägliches Aspirin bei gesunden Älteren"
+  en: "Daily aspirin for healthy older people"
+  es: "Aspirina diaria en personas mayores sanas"
+statement:
+  de: "Von gesunden älteren Menschen starben mit täglichem niedrig dosiertem Aspirin etwas mehr als mit einem Scheinmittel: 12,7 gegenüber 11,1 je 1000 Personen und Jahr."
+  en: "Slightly more healthy older people died with daily low-dose aspirin than with a placebo: 12.7 versus 11.1 per 1000 people per year."
+  es: "Murieron algo más personas mayores sanas con aspirina diaria en dosis bajas que con un placebo: 12,7 frente a 11,1 por cada 1000 personas al año."
+certainty: low
+direction: harm
+basis: causal
+sources: [mcneil-2018]
+caveat:
+  de: "Frühere Studien zeigten das nicht, die Forschenden mahnen deshalb zur Vorsicht. Nach Herzinfarkt, Schlaganfall oder mit Stent gilt das nicht. Verordnetes Aspirin nie allein absetzen."
+  en: "Earlier studies did not show this, so the researchers urge caution. It does not apply after a heart attack or stroke or with a stent. Never stop prescribed aspirin on your own."
+  es: "Estudios anteriores no lo mostraron, por eso los investigadores piden cautela. No se aplica tras un infarto o un ictus ni con un stent. Nunca dejes por tu cuenta la aspirina recetada."
+rationale: "ASPREE, 19.114 Menschen ab 70 (teils ab 65), HR 1,14 (1,01 bis 1,29), sekundärer Endpunkt, laut Autoren unerwartet und mit Vorsicht zu deuten, deshalb niedrige Sicherheit. Zusammenfassung gelesen."
+status: reviewed
+updated: "2026-12-30"

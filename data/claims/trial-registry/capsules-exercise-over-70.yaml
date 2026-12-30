@@ -1,0 +1,25 @@
+id: capsules-exercise-over-70
+topic: trial-registry
+short:
+  de: "Vitamin D, Omega-3 und Heimübungen ab 70"
+  en: "Vitamin D, omega-3 and home exercises from 70"
+  es: "Vitamina D, omega-3 y ejercicios en casa desde los 70"
+question:
+  de: "Halten Kapseln mit Vitamin D und Omega-3 gesunde Menschen ab 70 nachweislich fitter?"
+  en: "Do vitamin D and omega-3 capsules demonstrably keep healthy people over 70 fitter?"
+  es: "¿Está demostrado que las cápsulas de vitamina D y omega-3 mantienen más en forma a mayores de 70 sanos?"
+statement:
+  de: "Drei Jahre Vitamin D, Omega-3 oder ein Kraftprogramm brachten gesunden Menschen ab 70 keinen gesicherten Vorteil bei Brüchen, Infekten, Blutdruck, Gehen und Denken."
+  en: "Three years of vitamin D, omega-3 or a strength programme brought healthy people over 70 no confirmed benefit for fractures, infections, blood pressure, walking or thinking."
+  es: "Tres años de vitamina D, omega-3 o un programa de fuerza no dieron a personas sanas de más de 70 una ventaja confirmada en fracturas, infecciones, tensión, marcha ni pensamiento."
+certainty: moderate
+direction: none
+basis: causal
+sources: [bischoff-ferrari-2020]
+caveat:
+  de: "Die Teilnehmenden waren schon beweglich und geistig fit. Bei Mangel, Gebrechlichkeit oder Untrainierten kann es anders aussehen. Krafttraining ist an anderer Stelle gut belegt, etwa für mehr Kraft."
+  en: "The participants were already mobile and mentally fit. Things may differ with a deficiency, frailty or no training at all. Strength training is well supported elsewhere, for example for gaining strength."
+  es: "Los participantes ya se movían bien y tenían la mente ágil. Con una carencia, fragilidad o sin entrenamiento previo puede ser distinto. El entrenamiento de fuerza está bien respaldado para otras cosas, como ganar fuerza."
+rationale: "DO-HEALTH, 2157 Menschen ab 70, 2x2x2-Design, sechs Hauptendpunkte, 99-%-Bereiche. Eine einzelne große Studie, deshalb moderat. Zusammenfassung gelesen."
+status: reviewed
+updated: "2026-12-30"

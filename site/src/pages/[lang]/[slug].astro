@@ -10,6 +10,7 @@ import Overview from '../../components/Overview.astro';
 import Scale from '../../components/Scale.astro';
 import CoinFlip from '../../components/CoinFlip.astro';
 import FirstStep from '../../components/FirstStep.astro';
+import Graphic from '../../components/Graphic.astro';
 import Fold from '../../components/Fold.astro';
 import DataTable from '../../components/DataTable.astro';
 import Drawing from '../../components/Drawing.astro';
@@ -54,7 +55,7 @@ const report = `mailto:${contactEmail}?subject=${encodeURIComponent(`${evidence[
     <div class="wrap layout">
       <Toc lang={lang} links={toc.map((h) => ({ id: h.slug, text: h.text }))} />
       <div class="content">
-        <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, CoinFlip, DataTable, Drawing, FirstStep, Fold, MythQuiz, Research, TypeTest }} /></article>
+        <article><Content components={{ Claim, Cite, Legend, Bars, Scale, Overview, CoinFlip, DataTable, Drawing, FirstStep, Fold, Graphic, MythQuiz, Research, TypeTest }} /></article>
         <References sources={citations} lang={lang} />
         {own.length > 0 && (
           <section class="own"><h2>{knowledge[lang].articleTheses}</h2>

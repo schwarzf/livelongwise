@@ -39,6 +39,12 @@ Umgesetzt: Datenmodell, Prüfung, Artikelseiten mit Evidenz-Ampel, Deployment.
 
 Texte und Adressen stehen in `site/src/i18n/knowledge.ts`, die Auswahl in `site/src/i18n/topics.ts`. Neue Artikel und Aussagen erscheinen dort von selbst. `tests/knowledge.test.mjs` prüft Inhalt, Verlinkung, strukturierte Daten und Seitengröße. Werden die Thesen zahlreich (etwa ab 15), je These eine eigene Seite anlegen und die Sprungmarken weiterleiten.
 
+## Grafiken zum Übernehmen
+
+- Texte und Zahlen in `site/src/graphics/`, `npm run graphics` zeichnet daraus die Bilder in `site/public/graphics/`. Nach jeder Änderung neu zeichnen und ansehen.
+- `<Graphic name="…" />` zeigt Bild, Nutzungsregel, Download und Einbettungscode. Der Link im Code nennt nur den Namen der Website und darf `nofollow` sein, sonst wertet Google ihn womöglich als Linkspam.
+- `tests/graphics.test.mjs` vergleicht die Zahlen mit den Rohdaten unter `research/`.
+
 ## IQ-Test
 
 `site/src/iq/quiz.mjs` enthält Aufgaben und Auswertung, `draw.mjs` die Zeichnungen, `app.ts` die Bedienung, `site/src/i18n/iq.ts` alle Texte.

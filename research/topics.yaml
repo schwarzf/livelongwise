@@ -603,7 +603,7 @@
   title: { de: "Was Anti-Aging-Studien messen", en: "What anti-ageing trials measure" }
   area: biology
   priority: 1
-  status: synthesized
+  status: published
 - id: fireworks
   title: { de: "Feuerwerk: Augen, Ohren, Lunge", en: "Fireworks: eyes, ears, lungs" }
   area: environment
