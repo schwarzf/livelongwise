@@ -1,6 +1,7 @@
 ---
 import { getEntry } from 'astro:content';
 import IqGuide from '../../components/IqGuide.astro';
+import IqReport from '../../components/IqReport.astro';
 import Base from '../../layouts/Base.astro';
 import { href, langs, type Lang } from '../../i18n';
 import { iq, iqPaths } from '../../i18n/iq';
@@ -20,6 +21,7 @@ const extras = [['sleep', t.sleep, t.sleepOptions], ['focus', t.focus, t.focusOp
     <noscript><p class="warn">{t.noscript}</p></noscript>
     <div id="iq" hidden>
       <section class="intro" aria-labelledby="iq-intro">
+        <div class="rival" id="iq-rival" hidden><h2>{t.rivalTitle}</h2><p></p></div>
         <h2 id="iq-intro">{t.before}</h2>
         <p class="private"><strong>{t.privacy}</strong> {t.privacyText}</p>
         <p>{t.tips}</p>
@@ -42,6 +44,7 @@ const extras = [['sleep', t.sleep, t.sleepOptions], ['focus', t.focus, t.focusOp
     </div>
     {/* Sofort zeigen, nicht erst mit dem Skript des Tests: Sonst springt der Text darunter. */}
     <script is:inline>if (!location.hash) document.getElementById('iq').hidden = false;</script>
+    <IqReport lang={lang} />
     <section class="about"><h2>{t.aboutTitle}</h2>{t.about.map((p) => <p>{p}</p>)}</section>
     <IqGuide lang={lang} />
   </div>

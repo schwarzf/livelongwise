@@ -18,7 +18,7 @@ const thesesDate = readdirSync(thesesRoot).flatMap((f) => [...readFileSync(new U
 // Übersichten ändern sich mit jedem Artikel. Der Alterstest und die Sprachweiche haben kein eigenes Datum.
 const undated = /^\/$|\/(biologisches-alter-test|biological-age-test|test-edad-biologica)\/$/;
 // IQ-Test und Übungsseiten: Datum von Hand anpassen, wenn sich ihr Inhalt ändert.
-const iqDate = '2026-12-29';
+const iqDate = '2026-12-30';
 const iqPages = /\/(iq-test|test-de-ci|zahlenreihen-ueben|number-series-practice|series-numericas|iq-muster-ueben|matrix-reasoning-practice|matrices-logicas)\/$/;
 const lastChange = (path) => updated[path] ?? (iqPages.test(path) ? iqDate : undefined) ?? (undated.test(path) ? undefined : /^\/[a-z]{2}\/(thesen|theses|tesis)\/$/.test(path) ? thesesDate : newest);
 

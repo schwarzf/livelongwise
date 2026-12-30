@@ -61,3 +61,14 @@ export const rotation = { base, place: 1, options: [turn(mirror(base), 1), turn(
 
 /** Verteilung geeichter IQ-Werte in Prozent (Normalverteilung, Mittel 100, Streuung 15), gerundet. */
 export const distribution = [[0, 70, 2], [70, 85, 14], [85, 100, 34], [100, 115, 34], [115, 130, 14], [130, 0, 2]];
+
+/** Erfundenes Beispiel für die Auswertung, Punkte je Bereich. */
+export const sample = [6, 4, 5, 2];
+/** Richtige Antworten, zu denen die Tabelle den IQ zeigt. */
+export const tableRows = [9, 13, 16, 20];
+/** Wie viele von 100 Menschen in einem geeichten Test (Mittel 100, Streuung 15) unter diesem Wert liegen. @param {number} iq */
+export const below = (iq) => {
+  let sum = 0;
+  for (let x = -6; x < (iq - 100) / 15; x += 0.001) sum += Math.exp((-x * x) / 2) * 0.001;
+  return Math.round((100 * sum) / Math.sqrt(2 * Math.PI));
+};

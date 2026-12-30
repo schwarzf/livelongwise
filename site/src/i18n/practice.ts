@@ -23,6 +23,8 @@ interface Texts {
   test: {
     examples: string; examplesText: string; areas: [string, string, string, string]; logic: { text: string; answer: string; why: string };
     turnWhy: string; more: string; faq: string;
+    /** Beispiel einer Auswertung. `read` erklärt Zahl, Bereiche und Lösungen, `{n}` sind richtige Antworten. */
+    report: { title: string; text: string; readTitle: string; read: [string, string][]; table: string; head: string[]; than: string; note: string };
     scale: { q: string; a: string; chart: string; under: string; over: string; to: string; after: string };
     questions: { q: string; a: { text: string; source?: string }[] }[];
   };
@@ -105,6 +107,18 @@ const de: Texts = {
     ],
   },
   test: {
+    report: {
+      title: 'So sieht deine Auswertung aus',
+      text: 'Ein erfundenes Beispiel mit {n} richtigen Antworten. Deine eigene Auswertung erscheint direkt nach dem Test. Du brauchst dafür weder E-Mail-Adresse noch Geld.',
+      readTitle: 'So liest du deine Auswertung',
+      read: [
+        ['Die Zahl', '13 richtige Antworten ergeben 100. Schon zwei mehr oder weniger verschieben die Zahl um etwa 7 Punkte. Nimm sie also nicht zu genau.'],
+        ['Stärken und Schwächen', 'Du siehst, was dir leichtfiel. Jeder Bereich hat nur sechs Aufgaben, deshalb ist das ein Hinweis und kein Urteil.'],
+        ['Die Lösungen', 'Zu jeder falschen oder offenen Aufgabe bekommst du die richtige Antwort und eine kurze Erklärung.'],
+      ],
+      table: 'Was die Zahl in einem geeichten Test bedeuten würde', head: ['Richtig', 'IQ', 'Höher als'], than: '{n} % der Leute',
+      note: 'Unser Test ist nicht geeicht. Deine Zahl kann deshalb deutlich danebenliegen.',
+    },
     examples: 'So sehen die Aufgaben aus', examplesText: 'Vier Beispiele, eines aus jedem Bereich. Im Test kommen andere dran.',
     areas: ['Muster: Welches Bild gehört in das leere Feld?', 'Zahlen: Welche Zahl kommt als Nächstes?', 'Sprache und Logik', 'Räumliches Denken: Welche Figur ist die gedrehte Vorlage?'],
     logic: { text: 'Alle Rosen sind Blumen. Einige Blumen welken schnell. Folgt daraus sicher, dass einige Rosen schnell welken?', answer: 'Nein', why: 'Vielleicht welken nur die Tulpen schnell. Beide Sätze wären dann wahr, und trotzdem hielte jede Rose lange.' },
@@ -207,6 +221,18 @@ const en: Texts = {
     ],
   },
   test: {
+    report: {
+      title: 'What your results look like',
+      text: 'A made-up example with {n} correct answers. Your own results appear right after the test. You need neither an email address nor money to see them.',
+      readTitle: 'How to read your results',
+      read: [
+        ['The number', '13 correct answers give 100. Just two more or fewer shift the number by about 7 points. So do not take it too literally.'],
+        ['Strengths and weaknesses', 'You see what came easily to you. Each area has only six tasks, so this is a hint and not a verdict.'],
+        ['The solutions', 'For every wrong or open task you get the correct answer and a short explanation.'],
+      ],
+      table: 'What the number would mean in a calibrated test', head: ['Correct', 'IQ', 'Higher than'], than: '{n}% of people',
+      note: 'Our test is not calibrated. Your number can therefore be well off.',
+    },
     examples: 'What the tasks look like', examplesText: 'Four examples, one from each area. The test uses different ones.',
     areas: ['Patterns: Which picture belongs in the empty square?', 'Numbers: Which number comes next?', 'Language and logic', 'Spatial thinking: Which figure is the original, rotated?'],
     logic: { text: 'All roses are flowers. Some flowers wilt quickly. Does it follow for certain that some roses wilt quickly?', answer: 'No', why: 'Perhaps only the tulips wilt quickly. Both sentences would then be true, and still every rose would last a long time.' },
@@ -309,6 +335,18 @@ const es: Texts = {
     ],
   },
   test: {
+    report: {
+      title: 'Así son tus resultados',
+      text: 'Un ejemplo inventado con {n} respuestas correctas. Tus resultados aparecen justo después del test. No necesitas dar tu correo ni pagar nada.',
+      readTitle: 'Cómo leer tus resultados',
+      read: [
+        ['El número', '13 respuestas correctas dan 100. Solo dos más o menos cambian el número en unos 7 puntos. No te lo tomes al pie de la letra.'],
+        ['Puntos fuertes y débiles', 'Ves qué te resultó fácil. Cada área tiene solo seis ejercicios, así que es una pista y no un veredicto.'],
+        ['Las soluciones', 'De cada ejercicio incorrecto o sin responder recibes la respuesta correcta y una breve explicación.'],
+      ],
+      table: 'Qué significaría el número en un test calibrado', head: ['Aciertos', 'CI', 'Más alto que'], than: '{n} % de la gente',
+      note: 'Nuestro test no está calibrado. Por eso tu número puede desviarse bastante.',
+    },
     examples: 'Así son los ejercicios', examplesText: 'Cuatro ejemplos, uno de cada área. En el test salen otros.',
     areas: ['Patrones: ¿Qué imagen va en la casilla vacía?', 'Números: ¿Qué número sigue?', 'Lenguaje y lógica', 'Pensamiento espacial: ¿Qué figura es la original girada?'],
     logic: { text: 'Todas las rosas son flores. Algunas flores se marchitan rápido. ¿Se deduce con seguridad que algunas rosas se marchitan rápido?', answer: 'No', why: 'Quizá solo los tulipanes se marchitan rápido. Las dos frases serían ciertas y, aun así, todas las rosas durarían mucho.' },

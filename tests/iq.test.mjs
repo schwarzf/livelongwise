@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { solutions } from '../site/src/i18n/iq-solutions.ts';
-import { ages, areas, decode, encode, estimate, items, mirror, optionCount, perArea, profile, rules, score, turn } from '../site/src/iq/quiz.mjs';
+import { ages, areas, decode, decodeChallenge, encode, encodeChallenge, estimate, items, mirror, optionCount, perArea, profile, rules, score, turn } from '../site/src/iq/quiz.mjs';
 
 const of = (kind) => items.filter((q) => q.item.kind === kind).map((q) => q.item);
 const key = JSON.stringify;
@@ -115,4 +115,11 @@ test('Erklärungen: je Aufgabe eine, und sie nennen die richtige Lösung', () =>
       }
     });
   }
+});
+
+test('Link zum Herausfordern enthält nur Punkte und lehnt alles andere ab', () => {
+  assert.equal(encodeChallenge([6, 0, 3, 5]), '#v=6.0.3.5');
+  assert.deepEqual(decodeChallenge('#v=6.0.3.5'), [6, 0, 3, 5]);
+  for (const bad of ['', '#', '#v=7.1.1.1', '#v=1.1.1', '#v=1.1.1.1.1', '#v=1.1.1.1<script>', '#e=40-1.1.1.1']) assert.equal(decodeChallenge(bad), null, bad);
+  assert.equal(decode('#v=1.1.1.1'), null);
 });

@@ -267,6 +267,10 @@ main:has(> .method) + footer { margin-top: 0; }
 .profile li, .result > ul li { margin-block: .5rem; }
 .share { margin-block: 2rem; padding-block: .1rem 1rem; border-block: 1px solid var(--line); }
 .share .link { padding: .7rem 1rem; border: 1px solid var(--line); border-radius: .5rem; overflow-wrap: anywhere; user-select: all; }
+.share + .share { margin-top: -2rem; border-top: 0; }
+.rival { border: 2px solid var(--accent); border-radius: .75rem; padding: 1rem 1.25rem; margin-bottom: 1.5rem; }
+.rival > * { margin: 0; }
+.rival p { margin-top: .5rem; }
 .share .done { min-height: 1.6em; margin-bottom: 0; }
 .result > [data-do='again'], .result > [data-do='solutions'] { margin-top: 1.5rem; }
 .solutions { margin-top: 2.5rem; padding-top: .1rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
@@ -436,6 +440,8 @@ h2 > .verdict { font-size: 1.35rem; }
 /* Übungsaufgaben und Fragen unter dem IQ-Test. Läuft der Test, sind sie ausgeblendet. */
 .practice > *, .examples, .faq { max-width: 44rem; }
 #iq:has(.quiz:not([hidden])) ~ * { display: none; }
+/* Neben einem echten Ergebnis würde das Beispiel verwirren. */
+#iq:has(.result:not([hidden])) ~ .report { display: none; }
 .practice > .private { margin-top: 1.5rem; }
 .practice caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .practice ol:not(.exercises) li { margin-block: .5rem; }

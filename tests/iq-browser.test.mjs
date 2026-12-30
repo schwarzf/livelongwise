@@ -65,7 +65,7 @@ for (const lang of ['de', 'en', 'es']) test(`Ganzer Durchlauf (${lang}): Ergebni
   const [strong, weak] = await page.locator('.profile > div').allInnerTexts();
   assert.match(strong, { de: /Muster/, en: /Patterns/, es: /Patrones/ }[lang]);
   assert.match(weak, { de: /Räumliches Denken/, en: /Spatial thinking/, es: /Pensamiento espacial/ }[lang]);
-  assert.equal(await page.innerText('.share .link'), `${url[lang]}#e=40-6.3.3.0`);
+  assert.equal(await page.innerText('.share:not(.dare) .link'), `${url[lang]}#e=40-6.3.3.0`);
   assert.deepEqual(await page.locator('.result a[href^="https://doi.org"]').evaluateAll((all) => all.map((a) => a.target)), ['_blank']);
   // Auflösung: genau die 12 falschen Aufgaben, jede mit eigener Antwort, Lösung und Erklärung.
   await page.click('[data-do=solutions]');
@@ -154,7 +154,7 @@ for (const [age, name] of [['00', 'Unter 14'], ['14', '14 bis 17']]) test(`${nam
   assert.match(own, /alle 24 Aufgaben richtig/);
   assert.match(own, /Du bist unter 18[\s\S]*Frag deine Eltern/);
   assert.doesNotMatch(own, /Erwachsenenalter/);
-  assert.equal(await page.innerText('.share .link'), `${url.de}#e=${age}-6.6.6.6`);
+  assert.equal(await page.innerText('.share:not(.dare) .link'), `${url.de}#e=${age}-6.6.6.6`);
   await page.goto('about:blank');
   await page.goto(`${url.de}#e=${age}-3.3.3.3`);
   assert.match(await page.innerText('.result'), new RegExp(`Altersgruppe: ${name}[\\s\\S]*Diese Person ist unter 18`));
@@ -232,5 +232,81 @@ test('Beispiele und Fragen stören den laufenden Test nicht, Schwächen führen 
   }
   assert.ok(await page.isVisible('.faq'));
   assert.deepEqual(await page.locator('.profile a').evaluateAll((l) => l.map((a) => a.getAttribute('href'))), ['/de/iq-muster-ueben/', '/de/zahlenreihen-ueben/']);
+  await context.close();
+});
+
+for (const [lang, texts] of Object.entries({
+  de: { rival: /Schaffst du mehr[\s\S]*10 von 24/, message: 'Ich habe 12 von 24 Aufgaben im IQ-Test geschafft. Schaffst du mehr?', won: /Gewonnen! Dein Vorsprung: 2\./ },
+  en: { rival: /Can you beat that[\s\S]*10 of 24/, message: 'I solved 12 of 24 tasks in the IQ test. Can you beat that?', won: /You win! Your lead: 2\./ },
+  es: { rival: /Puedes superarlo[\s\S]*10 de 24/, message: 'He resuelto 12 de 24 ejercicios en el test de CI. ¿Puedes superarlo?', won: /¡Has ganado! Tu ventaja: 2\./ },
+})) test(`Herausforderung (${lang}): Gegner beim Start, Vergleich danach, nichts gespeichert oder gesendet`, async () => {
+  const { context, page, external, requests, errors } = await visitor(browser);
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto(`${url[lang]}#v=1.4.3.2`);
+  assert.match(await page.innerText('#iq-rival'), texts.rival);
+  await page.waitForLoadState('networkidle');
+  const before = requests.length;
+  await begin(page);
+  await solve(page, (i) => [0, i < 12 ? 0 : 1, i < 12 ? 0 : 1, 1][i % 4]);
+  assert.match(await page.innerText('.versus'), texts.won);
+  assert.deepEqual(await page.locator('.versus tbody tr').evaluateAll((rows) => rows.map((r) => [...r.querySelectorAll('td')].map((c) => c.textContent).join(':'))), ['6:1', '3:4', '3:3', '0:2', '12:10']);
+  await page.click('[data-do=dare]');
+  await page.locator('.share .done').filter({ hasText: /\S/ }).waitFor();
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), `${texts.message}\n${url[lang]}#v=6.3.3.0`);
+  assert.equal(await page.locator('.share .done').filter({ hasText: /\S/ }).count(), 1);
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 390);
+  assert.equal(requests.length, before, 'Test sendet Anfragen');
+  assert.ok([...requests, ...external.map((u) => u.href)].every((r) => !decodeURIComponent(r).includes('1.4.3.2')), 'Punkte stecken in einer Anfrage');
+  assert.equal(await page.evaluate(() => localStorage.length + sessionStorage.length), 0);
+  assert.deepEqual(errors, []);
+  await context.close();
+});
+
+test('Herausforderung: Gleichstand, Rückstand und Start aus einem geteilten Ergebnis', async () => {
+  const { context, page } = await visitor(browser);
+  for (const [hash, text] of [['#v=6.6.6.6', /Gleichstand/], ['#v=6.6.6.5', /Vorsprung: 1/]]) {
+    await page.goto('about:blank');
+    await page.goto(url.de + hash);
+    await begin(page);
+    await solve(page, () => 0);
+    assert.match(await page.innerText('.versus'), text);
+  }
+  await page.goto('about:blank');
+  await page.goto(`${url.de}#e=40-6.6.6.6`);
+  assert.equal(await page.locator('.versus, [data-do=dare]').count(), 0);
+  await page.click('[data-do=again]');
+  assert.match(await page.innerText('#iq-rival'), /24 von 24/);
+  await begin(page);
+  await solve(page, () => 1);
+  assert.match(await page.innerText('.versus'), /Gegenüber liegt vorn. Abstand: 24/);
+  await context.close();
+});
+
+test('Ohne oder mit ungültiger Herausforderung gibt es keinen Gegner', async () => {
+  const { context, page, errors } = await visitor(browser);
+  for (const hash of ['', '#v=9.9.9.9', '#v=1.1.1.1<img src=x onerror=alert(1)>']) {
+    await page.goto('about:blank');
+    await page.goto(url.de + hash);
+    assert.ok(await page.isVisible('#iq-start'), hash);
+    assert.equal(await page.isVisible('#iq-rival'), false, hash);
+  }
+  await begin(page);
+  await solve(page, () => 0);
+  assert.equal(await page.locator('.versus').count(), 0);
+  assert.deepEqual(errors, []);
+  await context.close();
+});
+
+test('Beispiel einer Auswertung steht vor dem Start da und verschwindet neben dem echten Ergebnis', async () => {
+  const { context, page } = await visitor(browser);
+  for (const [lang, text] of Object.entries({ de: /erfundenes Beispiel mit 17[\s\S]*113[\s\S]*nicht geeicht/, en: /made-up example with 17[\s\S]*113[\s\S]*not calibrated/, es: /ejemplo inventado con 17[\s\S]*113[\s\S]*no está calibrado/ })) {
+    await page.goto(url[lang]);
+    assert.match(await page.innerText('.report'), text);
+    assert.deepEqual(await page.locator('.report .data tbody tr').evaluateAll((rows) => rows.map((r) => r.innerText.match(/\d+/g).slice(0, 3).join())), ['9,87,19', '13,100,50', '16,110,75', '20,123,94']);
+  }
+  await begin(page);
+  assert.equal(await page.isVisible('.report'), false);
+  await solve(page, () => 0);
+  assert.equal(await page.isVisible('.report'), false);
   await context.close();
 });

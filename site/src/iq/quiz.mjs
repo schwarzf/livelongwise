@@ -129,3 +129,7 @@ export const decode = (hash) => {
   const m = hash.match(/^#e=(\d\d)-([0-6])\.([0-6])\.([0-6])\.([0-6])$/);
   return m && ages.includes(m[1]) ? { age: m[1], scores: m.slice(2).map(Number) } : null;
 };
+/** Link zum Herausfordern: nur die Punkte je Bereich, ohne Altersgruppe. @param {number[]} scores */
+export const encodeChallenge = (scores) => `#v=${scores.join('.')}`;
+/** @param {string} hash */
+export const decodeChallenge = (hash) => hash.match(/^#v=([0-6])\.([0-6])\.([0-6])\.([0-6])$/)?.slice(1).map(Number) ?? null;

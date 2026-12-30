@@ -1,0 +1,34 @@
+---
+// Beispiel einer Auswertung und wie man sie liest. Alle Zahlen kommen aus derselben Rechnung wie im Test.
+import type { Lang } from '../i18n';
+import { iq } from '../i18n/iq';
+import { practice } from '../i18n/practice';
+import { below, tableRows, sample } from '../iq/practice.mjs';
+import { areas, estimate, profile } from '../iq/quiz.mjs';
+import Bars from './Bars.astro';
+import DataTable from './DataTable.astro';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = iq[lang];
+const r = practice[lang].test.report;
+const put = (text: string, n: number) => text.replace('{n}', String(n));
+const total = sample.reduce((a, b) => a + b, 0);
+const { strengths, weaknesses } = profile(sample);
+const lists = [[t.strengths, strengths, t.strong], [t.weaknesses, weaknesses, t.weak]] as const;
+---
+<section class="examples report">
+  <h2>{r.title}</h2>
+  <p>{put(r.text, total)}</p>
+  <div class="iq-score">
+    <p><span>{t.iq}</span><strong>{estimate(sample)}</strong></p>
+    <p>{put(t.points, total)}</p>
+  </div>
+  <Bars title={t.areaTitle} rows={areas.map((a, i) => ({ label: t.areas[a], value: sample[i], text: put(t.ofSix, sample[i]), strong: true }))} />
+  <div class="profile">
+    {lists.map(([title, keys, texts]) => <div><h3>{title}</h3><ul>{keys.map((k) => <li><strong>{t.areas[k]}</strong><br />{texts[k]}</li>)}</ul></div>)}
+  </div>
+  <h3>{r.readTitle}</h3>
+  <ul>{r.read.map(([name, text]) => <li><strong>{name}:</strong> {text}</li>)}</ul>
+  <DataTable title={r.table} head={r.head} rows={tableRows.map((n) => [String(n), String(estimate([n])), put(r.than, below(estimate([n])))])} />
+  <p>{r.note}</p>
+</section>
