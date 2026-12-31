@@ -628,7 +628,7 @@
   title: { de: "Ein Monat vegan", en: "A vegan month" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: published
 - id: plant-protein-swap
   title: { de: "Pflanzliches statt tierisches Eiweiß", en: "Plant instead of animal protein" }
   area: lifestyle

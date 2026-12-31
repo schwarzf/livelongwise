@@ -1,0 +1,25 @@
+id: pulses-lower-ldl
+topic: vegan-month
+short:
+  de: "Täglich Bohnen, Linsen oder Erbsen"
+  en: "Beans, lentils or peas every day"
+  es: "Alubias, lentejas o guisantes a diario"
+question:
+  de: "Senkt eine tägliche Portion Hülsenfrüchte das LDL-Cholesterin?"
+  en: "Does a daily portion of beans, lentils or peas lower LDL cholesterol?"
+  es: "¿Baja el colesterol LDL una ración diaria de legumbres?"
+statement:
+  de: "Etwa 130 Gramm Hülsenfrüchte am Tag senkten das LDL-Cholesterin in 38 Versuchen im Schnitt um rund 5 mg/dl."
+  en: "About 130 grams of beans, lentils or peas a day lowered LDL cholesterol by around 5 mg/dl on average in 38 trials."
+  es: "Unos 130 gramos de legumbres al día bajaron el colesterol LDL unos 5 mg/dl de media en 38 ensayos."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [back-2026]
+caveat:
+  de: "Das ist ein kleiner Effekt. Die Versuche dauerten im Mittel sechs Wochen."
+  en: "This is a small effect. The trials lasted six weeks on average."
+  es: "Es un efecto pequeño. Los ensayos duraron seis semanas en promedio."
+rationale: "back-2026: 38 RCTs, 2.095 Personen, im Median 6 Wochen und 130 g am Tag, -0,14 mmol/l (-0,19 bis -0,08), GRADE moderat bis hoch. Umgerechnet 5,4 mg/dl."
+status: reviewed
+updated: "2026-12-31"

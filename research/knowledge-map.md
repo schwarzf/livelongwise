@@ -20,6 +20,7 @@ Stand 2026-12-29. Überblick für alle, die hier Artikel schreiben. Belege mit P
 | Thema | Gut belegt | Umstritten oder offen | Mögliche These (Zuversicht) |
 |---|---|---|---|
 | [Beste Ernährung](topics/optimal-diet/synthesis.md) | Öl statt Butter senkt LDL, weniger Salz den Blutdruck, B12 bei pflanzlicher Kost. Mittelmeerkost bei hohem Risiko (wahrscheinlich) | Lebensjahre für Gesunde. Schützt das Gemüse selbst? | Zwischen guten Ernährungsformen sind die Unterschiede klein (75 %) |
+| [Ein Monat vegan](topics/vegan-month/synthesis.md) | LDL sinkt etwas, B12 fällt schon nach vier Wochen ohne Präparat, Jod wird knapp | Besser als andere gute Kost? Cochrane sagt kaum, zwei kleine neuere Versuche sagen ja. Herzinfarkte nie gezählt. Eiweißplan ab 65 | Einladen lohnt sich, Überlegenheit nicht behaupten |
 | [Bester Trainingsplan](topics/optimal-training/synthesis.md) | Kraft bis ins hohe Alter, Gleichgewicht gegen Stürze, Training bei Herzkranken | Lebensverlängerung bei Gesunden, Knochenbrüche, Sprünge nach den Wechseljahren | Training nach Können statt nach Geburtstag (75 %) |
 | [Freude an Bewegung](topics/exercise-enjoyment/synthesis.md) | Lockeres Tempo und Musik machen Sport angenehmer | Führt mehr Freude zu mehr Bewegung über Monate? | Das Gefühl unterwegs zählt mehr als das Hochgefühl danach (60 %) |
 | [Was dem Test standhält](topics/observation-vs-trial/dossier.md) | Blutdruck, LDL, Rauchstopp. Kein Nutzen durch HDL-Anhebung, Vitamin E | Bewegung und Lebensdauer bei Gesunden | Bei Nährstoffspiegeln bringt das Präparat höchstens die Hälfte (75 %) |
@@ -89,6 +90,7 @@ Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Es ist f
 | 41669119 | ACTIVE nach 20 Jahren: nur mit der Nachrechnung 42339399 zusammen verwenden |
 | 36282295 | Blutdruck und Demenz, Korrektur vom November 2026, Inhalt noch nicht gelesen |
 | 37062296 | Hörgerät und Demenz (UK Biobank), zurückgezogen im Januar 2024, wird noch oft zitiert |
+| 38032644 | Zwillingsstudie vegan, Korrektur vom Dezember 2023, Inhalt nicht zugänglich. In `vegan-month` mit diesem Hinweis verwendet |
 | 41629425 | Immuntherapie am Vormittag, zurückgezogen im Juli 2026 |
 | 42804222 | CHOICE, Hörgerät: Korrektur vom November 2026, Inhalt noch nicht gelesen |
 | 35440344 | Zahlen in der Zusammenfassung passen nicht zusammen, nur mit Volltext verwenden |

@@ -1,0 +1,25 @@
+id: vegan-without-b12
+topic: vegan-month
+short:
+  de: "Vegan ohne B12-Präparat"
+  en: "Vegan without a B12 supplement"
+  es: "Vegano sin suplemento de B12"
+question:
+  de: "Reicht vegane Ernährung auf Dauer ohne ein Präparat mit Vitamin B12?"
+  en: "Can a vegan diet work long term without a vitamin B12 supplement?"
+  es: "¿Basta a la larga una alimentación vegana sin suplemento de vitamina B12?"
+statement:
+  de: "Ohne Präparat sinkt der B12-Wert schon nach vier Wochen vegan. Auf Dauer droht ein Mangel, der Blut und Nerven schadet."
+  en: "Without a supplement, B12 levels fall after just four weeks of vegan eating. Over time there is a risk of deficiency, which harms blood and nerves."
+  es: "Sin suplemento, el valor de B12 baja ya tras cuatro semanas de alimentación vegana. A la larga puede faltar, y eso daña la sangre y los nervios."
+certainty: moderate
+direction: harm
+basis: causal
+sources: [lederer-2019, niklewicz-2024, dge-2024]
+caveat:
+  de: "Der Körper hat Vorräte. In vier Wochen bekam im Versuch niemand Beschwerden."
+  en: "The body has reserves. Nobody in the trial developed symptoms within four weeks."
+  es: "El cuerpo tiene reservas. En el ensayo nadie tuvo síntomas en cuatro semanas."
+rationale: "lederer-2019: 53 Personen, Holo-TC vegan 67,3 auf 43,6 pmol/l, mit Fleisch 69,7 auf 64,4. niklewicz-2024: 17 Studien, mit Präparat bessere Werte. dge-2024: Versorgung nur mit Präparat möglich."
+status: reviewed
+updated: "2026-12-31"

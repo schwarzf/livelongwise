@@ -1,0 +1,25 @@
+id: vegan-iodine
+topic: vegan-month
+short:
+  de: "Vegan und Jod"
+  en: "Vegan food and iodine"
+  es: "Comida vegana y yodo"
+question:
+  de: "Bekommt man bei veganer Ernährung ohne Planung genug Jod?"
+  en: "Do people get enough iodine on a vegan diet without planning?"
+  es: "¿Se toma suficiente yodo con una alimentación vegana sin planificar?"
+statement:
+  de: "Vegan lebende Menschen nehmen deutlich weniger Jod auf als andere. Ihre Werte im Urin lagen weit unter dem gewünschten Bereich."
+  en: "Vegans take in much less iodine than other people. The levels in their urine were far below the target range."
+  es: "Las personas veganas toman mucho menos yodo que las demás. Sus valores en orina estaban muy por debajo de lo deseable."
+certainty: moderate
+direction: harm
+basis: association
+sources: [eveleigh-2023, lederer-2019, dge-2024]
+caveat:
+  de: "Wie viel fehlt, hängt stark vom Land und vom Jodsalz ab. Auch viele Menschen mit Mischkost bekommen zu wenig."
+  en: "How much is missing depends heavily on the country and on iodised salt. Many people who eat everything also get too little."
+  es: "Cuánto falta depende mucho del país y de la sal yodada. También muchas personas que comen de todo toman poco."
+rationale: "eveleigh-2023: 11 Arbeiten, 4.421 Erwachsene, vegan im Median 12,2 µg/l im Urin (Ziel 100 bis 200) und 17,3 µg am Tag. lederer-2019: 63 gegen 119 µg am Tag. dge-2024: Jod besonders kritisch."
+status: reviewed
+updated: "2026-12-31"

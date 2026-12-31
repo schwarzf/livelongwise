@@ -1,0 +1,21 @@
+id: vegan-muscle-over-65
+topic: vegan-month
+short:
+  de: "Ab 65: vegan ohne Plan"
+  en: "Over 65: vegan without a plan"
+  es: "A partir de 65: vegano sin plan"
+statement:
+  de: "Menschen ab 65, die sich zwölf Wochen lang selbst vegan versorgten, verloren gut ein Kilo fettfreie Masse an Armen und Beinen. Mit Krafttraining war es etwa halb so viel."
+  en: "People aged 65 and over who followed their own vegan diet for twelve weeks lost just over one kilo of lean mass in their arms and legs. With strength training, the loss was about half that."
+  es: "Personas de 65 años o más que siguieron por su cuenta una dieta vegana doce semanas perdieron algo más de un kilo de masa magra en brazos y piernas. Con entrenamiento de fuerza fue cerca de la mitad."
+certainty: low
+direction: harm
+basis: causal
+sources: [domic-2026, nunes-2026]
+caveat:
+  de: "Ein Versuch mit 72 Personen. Sie aßen täglich rund 20 bis 28 Gramm weniger Eiweiß als vorher. Ob ein eiweißreicher Plan das verhindert, ist offen."
+  en: "One trial with 72 people. They ate around 20 to 28 grams less protein a day than before. Whether a high-protein plan prevents this is an open question."
+  es: "Un ensayo con 72 personas. Comían cada día unos 20 a 28 gramos menos de proteína que antes. Queda por saber si un plan rico en proteína lo evita."
+rationale: "domic-2026: 72 Personen, 12 Wochen, -1,15 kg gegen +0,05 kg, mit Krafttraining -0,62 kg. nunes-2026: 40 Personen um 70, je 17 Tage, mehr Eiweiß und ein Anteil Milch steigerten den Muskelaufbau. Eine Studie, deshalb niedrig."
+status: reviewed
+updated: "2026-12-31"

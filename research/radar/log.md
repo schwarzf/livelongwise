@@ -6,6 +6,11 @@ Folgen: **eingearbeitet** (Artikel nennen), **vorgemerkt** (Zeile in `pending-up
 
 | Datum | PMID | Was ist neu? | Wie belastbar? | Folge |
 |---|---|---|---|---|
+| 2026-12-31 | 43228718 | Blutdruck senken verhindert Hirnblutungen besonders deutlich (−40 %), Schlaganfälle durch verstopfte Gefäße um 15 % | Meta-Analyse, 11 Losversuche mit 71.599 Menschen für diese Frage | eingearbeitet: Blutdruck |
+| 2026-12-31 | 43205073 | Langes Sitzen: Sterberisiko steigt, stärker ab etwa acht Stunden am Tag | 31 Studien, gut 2 Millionen Menschen, nur beobachtet. Der Satz „keine sichere Grenze“ folgt daraus nicht als Wirkung | vorgemerkt: Bewegung |
+| 2026-12-31 | 43258217 | China: Wer 150 bis 299 Minuten pro Woche ging, entwickelte seltener Depression (OR 0,53) oder Angst (0,54) | 16.722 Beschäftigte der Luftfahrt, im Mittel 32 Jahre, beobachtet, Angaben selbst berichtet | vorgemerkt: Artikel zu Gehen und Stimmung |
+| 2026-12-31 | 43258673 | USA: Kurs zur Diabetes-Vorbeugung ab 65 per Video beim Gewicht nicht schlechter als vor Ort | 234 Menschen, gelost, ein Jahr | vorgemerkt: `blood-glucose` |
+| 2026-12-31 | 43259078 | Italien: Rundlichkeit (Bauch und Größe) sagte ab 65 die Sterblichkeit insgesamt nicht voraus, nur bei niedrigerem BMI | 949 Menschen, 275 Todesfälle, beobachtet | beobachten: kleiner Gegenbefund zu Bauchumfang, passt aber zu „Bauch bei normalem Gewicht“ |
 | 2026-12-30 | 43250412 | Computertraining fürs Gedächtnis: bei leichten Gedächtnisproblemen etwas besser (SMD 0,44), bei Demenz nicht sicher | 17 Metaanalysen zusammengefasst, starke Hinweise auf fehlende ungünstige Studien | vorgemerkt: `late-life-learning` |
 | 2026-12-30 | 43250506 | „Vegan“ auf der Packung heißt oft hochverarbeitet und wenig günstig | 26 Studien aus wenigen Ländern, vor allem Nährwertangaben | vorgemerkt: `vegan-month` |
 | 2026-12-30 | 43236098 | Italien: Wer Abnehmspritzen bei Diabetes absetzte, starb häufiger (HR 4,8) | 80.302 Menschen, nur beobachtet. Der Abstand ist so groß, dass wohl vor allem Kränkere absetzten (unsere Deutung) | beobachten: Medikament, kein Beleg für eine Wirkung |

@@ -1,0 +1,25 @@
+id: vegan-weight
+topic: vegan-month
+short:
+  de: "Vegan und Gewicht"
+  en: "Vegan food and weight"
+  es: "Comida vegana y peso"
+question:
+  de: "Nimmt man mit veganer Ernährung im Schnitt etwas ab?"
+  en: "Do people lose a little weight on average on a vegan diet?"
+  es: "¿Se pierde algo de peso, de media, con una alimentación vegana?"
+statement:
+  de: "Mit veganer Kost nahmen Menschen in acht Versuchen im Schnitt etwa 2,5 Kilo mehr ab als die Vergleichsgruppen."
+  en: "In eight trials, people on a vegan diet lost about 2.5 kilos more on average than the comparison groups."
+  es: "En ocho ensayos, las personas con alimentación vegana perdieron de media unos 2,5 kilos más que los grupos de comparación."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [selinger-2023, landry-2023]
+caveat:
+  de: "Sicher ist das für dich nicht. In einem Versuch über vier Wochen blieb das Gewicht gleich."
+  en: "That does not mean it will happen to you. In one four-week trial, weight stayed the same."
+  es: "Eso no garantiza que te pase a ti. En un ensayo de cuatro semanas, el peso no cambió."
+rationale: "selinger-2023: Übersicht über Meta-Analysen, allgemeine gesunde Bevölkerung, 8 RCTs, -2,52 kg (-3,06 bis -1,98), laut Autoren moderat. landry-2023: -1,9 kg gegen Mischkost. lederer-2019: Gewicht nach vier Wochen unverändert."
+status: reviewed
+updated: "2026-12-31"

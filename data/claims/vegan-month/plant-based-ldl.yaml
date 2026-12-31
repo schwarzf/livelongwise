@@ -1,0 +1,25 @@
+id: plant-based-ldl
+topic: vegan-month
+short:
+  de: "Pflanzlich essen und LDL-Cholesterin"
+  en: "Plant-based eating and LDL cholesterol"
+  es: "Comer vegetal y colesterol LDL"
+question:
+  de: "Senkt vegetarische oder vegane Ernährung das LDL-Cholesterin?"
+  en: "Does a vegetarian or vegan diet lower LDL cholesterol?"
+  es: "¿Baja el colesterol LDL una alimentación vegetariana o vegana?"
+statement:
+  de: "Vegetarische und vegane Kost senkten das LDL-Cholesterin in 30 Versuchen im Schnitt um etwa 12 mg/dl gegenüber einer Kost mit Fleisch."
+  en: "In 30 trials, vegetarian and vegan diets lowered LDL cholesterol by about 12 mg/dl on average compared with a diet that included meat."
+  es: "En 30 ensayos, la alimentación vegetariana y vegana bajó el colesterol LDL unos 12 mg/dl de media frente a una dieta con carne."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [koch-2023, rees-2021, landry-2023]
+caveat:
+  de: "Gemessen wurden Blutwerte. Ob dadurch weniger Menschen einen Herzinfarkt bekommen, haben diese Versuche nicht gezählt."
+  en: "These trials measured blood values. They did not count whether fewer people had heart attacks as a result."
+  es: "Se midieron valores en sangre. Estos ensayos no contaron si así hay menos infartos."
+rationale: "koch-2023: 30 RCTs, -0,30 mmol/l (-0,40 bis -0,19), umgerechnet 11,6 mg/dl. rees-2021 (Cochrane): gegen keine oder geringe Maßnahme -0,22 mmol/l, moderate Sicherheit. landry-2023: 22 Zwillingspaare, -13,9 mg/dl (-25,3 bis -2,4)."
+status: reviewed
+updated: "2026-12-31"

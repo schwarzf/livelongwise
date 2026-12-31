@@ -1,0 +1,21 @@
+id: meat-alternatives-ldl
+topic: vegan-month
+short:
+  de: "Pflanzliche Burger statt Fleisch"
+  en: "Plant-based burgers instead of meat"
+  es: "Hamburguesas vegetales en lugar de carne"
+statement:
+  de: "Wer Fleisch einige Wochen lang durch pflanzliche Ersatzprodukte tauschte, hatte im Schnitt etwa 10 mg/dl weniger LDL-Cholesterin."
+  en: "People who swapped meat for plant-based substitutes for a few weeks had about 10 mg/dl less LDL cholesterol on average."
+  es: "Quienes cambiaron la carne por sustitutos vegetales durante unas semanas tuvieron de media unos 10 mg/dl menos de colesterol LDL."
+certainty: low
+direction: benefit
+basis: causal
+sources: [fernandez-rodriguez-2025]
+caveat:
+  de: "Nur sieben kleine Versuche über höchstens acht Wochen, mit unterschiedlichen Ergebnissen. Viele Ersatzprodukte sind stark verarbeitet und salzig."
+  en: "Only seven small trials of eight weeks at most, with varying results. Many substitutes are highly processed and salty."
+  es: "Solo siete ensayos pequeños de ocho semanas como máximo, con resultados dispares. Muchos sustitutos están muy procesados y llevan bastante sal."
+rationale: "fernandez-rodriguez-2025: 7 RCTs, 369 Personen, -0,25 mmol/l (-0,42 bis -0,08), I2 66 %, umgerechnet 9,7 mg/dl. Niedrig wegen Größe, Dauer und Uneinheitlichkeit."
+status: reviewed
+updated: "2026-12-31"

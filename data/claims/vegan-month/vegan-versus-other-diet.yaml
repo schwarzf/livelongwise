@@ -1,0 +1,21 @@
+id: vegan-versus-other-diet
+topic: vegan-month
+short:
+  de: "Vegan oder eine andere gute Ernährung?"
+  en: "Vegan or another good diet?"
+  es: "¿Vegana u otra buena alimentación?"
+statement:
+  de: "Ob vegane Kost das LDL-Cholesterin stärker senkt als eine andere gute Ernährung, ist unklar. Eine Cochrane-Auswertung fand kaum einen Unterschied, zwei kleine neuere Versuche schon."
+  en: "It is unclear whether a vegan diet lowers LDL cholesterol more than another good diet. A Cochrane review found hardly any difference, while two small newer trials did."
+  es: "No está claro si la alimentación vegana baja el LDL más que otra buena alimentación. Una revisión Cochrane apenas halló diferencia y dos ensayos pequeños más recientes sí."
+certainty: low
+direction: mixed
+basis: causal
+sources: [rees-2021, landry-2023, marrero-fernandez-2026]
+caveat:
+  de: "Die Versuche waren klein und dauerten meist Wochen bis Monate. Herzinfarkte hat keiner davon gezählt."
+  en: "The trials were small and mostly lasted weeks to months. None of them counted heart attacks."
+  es: "Los ensayos fueron pequeños y duraron en general semanas o meses. Ninguno contó infartos."
+rationale: "rees-2021: gegen andere Ernährung -0,05 mmol/l (-0,21 bis 0,11), 4 RCTs, 244 Personen, moderat. landry-2023: -13,9 mg/dl gegen gesunde Mischkost. marrero-fernandez-2026: 22 Frauen mit Fibromyalgie, 6 Wochen, -21,2 mg/dl gegen Mittelmeerkost. Widersprüchlich, deshalb niedrig."
+status: reviewed
+updated: "2026-12-31"
