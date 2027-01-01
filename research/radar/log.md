@@ -6,6 +6,11 @@ Folgen: **eingearbeitet** (Artikel nennen), **vorgemerkt** (Zeile in `pending-up
 
 | Datum | PMID | Was ist neu? | Wie belastbar? | Folge |
 |---|---|---|---|---|
+| 2027-01-01 | 43207355 | Schlafuhren: Tiefschlaf erkannten sie nur zu 57 %, leichten Schlaf zu 68 % | Meta-Analyse, 20 Studien gegen Schlaflabor, uneinheitlich | eingearbeitet: Schlaf |
+| 2027-01-01 | 43216473 | China: Ältere mit viel Freizeitaktivität bekamen seltener geistige Einschränkungen (HR 0,60) | 9.334 Menschen ab 60, 10 Jahre, beobachtet. Widerspricht 39003234, wo der Vorteil nach 10 Jahren verschwand | eingearbeitet: Gehirnjogging, Aussage `hobbies-dementia` |
+| 2027-01-01 | 43219436 | USA: viel Vollkorn, Nüsse, Hülsenfrüchte, Kaffee und Schokolade zusammen, 22 % niedrigeres Sterberisiko | 2 Kohorten, rund 499.000 Menschen, über 20 Jahre, beobachtet. Kaffee und Schokolade im selben Topf | vorgemerkt: `plant-protein-swap` |
+| 2027-01-01 | 43212760 | USA/Europa: PSA-Test senkt laut Modell auch die Gesamtsterblichkeit, 13 Todesfälle weniger je 100.000 Personenjahre | Umrechnung der ERSPC-Studie mit Annahmen, kein neuer Versuch | vorgemerkt: Krebsfrüherkennung |
+| 2027-01-01 | 43212526 | China: etwa 141 Minuten Bewegung pro Woche und 7 bis 9 Stunden Schlaf hingen mit weniger Gebrechlichkeit zusammen | CHARLS, 5.181 Menschen, beobachtet, Schlaf inklusive Mittagsschlaf | beobachten, passt zu Bewegung und Schlaf |
 | 2026-12-31 | 43228718 | Blutdruck senken verhindert Hirnblutungen besonders deutlich (−40 %), Schlaganfälle durch verstopfte Gefäße um 15 % | Meta-Analyse, 11 Losversuche mit 71.599 Menschen für diese Frage | eingearbeitet: Blutdruck |
 | 2026-12-31 | 43205073 | Langes Sitzen: Sterberisiko steigt, stärker ab etwa acht Stunden am Tag | 31 Studien, gut 2 Millionen Menschen, nur beobachtet. Der Satz „keine sichere Grenze“ folgt daraus nicht als Wirkung | vorgemerkt: Bewegung |
 | 2026-12-31 | 43258217 | China: Wer 150 bis 299 Minuten pro Woche ging, entwickelte seltener Depression (OR 0,53) oder Angst (0,54) | 16.722 Beschäftigte der Luftfahrt, im Mittel 32 Jahre, beobachtet, Angaben selbst berichtet | vorgemerkt: Artikel zu Gehen und Stimmung |

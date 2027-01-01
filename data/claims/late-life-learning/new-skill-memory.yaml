@@ -1,0 +1,25 @@
+id: new-skill-memory
+topic: late-life-learning
+short:
+  de: "Etwas ganz Neues lernen"
+  en: "Learning something completely new"
+  es: "Aprender algo totalmente nuevo"
+question:
+  de: "Hält es den Kopf fit, im Alter etwas ganz Neues zu lernen?"
+  en: "Does learning something completely new in later life keep your mind fit?"
+  es: "¿Mantiene la mente en forma aprender algo totalmente nuevo en la vejez?"
+statement:
+  de: "Ältere, die drei Monate lang digitales Fotografieren, Quilten oder beides lernten, verbesserten ihr Gedächtnis mehr als Gruppen, die sich nur trafen oder zu Hause leichte Aufgaben machten."
+  en: "Older people who spent three months learning digital photography, quilting or both improved their memory more than groups who only met up or did easy tasks at home."
+  es: "Las personas mayores que dedicaron tres meses a aprender fotografía digital, acolchado o ambas cosas mejoraron su memoria más que los grupos que solo se reunían o hacían tareas fáciles en casa."
+certainty: low
+direction: benefit
+basis: causal
+sources: [park-2014]
+caveat:
+  de: "Ein einzelner Versuch mit rund 16 Stunden Lernen pro Woche. Nach strenger Rechnung blieb nur der Vorteil des Fotokurses, und nur beim Gedächtnis."
+  en: "A single trial with about 16 hours of learning a week. After strict correction only the benefit of the photography course remained, and only for memory."
+  es: "Un solo ensayo con unas 16 horas de aprendizaje por semana. Con un cálculo estricto solo quedó la ventaja del curso de fotografía, y solo en la memoria."
+rationale: "park-2014: 259 Personen von 60 bis 90, 221 beendeten, Gedächtnis F(1,179) 9,63, p 0,002, Foto gegen Placebo d 0,54. Tempo, Kontrolle und räumliches Denken ohne Unterschied. Nach Bonferroni-Holm nur Foto gegen Placebo. Der Nachfolger mit drei Fertigkeiten (Leanos) wurde zurückgezogen und neu veröffentlicht, ohne Losverfahren."
+status: reviewed
+updated: "2027-01-01"

@@ -1,0 +1,21 @@
+id: instrument-older
+topic: late-life-learning
+short:
+  de: "Ein Instrument lernen"
+  en: "Learning an instrument"
+  es: "Aprender a tocar un instrumento"
+statement:
+  de: "Ältere, die ein Instrument lernten, wurden in Tests zu Tempo und Umschalten etwas besser. Beim Gedächtnis gab es keinen Unterschied."
+  en: "Older people who learned an instrument got slightly better at tests of speed and switching. There was no difference in memory."
+  es: "Las personas mayores que aprendieron un instrumento mejoraron algo en pruebas de velocidad y cambio de tarea. En la memoria no hubo diferencia."
+certainty: low
+direction: benefit
+basis: causal
+sources: [rogers-2024]
+caveat:
+  de: "Die 13 Studien hatten zusammen nur 502 Teilnehmende, und fast alle haben Schwächen."
+  en: "The 13 studies had only 502 participants in total, and almost all have weaknesses."
+  es: "Los 13 estudios sumaban solo 502 participantes, y casi todos tienen puntos débiles."
+rationale: "rogers-2024: 13 Studien, N 502, Tempo d 0,47, Umschalten 0,39, Hemmung 0,27, kein Effekt auf Arbeits- und Wortgedächtnis. Verzerrungsrisiko: 3 hoch, 9 bedenklich, 1 niedrig."
+status: reviewed
+updated: "2027-01-01"

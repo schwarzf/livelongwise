@@ -1,0 +1,21 @@
+id: crosswords-versus-games
+topic: late-life-learning
+short:
+  de: "Kreuzworträtsel oder Computerspiele"
+  en: "Crosswords or computer games"
+  es: "Crucigramas o juegos de ordenador"
+statement:
+  de: "Menschen mit leichten Gedächtnisproblemen schnitten nach anderthalb Jahren mit Kreuzworträtseln etwas besser ab als mit Denkspielen am Computer."
+  en: "After a year and a half, people with mild memory problems did slightly better with crosswords than with brain games on a computer."
+  es: "Tras año y medio, las personas con problemas leves de memoria rindieron algo mejor con crucigramas que con juegos mentales de ordenador."
+certainty: low
+direction: benefit
+basis: causal
+sources: [devanand-2022]
+caveat:
+  de: "Nur 107 Teilnehmende und keine Gruppe ganz ohne Training. Ob Kreuzworträtsel überhaupt helfen, bleibt deshalb offen."
+  en: "Only 107 participants and no group without any training. So it remains open whether crosswords help at all."
+  es: "Solo 107 participantes y ningún grupo sin entrenamiento. Por eso no se sabe si los crucigramas ayudan en realidad."
+rationale: "devanand-2022: ADAS-Cog-Unterschied -1,44 Punkte von 70 (-2,83 bis -0,06), 78 Wochen. Entgegen der Erwartung der Forschenden. Kein unbehandelter Vergleich, Teilnehmende wussten, was sie bekamen."
+status: reviewed
+updated: "2027-01-01"

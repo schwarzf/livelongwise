@@ -26,7 +26,7 @@ interface Texts {
     /** Beispiel einer Auswertung. `read` erklärt Zahl, Bereiche und Lösungen, `{n}` sind richtige Antworten. */
     report: { title: string; text: string; readTitle: string; read: [string, string][]; table: string; head: string[]; than: string; note: string };
     scale: { q: string; a: string; chart: string; under: string; over: string; to: string; after: string };
-    questions: { q: string; a: { text: string; source?: string }[] }[];
+    questions: { q: string; a: { text: string; source?: string; link?: string }[] }[];
   };
 }
 
@@ -139,6 +139,7 @@ const de: Texts = {
       { q: 'Kann man seinen IQ dauerhaft steigern?', a: [
         { text: 'Am ehesten durch Bildung. Jedes zusätzliche Bildungsjahr brachte im Schnitt etwa 1 bis 5 IQ-Punkte. Ausgelost wurde dabei nicht, die Forschenden haben Ursache und Zufall über Umwege getrennt', source: 'ritchie-2018' },
         { text: 'Computertraining fürs Arbeitsgedächtnis machte dagegen vor allem bei ähnlichen Aufgaben besser. Beim Denken insgesamt zeigte sich kein überzeugender Gewinn', source: 'melby-lervag-2016' },
+        { text: 'Gehirnjogging: Das bringt es wirklich', link: 'de/gehirnjogging/' },
       ] },
       { q: 'Wo gibt es einen richtigen IQ-Test?', a: [{ text: 'In psychologischen Praxen und Beratungsstellen. Dort begleitet dich eine Fachperson und erklärt dir das Ergebnis. Das lohnt sich vor allem, wenn etwas davon abhängt, zum Beispiel die Förderung eines Kindes.' }] },
     ],
@@ -253,6 +254,7 @@ const en: Texts = {
       { q: 'Can you raise your IQ for good?', a: [
         { text: 'Education is the best bet. Each extra year of it brought about 1 to 5 IQ points on average. Nobody was assigned by lot in these studies, so the researchers had to separate cause and chance indirectly', source: 'ritchie-2018' },
         { text: 'Computer training for working memory mostly helped with similar tasks. It showed no convincing gain in thinking overall', source: 'melby-lervag-2016' },
+        { text: 'Brain training: what it really does', link: 'en/brain-training/' },
       ] },
       { q: 'Where can you take a real IQ test?', a: [{ text: 'With a psychologist or at a counselling centre. A professional guides you through it and explains the result. This is worth it above all when something depends on it, such as extra support for a child.' }] },
     ],
@@ -367,6 +369,7 @@ const es: Texts = {
       { q: '¿Se puede subir el CI de forma duradera?', a: [
         { text: 'Lo más prometedor es la educación. Cada año adicional aportó de media entre 1 y 5 puntos de CI. Nadie fue asignado por sorteo, así que los investigadores tuvieron que separar causa y azar de forma indirecta', source: 'ritchie-2018' },
         { text: 'El entrenamiento de la memoria de trabajo con ordenador ayudó sobre todo en ejercicios parecidos. No mostró una mejora convincente del pensamiento en general', source: 'melby-lervag-2016' },
+        { text: 'Gimnasia mental: qué aporta de verdad', link: 'es/gimnasia-mental/' },
       ] },
       { q: '¿Dónde se hace un test de CI de verdad?', a: [{ text: 'En consultas de psicología y centros de orientación. Un profesional te acompaña y te explica el resultado. Merece la pena sobre todo si algo depende de ello, como el apoyo escolar de un niño.' }] },
     ],

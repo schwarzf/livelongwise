@@ -21,6 +21,7 @@ Stand 2026-12-29. Überblick für alle, die hier Artikel schreiben. Belege mit P
 |---|---|---|---|
 | [Beste Ernährung](topics/optimal-diet/synthesis.md) | Öl statt Butter senkt LDL, weniger Salz den Blutdruck, B12 bei pflanzlicher Kost. Mittelmeerkost bei hohem Risiko (wahrscheinlich) | Lebensjahre für Gesunde. Schützt das Gemüse selbst? | Zwischen guten Ernährungsformen sind die Unterschiede klein (75 %) |
 | [Ein Monat vegan](topics/vegan-month/synthesis.md) | LDL sinkt etwas, B12 fällt schon nach vier Wochen ohne Präparat, Jod wird knapp | Besser als andere gute Kost? Cochrane sagt kaum, zwei kleine neuere Versuche sagen ja. Herzinfarkte nie gezählt. Eiweißplan ab 65 | Einladen lohnt sich, Überlegenheit nicht behaupten |
+| [Gehirntraining und Lernen](topics/late-life-learning/synthesis.md) | Üben am Computer verbessert vor allem das Geübte. Bewegung hilft dem Denken im Alter etwas | Leichte Gedächtnisprobleme: zwei Auswertungen von 2026 widersprechen sich. Neues lernen: ein Versuch. Hobbys: Vorteil verschwindet nach zehn Jahren | Viele Hobbys sind eher ein Zeichen für ein gesundes Gehirn als der Grund dafür (60) |
 | [Bester Trainingsplan](topics/optimal-training/synthesis.md) | Kraft bis ins hohe Alter, Gleichgewicht gegen Stürze, Training bei Herzkranken | Lebensverlängerung bei Gesunden, Knochenbrüche, Sprünge nach den Wechseljahren | Training nach Können statt nach Geburtstag (75 %) |
 | [Freude an Bewegung](topics/exercise-enjoyment/synthesis.md) | Lockeres Tempo und Musik machen Sport angenehmer | Führt mehr Freude zu mehr Bewegung über Monate? | Das Gefühl unterwegs zählt mehr als das Hochgefühl danach (60 %) |
 | [Was dem Test standhält](topics/observation-vs-trial/dossier.md) | Blutdruck, LDL, Rauchstopp. Kein Nutzen durch HDL-Anhebung, Vitamin E | Bewegung und Lebensdauer bei Gesunden | Bei Nährstoffspiegeln bringt das Präparat höchstens die Hälfte (75 %) |
@@ -87,6 +88,7 @@ Nächster Vorschlag für eine neue These, frühestens am 2027-01-02: „Es ist f
 | 36372798 | Zeitumstellung und Sterblichkeit in Europa, zurückgezogen im Mai 2026 |
 | 39746208 | Mittel gegen Hitzewallungen, zurückgezogen im Dezember 2026 |
 | 39466236 | Vitamin K2 gegen Wadenkrämpfe, zurückgezogen und ersetzt (Hinweis: 40314950). Neue Fassung getrennt prüfen |
+| 31201426 | Mehrere Fertigkeiten zugleich lernen: zurückgezogen, neu veröffentlicht als 37171401, ohne Losverfahren. Nicht verwenden |
 | 41669119 | ACTIVE nach 20 Jahren: nur mit der Nachrechnung 42339399 zusammen verwenden |
 | 36282295 | Blutdruck und Demenz, Korrektur vom November 2026, Inhalt noch nicht gelesen |
 | 37062296 | Hörgerät und Demenz (UK Biobank), zurückgezogen im Januar 2024, wird noch oft zitiert |

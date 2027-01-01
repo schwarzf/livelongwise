@@ -1,0 +1,25 @@
+id: brain-training-general-thinking
+topic: late-life-learning
+short:
+  de: "Gehirnjogging und Denken insgesamt"
+  en: "Brain training and thinking overall"
+  es: "Gimnasia mental y pensamiento en general"
+question:
+  de: "Macht Gehirnjogging am Computer insgesamt klüger?"
+  en: "Does brain training on a computer make you smarter overall?"
+  es: "¿Te hace más inteligente en general entrenar la mente con el ordenador?"
+statement:
+  de: "Gesunde Erwachsene wurden durch Gehirntraining am Computer in den geübten Aufgaben besser. Beim Denken insgesamt zeigte sich kein überzeugender Gewinn."
+  en: "Healthy adults got better at the tasks they practised in computer brain training. There was no convincing gain in thinking overall."
+  es: "Las personas adultas sanas mejoraron en los ejercicios que practicaban con el ordenador. En el pensamiento en general no hubo una mejora convincente."
+certainty: moderate
+direction: none
+basis: causal
+sources: [owen-2010, nguyen-2022, melby-lervag-2016, gates-2020]
+caveat:
+  de: "Cochrane fand für Ältere kleine Vorteile direkt nach dem Training, mit niedriger Sicherheit. Ob jahrelanges Üben mehr bringt, ist kaum untersucht."
+  en: "For older people, Cochrane found small advantages right after training, with low certainty. Whether years of practice do more has hardly been studied."
+  es: "En personas mayores, Cochrane halló pequeñas ventajas justo después de entrenar, con certeza baja. Apenas se ha estudiado si practicar durante años aporta más."
+rationale: "owen-2010: 11.430 Personen, 6 Wochen, geübte Aufgaben d 0,72 bis 1,63, ungeübte gegen Vergleichsgruppe höchstens 0,22. nguyen-2022: 43 Studien, 2.636 Ältere, kein Übertrag auf objektive Alltagsmaße oder fluide Intelligenz, nach Korrektur für fehlende Studien nur Tempo. melby-lervag-2016: 87 Arbeiten, kein überzeugender Übertrag gegen behandelte Vergleichsgruppen. Gegenbeleg gates-2020: SMD -0,31 zugunsten des Trainings, 232 Personen, niedrig, nach 12 Monaten nicht gesichert. Drei Auswertungen gleichgerichtet, deshalb moderat."
+status: reviewed
+updated: "2027-01-01"

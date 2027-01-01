@@ -1,0 +1,25 @@
+id: hobbies-dementia
+topic: late-life-learning
+short:
+  de: "Hobbys und Demenz"
+  en: "Hobbies and dementia"
+  es: "Aficiones y demencia"
+question:
+  de: "Bekommen Menschen mit vielen Hobbys seltener Demenz, weil die Hobbys schützen?"
+  en: "Do people with many hobbies get dementia less often because the hobbies protect them?"
+  es: "¿Tienen menos demencia las personas con muchas aficiones porque estas las protegen?"
+statement:
+  de: "Ältere, die viel lasen oder Neues lernten, bekamen in den ersten zehn Jahren seltener Demenz. Danach war der Unterschied weg."
+  en: "Older people who often read or studied got dementia less often in the first ten years. After that the difference was gone."
+  es: "Las personas mayores que leían o estudiaban con frecuencia tuvieron menos demencia en los primeros diez años. Después la diferencia desapareció."
+certainty: low
+direction: benefit
+basis: association
+sources: [heikkila-2024, chen-2026c]
+caveat:
+  de: "Wahrscheinlich geben manche ihre Hobbys auf, weil die Krankheit schon beginnt. Dann wäre das Hobby nicht der Grund."
+  en: "Some people probably give up their hobbies because the illness is already starting. In that case the hobby would not be the reason."
+  es: "Es probable que algunas personas dejen sus aficiones porque la enfermedad ya empieza. Entonces la afición no sería la causa."
+rationale: "heikkila-2024: 5 Kohorten aus Finnland und Schweden, 33.263 Personen, geistige Aktivität (Lesen, Lernen) HR 0,52 (0,41 bis 0,65) unter 10 Jahren, danach gegen null. chen-2026c (China): 9.334 Personen ab 60, viel Freizeitaktivität HR 0,60 (0,54 bis 0,66), ohne Trennung nach Abstand."
+status: reviewed
+updated: "2027-01-01"

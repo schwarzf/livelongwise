@@ -1,0 +1,25 @@
+id: brain-training-daily-life
+topic: late-life-learning
+short:
+  de: "Gehirntraining und Alltag im Alter"
+  en: "Brain training and daily life in later years"
+  es: "Entrenamiento mental y vida diaria en la vejez"
+question:
+  de: "Kommen Ältere durch Gehirntraining im Alltag besser zurecht?"
+  en: "Does brain training help older people cope better in daily life?"
+  es: "¿Se las arreglan mejor las personas mayores en su día a día gracias al entrenamiento mental?"
+statement:
+  de: "Zehn Jahre nach einem Kurs für Gedächtnis, Logik oder Tempo kamen nach eigener Angabe etwa 60 von 100 Älteren im Alltag so gut zurecht wie am Anfang. Ohne Kurs waren es 49."
+  en: "Ten years after a course in memory, reasoning or speed, about 60 in 100 older people said they coped with daily life as well as at the start. Without a course it was 49."
+  es: "Diez años después de un curso de memoria, lógica o velocidad, unas 60 de cada 100 personas mayores decían arreglárselas en el día a día tan bien como al principio. Sin curso fueron 49."
+certainty: low
+direction: benefit
+basis: causal
+sources: [rebok-2014]
+caveat:
+  de: "Das sind Selbstauskünfte. In praktischen Alltagstests gab es keinen Unterschied, und nach zehn Jahren war nicht einmal die Hälfte noch dabei."
+  en: "These are self-reports. Practical tests of everyday tasks showed no difference, and after ten years fewer than half were still taking part."
+  es: "Son respuestas de los propios participantes. En pruebas prácticas del día a día no hubo diferencia, y a los diez años seguía menos de la mitad."
+rationale: "rebok-2014 (ACTIVE): 2.832 Personen ab 65, gleich gut oder besser 61,6 / 60,2 / 59,5 gegen 49,3 %. Leistungsbezogene Alltagsmaße ohne Effekt. 44 % nach 10 Jahren dabei. Vergleichsgruppe ohne Kontakt. Eine Studie, subjektives Maß, deshalb niedrig."
+status: reviewed
+updated: "2027-01-01"

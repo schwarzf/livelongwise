@@ -36,7 +36,7 @@ dates:
 queue:
   - { topic: exercise-enjoyment, title: "Der erste Schritt ist der schwerste!", done: "2026-12-28" } # Titel vom Nutzer gewählt (2026-12-27), beibehalten
   - { topic: common-cold, title: "Erkältet? Das hilft wirklich", done: "2026-12-29" }
-  - { topic: late-life-learning, title: "Gehirnjogging? Das bringt es wirklich" } # Vom Nutzer gewünscht (2026-12-29), Brücke vom IQ-Test zur Gesundheit
+  - { topic: late-life-learning, title: "Gehirnjogging? Das bringt es wirklich", done: "2027-01-01" } # Vom Nutzer gewünscht (2026-12-29), Brücke vom IQ-Test zur Gesundheit
   - { topic: plant-protein-swap, title: "Wurst weg, Bohnen drauf!" }
   - { topic: back-pain, title: "Rücken zwickt? Geh spazieren!" }
   - { topic: liver-detox, title: "Vergiss Detox-Tee!" }

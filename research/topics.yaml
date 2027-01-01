@@ -328,7 +328,7 @@
   title: { de: "Lernen im Alter", en: "Learning later in life" }
   area: mind-social
   priority: 2
-  status: planned
+  status: published
 - id: health-checkup
   title: { de: "Check-up und Laborwerte", en: "Check-ups and lab tests" }
   area: prevention

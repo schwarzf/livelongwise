@@ -1,0 +1,21 @@
+id: brain-training-mild-impairment
+topic: late-life-learning
+short:
+  de: "Computertraining bei leichten Gedächtnisproblemen"
+  en: "Computer training for mild memory problems"
+  es: "Entrenamiento con ordenador y problemas leves de memoria"
+statement:
+  de: "Ob Training am Computer bei leichten Gedächtnisproblemen hilft, ist umstritten. Eine Übersicht von 2026 fand einen Gewinn, eine strengere aus demselben Jahr keinen gesicherten."
+  en: "It is disputed whether computer training helps with mild memory problems. One review from 2026 found a gain, a stricter one from the same year found none that was certain."
+  es: "No hay acuerdo sobre si entrenar con el ordenador ayuda en los problemas leves de memoria. Una revisión de 2026 halló una mejora y otra más estricta del mismo año no halló ninguna segura."
+certainty: low
+direction: mixed
+basis: causal
+sources: [hong-2026, luo-2026]
+caveat:
+  de: "In der positiven Übersicht fehlen vermutlich Studien mit schlechtem Ausgang. Die strengere umfasst nur acht Versuche."
+  en: "The positive review is probably missing studies with poor results. The stricter one covers only eight trials."
+  es: "En la revisión positiva faltan probablemente estudios con malos resultados. La más estricta abarca solo ocho ensayos."
+rationale: "hong-2026: 17 Meta-Analysen, Kognition SMD 0,44 (0,29 bis 0,59), deutliche Asymmetrie. luo-2026: 8 RCTs, 722 Personen, ferner Übertrag g 0,23 (-0,35 bis 0,81), ohne eine auffällige Studie 0,00, sehr niedrig, später 0,02."
+status: reviewed
+updated: "2027-01-01"

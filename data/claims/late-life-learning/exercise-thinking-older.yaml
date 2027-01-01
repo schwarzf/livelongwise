@@ -1,0 +1,25 @@
+id: exercise-thinking-older
+topic: late-life-learning
+short:
+  de: "Bewegung und Denken im Alter"
+  en: "Exercise and thinking in later life"
+  es: "Ejercicio y pensamiento en la vejez"
+question:
+  de: "Hilft Bewegung älteren Menschen beim Denken?"
+  en: "Does exercise help older people think?"
+  es: "¿Ayuda el ejercicio a pensar a las personas mayores?"
+statement:
+  de: "Gesunde Ältere schnitten nach Wochen bis Monaten mit Training in Tests zum Planen und Umschalten etwas besser ab als ohne."
+  en: "After weeks to months of exercise, healthy older people did slightly better in tests of planning and switching than those without."
+  es: "Tras semanas o meses de ejercicio, las personas mayores sanas rindieron algo mejor en pruebas de planificar y cambiar de tarea que sin él."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [chen-2026b, hernandez-gamboa-2026]
+caveat:
+  de: "Der Gewinn ist klein. Ob man ihn im Alltag bemerkt oder dadurch seltener eine Demenz bekommt, zeigen diese Versuche nicht."
+  en: "The gain is small. These trials do not show whether people notice it in daily life or get dementia less often as a result."
+  es: "La mejora es pequeña. Estos ensayos no muestran si se nota en el día a día ni si así hay menos demencia."
+rationale: "chen-2026b: 50 RCTs, 4.826 gesunde Ältere, g 0,155 (0,084 bis 0,226), GRADE moderat. hernandez-gamboa-2026: 227 Studien ab 60 ohne Demenz, Vorteil bei Exekutivfunktion, Gedächtnis und Tempo. Gegenbeleg: liu (PMID 43099646) bewertet nur das Arbeitsgedächtnis als moderat, den Rest als niedrig."
+status: reviewed
+updated: "2027-01-01"

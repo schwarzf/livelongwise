@@ -12,7 +12,7 @@ Was die Forschung an Artikeln, Aussagen oder Thesen ändern würde, aber noch ni
 | Thema | geplanter Artikel `social-connection`, These zur Einsamkeit | kreative Gruppen verringern Einsamkeit etwas, Vorhersagebereich schließt null ein | 43227872 |
 | Thema | geplanter Artikel `vegan-myths` | Eiweiß ab 65: 1,2 statt 0,8 g je kg und ein Teil aus Milch hoben den Muskelaufbau, 40 Personen, 17 Tage | 43227759 |
 | Thema | geplanter Artikel `balance-falls` | Sturzprogramm durch Dorfärzte in China, weniger Stürze, Verletzungen unverändert | 43245211 |
-| Thema | geplanter Artikel `late-life-learning` | Training am Computer half bei leichten Gedächtnisproblemen etwas (SMD 0,44), bei Demenz nicht sicher, deutliche Hinweise auf fehlende ungünstige Studien | 43250412 |
-| klein | Bewegung | langes Sitzen, stärkerer Anstieg ab etwa acht Stunden am Tag, 31 Studien, beobachtet | 43205073 |
 | Thema | geplanter Artikel zu Gehen und Stimmung | China: Gehen hing mit weniger Depression und Angst zusammen, 16.722 junge Beschäftigte, beobachtet | 43258217 |
 | Thema | geplanter Artikel `blood-glucose` | Vorbeugekurs per Video ab 65 beim Gewicht nicht schlechter als vor Ort, 234 Menschen | 43258673 |
+| Thema | geplanter Artikel `plant-protein-swap` | viel Vollkorn, Nüsse und Hülsenfrüchte, 22 % niedrigeres Sterberisiko, zwei US-Kohorten, beobachtet | 43219436 |
+| Thema | geplanter Artikel zur Krebsfrüherkennung | PSA-Test und Gesamtsterblichkeit, Modellrechnung zu ERSPC | 43212760 |

@@ -45,7 +45,7 @@ const sources = t.questions.flatMap((q) => q.a).flatMap((a) => a.source ?? []);
   {t.questions.map(({ q, a }) => (
     <Fragment>
       <h3>{q}</h3>
-      {a.map(({ text, source }) => <p>{text}{source && <Fragment> <Cite id={source} />.</Fragment>}</p>)}
+      {a.map(({ text, source, link }) => <p>{link ? <a href={href(link)}>{text}</a> : text}{source && <Fragment> <Cite id={source} />.</Fragment>}</p>)}
     </Fragment>
   ))}
 </section>
