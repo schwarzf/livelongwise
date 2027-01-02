@@ -1,0 +1,21 @@
+id: plant-protein-mortality
+topic: plant-protein-swap
+short:
+  de: "Pflanzliches statt tierisches Eiweiß"
+  en: "Plant instead of animal protein"
+  es: "Proteína vegetal en lugar de animal"
+statement:
+  de: "Mehr pflanzliches und dafür weniger tierisches Eiweiß ging in neun Studien mit einem etwa 9 % niedrigeren Sterberisiko einher."
+  en: "In nine studies, more plant protein in place of animal protein went along with a risk of death about 9% lower."
+  es: "En nueve estudios, más proteína vegetal en lugar de animal fue unida a un riesgo de morir un 9 % menor."
+certainty: low
+direction: benefit
+basis: association
+sources: [barrantes-espinola-2026, song-2016]
+caveat:
+  de: "Das sind Beobachtungen mit recht unterschiedlichen Ergebnissen. In einer großen US-Studie zeigte sich der Vorteil nur bei Menschen, die zum Beispiel rauchten, zu viel wogen oder sich wenig bewegten."
+  en: "These are observations with rather varied results. In one large US study, the advantage only appeared in people who, for example, smoked, were overweight or moved little."
+  es: "Son observaciones con resultados bastante distintos. En un gran estudio de EE. UU. la ventaja solo apareció en personas que, por ejemplo, fumaban, tenían sobrepeso o se movían poco."
+rationale: "barrantes-espinola-2026: 9 Kohorten, 1.036.799 Personen, HR 0,91 (0,87 bis 0,94), I2 77 %. song-2016: 131.342 Personen, HR 0,90 je 3 % Energie, nur mit mindestens einem ungesunden Lebensstilfaktor."
+status: reviewed
+updated: "2027-01-02"

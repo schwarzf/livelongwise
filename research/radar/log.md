@@ -6,6 +6,11 @@ Folgen: **eingearbeitet** (Artikel nennen), **vorgemerkt** (Zeile in `pending-up
 
 | Datum | PMID | Was ist neu? | Wie belastbar? | Folge |
 |---|---|---|---|---|
+| 2027-01-02 | 43265542 | USA: Wer in der Lebensmitte nach der MIND-Kost aß, bekam seltener Alzheimer (OR 0,89), mit viel Gebratenem und Wurst öfter (1,42) | 1.865 Erkrankte und 3.730 Vergleichsfrauen, beobachtet. Das ungünstige Muster wurde aus denselben Daten abgeleitet. Losversuch 37466280 fand nach 3 Jahren keinen Unterschied | eingearbeitet: Demenz |
+| 2027-01-02 | 43217416 | China: Blutdruck unter 120 statt unter 140 verhinderte bei kleinen Hirnaneurysmen kein Wachstum, aber mehr Kreislaufprobleme (5,9 gegen 2,1 %) | 577 Menschen, gelost, 2 Jahre, für kleine Unterschiede zu klein | beobachten: Sonderfall, kein Widerspruch zu Blutdruck |
+| 2027-01-02 | 43262527 | Bewegung und Angst: im Mittel deutlich weniger Angst (g −0,97) | 93 Losversuche, Ergebnisse extrem verschieden, Sicherheit sehr niedrig | vorgemerkt: Artikel zu Gehen und Stimmung |
+| 2027-01-02 | 43248014 | China/weltweit: Zügiges Gehen hing mit weniger Gicht zusammen, der Vorteil beim Laufen verschwand nach Berücksichtigung des Gewichts | nur 4 Kohorten, keine Ursache ableitbar | beobachten |
+| 2027-01-02 | 43260799 | Fisch: 24 % geringere Chance auf geistigen Abbau bei Älteren | 6 Beobachtungsstudien, viele Ergebnisse ohne Anpassung | beobachten |
 | 2027-01-01 | 43207355 | Schlafuhren: Tiefschlaf erkannten sie nur zu 57 %, leichten Schlaf zu 68 % | Meta-Analyse, 20 Studien gegen Schlaflabor, uneinheitlich | eingearbeitet: Schlaf |
 | 2027-01-01 | 43216473 | China: Ältere mit viel Freizeitaktivität bekamen seltener geistige Einschränkungen (HR 0,60) | 9.334 Menschen ab 60, 10 Jahre, beobachtet. Widerspricht 39003234, wo der Vorteil nach 10 Jahren verschwand | eingearbeitet: Gehirnjogging, Aussage `hobbies-dementia` |
 | 2027-01-01 | 43219436 | USA: viel Vollkorn, Nüsse, Hülsenfrüchte, Kaffee und Schokolade zusammen, 22 % niedrigeres Sterberisiko | 2 Kohorten, rund 499.000 Menschen, über 20 Jahre, beobachtet. Kaffee und Schokolade im selben Topf | vorgemerkt: `plant-protein-swap` |

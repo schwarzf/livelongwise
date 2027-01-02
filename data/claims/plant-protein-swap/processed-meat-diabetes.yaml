@@ -1,0 +1,21 @@
+id: processed-meat-diabetes
+topic: plant-protein-swap
+short:
+  de: "Wurst und Diabetes"
+  en: "Processed meat and diabetes"
+  es: "Embutido y diabetes"
+statement:
+  de: "Je 50 Gramm verarbeitetes Fleisch am Tag wurde Typ-2-Diabetes etwa 15 % häufiger festgestellt."
+  en: "For every 50 grams of processed meat a day, type 2 diabetes was diagnosed about 15% more often."
+  es: "Por cada 50 gramos de carne procesada al día, la diabetes tipo 2 se diagnosticó un 15 % más a menudo."
+certainty: low
+direction: harm
+basis: association
+sources: [li-2024b, haile-2025]
+caveat:
+  de: "Fast zwei Millionen Menschen wurden beobachtet, aber niemandem wurde das Essen zugelost. Andere Gewohnheiten können mitspielen."
+  en: "Almost two million people were observed, but nobody was assigned a diet. Other habits may play a part."
+  es: "Se observó a casi dos millones de personas, pero a nadie se le asignó la comida por sorteo. Otros hábitos pueden influir."
+rationale: "li-2024b: 31 Kohorten, 1,97 Mio. Erwachsene, HR 1,15 (1,11 bis 1,20) je 50 g, I2 59 %. haile-2025: mindestens 11 %, zwei Sterne (schwach oder uneinheitlich)."
+status: reviewed
+updated: "2027-01-02"

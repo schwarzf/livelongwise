@@ -1,0 +1,25 @@
+id: beans-for-meat-ldl
+topic: plant-protein-swap
+short:
+  de: "Bohnen statt Fleisch und Wurst"
+  en: "Beans instead of meat and sausage"
+  es: "Legumbres en lugar de carne y embutido"
+question:
+  de: "Senkt es das LDL-Cholesterin, Fleisch und Wurst gegen Bohnen zu tauschen?"
+  en: "Does swapping meat and sausage for beans lower LDL cholesterol?"
+  es: "¿Baja el colesterol LDL cambiar carne y embutido por legumbres?"
+statement:
+  de: "Wer rotes Fleisch durch Hülsenfrüchte, Soja oder Nüsse ersetzte, hatte in Versuchen im Schnitt etwa 8 mg/dl weniger LDL-Cholesterin."
+  en: "In trials, people who replaced red meat with legumes, soy or nuts had about 8 mg/dl less LDL cholesterol on average."
+  es: "En los ensayos, quienes sustituyeron la carne roja por legumbres, soja o frutos secos tuvieron de media unos 8 mg/dl menos de colesterol LDL."
+certainty: moderate
+direction: benefit
+basis: causal
+sources: [guasch-ferre-2019, back-2025]
+caveat:
+  de: "Die Versuche waren klein und kurz. Herzinfarkte haben sie nicht gezählt."
+  en: "The trials were small and short. They did not count heart attacks."
+  es: "Los ensayos fueron pequeños y cortos. No contaron infartos."
+rationale: "guasch-ferre-2019: 36 RCTs, 1.803 Personen, gegen hochwertiges Pflanzeneiweiß LDL 0,198 mmol/l (0,065 bis 0,330), umgerechnet 7,7 mg/dl. back-2025: 102 Männer, 6 Wochen, -0,19 gegen +0,16 mmol/l, p < 0,001. Passt zu back-2026 (Hülsenfrüchte allgemein). Moderat wegen Größe und Dauer."
+status: reviewed
+updated: "2027-01-02"

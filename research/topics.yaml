@@ -633,7 +633,7 @@
   title: { de: "Pflanzliches statt tierisches Eiweiß", en: "Plant instead of animal protein" }
   area: lifestyle
   priority: 1
-  status: planned
+  status: published
 - id: vegan-myths
   title: { de: "Vorurteile über vegane Ernährung", en: "Myths about vegan diets" }
   area: lifestyle

@@ -1,0 +1,21 @@
+id: sausage-swap-mortality
+topic: plant-protein-swap
+short:
+  de: "Nüsse oder Bohnen statt Wurst und das Sterberisiko"
+  en: "Nuts or beans instead of sausage and the risk of death"
+  es: "Frutos secos o legumbres en lugar de embutido y riesgo de morir"
+statement:
+  de: "Wer statt 50 Gramm Wurst am Tag Hülsenfrüchte aß, hatte rechnerisch ein 9 % niedrigeres Sterberisiko. Mit Nüssen waren es 21 %."
+  en: "People who ate legumes instead of 50 grams of processed meat a day had a calculated 9% lower risk of death. With nuts it was 21%."
+  es: "Quienes comían legumbres en lugar de 50 gramos de embutido al día tenían, según el cálculo, un riesgo de morir un 9 % menor. Con frutos secos fue un 21 %."
+certainty: moderate
+direction: benefit
+basis: association
+sources: [neuenschwander-2023]
+caveat:
+  de: "Niemand hat den Tausch hier wirklich gemacht, er wurde aus Befragungen berechnet. Wer Bohnen mag, lebt oft auch sonst gesünder."
+  en: "Nobody actually made the swap here. It was calculated from questionnaires. People who like beans often live more healthily in other ways too."
+  es: "Nadie hizo realmente el cambio: se calculó a partir de encuestas. A quien le gustan las legumbres suele llevar también una vida más sana."
+rationale: "neuenschwander-2023: Hülsenfrüchte SHR 0,91 (0,85 bis 0,98), Nüsse 0,79 (0,71 bis 0,88), je 9 Kohorten, Sicherheit laut Autoren moderat. Nur Zusammenhang."
+status: reviewed
+updated: "2027-01-02"

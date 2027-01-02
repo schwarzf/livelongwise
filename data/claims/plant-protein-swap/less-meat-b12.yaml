@@ -1,0 +1,25 @@
+id: less-meat-b12
+topic: plant-protein-swap
+short:
+  de: "Weniger Fleisch und Vitamin B12"
+  en: "Less meat and vitamin B12"
+  es: "Menos carne y vitamina B12"
+question:
+  de: "Kann Vitamin B12 knapp werden, wenn man viel weniger Fleisch isst?"
+  en: "Can vitamin B12 run short if you eat much less meat?"
+  es: "¿Puede faltar vitamina B12 si se come mucha menos carne?"
+statement:
+  de: "In einem Versuch hatten nach sechs Wochen mit wenig Fleisch 16 % der Männer einen niedrigen B12-Wert. Mit viel Fleisch waren es 2 %."
+  en: "In one trial, 16% of the men had a low B12 level after six weeks with little meat. With a lot of meat it was 2%."
+  es: "En un ensayo, tras seis semanas con poca carne, el 16 % de los hombres tenía un valor bajo de B12. Con mucha carne fue el 2 %."
+certainty: low
+direction: harm
+basis: causal
+sources: [back-2025]
+caveat:
+  de: "Nur 102 Männer und sechs Wochen. Im Schnitt reichte die Versorgung, und die Bohnenprodukte enthielten kein zugesetztes B12."
+  en: "Only 102 men and six weeks. On average supply was sufficient, and the legume products had no added B12."
+  es: "Solo 102 hombres y seis semanas. De media el aporte bastó, y los productos de legumbres no llevaban B12 añadida."
+rationale: "back-2025: holoTC unter 50 pmol/l bei 8 (16 %) gegen 1 (2 %), Ausgangswert 2 (4 %) in der Bohnengruppe. Gruppenunterschied p = 0,022. Ein kleiner Versuch, daher niedrig."
+status: reviewed
+updated: "2027-01-02"

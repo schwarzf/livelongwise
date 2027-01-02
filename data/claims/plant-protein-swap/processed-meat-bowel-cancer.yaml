@@ -1,0 +1,25 @@
+id: processed-meat-bowel-cancer
+topic: plant-protein-swap
+short:
+  de: "Wurst und Darmkrebs"
+  en: "Processed meat and bowel cancer"
+  es: "Embutido y cáncer de intestino"
+question:
+  de: "Ist viel Wurst für den Darm unbedenklich?"
+  en: "Is eating a lot of processed meat harmless for your bowel?"
+  es: "¿Es inofensivo para el intestino comer mucho embutido?"
+statement:
+  de: "Menschen, die viel Wurst und anderes verarbeitetes Fleisch aßen, bekamen in 60 Studien etwa 21 % häufiger Darmkrebs."
+  en: "In 60 studies, people who ate a lot of sausage and other processed meat developed bowel cancer about 21% more often."
+  es: "En 60 estudios, quienes comían mucho embutido y otra carne procesada tuvieron cáncer de intestino un 21 % más a menudo."
+certainty: moderate
+direction: harm
+basis: association
+sources: [ungvari-2025, haile-2025, dge-2024b]
+caveat:
+  de: "Eine besonders vorsichtige Auswertung kam nur auf mindestens 7 % und nannte die Belege schwach. Für den Einzelnen bleibt das zusätzliche Risiko klein."
+  en: "One especially cautious analysis arrived at only 7% or more and called the evidence weak. For any one person the added risk stays small."
+  es: "Un análisis especialmente prudente llegó solo a un 7 % como mínimo y calificó los datos de débiles. Para cada persona, el riesgo añadido sigue siendo pequeño."
+rationale: "ungvari-2025: 60 prospektive Studien insgesamt, kolorektal HR 1,21 (1,14 bis 1,28). haile-2025 (Burden of Proof): mindestens 7 % bei 0,78 bis 55 g am Tag, zwei Sterne. DGE nennt Darmkrebs ausdrücklich. Moderat, weil viele Kohorten gleich gerichtet sind, aber kein Versuch."
+status: reviewed
+updated: "2027-01-02"
